@@ -44,27 +44,27 @@ class Controllers extends ConsumerWidget {
         spacing: 8,
         children: [
           Controller (
-            context.texts.windowControllerMenuController_1,
+            context.texts.menuControllerController_1,
             onPress: () => switchToArsenalWindow (ArsenalWindowTab.bypassing),
             switchValue: true
           ),
           Controller (
-            context.texts.windowControllerMenuController_2,
+            context.texts.menuControllerController_2,
             onPress: () => switchToArsenalWindow (ArsenalWindowTab.platform),
             switchValue: true
           ),
           Controller (
-            context.texts.windowControllerMenuController_3,
+            context.texts.menuControllerController_3,
             onPress: () => switchToArsenalWindow (ArsenalWindowTab.exchange),
             switchValue: false
           ),
           Controller (
-            context.texts.windowControllerMenuController_4,
+            context.texts.menuControllerController_4,
             onPress: () => switchToArsenalWindow (ArsenalWindowTab.decentralization),
             switchValue: false
           ),
           Controller (
-            context.texts.windowControllerMenuController_5,
+            context.texts.menuControllerController_5,
             onPress: () => switchToArsenalWindow (ArsenalWindowTab.spam),
             switchValue: false
           )

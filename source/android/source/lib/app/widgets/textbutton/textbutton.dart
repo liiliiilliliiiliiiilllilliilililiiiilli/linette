@@ -67,9 +67,9 @@ class TextButtonComponent extends HookWidget {
                 ],
                 Container (
                   alignment: Alignment.center,
-                  height: 25,
                   child: Text (
                     text,
+                    textAlign: TextAlign.center,
                     style: TextStyle (
                       fontFamily: context.fonts.archivo,
                       fontWeight: FontWeight.w600,

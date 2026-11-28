@@ -27,6 +27,14 @@ class MessageLookup extends MessageLookupByLibrary {
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
     "appTitle": MessageLookupByLibrary.simpleMessage("Linette"),
+    "menuControllerController_1": MessageLookupByLibrary.simpleMessage("绕过"),
+    "menuControllerController_2": MessageLookupByLibrary.simpleMessage("平台"),
+    "menuControllerController_3": MessageLookupByLibrary.simpleMessage("交换"),
+    "menuControllerController_4": MessageLookupByLibrary.simpleMessage("去中心化"),
+    "menuControllerController_5": MessageLookupByLibrary.simpleMessage("垃圾信息"),
+    "menuControllerHint": MessageLookupByLibrary.simpleMessage(
+      "彩色指示灯显示应用模式的运行状态。",
+    ),
     "pageConnectionsAppBar": MessageLookupByLibrary.simpleMessage("选择服务器"),
     "pageConnectionsBodyConnectionsCountryFinland":
         MessageLookupByLibrary.simpleMessage("芬兰"),
@@ -37,6 +45,81 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageConnectionsBodyConnectionsIsChosen":
         MessageLookupByLibrary.simpleMessage("已选"),
     "pageConnectionsBodyLiner": m0,
+    "pageControlAppBar": MessageLookupByLibrary.simpleMessage("控制面板"),
+    "pageControlBodyArsenalBlocksDecentralizationGraph":
+        MessageLookupByLibrary.simpleMessage("[图表]"),
+    "pageControlBodyArsenalBlocksDecentralizationStata_1_Name":
+        MessageLookupByLibrary.simpleMessage("参与者："),
+    "pageControlBodyArsenalBlocksDecentralizationStata_1_Value":
+        MessageLookupByLibrary.simpleMessage("14k"),
+    "pageControlBodyArsenalBlocksDecentralizationStata_2_Name":
+        MessageLookupByLibrary.simpleMessage("稳定性："),
+    "pageControlBodyArsenalBlocksDecentralizationStata_2_Value":
+        MessageLookupByLibrary.simpleMessage("71%"),
+    "pageControlBodyArsenalBlocksDecentralizationTitle":
+        MessageLookupByLibrary.simpleMessage("去中心化"),
+    "pageControlBodyArsenalBlocksExchangeGraph":
+        MessageLookupByLibrary.simpleMessage("[图表]"),
+    "pageControlBodyArsenalBlocksExchangeStata_1_Name":
+        MessageLookupByLibrary.simpleMessage("参与者："),
+    "pageControlBodyArsenalBlocksExchangeStata_1_Value":
+        MessageLookupByLibrary.simpleMessage("371k"),
+    "pageControlBodyArsenalBlocksExchangeStata_2_Name":
+        MessageLookupByLibrary.simpleMessage("稳定性："),
+    "pageControlBodyArsenalBlocksExchangeStata_2_Value":
+        MessageLookupByLibrary.simpleMessage("83%"),
+    "pageControlBodyArsenalBlocksExchangeTitle":
+        MessageLookupByLibrary.simpleMessage("数据交换"),
+    "pageControlBodyArsenalBlocksSpamGraph":
+        MessageLookupByLibrary.simpleMessage("[图表]"),
+    "pageControlBodyArsenalBlocksSpamStata_1_Name":
+        MessageLookupByLibrary.simpleMessage("参与者"),
+    "pageControlBodyArsenalBlocksSpamStata_1_Value":
+        MessageLookupByLibrary.simpleMessage("50k"),
+    "pageControlBodyArsenalBlocksSpamStata_2_Name":
+        MessageLookupByLibrary.simpleMessage("稳定性"),
+    "pageControlBodyArsenalBlocksSpamStata_2_Value":
+        MessageLookupByLibrary.simpleMessage("21:00"),
+    "pageControlBodyArsenalBlocksSpamTitle":
+        MessageLookupByLibrary.simpleMessage("RKN 垃圾信息"),
+    "pageControlBodyConnectionsBlocksPublishedStata_1_Name":
+        MessageLookupByLibrary.simpleMessage("可用："),
+    "pageControlBodyConnectionsBlocksPublishedStata_1_Value":
+        MessageLookupByLibrary.simpleMessage("51%"),
+    "pageControlBodyConnectionsBlocksPublishedStata_2_Name":
+        MessageLookupByLibrary.simpleMessage("用户："),
+    "pageControlBodyConnectionsBlocksPublishedStata_2_Value":
+        MessageLookupByLibrary.simpleMessage("127"),
+    "pageControlBodyConnectionsBlocksPublishedTitle":
+        MessageLookupByLibrary.simpleMessage("已发布的连接"),
+    "pageControlBodyConnectionsBlocksPublishedValue":
+        MessageLookupByLibrary.simpleMessage("17"),
+    "pageControlBodyConnectionsBlocksSavedStata_1_Name":
+        MessageLookupByLibrary.simpleMessage("可用："),
+    "pageControlBodyConnectionsBlocksSavedStata_1_Value":
+        MessageLookupByLibrary.simpleMessage("74%"),
+    "pageControlBodyConnectionsBlocksSavedStata_2_Name":
+        MessageLookupByLibrary.simpleMessage("最后更新："),
+    "pageControlBodyConnectionsBlocksSavedStata_2_Value":
+        MessageLookupByLibrary.simpleMessage("3天前"),
+    "pageControlBodyConnectionsBlocksSavedTitle":
+        MessageLookupByLibrary.simpleMessage("已保存的连接"),
+    "pageControlBodyConnectionsBlocksSavedValue":
+        MessageLookupByLibrary.simpleMessage("42"),
+    "pageControlBodyPublishButton": MessageLookupByLibrary.simpleMessage("发布"),
+    "pageControlBodySearch": MessageLookupByLibrary.simpleMessage("搜索"),
+    "pageControlBodySortingTipsAction": MessageLookupByLibrary.simpleMessage(
+      "平台功能已禁用。\n更改",
+    ),
+    "pageControlBodySortingTipsTips_1": MessageLookupByLibrary.simpleMessage(
+      "按质量排序",
+    ),
+    "pageControlBodySortingTipsTips_2": MessageLookupByLibrary.simpleMessage(
+      "按价格排序",
+    ),
+    "pageControlBodySortingTipsTips_3": MessageLookupByLibrary.simpleMessage(
+      "按综合排序",
+    ),
     "pageHomeAppBar": MessageLookupByLibrary.simpleMessage("Linette"),
     "pageHomeBodyBottom": MessageLookupByLibrary.simpleMessage("无连接"),
     "pageHomeBodyCenterGoFinland": MessageLookupByLibrary.simpleMessage(
@@ -218,24 +301,6 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("将从存储中删除多个连接（14个）。"),
     "windowConfirmationConnectionsDelitionTitle":
         MessageLookupByLibrary.simpleMessage("请确认"),
-    "windowControllerMenuController_1": MessageLookupByLibrary.simpleMessage(
-      "绕过",
-    ),
-    "windowControllerMenuController_2": MessageLookupByLibrary.simpleMessage(
-      "平台",
-    ),
-    "windowControllerMenuController_3": MessageLookupByLibrary.simpleMessage(
-      "交换",
-    ),
-    "windowControllerMenuController_4": MessageLookupByLibrary.simpleMessage(
-      "去中心化",
-    ),
-    "windowControllerMenuController_5": MessageLookupByLibrary.simpleMessage(
-      "垃圾信息",
-    ),
-    "windowControllerMenuHint": MessageLookupByLibrary.simpleMessage(
-      "彩色指示灯显示应用模式的运行状态。",
-    ),
     "windowFeedbackAction": MessageLookupByLibrary.simpleMessage("确定"),
     "windowFeedbackBody_1": MessageLookupByLibrary.simpleMessage("服务新闻发布在 "),
     "windowFeedbackBody_2": MessageLookupByLibrary.simpleMessage(

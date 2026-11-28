@@ -34,6 +34,7 @@ class AppIconsPalette {
   static const String letter = 'assets/images/icons/common/letter.svg';
   static const String location = 'assets/images/icons/common/location.svg';
   static const String magicWand = 'assets/images/icons/common/magic_wand.svg';
+  static const String medal = 'assets/images/icons/common/medal.svg';
   static const String menu = 'assets/images/icons/common/menu.svg';
   static const String moon = 'assets/images/icons/common/moon.svg';
   static const String navigateArrow = 'assets/images/icons/common/navigate_arrow.svg';
@@ -41,7 +42,9 @@ class AppIconsPalette {
   static const String netherlandsFlag = 'assets/images/icons/common/netherlands_flag.svg';
   static const String oliveBranch = 'assets/images/icons/common/olive_branch.svg';
   static const String pencil = 'assets/images/icons/common/pencil.svg';
+  static const String priceTag = 'assets/images/icons/common/price_tag.svg';
   static const String pumpkin = 'assets/images/icons/common/pumpkin.svg';
+  static const String scales = 'assets/images/icons/common/scales.svg';
   static const String snowGlobe = 'assets/images/icons/common/snow_globe.svg';
   static const String snowflake = 'assets/images/icons/common/snowflake.svg';
   static const String stars = 'assets/images/icons/common/stars.svg';
@@ -65,6 +68,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
   final String buttonChooseConnectionRight;
   final String buttonConnect;
   final String buttonGo;
+  final String buttonTurnOnPlatform;
   final String connectionFinland;
   final String connectionGermany;
   final String connectionNetherlands;
@@ -77,6 +81,9 @@ class AppIcons extends ThemeExtension <AppIcons> {
   final String drawerOptionRight;
   final String hintTap;
   final String linkEnter;
+  final String tipBalance;
+  final String tipPrise;
+  final String tipQuality;
   final String windowBodyAccountNameAva;
   final String windowBodyAccountNameEdit;
   final String windowBodyActionChoice;
@@ -95,6 +102,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
     required this.buttonChooseConnectionRight,
     required this.buttonConnect,
     required this.buttonGo,
+    required this.buttonTurnOnPlatform,
     required this.connectionFinland,
     required this.connectionGermany,
     required this.connectionNetherlands,
@@ -107,6 +115,9 @@ class AppIcons extends ThemeExtension <AppIcons> {
     required this.drawerOptionRight,
     required this.hintTap,
     required this.linkEnter,
+    required this.tipBalance,
+    required this.tipPrise,
+    required this.tipQuality,
     required this.windowBodyAccountNameAva,
     required this.windowBodyAccountNameEdit,
     required this.windowBodyActionChoice,
@@ -126,6 +137,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
     buttonChooseConnectionRight: AppIconsPalette.navigateArrow,
     buttonConnect: AppIconsPalette.oliveBranch,
     buttonGo: AppIconsPalette.navigateArrow,
+    buttonTurnOnPlatform: AppIconsPalette.navigateArrow,
     connectionFinland: AppIconsPalette.finlandFlag,
     connectionGermany: AppIconsPalette.germanyFlag,
     connectionNetherlands: AppIconsPalette.netherlandsFlag,
@@ -138,6 +150,9 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionRight: AppIconsPalette.navigateArrow,
     hintTap: AppIconsPalette.tap,
     linkEnter: AppIconsPalette.goArrow,
+    tipBalance: AppIconsPalette.scales,
+    tipPrise: AppIconsPalette.priceTag,
+    tipQuality: AppIconsPalette.medal,
     windowBodyAccountNameAva: AppIconsPalette.cat,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -156,6 +171,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
     buttonChooseConnectionRight: AppIconsPalette.navigateArrow,
     buttonConnect: AppIconsPalette.oliveBranch,
     buttonGo: AppIconsPalette.navigateArrow,
+    buttonTurnOnPlatform: AppIconsPalette.navigateArrow,
     connectionFinland: AppIconsPalette.finlandFlag,
     connectionGermany: AppIconsPalette.germanyFlag,
     connectionNetherlands: AppIconsPalette.netherlandsFlag,
@@ -168,6 +184,9 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionRight: AppIconsPalette.navigateArrow,
     hintTap: AppIconsPalette.tap,
     linkEnter: AppIconsPalette.goArrow,
+    tipBalance: AppIconsPalette.scales,
+    tipPrise: AppIconsPalette.priceTag,
+    tipQuality: AppIconsPalette.medal,
     windowBodyAccountNameAva: AppIconsPalette.cat,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -186,6 +205,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
     buttonChooseConnectionRight: AppIconsPalette.navigateArrow,
     buttonConnect: AppIconsPalette.oliveBranch,
     buttonGo: AppIconsPalette.navigateArrow,
+    buttonTurnOnPlatform: AppIconsPalette.navigateArrow,
     connectionFinland: AppIconsPalette.finlandFlag,
     connectionGermany: AppIconsPalette.germanyFlag,
     connectionNetherlands: AppIconsPalette.netherlandsFlag,
@@ -198,6 +218,9 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionRight: AppIconsPalette.navigateArrow,
     hintTap: AppIconsPalette.tap,
     linkEnter: AppIconsPalette.goArrow,
+    tipBalance: AppIconsPalette.scales,
+    tipPrise: AppIconsPalette.priceTag,
+    tipQuality: AppIconsPalette.medal,
     windowBodyAccountNameAva: AppIconsPalette.cat,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -216,6 +239,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
     buttonChooseConnectionRight: AppIconsPalette.navigateArrow,
     buttonConnect: AppIconsPalette.oliveBranch,
     buttonGo: AppIconsPalette.navigateArrow,
+    buttonTurnOnPlatform: AppIconsPalette.navigateArrow,
     connectionFinland: AppIconsPalette.finlandFlag,
     connectionGermany: AppIconsPalette.germanyFlag,
     connectionNetherlands: AppIconsPalette.netherlandsFlag,
@@ -228,6 +252,9 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionRight: AppIconsPalette.navigateArrow,
     hintTap: AppIconsPalette.tap,
     linkEnter: AppIconsPalette.goArrow,
+    tipBalance: AppIconsPalette.scales,
+    tipPrise: AppIconsPalette.priceTag,
+    tipQuality: AppIconsPalette.medal,
     windowBodyAccountNameAva: AppIconsPalette.cat,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -246,6 +273,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
     buttonChooseConnectionRight: AppIconsPalette.navigateArrow,
     buttonConnect: AppIconsPalette.oliveBranch,
     buttonGo: AppIconsPalette.navigateArrow,
+    buttonTurnOnPlatform: AppIconsPalette.navigateArrow,
     connectionFinland: AppIconsPalette.finlandFlag,
     connectionGermany: AppIconsPalette.germanyFlag,
     connectionNetherlands: AppIconsPalette.netherlandsFlag,
@@ -258,6 +286,9 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionRight: AppIconsPalette.navigateArrow,
     hintTap: AppIconsPalette.tap,
     linkEnter: AppIconsPalette.goArrow,
+    tipBalance: AppIconsPalette.scales,
+    tipPrise: AppIconsPalette.priceTag,
+    tipQuality: AppIconsPalette.medal,
     windowBodyAccountNameAva: AppIconsPalette.cat,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -276,6 +307,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
     buttonChooseConnectionRight: AppIconsPalette.navigateArrow,
     buttonConnect: AppIconsPalette.oliveBranch,
     buttonGo: AppIconsPalette.navigateArrow,
+    buttonTurnOnPlatform: AppIconsPalette.navigateArrow,
     connectionFinland: AppIconsPalette.finlandFlag,
     connectionGermany: AppIconsPalette.germanyFlag,
     connectionNetherlands: AppIconsPalette.netherlandsFlag,
@@ -288,6 +320,9 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionRight: AppIconsPalette.navigateArrow,
     hintTap: AppIconsPalette.tap,
     linkEnter: AppIconsPalette.goArrow,
+    tipBalance: AppIconsPalette.scales,
+    tipPrise: AppIconsPalette.priceTag,
+    tipQuality: AppIconsPalette.medal,
     windowBodyAccountNameAva: AppIconsPalette.cat,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -306,6 +341,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
     buttonChooseConnectionRight: AppIconsPalette.navigateArrow,
     buttonConnect: AppIconsPalette.oliveBranch,
     buttonGo: AppIconsPalette.navigateArrow,
+    buttonTurnOnPlatform: AppIconsPalette.navigateArrow,
     connectionFinland: AppIconsPalette.finlandFlag,
     connectionGermany: AppIconsPalette.germanyFlag,
     connectionNetherlands: AppIconsPalette.netherlandsFlag,
@@ -318,6 +354,9 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionRight: AppIconsPalette.navigateArrow,
     hintTap: AppIconsPalette.tap,
     linkEnter: AppIconsPalette.goArrow,
+    tipBalance: AppIconsPalette.scales,
+    tipPrise: AppIconsPalette.priceTag,
+    tipQuality: AppIconsPalette.medal,
     windowBodyAccountNameAva: AppIconsPalette.cat,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -336,6 +375,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
     buttonChooseConnectionRight: AppIconsPalette.navigateArrow,
     buttonConnect: AppIconsPalette.oliveBranch,
     buttonGo: AppIconsPalette.navigateArrow,
+    buttonTurnOnPlatform: AppIconsPalette.navigateArrow,
     connectionFinland: AppIconsPalette.finlandFlag,
     connectionGermany: AppIconsPalette.germanyFlag,
     connectionNetherlands: AppIconsPalette.netherlandsFlag,
@@ -348,6 +388,9 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionRight: AppIconsPalette.navigateArrow,
     hintTap: AppIconsPalette.tap,
     linkEnter: AppIconsPalette.goArrow,
+    tipBalance: AppIconsPalette.scales,
+    tipPrise: AppIconsPalette.priceTag,
+    tipQuality: AppIconsPalette.medal,
     windowBodyAccountNameAva: AppIconsPalette.cat,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -366,6 +409,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
     buttonChooseConnectionRight: AppIconsPalette.navigateArrow,
     buttonConnect: AppIconsPalette.oliveBranch,
     buttonGo: AppIconsPalette.navigateArrow,
+    buttonTurnOnPlatform: AppIconsPalette.navigateArrow,
     connectionFinland: AppIconsPalette.finlandFlag,
     connectionGermany: AppIconsPalette.germanyFlag,
     connectionNetherlands: AppIconsPalette.netherlandsFlag,
@@ -378,6 +422,9 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionRight: AppIconsPalette.navigateArrow,
     hintTap: AppIconsPalette.tap,
     linkEnter: AppIconsPalette.goArrow,
+    tipBalance: AppIconsPalette.scales,
+    tipPrise: AppIconsPalette.priceTag,
+    tipQuality: AppIconsPalette.medal,
     windowBodyAccountNameAva: AppIconsPalette.cat,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -396,6 +443,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
     buttonChooseConnectionRight: AppIconsPalette.navigateArrow,
     buttonConnect: AppIconsPalette.oliveBranch,
     buttonGo: AppIconsPalette.navigateArrow,
+    buttonTurnOnPlatform: AppIconsPalette.navigateArrow,
     connectionFinland: AppIconsPalette.finlandFlag,
     connectionGermany: AppIconsPalette.germanyFlag,
     connectionNetherlands: AppIconsPalette.netherlandsFlag,
@@ -408,6 +456,9 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionRight: AppIconsPalette.navigateArrow,
     hintTap: AppIconsPalette.tap,
     linkEnter: AppIconsPalette.goArrow,
+    tipBalance: AppIconsPalette.scales,
+    tipPrise: AppIconsPalette.priceTag,
+    tipQuality: AppIconsPalette.medal,
     windowBodyAccountNameAva: AppIconsPalette.cat,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -427,6 +478,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
     String? buttonChooseConnectionRight,
     String? buttonConnect,
     String? buttonGo,
+    String? buttonTurnOnPlatform,
     String? connectionFinland,
     String? connectionGermany,
     String? connectionNetherlands,
@@ -439,6 +491,9 @@ class AppIcons extends ThemeExtension <AppIcons> {
     String? drawerOptionRight,
     String? hintTap,
     String? linkEnter,
+    String? tipBalance,
+    String? tipPrise,
+    String? tipQuality,
     String? windowBodyAccountNameAva,
     String? windowBodyAccountNameEdit,
     String? windowBodyActionChoice,
@@ -459,6 +514,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
         buttonChooseConnectionRight: buttonChooseConnectionRight ?? this.buttonChooseConnectionRight,
         buttonConnect: buttonConnect ?? this.buttonConnect,
         buttonGo: buttonGo ?? this.buttonGo,
+        buttonTurnOnPlatform: buttonTurnOnPlatform ?? this.buttonTurnOnPlatform,
         connectionFinland: connectionFinland ?? this.connectionFinland,
         connectionGermany: connectionGermany ?? this.connectionGermany,
         connectionNetherlands: connectionNetherlands ?? this.connectionNetherlands,
@@ -471,6 +527,9 @@ class AppIcons extends ThemeExtension <AppIcons> {
         drawerOptionRight: drawerOptionRight ?? this.drawerOptionRight,
         hintTap: hintTap ?? this.hintTap,
         linkEnter: linkEnter ?? this.linkEnter,
+        tipBalance: tipBalance ?? this.tipBalance,
+        tipPrise: tipPrise ?? this.tipPrise,
+        tipQuality: tipQuality ?? this.tipQuality,
         windowBodyAccountNameAva: windowBodyAccountNameAva ?? this.windowBodyAccountNameAva,
         windowBodyAccountNameEdit: windowBodyAccountNameEdit ?? this.windowBodyAccountNameEdit,
         windowBodyActionChoice: windowBodyActionChoice ?? this.windowBodyActionChoice,

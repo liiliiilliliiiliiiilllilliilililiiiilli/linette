@@ -27,6 +27,18 @@ class MessageLookup extends MessageLookupByLibrary {
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
     "appTitle": MessageLookupByLibrary.simpleMessage("Linette"),
+    "menuControllerController_1": MessageLookupByLibrary.simpleMessage("Обход"),
+    "menuControllerController_2": MessageLookupByLibrary.simpleMessage(
+      "Платформа",
+    ),
+    "menuControllerController_3": MessageLookupByLibrary.simpleMessage("Обмен"),
+    "menuControllerController_4": MessageLookupByLibrary.simpleMessage(
+      "Децентрализация",
+    ),
+    "menuControllerController_5": MessageLookupByLibrary.simpleMessage("Спам"),
+    "menuControllerHint": MessageLookupByLibrary.simpleMessage(
+      "Цветные индикаторы показывают активность режимов приложения.",
+    ),
     "pageConnectionsAppBar": MessageLookupByLibrary.simpleMessage(
       "Выберите сервер",
     ),
@@ -39,6 +51,83 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageConnectionsBodyConnectionsIsChosen":
         MessageLookupByLibrary.simpleMessage("Выбран"),
     "pageConnectionsBodyLiner": m0,
+    "pageControlAppBar": MessageLookupByLibrary.simpleMessage("Управление"),
+    "pageControlBodyArsenalBlocksDecentralizationGraph":
+        MessageLookupByLibrary.simpleMessage("[график]"),
+    "pageControlBodyArsenalBlocksDecentralizationStata_1_Name":
+        MessageLookupByLibrary.simpleMessage("участники: "),
+    "pageControlBodyArsenalBlocksDecentralizationStata_1_Value":
+        MessageLookupByLibrary.simpleMessage("14k"),
+    "pageControlBodyArsenalBlocksDecentralizationStata_2_Name":
+        MessageLookupByLibrary.simpleMessage("стабильность: "),
+    "pageControlBodyArsenalBlocksDecentralizationStata_2_Value":
+        MessageLookupByLibrary.simpleMessage("71%"),
+    "pageControlBodyArsenalBlocksDecentralizationTitle":
+        MessageLookupByLibrary.simpleMessage("Децентрализация"),
+    "pageControlBodyArsenalBlocksExchangeGraph":
+        MessageLookupByLibrary.simpleMessage("[график]"),
+    "pageControlBodyArsenalBlocksExchangeStata_1_Name":
+        MessageLookupByLibrary.simpleMessage("участники: "),
+    "pageControlBodyArsenalBlocksExchangeStata_1_Value":
+        MessageLookupByLibrary.simpleMessage("371k"),
+    "pageControlBodyArsenalBlocksExchangeStata_2_Name":
+        MessageLookupByLibrary.simpleMessage("стабильность: "),
+    "pageControlBodyArsenalBlocksExchangeStata_2_Value":
+        MessageLookupByLibrary.simpleMessage("83%"),
+    "pageControlBodyArsenalBlocksExchangeTitle":
+        MessageLookupByLibrary.simpleMessage("Обмен данными"),
+    "pageControlBodyArsenalBlocksSpamGraph":
+        MessageLookupByLibrary.simpleMessage("[график]"),
+    "pageControlBodyArsenalBlocksSpamStata_1_Name":
+        MessageLookupByLibrary.simpleMessage("участники: "),
+    "pageControlBodyArsenalBlocksSpamStata_1_Value":
+        MessageLookupByLibrary.simpleMessage("50k"),
+    "pageControlBodyArsenalBlocksSpamStata_2_Name":
+        MessageLookupByLibrary.simpleMessage("стабильность: "),
+    "pageControlBodyArsenalBlocksSpamStata_2_Value":
+        MessageLookupByLibrary.simpleMessage("21:00"),
+    "pageControlBodyArsenalBlocksSpamTitle":
+        MessageLookupByLibrary.simpleMessage("Спам в РКН"),
+    "pageControlBodyConnectionsBlocksPublishedStata_1_Name":
+        MessageLookupByLibrary.simpleMessage("рабочие: "),
+    "pageControlBodyConnectionsBlocksPublishedStata_1_Value":
+        MessageLookupByLibrary.simpleMessage("51%"),
+    "pageControlBodyConnectionsBlocksPublishedStata_2_Name":
+        MessageLookupByLibrary.simpleMessage("пользователи: "),
+    "pageControlBodyConnectionsBlocksPublishedStata_2_Value":
+        MessageLookupByLibrary.simpleMessage("127"),
+    "pageControlBodyConnectionsBlocksPublishedTitle":
+        MessageLookupByLibrary.simpleMessage("Опубликованные подключения"),
+    "pageControlBodyConnectionsBlocksPublishedValue":
+        MessageLookupByLibrary.simpleMessage("17"),
+    "pageControlBodyConnectionsBlocksSavedStata_1_Name":
+        MessageLookupByLibrary.simpleMessage("рабочие: "),
+    "pageControlBodyConnectionsBlocksSavedStata_1_Value":
+        MessageLookupByLibrary.simpleMessage("74%"),
+    "pageControlBodyConnectionsBlocksSavedStata_2_Name":
+        MessageLookupByLibrary.simpleMessage("последнее обновление: "),
+    "pageControlBodyConnectionsBlocksSavedStata_2_Value":
+        MessageLookupByLibrary.simpleMessage("3д назад"),
+    "pageControlBodyConnectionsBlocksSavedTitle":
+        MessageLookupByLibrary.simpleMessage("Сохраненные подключения"),
+    "pageControlBodyConnectionsBlocksSavedValue":
+        MessageLookupByLibrary.simpleMessage("42"),
+    "pageControlBodyPublishButton": MessageLookupByLibrary.simpleMessage(
+      "Опубликовать",
+    ),
+    "pageControlBodySearch": MessageLookupByLibrary.simpleMessage("Поиск"),
+    "pageControlBodySortingTipsAction": MessageLookupByLibrary.simpleMessage(
+      "Функция платформы отключена.\nИзменить",
+    ),
+    "pageControlBodySortingTipsTips_1": MessageLookupByLibrary.simpleMessage(
+      "Топ по качеству",
+    ),
+    "pageControlBodySortingTipsTips_2": MessageLookupByLibrary.simpleMessage(
+      "Топ по цене",
+    ),
+    "pageControlBodySortingTipsTips_3": MessageLookupByLibrary.simpleMessage(
+      "Топ по балансу",
+    ),
     "pageHomeAppBar": MessageLookupByLibrary.simpleMessage("Linette"),
     "pageHomeBodyBottom": MessageLookupByLibrary.simpleMessage(
       "Нет подключения",
@@ -260,24 +349,6 @@ class MessageLookup extends MessageLookupByLibrary {
         ),
     "windowConfirmationConnectionsDelitionTitle":
         MessageLookupByLibrary.simpleMessage("Подтвердите"),
-    "windowControllerMenuController_1": MessageLookupByLibrary.simpleMessage(
-      "Обход",
-    ),
-    "windowControllerMenuController_2": MessageLookupByLibrary.simpleMessage(
-      "Платформа",
-    ),
-    "windowControllerMenuController_3": MessageLookupByLibrary.simpleMessage(
-      "Обмен",
-    ),
-    "windowControllerMenuController_4": MessageLookupByLibrary.simpleMessage(
-      "Децентрализация",
-    ),
-    "windowControllerMenuController_5": MessageLookupByLibrary.simpleMessage(
-      "Спам",
-    ),
-    "windowControllerMenuHint": MessageLookupByLibrary.simpleMessage(
-      "Цветные индикаторы показывают активность режимов приложения.",
-    ),
     "windowFeedbackAction": MessageLookupByLibrary.simpleMessage("Ок"),
     "windowFeedbackBody_1": MessageLookupByLibrary.simpleMessage(
       "Новости сервиса публикуются в ",

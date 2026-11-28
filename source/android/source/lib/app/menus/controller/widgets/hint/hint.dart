@@ -18,7 +18,7 @@ class Hint extends StatelessWidget {
     return (
 
       Text (
-        context.texts.windowControllerMenuHint,
+        context.texts.menuControllerHint,
         style: TextStyle (
           fontWeight: FontWeight.w400,
           fontSize: 15.5,

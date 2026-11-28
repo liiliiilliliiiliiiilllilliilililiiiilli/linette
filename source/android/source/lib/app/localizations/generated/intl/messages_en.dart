@@ -27,6 +27,22 @@ class MessageLookup extends MessageLookupByLibrary {
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
     "appTitle": MessageLookupByLibrary.simpleMessage("Linette"),
+    "menuControllerController_1": MessageLookupByLibrary.simpleMessage(
+      "Bypassing",
+    ),
+    "menuControllerController_2": MessageLookupByLibrary.simpleMessage(
+      "Platform",
+    ),
+    "menuControllerController_3": MessageLookupByLibrary.simpleMessage(
+      "Exchange",
+    ),
+    "menuControllerController_4": MessageLookupByLibrary.simpleMessage(
+      "Decentralization",
+    ),
+    "menuControllerController_5": MessageLookupByLibrary.simpleMessage("Spam"),
+    "menuControllerHint": MessageLookupByLibrary.simpleMessage(
+      "Colored indicators show the activity of app modes.",
+    ),
     "pageConnectionsAppBar": MessageLookupByLibrary.simpleMessage(
       "Choose the server",
     ),
@@ -39,6 +55,83 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageConnectionsBodyConnectionsIsChosen":
         MessageLookupByLibrary.simpleMessage("Chosen"),
     "pageConnectionsBodyLiner": m0,
+    "pageControlAppBar": MessageLookupByLibrary.simpleMessage("Control panel"),
+    "pageControlBodyArsenalBlocksDecentralizationGraph":
+        MessageLookupByLibrary.simpleMessage("[chart]"),
+    "pageControlBodyArsenalBlocksDecentralizationStata_1_Name":
+        MessageLookupByLibrary.simpleMessage("participants: "),
+    "pageControlBodyArsenalBlocksDecentralizationStata_1_Value":
+        MessageLookupByLibrary.simpleMessage("14k"),
+    "pageControlBodyArsenalBlocksDecentralizationStata_2_Name":
+        MessageLookupByLibrary.simpleMessage("stability: "),
+    "pageControlBodyArsenalBlocksDecentralizationStata_2_Value":
+        MessageLookupByLibrary.simpleMessage("71%"),
+    "pageControlBodyArsenalBlocksDecentralizationTitle":
+        MessageLookupByLibrary.simpleMessage("Decentralization"),
+    "pageControlBodyArsenalBlocksExchangeGraph":
+        MessageLookupByLibrary.simpleMessage("[chart]"),
+    "pageControlBodyArsenalBlocksExchangeStata_1_Name":
+        MessageLookupByLibrary.simpleMessage("participants: "),
+    "pageControlBodyArsenalBlocksExchangeStata_1_Value":
+        MessageLookupByLibrary.simpleMessage("371k"),
+    "pageControlBodyArsenalBlocksExchangeStata_2_Name":
+        MessageLookupByLibrary.simpleMessage("stability: "),
+    "pageControlBodyArsenalBlocksExchangeStata_2_Value":
+        MessageLookupByLibrary.simpleMessage("83%"),
+    "pageControlBodyArsenalBlocksExchangeTitle":
+        MessageLookupByLibrary.simpleMessage("Data Exchange"),
+    "pageControlBodyArsenalBlocksSpamGraph":
+        MessageLookupByLibrary.simpleMessage("[chart]"),
+    "pageControlBodyArsenalBlocksSpamStata_1_Name":
+        MessageLookupByLibrary.simpleMessage("participants: "),
+    "pageControlBodyArsenalBlocksSpamStata_1_Value":
+        MessageLookupByLibrary.simpleMessage("50k"),
+    "pageControlBodyArsenalBlocksSpamStata_2_Name":
+        MessageLookupByLibrary.simpleMessage("stability: "),
+    "pageControlBodyArsenalBlocksSpamStata_2_Value":
+        MessageLookupByLibrary.simpleMessage("21:00"),
+    "pageControlBodyArsenalBlocksSpamTitle":
+        MessageLookupByLibrary.simpleMessage("RKN Spam"),
+    "pageControlBodyConnectionsBlocksPublishedStata_1_Name":
+        MessageLookupByLibrary.simpleMessage("working: "),
+    "pageControlBodyConnectionsBlocksPublishedStata_1_Value":
+        MessageLookupByLibrary.simpleMessage("51%"),
+    "pageControlBodyConnectionsBlocksPublishedStata_2_Name":
+        MessageLookupByLibrary.simpleMessage("users: "),
+    "pageControlBodyConnectionsBlocksPublishedStata_2_Value":
+        MessageLookupByLibrary.simpleMessage("127"),
+    "pageControlBodyConnectionsBlocksPublishedTitle":
+        MessageLookupByLibrary.simpleMessage("Published connections"),
+    "pageControlBodyConnectionsBlocksPublishedValue":
+        MessageLookupByLibrary.simpleMessage("17"),
+    "pageControlBodyConnectionsBlocksSavedStata_1_Name":
+        MessageLookupByLibrary.simpleMessage("working: "),
+    "pageControlBodyConnectionsBlocksSavedStata_1_Value":
+        MessageLookupByLibrary.simpleMessage("74%"),
+    "pageControlBodyConnectionsBlocksSavedStata_2_Name":
+        MessageLookupByLibrary.simpleMessage("last updated: "),
+    "pageControlBodyConnectionsBlocksSavedStata_2_Value":
+        MessageLookupByLibrary.simpleMessage("3d ago"),
+    "pageControlBodyConnectionsBlocksSavedTitle":
+        MessageLookupByLibrary.simpleMessage("Saved connections"),
+    "pageControlBodyConnectionsBlocksSavedValue":
+        MessageLookupByLibrary.simpleMessage("42"),
+    "pageControlBodyPublishButton": MessageLookupByLibrary.simpleMessage(
+      "Publish",
+    ),
+    "pageControlBodySearch": MessageLookupByLibrary.simpleMessage("Search"),
+    "pageControlBodySortingTipsAction": MessageLookupByLibrary.simpleMessage(
+      "Platform feature is disabled.\nChange",
+    ),
+    "pageControlBodySortingTipsTips_1": MessageLookupByLibrary.simpleMessage(
+      "Top by quality",
+    ),
+    "pageControlBodySortingTipsTips_2": MessageLookupByLibrary.simpleMessage(
+      "Top by price",
+    ),
+    "pageControlBodySortingTipsTips_3": MessageLookupByLibrary.simpleMessage(
+      "Top by balance",
+    ),
     "pageHomeAppBar": MessageLookupByLibrary.simpleMessage("Linette"),
     "pageHomeBodyBottom": MessageLookupByLibrary.simpleMessage("No connection"),
     "pageHomeBodyCenterGoFinland": MessageLookupByLibrary.simpleMessage(
@@ -254,24 +347,6 @@ class MessageLookup extends MessageLookupByLibrary {
         ),
     "windowConfirmationConnectionsDelitionTitle":
         MessageLookupByLibrary.simpleMessage("Confirm"),
-    "windowControllerMenuController_1": MessageLookupByLibrary.simpleMessage(
-      "Bypassing",
-    ),
-    "windowControllerMenuController_2": MessageLookupByLibrary.simpleMessage(
-      "Platform",
-    ),
-    "windowControllerMenuController_3": MessageLookupByLibrary.simpleMessage(
-      "Exchange",
-    ),
-    "windowControllerMenuController_4": MessageLookupByLibrary.simpleMessage(
-      "Decentralization",
-    ),
-    "windowControllerMenuController_5": MessageLookupByLibrary.simpleMessage(
-      "Spam",
-    ),
-    "windowControllerMenuHint": MessageLookupByLibrary.simpleMessage(
-      "Colored indicators show the activity of app modes.",
-    ),
     "windowFeedbackAction": MessageLookupByLibrary.simpleMessage("Ok"),
     "windowFeedbackBody_1": MessageLookupByLibrary.simpleMessage(
       "Service news are being published on the ",

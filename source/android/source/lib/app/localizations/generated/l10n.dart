@@ -355,6 +355,376 @@ class Texts {
     );
   }
 
+  /// `Control panel`
+  String get pageControlAppBar {
+    return Intl.message(
+      'Control panel',
+      name: 'pageControlAppBar',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Data Exchange`
+  String get pageControlBodyArsenalBlocksExchangeTitle {
+    return Intl.message(
+      'Data Exchange',
+      name: 'pageControlBodyArsenalBlocksExchangeTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `participants: `
+  String get pageControlBodyArsenalBlocksExchangeStata_1_Name {
+    return Intl.message(
+      'participants: ',
+      name: 'pageControlBodyArsenalBlocksExchangeStata_1_Name',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `371k`
+  String get pageControlBodyArsenalBlocksExchangeStata_1_Value {
+    return Intl.message(
+      '371k',
+      name: 'pageControlBodyArsenalBlocksExchangeStata_1_Value',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `stability: `
+  String get pageControlBodyArsenalBlocksExchangeStata_2_Name {
+    return Intl.message(
+      'stability: ',
+      name: 'pageControlBodyArsenalBlocksExchangeStata_2_Name',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `83%`
+  String get pageControlBodyArsenalBlocksExchangeStata_2_Value {
+    return Intl.message(
+      '83%',
+      name: 'pageControlBodyArsenalBlocksExchangeStata_2_Value',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `[chart]`
+  String get pageControlBodyArsenalBlocksExchangeGraph {
+    return Intl.message(
+      '[chart]',
+      name: 'pageControlBodyArsenalBlocksExchangeGraph',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Decentralization`
+  String get pageControlBodyArsenalBlocksDecentralizationTitle {
+    return Intl.message(
+      'Decentralization',
+      name: 'pageControlBodyArsenalBlocksDecentralizationTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `participants: `
+  String get pageControlBodyArsenalBlocksDecentralizationStata_1_Name {
+    return Intl.message(
+      'participants: ',
+      name: 'pageControlBodyArsenalBlocksDecentralizationStata_1_Name',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `14k`
+  String get pageControlBodyArsenalBlocksDecentralizationStata_1_Value {
+    return Intl.message(
+      '14k',
+      name: 'pageControlBodyArsenalBlocksDecentralizationStata_1_Value',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `stability: `
+  String get pageControlBodyArsenalBlocksDecentralizationStata_2_Name {
+    return Intl.message(
+      'stability: ',
+      name: 'pageControlBodyArsenalBlocksDecentralizationStata_2_Name',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `71%`
+  String get pageControlBodyArsenalBlocksDecentralizationStata_2_Value {
+    return Intl.message(
+      '71%',
+      name: 'pageControlBodyArsenalBlocksDecentralizationStata_2_Value',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `[chart]`
+  String get pageControlBodyArsenalBlocksDecentralizationGraph {
+    return Intl.message(
+      '[chart]',
+      name: 'pageControlBodyArsenalBlocksDecentralizationGraph',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `RKN Spam`
+  String get pageControlBodyArsenalBlocksSpamTitle {
+    return Intl.message(
+      'RKN Spam',
+      name: 'pageControlBodyArsenalBlocksSpamTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `participants: `
+  String get pageControlBodyArsenalBlocksSpamStata_1_Name {
+    return Intl.message(
+      'participants: ',
+      name: 'pageControlBodyArsenalBlocksSpamStata_1_Name',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `50k`
+  String get pageControlBodyArsenalBlocksSpamStata_1_Value {
+    return Intl.message(
+      '50k',
+      name: 'pageControlBodyArsenalBlocksSpamStata_1_Value',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `stability: `
+  String get pageControlBodyArsenalBlocksSpamStata_2_Name {
+    return Intl.message(
+      'stability: ',
+      name: 'pageControlBodyArsenalBlocksSpamStata_2_Name',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `21:00`
+  String get pageControlBodyArsenalBlocksSpamStata_2_Value {
+    return Intl.message(
+      '21:00',
+      name: 'pageControlBodyArsenalBlocksSpamStata_2_Value',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `[chart]`
+  String get pageControlBodyArsenalBlocksSpamGraph {
+    return Intl.message(
+      '[chart]',
+      name: 'pageControlBodyArsenalBlocksSpamGraph',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Saved connections`
+  String get pageControlBodyConnectionsBlocksSavedTitle {
+    return Intl.message(
+      'Saved connections',
+      name: 'pageControlBodyConnectionsBlocksSavedTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `working: `
+  String get pageControlBodyConnectionsBlocksSavedStata_1_Name {
+    return Intl.message(
+      'working: ',
+      name: 'pageControlBodyConnectionsBlocksSavedStata_1_Name',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `74%`
+  String get pageControlBodyConnectionsBlocksSavedStata_1_Value {
+    return Intl.message(
+      '74%',
+      name: 'pageControlBodyConnectionsBlocksSavedStata_1_Value',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `last updated: `
+  String get pageControlBodyConnectionsBlocksSavedStata_2_Name {
+    return Intl.message(
+      'last updated: ',
+      name: 'pageControlBodyConnectionsBlocksSavedStata_2_Name',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `3d ago`
+  String get pageControlBodyConnectionsBlocksSavedStata_2_Value {
+    return Intl.message(
+      '3d ago',
+      name: 'pageControlBodyConnectionsBlocksSavedStata_2_Value',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `42`
+  String get pageControlBodyConnectionsBlocksSavedValue {
+    return Intl.message(
+      '42',
+      name: 'pageControlBodyConnectionsBlocksSavedValue',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Published connections`
+  String get pageControlBodyConnectionsBlocksPublishedTitle {
+    return Intl.message(
+      'Published connections',
+      name: 'pageControlBodyConnectionsBlocksPublishedTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `working: `
+  String get pageControlBodyConnectionsBlocksPublishedStata_1_Name {
+    return Intl.message(
+      'working: ',
+      name: 'pageControlBodyConnectionsBlocksPublishedStata_1_Name',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `51%`
+  String get pageControlBodyConnectionsBlocksPublishedStata_1_Value {
+    return Intl.message(
+      '51%',
+      name: 'pageControlBodyConnectionsBlocksPublishedStata_1_Value',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `users: `
+  String get pageControlBodyConnectionsBlocksPublishedStata_2_Name {
+    return Intl.message(
+      'users: ',
+      name: 'pageControlBodyConnectionsBlocksPublishedStata_2_Name',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `127`
+  String get pageControlBodyConnectionsBlocksPublishedStata_2_Value {
+    return Intl.message(
+      '127',
+      name: 'pageControlBodyConnectionsBlocksPublishedStata_2_Value',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `17`
+  String get pageControlBodyConnectionsBlocksPublishedValue {
+    return Intl.message(
+      '17',
+      name: 'pageControlBodyConnectionsBlocksPublishedValue',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Publish`
+  String get pageControlBodyPublishButton {
+    return Intl.message(
+      'Publish',
+      name: 'pageControlBodyPublishButton',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Search`
+  String get pageControlBodySearch {
+    return Intl.message(
+      'Search',
+      name: 'pageControlBodySearch',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Top by quality`
+  String get pageControlBodySortingTipsTips_1 {
+    return Intl.message(
+      'Top by quality',
+      name: 'pageControlBodySortingTipsTips_1',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Top by price`
+  String get pageControlBodySortingTipsTips_2 {
+    return Intl.message(
+      'Top by price',
+      name: 'pageControlBodySortingTipsTips_2',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Top by balance`
+  String get pageControlBodySortingTipsTips_3 {
+    return Intl.message(
+      'Top by balance',
+      name: 'pageControlBodySortingTipsTips_3',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Platform feature is disabled.\nChange`
+  String get pageControlBodySortingTipsAction {
+    return Intl.message(
+      'Platform feature is disabled.\nChange',
+      name: 'pageControlBodySortingTipsAction',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Which purpose does this app have?`
   String get windowHintTitle {
     return Intl.message(
@@ -2151,60 +2521,60 @@ class Texts {
   }
 
   /// `Bypassing`
-  String get windowControllerMenuController_1 {
+  String get menuControllerController_1 {
     return Intl.message(
       'Bypassing',
-      name: 'windowControllerMenuController_1',
+      name: 'menuControllerController_1',
       desc: '',
       args: [],
     );
   }
 
   /// `Platform`
-  String get windowControllerMenuController_2 {
+  String get menuControllerController_2 {
     return Intl.message(
       'Platform',
-      name: 'windowControllerMenuController_2',
+      name: 'menuControllerController_2',
       desc: '',
       args: [],
     );
   }
 
   /// `Exchange`
-  String get windowControllerMenuController_3 {
+  String get menuControllerController_3 {
     return Intl.message(
       'Exchange',
-      name: 'windowControllerMenuController_3',
+      name: 'menuControllerController_3',
       desc: '',
       args: [],
     );
   }
 
   /// `Decentralization`
-  String get windowControllerMenuController_4 {
+  String get menuControllerController_4 {
     return Intl.message(
       'Decentralization',
-      name: 'windowControllerMenuController_4',
+      name: 'menuControllerController_4',
       desc: '',
       args: [],
     );
   }
 
   /// `Spam`
-  String get windowControllerMenuController_5 {
+  String get menuControllerController_5 {
     return Intl.message(
       'Spam',
-      name: 'windowControllerMenuController_5',
+      name: 'menuControllerController_5',
       desc: '',
       args: [],
     );
   }
 
   /// `Colored indicators show the activity of app modes.`
-  String get windowControllerMenuHint {
+  String get menuControllerHint {
     return Intl.message(
       'Colored indicators show the activity of app modes.',
-      name: 'windowControllerMenuHint',
+      name: 'menuControllerHint',
       desc: '',
       args: [],
     );
