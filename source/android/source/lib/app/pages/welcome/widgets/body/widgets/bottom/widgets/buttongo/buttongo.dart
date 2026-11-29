@@ -35,11 +35,13 @@ class ButtonGo extends ConsumerWidget {
     return (
 
       ButtonComponent (
+        context.texts.pageWelcomeBodyBottomGo,
         onPress: onPress,
-        text: context.texts.pageWelcomeBodyBottomGo,
-        icon: ButtonIcon (
-          context.icons.buttonGo,
-          size: 14
+        icons: ButtonIcons (
+          right: ButtonIcon (
+            context.icons.buttonGo,
+            size: 14
+          )
         )
       )
 

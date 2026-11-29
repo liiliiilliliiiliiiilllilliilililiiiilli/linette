@@ -1,0 +1,46 @@
+// Control page - Floating action button component
+
+import 'package:flutter/material.dart';
+import 'package:linette/app/modules/icons/icons.dart';
+import 'package:linette/app/modules/methods/methods.dart';
+import 'package:linette/app/modules/texts/texts.dart';
+import 'package:linette/app/widgets/button/button.dart';
+import 'package:linette/app/widgets/button/models/icon/icon.dart';
+import 'package:linette/app/widgets/swiper/swiper.dart';
+
+
+
+class FloatingActionButtonComponent extends StatelessWidget {
+
+  const FloatingActionButtonComponent ({
+    super.key
+  });
+
+
+  @override Widget build (BuildContext context) {
+
+    void onSwipeLeft () {
+
+      context.methods.navigateBack (context);
+
+    }
+
+
+    return (
+
+      SwiperComponent (
+        onSwipeLeft: onSwipeLeft,
+        child: ButtonComponent (
+          context.texts.pageControlBodyPublishButton,
+          onPress: () {},
+          iconsInner: ButtonIcons (
+            left: ButtonIcon (context.icons.buttonFloatingActionControl)
+          )
+        )
+      )
+
+    );
+
+  }
+
+}

@@ -211,6 +211,7 @@ class App extends HookConsumerWidget {
                 'assets/images/icons/common/netherlands_flag.svg',
                 'assets/images/icons/common/olive_branch.svg',
                 'assets/images/icons/common/pencil.svg',
+                'assets/images/icons/common/plus.svg',
                 'assets/images/icons/common/price_tag.svg',
                 'assets/images/icons/common/pumpkin.svg',
                 'assets/images/icons/common/scales.svg',

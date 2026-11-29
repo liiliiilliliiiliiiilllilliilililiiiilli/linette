@@ -9,7 +9,6 @@ import 'widgets/arsenalblocks/arsenalblocks.dart';
 import 'widgets/search/search.dart';
 import 'widgets/connectionsblocks/connectionsblocks.dart';
 import 'widgets/sortingtips/sortingtips.dart';
-import 'widgets/publishbutton/publishbutton.dart';
 
 
 
@@ -36,7 +35,7 @@ class BodyComponent extends HookWidget {
         child: Container (
           padding: const EdgeInsets.only (
             top: 20,
-            bottom: 16 * 2
+            bottom: 40 + 16
           ),
           color: context.colors.bodyBack,
           child: const Column (
@@ -68,7 +67,6 @@ class BodyComponent extends HookWidget {
                 child: SortingTips (),
               ),
               Spacer ()
-              // PublishButton ()
             ]
           )
         )

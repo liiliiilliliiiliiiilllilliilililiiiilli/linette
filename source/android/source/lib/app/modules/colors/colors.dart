@@ -121,6 +121,8 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color buttonConnectBorder;
   final Color buttonConnectIcon;
   final Color buttonConnectShadow;
+  final Color buttonIconInner;
+  final Color buttonIconOuter;
   final Color buttonText;
   final Color checkFill;
   final Color checkVote;
@@ -279,6 +281,8 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.buttonConnectBorder,
     required this.buttonConnectIcon,
     required this.buttonConnectShadow,
+    required this.buttonIconInner,
+    required this.buttonIconOuter,
     required this.buttonText,
     required this.checkFill,
     required this.checkVote,
@@ -438,6 +442,8 @@ class AppColors extends ThemeExtension <AppColors> {
     buttonConnectBorder: AppColorsPalette.black,
     buttonConnectIcon: AppColorsPalette.grey_1,
     buttonConnectShadow: AppColorsPalette.transparent_3_grey_1,
+    buttonIconInner: AppColorsPalette.black,
+    buttonIconOuter: AppColorsPalette.green_11,
     buttonText: AppColorsPalette.black,
     checkFill: AppColorsPalette.green_11,
     checkVote: AppColorsPalette.grey_3,
@@ -596,6 +602,8 @@ class AppColors extends ThemeExtension <AppColors> {
     buttonConnectBorder: AppColorsPalette.black,
     buttonConnectIcon: AppColorsPalette.grey_1,
     buttonConnectShadow: AppColorsPalette.transparent_3_grey_1,
+    buttonIconInner: AppColorsPalette.cream,
+    buttonIconOuter: AppColorsPalette.black,
     buttonText: AppColorsPalette.cream,
     checkFill: AppColorsPalette.green_11,
     checkVote: AppColorsPalette.cream,
@@ -755,6 +763,8 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? buttonConnectBorder,
     Color? buttonConnectIcon,
     Color? buttonConnectShadow,
+    Color? buttonIconInner,
+    Color? buttonIconOuter,
     Color? buttonText,
     Color? checkFill,
     Color? checkVote,
@@ -915,6 +925,8 @@ class AppColors extends ThemeExtension <AppColors> {
         buttonConnectBorder: buttonConnectBorder ?? this.buttonConnectBorder,
         buttonConnectIcon: buttonConnectIcon ?? this.buttonConnectIcon,
         buttonConnectShadow: buttonConnectShadow ?? this.buttonConnectShadow,
+        buttonIconInner: buttonIconInner ?? this.buttonIconInner,
+        buttonIconOuter: buttonIconOuter ?? this.buttonIconOuter,
         buttonText: buttonText ?? this.buttonText,
         checkFill: checkFill ?? this.checkFill,
         checkVote: checkVote ?? this.checkVote,
@@ -1088,6 +1100,8 @@ class AppColors extends ThemeExtension <AppColors> {
         buttonConnectBorder: Color.lerp (buttonConnectBorder, other.buttonConnectBorder, t) ?? buttonConnectBorder,
         buttonConnectIcon: Color.lerp (buttonConnectIcon, other.buttonConnectIcon, t) ?? buttonConnectIcon,
         buttonConnectShadow: Color.lerp (buttonConnectShadow, other.buttonConnectShadow, t) ?? buttonConnectShadow,
+        buttonIconInner: Color.lerp (buttonIconInner, other.buttonIconInner, t) ?? buttonIconInner,
+        buttonIconOuter: Color.lerp (buttonIconOuter, other.buttonIconOuter, t) ?? buttonIconOuter,
         buttonText: Color.lerp (buttonText, other.buttonText, t) ?? buttonText,
         checkFill: Color.lerp (checkFill, other.checkFill, t) ?? checkFill,
         checkVote: Color.lerp (checkVote, other.checkVote, t) ?? checkVote,

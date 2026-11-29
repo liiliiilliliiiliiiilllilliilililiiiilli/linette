@@ -4,6 +4,21 @@ import 'package:flutter/widgets.dart';
 
 
 
+class ButtonIcons {
+
+  final ButtonIcon? left;
+  final ButtonIcon? right;
+
+
+  const ButtonIcons ({
+    this.left,
+    this.right
+  });
+
+}
+
+
+
 class ButtonIcon {
 
   final String asset;

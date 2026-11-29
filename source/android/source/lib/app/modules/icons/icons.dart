@@ -42,6 +42,7 @@ class AppIconsPalette {
   static const String netherlandsFlag = 'assets/images/icons/common/netherlands_flag.svg';
   static const String oliveBranch = 'assets/images/icons/common/olive_branch.svg';
   static const String pencil = 'assets/images/icons/common/pencil.svg';
+  static const String plus = 'assets/images/icons/common/plus.svg';
   static const String priceTag = 'assets/images/icons/common/price_tag.svg';
   static const String pumpkin = 'assets/images/icons/common/pumpkin.svg';
   static const String scales = 'assets/images/icons/common/scales.svg';
@@ -67,6 +68,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
   final String buttonChooseConnectionLeft;
   final String buttonChooseConnectionRight;
   final String buttonConnect;
+  final String buttonFloatingActionControl;
   final String buttonGo;
   final String buttonTurnOnPlatform;
   final String connectionFinland;
@@ -101,6 +103,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
     required this.buttonChooseConnectionLeft,
     required this.buttonChooseConnectionRight,
     required this.buttonConnect,
+    required this.buttonFloatingActionControl,
     required this.buttonGo,
     required this.buttonTurnOnPlatform,
     required this.connectionFinland,
@@ -136,6 +139,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
     buttonChooseConnectionLeft: AppIconsPalette.location,
     buttonChooseConnectionRight: AppIconsPalette.navigateArrow,
     buttonConnect: AppIconsPalette.oliveBranch,
+    buttonFloatingActionControl: AppIconsPalette.plus,
     buttonGo: AppIconsPalette.navigateArrow,
     buttonTurnOnPlatform: AppIconsPalette.navigateArrow,
     connectionFinland: AppIconsPalette.finlandFlag,
@@ -170,6 +174,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
     buttonChooseConnectionLeft: AppIconsPalette.location,
     buttonChooseConnectionRight: AppIconsPalette.navigateArrow,
     buttonConnect: AppIconsPalette.oliveBranch,
+    buttonFloatingActionControl: AppIconsPalette.plus,
     buttonGo: AppIconsPalette.navigateArrow,
     buttonTurnOnPlatform: AppIconsPalette.navigateArrow,
     connectionFinland: AppIconsPalette.finlandFlag,
@@ -204,6 +209,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
     buttonChooseConnectionLeft: AppIconsPalette.location,
     buttonChooseConnectionRight: AppIconsPalette.navigateArrow,
     buttonConnect: AppIconsPalette.oliveBranch,
+    buttonFloatingActionControl: AppIconsPalette.plus,
     buttonGo: AppIconsPalette.navigateArrow,
     buttonTurnOnPlatform: AppIconsPalette.navigateArrow,
     connectionFinland: AppIconsPalette.finlandFlag,
@@ -238,6 +244,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
     buttonChooseConnectionLeft: AppIconsPalette.location,
     buttonChooseConnectionRight: AppIconsPalette.navigateArrow,
     buttonConnect: AppIconsPalette.oliveBranch,
+    buttonFloatingActionControl: AppIconsPalette.plus,
     buttonGo: AppIconsPalette.navigateArrow,
     buttonTurnOnPlatform: AppIconsPalette.navigateArrow,
     connectionFinland: AppIconsPalette.finlandFlag,
@@ -272,6 +279,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
     buttonChooseConnectionLeft: AppIconsPalette.location,
     buttonChooseConnectionRight: AppIconsPalette.navigateArrow,
     buttonConnect: AppIconsPalette.oliveBranch,
+    buttonFloatingActionControl: AppIconsPalette.plus,
     buttonGo: AppIconsPalette.navigateArrow,
     buttonTurnOnPlatform: AppIconsPalette.navigateArrow,
     connectionFinland: AppIconsPalette.finlandFlag,
@@ -306,6 +314,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
     buttonChooseConnectionLeft: AppIconsPalette.location,
     buttonChooseConnectionRight: AppIconsPalette.navigateArrow,
     buttonConnect: AppIconsPalette.oliveBranch,
+    buttonFloatingActionControl: AppIconsPalette.plus,
     buttonGo: AppIconsPalette.navigateArrow,
     buttonTurnOnPlatform: AppIconsPalette.navigateArrow,
     connectionFinland: AppIconsPalette.finlandFlag,
@@ -340,6 +349,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
     buttonChooseConnectionLeft: AppIconsPalette.location,
     buttonChooseConnectionRight: AppIconsPalette.navigateArrow,
     buttonConnect: AppIconsPalette.oliveBranch,
+    buttonFloatingActionControl: AppIconsPalette.plus,
     buttonGo: AppIconsPalette.navigateArrow,
     buttonTurnOnPlatform: AppIconsPalette.navigateArrow,
     connectionFinland: AppIconsPalette.finlandFlag,
@@ -374,6 +384,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
     buttonChooseConnectionLeft: AppIconsPalette.location,
     buttonChooseConnectionRight: AppIconsPalette.navigateArrow,
     buttonConnect: AppIconsPalette.oliveBranch,
+    buttonFloatingActionControl: AppIconsPalette.plus,
     buttonGo: AppIconsPalette.navigateArrow,
     buttonTurnOnPlatform: AppIconsPalette.navigateArrow,
     connectionFinland: AppIconsPalette.finlandFlag,
@@ -408,6 +419,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
     buttonChooseConnectionLeft: AppIconsPalette.location,
     buttonChooseConnectionRight: AppIconsPalette.navigateArrow,
     buttonConnect: AppIconsPalette.oliveBranch,
+    buttonFloatingActionControl: AppIconsPalette.plus,
     buttonGo: AppIconsPalette.navigateArrow,
     buttonTurnOnPlatform: AppIconsPalette.navigateArrow,
     connectionFinland: AppIconsPalette.finlandFlag,
@@ -442,6 +454,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
     buttonChooseConnectionLeft: AppIconsPalette.location,
     buttonChooseConnectionRight: AppIconsPalette.navigateArrow,
     buttonConnect: AppIconsPalette.oliveBranch,
+    buttonFloatingActionControl: AppIconsPalette.plus,
     buttonGo: AppIconsPalette.navigateArrow,
     buttonTurnOnPlatform: AppIconsPalette.navigateArrow,
     connectionFinland: AppIconsPalette.finlandFlag,
@@ -477,6 +490,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
     String? buttonChooseConnectionLeft,
     String? buttonChooseConnectionRight,
     String? buttonConnect,
+    String? buttonFloatingActionControl,
     String? buttonGo,
     String? buttonTurnOnPlatform,
     String? connectionFinland,
@@ -513,6 +527,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
         buttonChooseConnectionLeft: buttonChooseConnectionLeft ?? this.buttonChooseConnectionLeft,
         buttonChooseConnectionRight: buttonChooseConnectionRight ?? this.buttonChooseConnectionRight,
         buttonConnect: buttonConnect ?? this.buttonConnect,
+        buttonFloatingActionControl: buttonFloatingActionControl ?? this.buttonFloatingActionControl,
         buttonGo: buttonGo ?? this.buttonGo,
         buttonTurnOnPlatform: buttonTurnOnPlatform ?? this.buttonTurnOnPlatform,
         connectionFinland: connectionFinland ?? this.connectionFinland,
