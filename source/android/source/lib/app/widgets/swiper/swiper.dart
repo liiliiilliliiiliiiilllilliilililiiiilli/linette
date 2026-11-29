@@ -25,6 +25,9 @@ class SwiperComponent extends HookWidget {
 
     final ValueNotifier <double> startX = useState (0);
 
+    final ObjectRef <bool> hasTriggered = useRef (false);
+
+
     const double safeZone = 38;
 
     final double screenWidth = context.methods.getScreenWidth (context);
@@ -34,13 +37,23 @@ class SwiperComponent extends HookWidget {
 
       startX.value = details.globalPosition.dx;
 
+      hasTriggered.value = false;
+
     }
 
     void onHorizontalDragUpdate (DragUpdateDetails details) {
 
+      if (hasTriggered.value) {
+
+        return;
+
+      }
+
       if (details.delta.dx > 10) {
 
         if (startX.value > safeZone) {
+
+          hasTriggered.value = true;
 
           onSwipeLeft?.call ();
 
@@ -51,6 +64,8 @@ class SwiperComponent extends HookWidget {
       else if (details.delta.dx < -10) {
 
         if (startX.value < (screenWidth - safeZone)) {
+
+          hasTriggered.value = true;
 
           onSwipeRight?.call ();
 
@@ -64,6 +79,7 @@ class SwiperComponent extends HookWidget {
     return (
 
       GestureDetector (
+        behavior: HitTestBehavior.translucent,
         onHorizontalDragStart: onHorizontalDragStart,
         onHorizontalDragUpdate: onHorizontalDragUpdate,
         child: child

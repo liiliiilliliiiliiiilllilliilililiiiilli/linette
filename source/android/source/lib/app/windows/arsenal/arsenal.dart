@@ -44,28 +44,41 @@ class ArsenalWindow extends HookConsumerWidget {
         width: 340,
         isExpanded: true,
         title: context.texts.windowArsenalTitle,
-        body: SingleChildScrollView (
-          padding: const EdgeInsets.symmetric (
-            horizontal: 2,
-            vertical: 14 - 4
-          ),
-          child: Column (
-            spacing: 8 * 2 - 4,
-            children: [
-              Tabs (
-                tab: tabState,
-                padding: const EdgeInsets.symmetric (
-                  horizontal: 18 - 4
-                )
+        body: LayoutBuilder (
+          builder: (BuildContext context, BoxConstraints constraints) {
+            return SingleChildScrollView (
+              padding: const EdgeInsets.symmetric (
+                horizontal: 2,
+                vertical: 14 - 4
               ),
-              Content (
-                tab: tabState,
-                padding: const EdgeInsets.symmetric (
-                  horizontal: 18
+              child: ConstrainedBox (
+                constraints: BoxConstraints (
+                  minHeight: (constraints.maxHeight - 20).clamp(0.0, double.infinity)
+                ),
+                child: IntrinsicHeight (
+                  child: Column (
+                    spacing: 8 * 2 - 4,
+                    children: [
+                      Tabs (
+                        tab: tabState,
+                        padding: const EdgeInsets.symmetric (
+                          horizontal: 18 - 4
+                        )
+                      ),
+                      Expanded (
+                        child: Content (
+                          tab: tabState,
+                          padding: const EdgeInsets.symmetric (
+                            horizontal: 18
+                          )
+                        )
+                      )
+                    ]
+                  )
                 )
               )
-            ]
-          )
+            );
+          }
         ),
         actionRight: ActionModel (
           context.texts.windowArsenalAction,
