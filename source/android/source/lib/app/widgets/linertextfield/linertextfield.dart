@@ -35,7 +35,7 @@ class LinerTextField extends StatelessWidget {
             ),
             child: Container (
               padding: const EdgeInsets.symmetric (
-                horizontal: 8
+                horizontal: 6
               ),
               color: context.colors.bodyBack,
               child: TextFieldComponent (

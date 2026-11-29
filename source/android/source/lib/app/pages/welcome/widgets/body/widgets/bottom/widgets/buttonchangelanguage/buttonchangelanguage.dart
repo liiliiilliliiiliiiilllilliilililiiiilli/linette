@@ -11,20 +11,25 @@ import 'package:linette/app/widgets/textbutton/models/icons/icons.dart';
 
 
 
-class ButtonChangeLanguage extends ConsumerWidget {
+class ButtonChangeLanguage extends StatelessWidget {
 
   const ButtonChangeLanguage ({
     super.key
   });
 
 
-  @override Widget build (BuildContext context, WidgetRef ref) {
+  @override Widget build (BuildContext context) {
 
     Future <void> onPress () async {
 
+      final BuildContext contextRoot = Navigator.of(context, rootNavigator: true).context;
+
+      final ProviderContainer container = ProviderScope.containerOf (contextRoot);
+
+
       await context.methods.openWindow (
         context,
-        ref,
+        container,
         window: const LanguageWindow ()
       );
 

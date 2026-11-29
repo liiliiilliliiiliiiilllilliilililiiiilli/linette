@@ -10,9 +10,9 @@ import 'package:linette/app/modules/methods/methods.dart';
 
 extension OpenWindowExtension on AppMethods {
 
-  Future <void> openWindow (BuildContext context, WidgetRef ref, {required Widget window, void Function ()? callbackBefore}) async {
+  Future <void> openWindow (BuildContext context, ProviderContainer container, {required Widget window, void Function ()? callbackBefore}) async {
 
-    final ActionsFreezeNotifier actionsFreezeNotifier = ref.read (actionsFreezeProvider.notifier);
+    final ActionsFreezeNotifier actionsFreezeNotifier = container.read (actionsFreezeProvider.notifier);
 
 
     actionsFreezeNotifier.freeze ();

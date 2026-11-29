@@ -10,18 +10,20 @@ import 'widgets/controller/controller.dart';
 
 
 
-class Controllers extends ConsumerWidget {
+class Controllers extends StatelessWidget {
 
   const Controllers ({
     super.key
   });
 
 
-  @override Widget build (BuildContext context, WidgetRef ref) {
+  @override Widget build (BuildContext context) {
 
     Future <void> switchToArsenalWindow (ArsenalWindowTab tab) async {
 
-      final BuildContext contextRoot = Navigator.of (context, rootNavigator: true).context;
+      final BuildContext contextRoot = Navigator.of(context, rootNavigator: true).context;
+
+      final ProviderContainer container = ProviderScope.containerOf (contextRoot);
 
 
       context.methods.navigateBack (context);
@@ -29,7 +31,7 @@ class Controllers extends ConsumerWidget {
 
       await contextRoot.methods.openWindow (
         contextRoot,
-        ref,
+        container,
         window: ArsenalWindow (
           tab: tab
         )

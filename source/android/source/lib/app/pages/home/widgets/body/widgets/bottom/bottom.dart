@@ -14,23 +14,28 @@ import 'package:linette/app/widgets/presseranimator/presseranimator.dart';
 
 
 
-class Bottom extends HookConsumerWidget {
+class Bottom extends HookWidget {
 
   const Bottom ({
     super.key
   });
 
 
-  @override Widget build (BuildContext context, WidgetRef ref) {
+  @override Widget build (BuildContext context) {
 
     final ValueNotifier <bool> isPressed = useState (false);
 
 
     Future <void> onPress () async {
 
+      final BuildContext contextRoot = Navigator.of(context, rootNavigator: true).context;
+
+      final ProviderContainer container = ProviderScope.containerOf (contextRoot);
+
+
       await context.methods.openWindow (
         context,
-        ref,
+        container,
         window: const HintWindow ()
       );
 

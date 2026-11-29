@@ -1,14 +1,19 @@
 // Control page - Body - Sorting tips - Action
 
 import 'package:flutter/material.dart';
+import 'package:flutter_hooks/flutter_hooks.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:linette/app/modules/icons/icons.dart';
+import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/modules/texts/texts.dart';
 import 'package:linette/app/widgets/textbutton/textbutton.dart';
 import 'package:linette/app/widgets/textbutton/models/icons/icons.dart';
+import 'package:linette/app/windows/arsenal/arsenal.dart';
+import 'package:linette/app/windows/arsenal/models/tab/tab.dart';
 
 
 
-class ActionTipComponent extends StatelessWidget {
+class ActionTipComponent extends HookWidget {
 
   const ActionTipComponent ({
     super.key
@@ -17,9 +22,33 @@ class ActionTipComponent extends StatelessWidget {
 
   @override Widget build (BuildContext context) {
 
-    void onPress () {
+    void onPress () async {
 
-      return;
+      final BuildContext contextRoot = Navigator.of(context, rootNavigator: true).context;
+
+      final ProviderContainer container = ProviderScope.containerOf (contextRoot);
+
+
+      context.methods.navigateBack (context);
+
+
+      await Future.delayed (const Duration (milliseconds: 125));
+
+
+      if (!contextRoot.mounted) {
+
+        return;
+
+      }
+
+
+      await contextRoot.methods.openWindow (
+        contextRoot,
+        container,
+        window: const ArsenalWindow (
+          tab: ArsenalWindowTab.platform
+        )
+      );
 
     }
 

@@ -13,7 +13,7 @@ import 'package:linette/app/widgets/presseranimator/presseranimator.dart';
 
 
 
-class DrawerOption extends HookConsumerWidget {
+class DrawerOption extends HookWidget {
 
   final String iconLeft;
   final String text;
@@ -30,7 +30,7 @@ class DrawerOption extends HookConsumerWidget {
   });
 
 
-  @override Widget build (BuildContext context, WidgetRef ref) {
+  @override Widget build (BuildContext context) {
 
     final ValueNotifier <bool> isPressed = useState (false);
 
@@ -41,11 +41,17 @@ class DrawerOption extends HookConsumerWidget {
 
     }
 
+
     Future <void> onPress () async {
+
+      final BuildContext contextRoot = Navigator.of(context, rootNavigator: true).context;
+
+      final ProviderContainer container = ProviderScope.containerOf (contextRoot);
+
 
       await context.methods.openWindow (
         context,
-        ref,
+        container,
         window: window,
         callbackBefore: onPressCallbackBefore
       );
