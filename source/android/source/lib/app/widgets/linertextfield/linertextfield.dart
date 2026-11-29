@@ -1,6 +1,7 @@
 // Liner text field global widget
 
 import 'package:flutter/material.dart';
+import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/widgets/textfield/textfield.dart';
 
 
@@ -20,33 +21,31 @@ class LinerTextField extends StatelessWidget {
 
     return (
 
-      Padding (
-        padding: const EdgeInsets.symmetric (
-          horizontal: 32
-        ),
-        child: TextFieldComponent (
-          hint,
-          // iconsRight: [
-          //   SvgPicture.asset (
-          //     context.icons.windowBodyActionTransition,
-          //     width: 14.25,
-          //     height: 14.25,
-          //     colorFilter: ColorFilter.mode (
-          //       context.colors.blockBack,
-          //       BlendMode.srcIn
-          //     )
-          //   ),
-          //   SvgPicture.asset (
-          //     context.icons.windowBodyActionTransition,
-          //     width: 14.25,
-          //     height: 14.25,
-          //     colorFilter: ColorFilter.mode (
-          //       context.colors.blockBack,
-          //       BlendMode.srcIn
-          //     )
-          //   )
-          // ]
-        )
+      Stack (
+        alignment: Alignment.centerLeft,
+        children: [
+          Container (
+            width: double.infinity,
+            height: 2,
+            color: context.colors.line
+          ),
+          Padding (
+            padding: const EdgeInsets.symmetric (
+              horizontal: 8 * 4
+            ),
+            child: Container (
+              padding: const EdgeInsets.symmetric (
+                horizontal: 8
+              ),
+              color: context.colors.bodyBack,
+              child: TextFieldComponent (
+                hint,
+                paddingHorizontal: 13.25,
+                paddingVertical: 13.25
+              )
+            )
+          )
+        ]
       )
 
     );

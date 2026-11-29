@@ -2,7 +2,9 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 import 'package:linette/app/modules/colors/colors.dart';
+import 'package:linette/app/modules/icons/icons.dart';
 import 'package:linette/app/widgets/presser/presser.dart';
 import 'package:linette/app/widgets/presseranimator/presseranimator.dart';
 
@@ -128,7 +130,6 @@ class Block extends HookWidget {
             ),
             child: Row (
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              spacing: 8,
               children: [
                 Column (
                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -137,8 +138,8 @@ class Block extends HookWidget {
                     Text (
                       title,
                       style: TextStyle (
-                        fontWeight: FontWeight.w500,
-                        fontSize: 15.5,
+                        fontWeight: FontWeight.w600,
+                        fontSize: 14,
                         height: 1,
                         color: context.colors.connectionsBlockTitle
                       )
@@ -148,8 +149,8 @@ class Block extends HookWidget {
                         Text (
                           stata_1_Name,
                           style: TextStyle (
-                            fontWeight: FontWeight.w500,
-                            fontSize: 15.5,
+                            fontWeight: FontWeight.w400,
+                            fontSize: 13,
                             height: 1,
                             color: context.colors.connectionsBlockStataName
                           )
@@ -158,7 +159,7 @@ class Block extends HookWidget {
                           stata_1_Value,
                           style: TextStyle (
                             fontWeight: FontWeight.w500,
-                            fontSize: 15.5,
+                            fontSize: 13,
                             height: 1,
                             color: colorStata_1_Value
                           )
@@ -170,8 +171,8 @@ class Block extends HookWidget {
                         Text (
                           stata_2_Name,
                           style: TextStyle (
-                            fontWeight: FontWeight.w500,
-                            fontSize: 15.5,
+                            fontWeight: FontWeight.w400,
+                            fontSize: 13,
                             height: 1,
                             color: context.colors.connectionsBlockStataName
                           )
@@ -180,7 +181,7 @@ class Block extends HookWidget {
                           stata_2_Value,
                           style: TextStyle (
                             fontWeight: FontWeight.w500,
-                            fontSize: 15.5,
+                            fontSize: 13,
                             height: 1,
                             color: colorStata_2_Value
                           )
@@ -189,15 +190,29 @@ class Block extends HookWidget {
                     )
                   ]
                 ),
-                Text (
-                  value,
-                  textAlign: TextAlign.center,
-                  style: TextStyle (
-                    fontWeight: FontWeight.w500,
-                    fontSize: 21,
-                    height: 1,
-                    color: context.colors.connectionsBlockValue
-                  )
+                Row (
+                  spacing: 16,
+                  children: [
+                    Text (
+                      value,
+                      textAlign: TextAlign.center,
+                      style: TextStyle (
+                        fontWeight: FontWeight.w500,
+                        fontSize: 23,
+                        height: 1,
+                        color: context.colors.connectionsBlockValue
+                      )
+                    ),
+                    SvgPicture.asset (
+                      context.icons.buttonGo,
+                      width: 12.5,
+                      height: 12.5,
+                      colorFilter: ColorFilter.mode (
+                        context.colors.connectionsBlockValue,
+                        BlendMode.srcIn
+                      )
+                    )
+                  ]
                 )
               ]
             )

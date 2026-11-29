@@ -101,13 +101,14 @@ class Block extends HookWidget {
               borderRadius: BorderRadius.circular (16),
               color: colorBack
             ),
-            padding: const EdgeInsets.symmetric (
-              horizontal: 16,
-              vertical: 12
+            padding: EdgeInsets.only (
+              top: 12,
+              left: 16,
+              right: 16 * ((graph == null) ? 1 : 2),
+              bottom: 12
             ),
             child: Row (
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              spacing: 8,
               children: [
                 Column (
                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -116,29 +117,55 @@ class Block extends HookWidget {
                     Text (
                       title,
                       style: TextStyle (
-                        fontWeight: FontWeight.w500,
-                        fontSize: 12.5,
+                        fontWeight: FontWeight.w600,
+                        fontSize: 14,
                         height: 1,
                         color: context.colors.arsenalBlockTitle
                       )
                     ),
-                    Text (
-                      '${stata_1_Name}${stata_1_Value}',
-                      style: TextStyle (
-                        fontWeight: FontWeight.w500,
-                        fontSize: 12.5,
-                        height: 1,
-                        color: context.colors.arsenalBlockStata
-                      )
+                    Row (
+                      children: [
+                        Text (
+                          stata_1_Name,
+                          style: TextStyle (
+                            fontWeight: FontWeight.w400,
+                            fontSize: 13,
+                            height: 1,
+                            color: context.colors.arsenalBlockStata
+                          )
+                        ),
+                        Text (
+                          stata_1_Value,
+                          style: TextStyle (
+                            fontWeight: FontWeight.w500,
+                            fontSize: 13,
+                            height: 1,
+                            color: context.colors.arsenalBlockStata
+                          )
+                        )
+                      ]
                     ),
-                    Text (
-                      '${stata_2_Name}${stata_2_Value}',
-                      style: TextStyle (
-                        fontWeight: FontWeight.w500,
-                        fontSize: 12.5,
-                        height: 1,
-                        color: context.colors.arsenalBlockStata
-                      )
+                    Row (
+                      children: [
+                        Text (
+                          stata_2_Name,
+                          style: TextStyle (
+                            fontWeight: FontWeight.w400,
+                            fontSize: 13,
+                            height: 1,
+                            color: context.colors.arsenalBlockStata
+                          )
+                        ),
+                        Text (
+                          stata_2_Value,
+                          style: TextStyle (
+                            fontWeight: FontWeight.w500,
+                            fontSize: 13,
+                            height: 1,
+                            color: context.colors.arsenalBlockStata
+                          )
+                        )
+                      ]
                     )
                   ]
                 ),
@@ -147,7 +174,7 @@ class Block extends HookWidget {
                     graph!,
                     style: TextStyle (
                       fontWeight: FontWeight.w500,
-                      fontSize: 12.5,
+                      fontSize: 13,
                       height: 1,
                       color: colorGraph
                     )

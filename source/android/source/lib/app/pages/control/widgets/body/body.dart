@@ -35,20 +35,38 @@ class BodyComponent extends HookWidget {
         onSwipeLeft: onSwipeLeft,
         child: Container (
           padding: const EdgeInsets.only (
-            top: 30,
-            left: 12,
-            right: 12,
+            top: 20,
             bottom: 16 * 2
           ),
           color: context.colors.bodyBack,
           child: const Column (
-            spacing: 16,
             children: [
-              ArsenalBlocks (),
+              Padding (
+                padding: EdgeInsets.symmetric (
+                  horizontal: 12
+                ),
+                child: ArsenalBlocks ()
+              ),
+              SizedBox (
+                height: 16 * 1.5
+              ),
               Search (),
-              ConnectionsBlocks (),
+              SizedBox (
+                height: 16 * 1.5
+              ),
+              Padding (
+                padding: EdgeInsets.symmetric (
+                  horizontal: 12
+                ),
+                child: ConnectionsBlocks ()
+              ),
               Spacer (),
-              SortingTips (),
+              Padding (
+                padding: EdgeInsets.symmetric (
+                  horizontal: 12
+                ),
+                child: SortingTips (),
+              ),
               Spacer ()
               // PublishButton ()
             ]
