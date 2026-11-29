@@ -169,7 +169,7 @@ class Content extends HookWidget {
                 child: section
               )
             ),
-            Positioned (  // Левая шторка затухания
+            Positioned (  // Левое исчезновение
               width: padding.left,
               top: 0,
               left: 0,
@@ -191,7 +191,7 @@ class Content extends HookWidget {
                 )
               )
             ),
-            Positioned (  // Правая шторка затухания
+            Positioned (  // Правое исчезновение
               width: padding.right,
               top: 0,
               right: 0,

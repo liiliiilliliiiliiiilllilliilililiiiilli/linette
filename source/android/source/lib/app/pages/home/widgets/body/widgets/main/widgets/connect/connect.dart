@@ -19,11 +19,19 @@ class Connect extends StatelessWidget {
     return (
 
       const Column (
-        spacing: 18,
         children: [
           ConnectionButton (),
+          SizedBox (
+            height: 10
+          ),
           TapHint (),
-          ChooseConnectionButton ()
+          SizedBox (
+            height: 18
+          ),
+          ChooseConnectionButton (),
+          SizedBox (
+            height: 8
+          )
         ]
       )
 
