@@ -34,7 +34,7 @@ class Controller extends HookConsumerWidget {
         targetAnchor: Alignment.topCenter,
         followerAnchor: Alignment.bottomCenter,
         offsetStartPoint: Alignment.bottomCenter,
-        offset: const Offset (0, -15)
+        offset: const Offset (0, -7)
       );
 
     }

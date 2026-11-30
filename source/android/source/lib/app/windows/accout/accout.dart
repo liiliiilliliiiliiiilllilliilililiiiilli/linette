@@ -21,7 +21,7 @@ class AccoutWindow extends HookConsumerWidget {
 
   @override Widget build (BuildContext context, WidgetRef ref) {
 
-    final ValueNotifier <bool> didEnter = useState (false);
+    final ValueNotifier <bool> didEnter = useState (true);
 
     final ValueNotifier <bool> actionIsActive = useState (true);
 
