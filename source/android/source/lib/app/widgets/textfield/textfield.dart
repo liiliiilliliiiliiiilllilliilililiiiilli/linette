@@ -1,6 +1,5 @@
 // Text field global widget
 
-import 'dart:async';
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
@@ -61,17 +60,13 @@ class TextFieldComponent extends HookWidget {
 
     final double bottomInset = MediaQuery.viewInsetsOf (context).bottom;
 
+
     final ObjectRef <LocalHistoryEntry?> historyEntry = useRef (null);
     final ObjectRef <bool> isRemovingEntry = useRef (false);
     final ObjectRef <bool> wasKeyboardOpen = useRef (false);
-    final ObjectRef <Timer?> cleanupTimer = useRef (null);
 
 
     void removeHistoryEntry () {
-
-      cleanupTimer.value?.cancel ();
-
-      cleanupTimer.value = null;
 
       if (historyEntry.value != null) {
 
@@ -92,10 +87,6 @@ class TextFieldComponent extends HookWidget {
 
       if (focusNode.hasFocus) {
 
-        cleanupTimer.value?.cancel ();
-
-        cleanupTimer.value = null;
-
         if ((route != null) && (historyEntry.value == null)) {
 
           final LocalHistoryEntry entry = LocalHistoryEntry (
@@ -113,29 +104,14 @@ class TextFieldComponent extends HookWidget {
 
         }
 
-      } else {
+      }
 
-        if (wasKeyboardOpen.value) {
+      else {
 
-          cleanupTimer.value?.cancel ();
-
-          cleanupTimer.value = Timer (
-            const Duration (
-              milliseconds: 350
-            ),
-            () {
-              wasKeyboardOpen.value = false;
-              removeHistoryEntry ();
-            }
-          );
-
-        } else {
-
-          removeHistoryEntry ();
-
-        }
+        removeHistoryEntry ();
 
       }
+
 
       return null;
 
@@ -148,19 +124,24 @@ class TextFieldComponent extends HookWidget {
 
         wasKeyboardOpen.value = true;
 
-      } else if (wasKeyboardOpen.value) {
+      }
+
+      else if (wasKeyboardOpen.value) {
 
         if (focusNode.hasFocus) {
 
           focusNode.unfocus ();
 
-        } else {
+        }
+
+        else {
 
           wasKeyboardOpen.value = false;
 
         }
 
       }
+
 
       return null;
 
@@ -192,7 +173,6 @@ class TextFieldComponent extends HookWidget {
     void onPressIconFirst () {
 
       if (focusNode.hasFocus) {
-
 
         iconFirst?.onPress?.call ();
 
@@ -412,7 +392,7 @@ class TextFieldComponent extends HookWidget {
                 ) : (
                   null
                 ),
-                  suffixIconConstraints: const BoxConstraints (
+                suffixIconConstraints: const BoxConstraints (
                   minWidth: 0,
                   minHeight: 0
                 )

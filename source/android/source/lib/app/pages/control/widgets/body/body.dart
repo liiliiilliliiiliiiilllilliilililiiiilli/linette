@@ -64,7 +64,7 @@ class BodyComponent extends HookWidget {
                 padding: EdgeInsets.symmetric (
                   horizontal: 12
                 ),
-                child: SortingTips (),
+                child: SortingTips ()
               ),
               Spacer ()
             ]
