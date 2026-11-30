@@ -2,6 +2,7 @@
 
 import 'package:flutter/material.dart';
 import 'package:linette/app/modules/colors/colors.dart';
+import 'package:linette/app/widgets/keyboardshift/keyboardshift.dart';
 import 'widgets/top/top.dart';
 import 'widgets/body/body.dart';
 import 'widgets/bottom/bottom.dart';
@@ -36,45 +37,47 @@ class Window extends StatelessWidget {
 
     return (
 
-      Material (
-        type: MaterialType.transparency,
-        child: Center (
-          child: Container (
-            decoration: BoxDecoration (
-              boxShadow: [
-                BoxShadow (
-                  blurRadius: 12,
-                  spreadRadius: 5,
-                  offset: const Offset (0, 10),
-                  color: context.colors.windowShadow
-                )
-              ]
-            ),
-            child: ClipRRect (
-              borderRadius: BorderRadius.circular (8),
-              child: ConstrainedBox (
-                constraints: const BoxConstraints (
-                  maxHeight: 500
-                ),
-                child: Container (
-                  width: width,
-                  color: context.colors.windowBodyBack,
-                  child: Column (
-                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      TopComponent (title),
-                      BodyComponent (
-                        isExpanded: isExpanded,
-                        child: body
-                      ),
-                      BottomComponent (
-                        actionLeft: actionLeft,
-                        actionRight: actionRight,
-                        activity: actionIsActive
-                      )
-                    ]
+      KeyboardShift (
+        child: Material (
+          type: MaterialType.transparency,
+          child: Center (
+            child: Container (
+              decoration: BoxDecoration (
+                boxShadow: [
+                  BoxShadow (
+                    blurRadius: 12,
+                    spreadRadius: 5,
+                    offset: const Offset (0, 10),
+                    color: context.colors.windowShadow
+                  )
+                ]
+              ),
+              child: ClipRRect (
+                borderRadius: BorderRadius.circular (8),
+                child: ConstrainedBox (
+                  constraints: const BoxConstraints (
+                    maxHeight: 500
+                  ),
+                  child: Container (
+                    width: width,
+                    color: context.colors.windowBodyBack,
+                    child: Column (
+                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        TopComponent (title),
+                        BodyComponent (
+                          isExpanded: isExpanded,
+                          child: body
+                        ),
+                        BottomComponent (
+                          actionLeft: actionLeft,
+                          actionRight: actionRight,
+                          activity: actionIsActive
+                        )
+                      ]
+                    )
                   )
                 )
               )

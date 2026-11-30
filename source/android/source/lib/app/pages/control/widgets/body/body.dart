@@ -47,7 +47,7 @@ class BodyComponent extends HookWidget {
                 child: ArsenalBlocks ()
               ),
               SizedBox (
-                height: 16 * 1.5
+                height: 16 * 2
               ),
               Search (),
               SizedBox (

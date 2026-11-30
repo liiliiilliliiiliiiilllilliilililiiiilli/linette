@@ -295,7 +295,7 @@ class TextFieldComponent extends HookWidget {
               controller: textFieldController,
               onChanged: onChanged,
               obscureText: obscureText.value,
-              onTapOutside: (PointerDownEvent event) {
+              onTapUpOutside: (PointerUpEvent event) {
                 focusNode.unfocus ();
               },
               style: TextStyle (

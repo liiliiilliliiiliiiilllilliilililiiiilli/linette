@@ -3,6 +3,7 @@
 import 'package:flutter/material.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:linette/app/providers/actionsfreeze/actionsfreeze.dart';
+import 'package:linette/app/widgets/keyboardshift/keyboardshift.dart';
 
 
 
@@ -27,7 +28,9 @@ class PageWrapper extends ConsumerWidget {
       AbsorbPointer (
         absorbing: actionsFreezeState ?? false,
         child: ClipRect (
-          child: child
+          child: KeyboardShift (
+            child: child
+          )
         )
       )
 
