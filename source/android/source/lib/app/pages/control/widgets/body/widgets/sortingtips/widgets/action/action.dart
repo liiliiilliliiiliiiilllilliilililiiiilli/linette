@@ -32,7 +32,7 @@ class ActionTipComponent extends HookWidget {
       context.methods.navigateBack (context);
 
 
-      await Future.delayed (const Duration (milliseconds: 125));
+      await Future.delayed (const Duration (milliseconds: 150));
 
 
       if (!contextRoot.mounted) {

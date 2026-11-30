@@ -28,7 +28,8 @@ class ControlPage extends StatelessWidget {
           appBar: const AppBarComponent (),
           body: const BodyComponent (),
           floatingActionButton: const FloatingActionButtonComponent (),
-          backgroundColor: context.colors.bodyBackPrime
+          backgroundColor: context.colors.bodyBackPrime,
+          resizeToAvoidBottomInset: false
         )
       )
 

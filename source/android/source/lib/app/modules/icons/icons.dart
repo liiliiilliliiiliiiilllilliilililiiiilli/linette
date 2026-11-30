@@ -20,6 +20,7 @@ class AppIconsPalette {
   static const String cottonCandy = 'assets/images/icons/common/cotton_candy.svg';
   static const String cupcake = 'assets/images/icons/common/cupcake.svg';
   static const String egg = 'assets/images/icons/common/egg.svg';
+  static const String filter = 'assets/images/icons/common/filter.svg';
   static const String finlandFlag = 'assets/images/icons/common/finland_flag.svg';
   static const String flower = 'assets/images/icons/common/flower.svg';
   static const String germanyFlag = 'assets/images/icons/common/germany_flag.svg';
@@ -33,6 +34,7 @@ class AppIconsPalette {
   static const String language = 'assets/images/icons/common/language.svg';
   static const String letter = 'assets/images/icons/common/letter.svg';
   static const String location = 'assets/images/icons/common/location.svg';
+  static const String loop = 'assets/images/icons/common/loop.svg';
   static const String magicWand = 'assets/images/icons/common/magic_wand.svg';
   static const String medal = 'assets/images/icons/common/medal.svg';
   static const String menu = 'assets/images/icons/common/menu.svg';
@@ -83,6 +85,8 @@ class AppIcons extends ThemeExtension <AppIcons> {
   final String drawerOptionRight;
   final String hintTap;
   final String linkEnter;
+  final String textFileldActionFilter;
+  final String textFileldActionSearch;
   final String tipBalance;
   final String tipPrise;
   final String tipQuality;
@@ -118,6 +122,8 @@ class AppIcons extends ThemeExtension <AppIcons> {
     required this.drawerOptionRight,
     required this.hintTap,
     required this.linkEnter,
+    required this.textFileldActionFilter,
+    required this.textFileldActionSearch,
     required this.tipBalance,
     required this.tipPrise,
     required this.tipQuality,
@@ -154,6 +160,8 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionRight: AppIconsPalette.navigateArrow,
     hintTap: AppIconsPalette.tap,
     linkEnter: AppIconsPalette.goArrow,
+    textFileldActionFilter: AppIconsPalette.filter,
+    textFileldActionSearch: AppIconsPalette.loop,
     tipBalance: AppIconsPalette.scales,
     tipPrise: AppIconsPalette.priceTag,
     tipQuality: AppIconsPalette.medal,
@@ -189,6 +197,8 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionRight: AppIconsPalette.navigateArrow,
     hintTap: AppIconsPalette.tap,
     linkEnter: AppIconsPalette.goArrow,
+    textFileldActionFilter: AppIconsPalette.filter,
+    textFileldActionSearch: AppIconsPalette.loop,
     tipBalance: AppIconsPalette.scales,
     tipPrise: AppIconsPalette.priceTag,
     tipQuality: AppIconsPalette.medal,
@@ -224,6 +234,8 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionRight: AppIconsPalette.navigateArrow,
     hintTap: AppIconsPalette.tap,
     linkEnter: AppIconsPalette.goArrow,
+    textFileldActionFilter: AppIconsPalette.filter,
+    textFileldActionSearch: AppIconsPalette.loop,
     tipBalance: AppIconsPalette.scales,
     tipPrise: AppIconsPalette.priceTag,
     tipQuality: AppIconsPalette.medal,
@@ -259,6 +271,8 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionRight: AppIconsPalette.navigateArrow,
     hintTap: AppIconsPalette.tap,
     linkEnter: AppIconsPalette.goArrow,
+    textFileldActionFilter: AppIconsPalette.filter,
+    textFileldActionSearch: AppIconsPalette.loop,
     tipBalance: AppIconsPalette.scales,
     tipPrise: AppIconsPalette.priceTag,
     tipQuality: AppIconsPalette.medal,
@@ -294,6 +308,8 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionRight: AppIconsPalette.navigateArrow,
     hintTap: AppIconsPalette.tap,
     linkEnter: AppIconsPalette.goArrow,
+    textFileldActionFilter: AppIconsPalette.filter,
+    textFileldActionSearch: AppIconsPalette.loop,
     tipBalance: AppIconsPalette.scales,
     tipPrise: AppIconsPalette.priceTag,
     tipQuality: AppIconsPalette.medal,
@@ -329,6 +345,8 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionRight: AppIconsPalette.navigateArrow,
     hintTap: AppIconsPalette.tap,
     linkEnter: AppIconsPalette.goArrow,
+    textFileldActionFilter: AppIconsPalette.filter,
+    textFileldActionSearch: AppIconsPalette.loop,
     tipBalance: AppIconsPalette.scales,
     tipPrise: AppIconsPalette.priceTag,
     tipQuality: AppIconsPalette.medal,
@@ -364,6 +382,8 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionRight: AppIconsPalette.navigateArrow,
     hintTap: AppIconsPalette.tap,
     linkEnter: AppIconsPalette.goArrow,
+    textFileldActionFilter: AppIconsPalette.filter,
+    textFileldActionSearch: AppIconsPalette.loop,
     tipBalance: AppIconsPalette.scales,
     tipPrise: AppIconsPalette.priceTag,
     tipQuality: AppIconsPalette.medal,
@@ -399,6 +419,8 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionRight: AppIconsPalette.navigateArrow,
     hintTap: AppIconsPalette.tap,
     linkEnter: AppIconsPalette.goArrow,
+    textFileldActionFilter: AppIconsPalette.filter,
+    textFileldActionSearch: AppIconsPalette.loop,
     tipBalance: AppIconsPalette.scales,
     tipPrise: AppIconsPalette.priceTag,
     tipQuality: AppIconsPalette.medal,
@@ -434,6 +456,8 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionRight: AppIconsPalette.navigateArrow,
     hintTap: AppIconsPalette.tap,
     linkEnter: AppIconsPalette.goArrow,
+    textFileldActionFilter: AppIconsPalette.filter,
+    textFileldActionSearch: AppIconsPalette.loop,
     tipBalance: AppIconsPalette.scales,
     tipPrise: AppIconsPalette.priceTag,
     tipQuality: AppIconsPalette.medal,
@@ -469,6 +493,8 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionRight: AppIconsPalette.navigateArrow,
     hintTap: AppIconsPalette.tap,
     linkEnter: AppIconsPalette.goArrow,
+    textFileldActionFilter: AppIconsPalette.filter,
+    textFileldActionSearch: AppIconsPalette.loop,
     tipBalance: AppIconsPalette.scales,
     tipPrise: AppIconsPalette.priceTag,
     tipQuality: AppIconsPalette.medal,
@@ -505,6 +531,8 @@ class AppIcons extends ThemeExtension <AppIcons> {
     String? drawerOptionRight,
     String? hintTap,
     String? linkEnter,
+    String? textFileldActionFilter,
+    String? textFileldActionSearch,
     String? tipBalance,
     String? tipPrise,
     String? tipQuality,
@@ -542,6 +570,8 @@ class AppIcons extends ThemeExtension <AppIcons> {
         drawerOptionRight: drawerOptionRight ?? this.drawerOptionRight,
         hintTap: hintTap ?? this.hintTap,
         linkEnter: linkEnter ?? this.linkEnter,
+        textFileldActionFilter: textFileldActionFilter ?? this.textFileldActionFilter,
+        textFileldActionSearch: textFileldActionSearch ?? this.textFileldActionSearch,
         tipBalance: tipBalance ?? this.tipBalance,
         tipPrise: tipPrise ?? this.tipPrise,
         tipQuality: tipQuality ?? this.tipQuality,

@@ -39,7 +39,8 @@ class HomePage extends ConsumerWidget {
           drawer: const DrawerComponent (),
           onDrawerChanged: onDrawerChanged,
           drawerEnableOpenDragGesture: false,
-          backgroundColor: context.colors.bodyBackPrime
+          backgroundColor: context.colors.bodyBackPrime,
+          resizeToAvoidBottomInset: false
         )
       )
 

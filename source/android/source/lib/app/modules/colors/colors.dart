@@ -200,6 +200,7 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color textFieldBorder;
   final Color textFieldCursor;
   final Color textFieldHint;
+  final Color textFieldIcon;
   final Color textFieldText;
   final Color windowBarrier;
   final Color windowBodyActionChoiceActivityBack;
@@ -360,6 +361,7 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.textFieldBorder,
     required this.textFieldCursor,
     required this.textFieldHint,
+    required this.textFieldIcon,
     required this.textFieldText,
     required this.windowBarrier,
     required this.windowBodyActionChoiceActivityBack,
@@ -521,6 +523,7 @@ class AppColors extends ThemeExtension <AppColors> {
     textFieldBorder: AppColorsPalette.grey_9,
     textFieldCursor: AppColorsPalette.green_11,
     textFieldHint: AppColorsPalette.grey,
+    textFieldIcon: AppColorsPalette.grey_14,
     textFieldText: AppColorsPalette.cream,
     windowBarrier: AppColorsPalette.transparent_2_grey_1,
     windowBodyActionChoiceActivityBack: AppColorsPalette.grey_9,
@@ -681,6 +684,7 @@ class AppColors extends ThemeExtension <AppColors> {
     textFieldBorder: AppColorsPalette.grey_15,
     textFieldCursor: AppColorsPalette.green_11,
     textFieldHint: AppColorsPalette.grey_12,
+    textFieldIcon: AppColorsPalette.grey_14,
     textFieldText: AppColorsPalette.black,
     windowBarrier: AppColorsPalette.transparent_2_grey_1,
     windowBodyActionChoiceActivityBack: AppColorsPalette.white,
@@ -842,6 +846,7 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? textFieldBorder,
     Color? textFieldCursor,
     Color? textFieldHint,
+    Color? textFieldIcon,
     Color? textFieldText,
     Color? windowBarrier,
     Color? windowBodyActionChoiceActivityBack,
@@ -1004,6 +1009,7 @@ class AppColors extends ThemeExtension <AppColors> {
         textFieldBorder: textFieldBorder ?? this.textFieldBorder,
         textFieldCursor: textFieldCursor ?? this.textFieldCursor,
         textFieldHint: textFieldHint ?? this.textFieldHint,
+        textFieldIcon: textFieldIcon ?? this.textFieldIcon,
         textFieldText: textFieldText ?? this.textFieldText,
         windowBarrier: windowBarrier ?? this.windowBarrier,
         windowBodyActionChoiceActivityBack: windowBodyActionChoiceActivityBack ?? this.windowBodyActionChoiceActivityBack,
@@ -1179,6 +1185,7 @@ class AppColors extends ThemeExtension <AppColors> {
         textFieldBorder: Color.lerp (textFieldBorder, other.textFieldBorder, t) ?? textFieldBorder,
         textFieldCursor: Color.lerp (textFieldCursor, other.textFieldCursor, t) ?? textFieldCursor,
         textFieldHint: Color.lerp (textFieldHint, other.textFieldHint, t) ?? textFieldHint,
+        textFieldIcon: Color.lerp (textFieldIcon, other.textFieldIcon, t) ?? textFieldIcon,
         textFieldText: Color.lerp (textFieldText, other.textFieldText, t) ?? textFieldText,
         windowBarrier: Color.lerp (windowBarrier, other.windowBarrier, t) ?? windowBarrier,
         windowBodyActionChoiceActivityBack: Color.lerp (windowBodyActionChoiceActivityBack, other.windowBodyActionChoiceActivityBack, t) ?? windowBodyActionChoiceActivityBack,

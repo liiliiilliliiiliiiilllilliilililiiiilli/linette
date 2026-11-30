@@ -16,7 +16,7 @@ class ConnectionsBlocks extends HookWidget {
 
   @override Widget build (BuildContext context) {
 
-    final ValueNotifier <bool> state = useState (true);
+    final ValueNotifier <bool> state = useState (false);
 
 
     return (

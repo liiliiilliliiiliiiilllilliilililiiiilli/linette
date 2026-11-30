@@ -26,48 +26,62 @@ class SwiperComponent extends HookWidget {
     final ValueNotifier <double> startX = useState (0);
 
     final ObjectRef <bool> hasTriggered = useRef (false);
+    final ObjectRef <bool> startedWithKeyboard = useRef (false);
 
 
     const double safeZone = 38;
 
     final double screenWidth = context.methods.getScreenWidth (context);
 
+    final bool isKeyboardOpen = MediaQuery.viewInsetsOf (context).bottom > 0;
+
 
     void onHorizontalDragStart (DragStartDetails details) {
 
-      startX.value = details.globalPosition.dx;
+      startedWithKeyboard.value = isKeyboardOpen;
 
-      hasTriggered.value = false;
+      if (!isKeyboardOpen) {
+
+        startX.value = details.globalPosition.dx;
+
+        hasTriggered.value = false;
+
+      }
 
     }
 
+
     void onHorizontalDragUpdate (DragUpdateDetails details) {
 
-      if (hasTriggered.value) {
+      if (!startedWithKeyboard.value && !isKeyboardOpen) {
 
-        return;
+        if (hasTriggered.value) {
 
-      }
-
-      if (details.delta.dx > 10) {
-
-        if (startX.value > safeZone) {
-
-          hasTriggered.value = true;
-
-          onSwipeLeft?.call ();
+          return;
 
         }
 
-      }
+        if (details.delta.dx > 10) {
 
-      else if (details.delta.dx < -10) {
+          if (startX.value > safeZone) {
 
-        if (startX.value < (screenWidth - safeZone)) {
+            hasTriggered.value = true;
 
-          hasTriggered.value = true;
+            onSwipeLeft?.call ();
 
-          onSwipeRight?.call ();
+          }
+
+        }
+
+        else if (details.delta.dx < -10) {
+
+          if (startX.value < (screenWidth - safeZone)) {
+
+            hasTriggered.value = true;
+
+            onSwipeRight?.call ();
+
+          }
 
         }
 
