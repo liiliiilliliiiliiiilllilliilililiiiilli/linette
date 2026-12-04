@@ -17,7 +17,6 @@ import 'package:linette/app/pages/home/home.dart';
 // import 'package:linette/app/pages/connections/connections.dart';
 import 'package:linette/app/pages/control/control.dart';
 import 'package:linette/app/widgets/multitouchblocker/multitouchblocker.dart';
-import 'package:linette/app/widgets/statusbardarkening/statusbardarkening.dart';
 
 
 
@@ -170,101 +169,89 @@ class App extends HookConsumerWidget {
 
       return (
 
-        Stack (
-          alignment: Alignment.topCenter,
-          fit: StackFit.expand,
-          children: [
-            HookBuilder (
-              builder: (contextInner) {
+        HookBuilder (
+          builder: (contextInner) {
 
-                useEffect (() {
+            useEffect (() {
 
-                  final AppMethods methods = contextInner.methods;
+              final AppMethods methods = contextInner.methods;
 
 
-                  methods.preloadImages(contextInner, [
-                    'assets/images/icons/common/bat.svg',
-                    'assets/images/icons/common/bunny.svg',
-                    'assets/images/icons/common/butterfly.svg',
-                    'assets/images/icons/common/candy.svg',
-                    'assets/images/icons/common/cat.png',
-                    'assets/images/icons/common/check_mark.svg',
-                    'assets/images/icons/common/christmas_hat.svg',
-                    'assets/images/icons/common/christmas_tree_toy.svg',
-                    'assets/images/icons/common/cotton_candy.svg',
-                    'assets/images/icons/common/cupcake.svg',
-                    'assets/images/icons/common/egg.svg',
-                    'assets/images/icons/common/filter.svg',
-                    'assets/images/icons/common/finland_flag.svg',
-                    'assets/images/icons/common/flower.svg',
-                    'assets/images/icons/common/germany_flag.svg',
-                    'assets/images/icons/common/ghost.svg',
-                    'assets/images/icons/common/gift.svg',
-                    'assets/images/icons/common/go_arrow.svg',
-                    'assets/images/icons/common/heart.svg',
-                    'assets/images/icons/common/heart_key.svg',
-                    'assets/images/icons/common/hot_air_baloon.svg',
-                    'assets/images/icons/common/info.svg',
-                    'assets/images/icons/common/language.svg',
-                    'assets/images/icons/common/letter.svg',
-                    'assets/images/icons/common/location.svg',
-                    'assets/images/icons/common/loop.svg',
-                    'assets/images/icons/common/magic_wand.svg',
-                    'assets/images/icons/common/medal.svg',
-                    'assets/images/icons/common/menu.svg',
-                    'assets/images/icons/common/moon.svg',
-                    'assets/images/icons/common/navigate_arrow.svg',
-                    'assets/images/icons/common/net.svg',
-                    'assets/images/icons/common/netherlands_flag.svg',
-                    'assets/images/icons/common/olive_branch.svg',
-                    'assets/images/icons/common/pencil.svg',
-                    'assets/images/icons/common/plus.svg',
-                    'assets/images/icons/common/price_tag.svg',
-                    'assets/images/icons/common/pumpkin.svg',
-                    'assets/images/icons/common/scales.svg',
-                    'assets/images/icons/common/snow_globe.svg',
-                    'assets/images/icons/common/snowflake.svg',
-                    'assets/images/icons/common/stars.svg',
-                    'assets/images/icons/common/sun.svg',
-                    'assets/images/icons/common/tap.svg',
-                    'assets/images/icons/common/unwrap_triangle.svg',
-                    'assets/images/icons/common/user.svg',
-                    'assets/images/icons/common/wallet.svg'
-                  ]).whenComplete(() {
+              methods.preloadImages(contextInner, [
+                'assets/images/icons/common/bat.svg',
+                'assets/images/icons/common/bunny.svg',
+                'assets/images/icons/common/butterfly.svg',
+                'assets/images/icons/common/candy.svg',
+                'assets/images/icons/common/cat.png',
+                'assets/images/icons/common/check_mark.svg',
+                'assets/images/icons/common/christmas_hat.svg',
+                'assets/images/icons/common/christmas_tree_toy.svg',
+                'assets/images/icons/common/cotton_candy.svg',
+                'assets/images/icons/common/cupcake.svg',
+                'assets/images/icons/common/egg.svg',
+                'assets/images/icons/common/filter.svg',
+                'assets/images/icons/common/finland_flag.svg',
+                'assets/images/icons/common/flower.svg',
+                'assets/images/icons/common/germany_flag.svg',
+                'assets/images/icons/common/ghost.svg',
+                'assets/images/icons/common/gift.svg',
+                'assets/images/icons/common/go_arrow.svg',
+                'assets/images/icons/common/heart.svg',
+                'assets/images/icons/common/heart_key.svg',
+                'assets/images/icons/common/hot_air_baloon.svg',
+                'assets/images/icons/common/info.svg',
+                'assets/images/icons/common/language.svg',
+                'assets/images/icons/common/letter.svg',
+                'assets/images/icons/common/location.svg',
+                'assets/images/icons/common/loop.svg',
+                'assets/images/icons/common/magic_wand.svg',
+                'assets/images/icons/common/medal.svg',
+                'assets/images/icons/common/menu.svg',
+                'assets/images/icons/common/moon.svg',
+                'assets/images/icons/common/navigate_arrow.svg',
+                'assets/images/icons/common/net.svg',
+                'assets/images/icons/common/netherlands_flag.svg',
+                'assets/images/icons/common/olive_branch.svg',
+                'assets/images/icons/common/pencil.svg',
+                'assets/images/icons/common/plus.svg',
+                'assets/images/icons/common/price_tag.svg',
+                'assets/images/icons/common/pumpkin.svg',
+                'assets/images/icons/common/scales.svg',
+                'assets/images/icons/common/snow_globe.svg',
+                'assets/images/icons/common/snowflake.svg',
+                'assets/images/icons/common/stars.svg',
+                'assets/images/icons/common/sun.svg',
+                'assets/images/icons/common/tap.svg',
+                'assets/images/icons/common/unwrap_triangle.svg',
+                'assets/images/icons/common/user.svg',
+                'assets/images/icons/common/wallet.svg'
+              ]).whenComplete(() {
 
-                    if (contextInner.mounted) {
+                if (contextInner.mounted) {
 
-                      // Освобождение сплэш-экрана после прогрузки всех ресурсов приложения:
+                  // Освобождение сплэш-экрана после прогрузки всех ресурсов приложения:
 
-                      methods.releaseSplashScreen ();
+                  methods.releaseSplashScreen ();
 
-                    }
+                }
 
-                  });
-
-
-                  return null;
-
-                }, const []);
+              });
 
 
-                return (
+              return null;
 
-                  MultitouchBlocker (
-                    child: child ?? const SizedBox ()
-                  )
+            }, const []);
 
-                );
 
-              }
-            ),
-            const Positioned (
-              top: 0,
-              left: 0,
-              right: 0,
-              child: StatusBarDarkening ()
-            )
-          ]
+            return (
+
+              MultitouchBlocker (
+                child: child ?? const SizedBox ()
+              )
+
+            );
+
+          }
         )
 
       );

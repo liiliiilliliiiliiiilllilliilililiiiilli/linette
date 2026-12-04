@@ -26,11 +26,9 @@ class StatusBarDarkening extends StatelessWidget {
 
     return (
 
-      IgnorePointer (
-        child: Container (
-          height: heightStatusBar,
-          color: context.colors.appBarBack.withAlpha (192)
-        )
+      Container (
+        height: heightStatusBar,
+        color: context.colors.appBarBack.withAlpha (192)
       )
 
     );

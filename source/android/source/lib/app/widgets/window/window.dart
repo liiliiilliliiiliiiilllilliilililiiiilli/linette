@@ -38,6 +38,7 @@ class Window extends StatelessWidget {
     return (
 
       KeyboardShift (
+        hasStatusBarDarkening: false,
         child: Material (
           type: MaterialType.transparency,
           child: Center (

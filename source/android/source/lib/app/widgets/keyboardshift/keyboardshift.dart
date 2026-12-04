@@ -3,6 +3,7 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
+import 'package:linette/app/widgets/statusbardarkening/statusbardarkening.dart';
 
 
 
@@ -10,12 +11,14 @@ class KeyboardShift extends HookWidget {
 
   final Widget child;
   final double bottomThreshold;
+  final bool hasStatusBarDarkening;
 
 
   const KeyboardShift ({
     super.key,
     required this.child,
-    this.bottomThreshold = 0.33
+    this.bottomThreshold = 0.33,
+    this.hasStatusBarDarkening = true
   });
 
 
@@ -338,9 +341,23 @@ class KeyboardShift extends HookWidget {
         animation: shiftController,
         builder: (BuildContext context, Widget? child) {
           return (
-            Transform.translate (
-              offset: Offset (0, shiftController.value),
-              child: child
+            Stack (
+              children: [
+                Transform.translate (
+                  offset: Offset (0, shiftController.value),
+                  child: child
+                ),
+                if (hasStatusBarDarkening && (shiftController.value < 0)) (
+                  const Positioned (
+                    top: 0,
+                    left: 0,
+                    right: 0,
+                    child: IgnorePointer (
+                      child: StatusBarDarkening ()
+                    )
+                  )
+                )
+              ]
             )
           );
         },
