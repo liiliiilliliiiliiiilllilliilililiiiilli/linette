@@ -306,7 +306,6 @@ class TextFieldComponent extends HookWidget {
                 ),
                 border: OutlineInputBorder (
                   borderSide: BorderSide (
-                    // width: 2.5,
                     width: 2,
                     color: context.colors.textFieldBorder
                   ),
@@ -314,7 +313,6 @@ class TextFieldComponent extends HookWidget {
                 ),
                 enabledBorder: OutlineInputBorder (
                   borderSide: BorderSide (
-                    // width: 2.5,
                     width: 2,
                     color: context.colors.textFieldBorder
                   ),
@@ -322,7 +320,6 @@ class TextFieldComponent extends HookWidget {
                 ),
                 focusedBorder: OutlineInputBorder (
                   borderSide: BorderSide (
-                    // width: 2.5,
                     width: 2,
                     color: context.colors.textFieldBorder
                   ),

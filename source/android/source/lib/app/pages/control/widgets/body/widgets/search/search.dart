@@ -2,8 +2,10 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/modules/texts/texts.dart';
+import 'package:linette/app/pages/home/home.dart';
 import 'package:linette/app/menus/choose/choose.dart';
 import 'package:linette/app/menus/choose/widgets/choice/choice.dart';
 import 'package:linette/app/widgets/linertextfield/linertextfield.dart';
@@ -12,14 +14,14 @@ import 'package:linette/app/widgets/linertextfield/widgets/filteroptions/widgets
 
 
 
-class Search extends HookWidget {
+class Search extends HookConsumerWidget {
 
   const Search ({
     super.key
   });
 
 
-  @override Widget build (BuildContext context) {
+  @override Widget build (BuildContext context, WidgetRef ref) {
 
     final ValueNotifier <int> filterOption_1_SelectedChoiceMemory = useState (0);
     final ValueNotifier <int> filterOption_2_SelectedChoiceMemory = useState (0);
@@ -173,7 +175,9 @@ class Search extends HookWidget {
 
     void iconSecondOnPress () {
 
+      context.methods.freeze (ref);
 
+      context.methods.navigateTo (context, HomePage.address);
 
     }
 

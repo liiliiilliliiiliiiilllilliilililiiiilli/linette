@@ -24,7 +24,7 @@ void main () async {
 
   // Запуск основной логики:
 
-	runApp (
+  runApp (
 
     const AppWrapper (
       child: App ()

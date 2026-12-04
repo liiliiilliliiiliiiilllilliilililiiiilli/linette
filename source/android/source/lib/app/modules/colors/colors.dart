@@ -23,9 +23,7 @@ class AppColorsPalette {
   static const Color transparent_2_grey_2 = Color (0x80070707);
   static const Color transparent_2_grey_3 = Color (0x80ffffff);
   static const Color transparent_3_grey_1 = Color (0x94000000);
-  static const Color transparent_4_grey_1 = Color (0xc4070707);
-  static const Color transparent_4_grey_2 = Color (0xc4808080);
-  static const Color transparent_4_grey_3 = Color (0xc4fafafa);
+  static const Color transparent_4_grey_1 = Color (0xc4808080);
   static const Color transparent_4_green_1 = Color (0x808b9e80);
   static const Color grey_1 = Color (0xff010101);
   static const Color grey_2 = Color (0xff070707);
@@ -178,7 +176,7 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color filterOptionTextIconChosen;
   final Color filterOptionsBack;
   final Color filterOptionsBorder;
-  final Color filterOptionsShadow;
+  final Color filterOptionsShadowInsise;
   final Color line;
   final Color lineText;
   final Color linkExternal;
@@ -349,7 +347,7 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.filterOptionTextIconChosen,
     required this.filterOptionsBack,
     required this.filterOptionsBorder,
-    required this.filterOptionsShadow,
+    required this.filterOptionsShadowInsise,
     required this.line,
     required this.lineText,
     required this.linkExternal,
@@ -435,7 +433,7 @@ class AppColors extends ThemeExtension <AppColors> {
     appBarButtonBorder: AppColorsPalette.grey_10,
     appBarButtonIcon: AppColorsPalette.grey,
     appBarTitleElement: AppColorsPalette.green_11,
-    appBarTitleShadow: AppColorsPalette.transparent_4_grey_2,
+    appBarTitleShadow: AppColorsPalette.transparent_4_grey_1,
     appBarTitleText: AppColorsPalette.cream,
     arsenalBlockDecentralizationBack: AppColorsPalette.purple_1,
     arsenalBlockDecentralizationBorder: AppColorsPalette.purple_2,
@@ -456,7 +454,7 @@ class AppColors extends ThemeExtension <AppColors> {
     bodyBack: AppColorsPalette.black,
     bodyBackPrime: AppColorsPalette.grey_2,
     bodyTitleElement: AppColorsPalette.green_11,
-    bodyTitleShadow: AppColorsPalette.transparent_4_grey_2,
+    bodyTitleShadow: AppColorsPalette.transparent_4_grey_1,
     bodyTitleText: AppColorsPalette.cream,
     bottomBarBack: AppColorsPalette.transparent_2_grey_2,
     bottomBarBorder: AppColorsPalette.black,
@@ -519,9 +517,9 @@ class AppColors extends ThemeExtension <AppColors> {
     filterOptionTextChosen: AppColorsPalette.green_11,
     filterOptionTextIcon: AppColorsPalette.cream,
     filterOptionTextIconChosen: AppColorsPalette.green_11,
-    filterOptionsBack: AppColorsPalette.transparent_4_grey_1,
+    filterOptionsBack: AppColorsPalette.grey_2,
     filterOptionsBorder: AppColorsPalette.green_4,
-    filterOptionsShadow: AppColorsPalette.black,
+    filterOptionsShadowInsise: AppColorsPalette.black,
     line: AppColorsPalette.green_4,
     lineText: AppColorsPalette.cream,
     linkExternal: AppColorsPalette.blue_4,
@@ -606,7 +604,7 @@ class AppColors extends ThemeExtension <AppColors> {
     appBarButtonBorder: AppColorsPalette.grey_16,
     appBarButtonIcon: AppColorsPalette.grey_13,
     appBarTitleElement: AppColorsPalette.green_11,
-    appBarTitleShadow: AppColorsPalette.transparent_4_grey_2,
+    appBarTitleShadow: AppColorsPalette.transparent_4_grey_1,
     appBarTitleText: AppColorsPalette.black,
     arsenalBlockDecentralizationBack: AppColorsPalette.purple_6,
     arsenalBlockDecentralizationBorder: AppColorsPalette.purple_5,
@@ -627,7 +625,7 @@ class AppColors extends ThemeExtension <AppColors> {
     bodyBack: AppColorsPalette.cream,
     bodyBackPrime: AppColorsPalette.grey_17,
     bodyTitleElement: AppColorsPalette.green_11,
-    bodyTitleShadow: AppColorsPalette.transparent_4_grey_2,
+    bodyTitleShadow: AppColorsPalette.transparent_4_grey_1,
     bodyTitleText: AppColorsPalette.black,
     bottomBarBack: AppColorsPalette.transparent_2_grey_3,
     bottomBarBorder: AppColorsPalette.grey_16,
@@ -690,9 +688,9 @@ class AppColors extends ThemeExtension <AppColors> {
     filterOptionTextChosen: AppColorsPalette.green_7,
     filterOptionTextIcon: AppColorsPalette.black,
     filterOptionTextIconChosen: AppColorsPalette.green_7,
-    filterOptionsBack: AppColorsPalette.transparent_4_grey_3,
+    filterOptionsBack: AppColorsPalette.grey_17,
     filterOptionsBorder: AppColorsPalette.grey_16,
-    filterOptionsShadow: AppColorsPalette.cream,
+    filterOptionsShadowInsise: AppColorsPalette.cream,
     line: AppColorsPalette.grey_16,
     lineText: AppColorsPalette.black,
     linkExternal: AppColorsPalette.blue,
@@ -864,7 +862,7 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? filterOptionTextIconChosen,
     Color? filterOptionsBack,
     Color? filterOptionsBorder,
-    Color? filterOptionsShadow,
+    Color? filterOptionsShadowInsise,
     Color? line,
     Color? lineText,
     Color? linkExternal,
@@ -1037,7 +1035,7 @@ class AppColors extends ThemeExtension <AppColors> {
         filterOptionTextIconChosen: filterOptionTextIconChosen ?? this.filterOptionTextIconChosen,
         filterOptionsBack: filterOptionsBack ?? this.filterOptionsBack,
         filterOptionsBorder: filterOptionsBorder ?? this.filterOptionsBorder,
-        filterOptionsShadow: filterOptionsShadow ?? this.filterOptionsShadow,
+        filterOptionsShadowInsise: filterOptionsShadowInsise ?? this.filterOptionsShadowInsise,
         line: line ?? this.line,
         lineText: lineText ?? this.lineText,
         linkExternal: linkExternal ?? this.linkExternal,
@@ -1223,7 +1221,7 @@ class AppColors extends ThemeExtension <AppColors> {
         filterOptionTextIconChosen: Color.lerp (filterOptionTextIconChosen, other.filterOptionTextIconChosen, t) ?? filterOptionTextIconChosen,
         filterOptionsBack: Color.lerp (filterOptionsBack, other.filterOptionsBack, t) ?? filterOptionsBack,
         filterOptionsBorder: Color.lerp (filterOptionsBorder, other.filterOptionsBorder, t) ?? filterOptionsBorder,
-        filterOptionsShadow: Color.lerp (filterOptionsShadow, other.filterOptionsShadow, t) ?? filterOptionsShadow,
+        filterOptionsShadowInsise: Color.lerp (filterOptionsShadowInsise, other.filterOptionsShadowInsise, t) ?? filterOptionsShadowInsise,
         line: Color.lerp (line, other.line, t) ?? line,
         lineText: Color.lerp (lineText, other.lineText, t) ?? lineText,
         linkExternal: Color.lerp (linkExternal, other.linkExternal, t) ?? linkExternal,

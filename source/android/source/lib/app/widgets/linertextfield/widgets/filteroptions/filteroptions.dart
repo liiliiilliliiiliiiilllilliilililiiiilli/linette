@@ -28,7 +28,7 @@ class FilterOptions extends StatelessWidget {
         children: [
           LayoutBuilder (
             builder: (BuildContext context, BoxConstraints constraints) {
-              final double minWidth = (constraints.hasBoundedWidth)
+              final double minWidth = constraints.hasBoundedWidth
                 ? (constraints.maxWidth - contentPadding.horizontal).clamp(0, double.infinity)
                 : 0;
               return (
@@ -60,8 +60,8 @@ class FilterOptions extends StatelessWidget {
                     begin: Alignment.centerLeft,
                     end: Alignment.centerRight,
                     colors: [
-                      context.colors.filterOptionsShadow,
-                      context.colors.filterOptionsShadow.withAlpha (0)
+                      context.colors.filterOptionsShadowInsise,
+                      context.colors.filterOptionsShadowInsise.withAlpha (0)
                     ]
                   )
                 )
@@ -80,8 +80,8 @@ class FilterOptions extends StatelessWidget {
                     begin: Alignment.centerRight,
                     end: Alignment.centerLeft,
                     colors: [
-                      context.colors.filterOptionsShadow,
-                      context.colors.filterOptionsShadow.withAlpha (0)
+                      context.colors.filterOptionsShadowInsise,
+                      context.colors.filterOptionsShadowInsise.withAlpha (0)
                     ]
                   )
                 )

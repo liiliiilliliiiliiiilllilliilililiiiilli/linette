@@ -288,11 +288,19 @@ class LinerTextField extends HookWidget {
                       decoration: BoxDecoration (
                         border: Border.symmetric (
                           horizontal: BorderSide (
-                          width: 2,
-                          color: context.colors.filterOptionsBorder
-						            )
-                      ),
-                      color: context.colors.filterOptionsBack,
+                            width: 2,
+                            color: context.colors.filterOptionsBorder
+                          )
+                        ),
+                        color: context.colors.filterOptionsBack,
+                        boxShadow: [
+                          BoxShadow (
+                            blurRadius: 12,
+                            spreadRadius: 5,
+                            offset: const Offset (0, 10),
+                            color: context.colors.windowShadow
+                          )
+                        ]
                       ),
                       child: Scope (
                         onMenuOpen: onMenuOpen,

@@ -46,7 +46,9 @@ class FilterOption extends HookConsumerWidget {
         context,
         ref,
         menu: menu,
-        offsetStartPoint: Alignment.topRight
+        targetAnchor: Alignment.bottomCenter,
+        followerAnchor: Alignment.topCenter,
+        offsetStartPoint: Alignment.topCenter
       );
 
 
@@ -55,11 +57,11 @@ class FilterOption extends HookConsumerWidget {
     }
 
 
-    final Color colorText = (isActive)
+    final Color colorText = isActive
       ? context.colors.filterOptionTextChosen
       : context.colors.filterOptionText;
 
-    final Color colorIcon = (isActive)
+    final Color colorIcon = isActive
       ? context.colors.filterOptionTextIconChosen
       : context.colors.filterOptionTextIcon;
 
