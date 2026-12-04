@@ -36,7 +36,7 @@ class App extends HookConsumerWidget {
 
     // Остановка, пока не инициализируются все глобальные состояния:
 
-    if (localeState == null || themeState == null || welcomeState == null) {
+    if ((localeState == null) || (themeState == null) || (welcomeState == null)) {
 
       return const SizedBox.shrink ();
 

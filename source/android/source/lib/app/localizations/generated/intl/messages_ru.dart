@@ -116,6 +116,40 @@ class MessageLookup extends MessageLookupByLibrary {
       "Опубликовать",
     ),
     "pageControlBodySearch": MessageLookupByLibrary.simpleMessage("Поиск"),
+    "pageControlBodySearchFilterOptionsVariantDefault":
+        MessageLookupByLibrary.simpleMessage("Нет"),
+    "pageControlBodySearchFilterOptions_1":
+        MessageLookupByLibrary.simpleMessage("Локация"),
+    "pageControlBodySearchFilterOptions_1_Variant_1":
+        MessageLookupByLibrary.simpleMessage("Нидерланды"),
+    "pageControlBodySearchFilterOptions_1_Variant_2":
+        MessageLookupByLibrary.simpleMessage("Финляндия"),
+    "pageControlBodySearchFilterOptions_1_Variant_3":
+        MessageLookupByLibrary.simpleMessage("Германия"),
+    "pageControlBodySearchFilterOptions_2":
+        MessageLookupByLibrary.simpleMessage("Пинг"),
+    "pageControlBodySearchFilterOptions_2_Variant_1":
+        MessageLookupByLibrary.simpleMessage("< 100мс"),
+    "pageControlBodySearchFilterOptions_2_Variant_2":
+        MessageLookupByLibrary.simpleMessage("< 500мс"),
+    "pageControlBodySearchFilterOptions_2_Variant_3":
+        MessageLookupByLibrary.simpleMessage("< 2500мс"),
+    "pageControlBodySearchFilterOptions_3":
+        MessageLookupByLibrary.simpleMessage("Аптайм"),
+    "pageControlBodySearchFilterOptions_3_Variant_1":
+        MessageLookupByLibrary.simpleMessage("< 1ч"),
+    "pageControlBodySearchFilterOptions_3_Variant_2":
+        MessageLookupByLibrary.simpleMessage("< 24ч"),
+    "pageControlBodySearchFilterOptions_3_Variant_3":
+        MessageLookupByLibrary.simpleMessage("< 96ч"),
+    "pageControlBodySearchFilterOptions_4":
+        MessageLookupByLibrary.simpleMessage("Цена"),
+    "pageControlBodySearchFilterOptions_4_Variant_1":
+        MessageLookupByLibrary.simpleMessage("< 5₽"),
+    "pageControlBodySearchFilterOptions_4_Variant_2":
+        MessageLookupByLibrary.simpleMessage("< 15₽"),
+    "pageControlBodySearchFilterOptions_4_Variant_3":
+        MessageLookupByLibrary.simpleMessage("< 25₽"),
     "pageControlBodySortingTipsAction": MessageLookupByLibrary.simpleMessage(
       "Функция платформы отключена.\nИзменить",
     ),

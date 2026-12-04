@@ -120,6 +120,40 @@ class MessageLookup extends MessageLookupByLibrary {
       "Publish",
     ),
     "pageControlBodySearch": MessageLookupByLibrary.simpleMessage("Search"),
+    "pageControlBodySearchFilterOptionsVariantDefault":
+        MessageLookupByLibrary.simpleMessage("No"),
+    "pageControlBodySearchFilterOptions_1":
+        MessageLookupByLibrary.simpleMessage("Location"),
+    "pageControlBodySearchFilterOptions_1_Variant_1":
+        MessageLookupByLibrary.simpleMessage("Netherlands"),
+    "pageControlBodySearchFilterOptions_1_Variant_2":
+        MessageLookupByLibrary.simpleMessage("Finland"),
+    "pageControlBodySearchFilterOptions_1_Variant_3":
+        MessageLookupByLibrary.simpleMessage("Germany"),
+    "pageControlBodySearchFilterOptions_2":
+        MessageLookupByLibrary.simpleMessage("Ping"),
+    "pageControlBodySearchFilterOptions_2_Variant_1":
+        MessageLookupByLibrary.simpleMessage("< 100ms"),
+    "pageControlBodySearchFilterOptions_2_Variant_2":
+        MessageLookupByLibrary.simpleMessage("< 500ms"),
+    "pageControlBodySearchFilterOptions_2_Variant_3":
+        MessageLookupByLibrary.simpleMessage("< 2500ms"),
+    "pageControlBodySearchFilterOptions_3":
+        MessageLookupByLibrary.simpleMessage("Uptime"),
+    "pageControlBodySearchFilterOptions_3_Variant_1":
+        MessageLookupByLibrary.simpleMessage("< 1h"),
+    "pageControlBodySearchFilterOptions_3_Variant_2":
+        MessageLookupByLibrary.simpleMessage("< 24h"),
+    "pageControlBodySearchFilterOptions_3_Variant_3":
+        MessageLookupByLibrary.simpleMessage("< 96h"),
+    "pageControlBodySearchFilterOptions_4":
+        MessageLookupByLibrary.simpleMessage("Price"),
+    "pageControlBodySearchFilterOptions_4_Variant_1":
+        MessageLookupByLibrary.simpleMessage("< 5₽"),
+    "pageControlBodySearchFilterOptions_4_Variant_2":
+        MessageLookupByLibrary.simpleMessage("< 15₽"),
+    "pageControlBodySearchFilterOptions_4_Variant_3":
+        MessageLookupByLibrary.simpleMessage("< 25₽"),
     "pageControlBodySortingTipsAction": MessageLookupByLibrary.simpleMessage(
       "Platform feature is disabled.\nChange",
     ),

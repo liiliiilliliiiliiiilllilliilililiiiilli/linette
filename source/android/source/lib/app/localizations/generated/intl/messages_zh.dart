@@ -108,6 +108,40 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("42"),
     "pageControlBodyPublishButton": MessageLookupByLibrary.simpleMessage("发布"),
     "pageControlBodySearch": MessageLookupByLibrary.simpleMessage("搜索"),
+    "pageControlBodySearchFilterOptionsVariantDefault":
+        MessageLookupByLibrary.simpleMessage("不"),
+    "pageControlBodySearchFilterOptions_1":
+        MessageLookupByLibrary.simpleMessage("地区"),
+    "pageControlBodySearchFilterOptions_1_Variant_1":
+        MessageLookupByLibrary.simpleMessage("荷兰"),
+    "pageControlBodySearchFilterOptions_1_Variant_2":
+        MessageLookupByLibrary.simpleMessage("芬兰"),
+    "pageControlBodySearchFilterOptions_1_Variant_3":
+        MessageLookupByLibrary.simpleMessage("德国"),
+    "pageControlBodySearchFilterOptions_2":
+        MessageLookupByLibrary.simpleMessage("延迟"),
+    "pageControlBodySearchFilterOptions_2_Variant_1":
+        MessageLookupByLibrary.simpleMessage("< 100毫秒"),
+    "pageControlBodySearchFilterOptions_2_Variant_2":
+        MessageLookupByLibrary.simpleMessage("< 500毫秒"),
+    "pageControlBodySearchFilterOptions_2_Variant_3":
+        MessageLookupByLibrary.simpleMessage("< 2500毫秒"),
+    "pageControlBodySearchFilterOptions_3":
+        MessageLookupByLibrary.simpleMessage("在线时长"),
+    "pageControlBodySearchFilterOptions_3_Variant_1":
+        MessageLookupByLibrary.simpleMessage("< 1小时"),
+    "pageControlBodySearchFilterOptions_3_Variant_2":
+        MessageLookupByLibrary.simpleMessage("< 24小时"),
+    "pageControlBodySearchFilterOptions_3_Variant_3":
+        MessageLookupByLibrary.simpleMessage("< 96小时"),
+    "pageControlBodySearchFilterOptions_4":
+        MessageLookupByLibrary.simpleMessage("价格"),
+    "pageControlBodySearchFilterOptions_4_Variant_1":
+        MessageLookupByLibrary.simpleMessage("< 5₽"),
+    "pageControlBodySearchFilterOptions_4_Variant_2":
+        MessageLookupByLibrary.simpleMessage("< 15₽"),
+    "pageControlBodySearchFilterOptions_4_Variant_3":
+        MessageLookupByLibrary.simpleMessage("< 25₽"),
     "pageControlBodySortingTipsAction": MessageLookupByLibrary.simpleMessage(
       "平台功能已禁用。\n更改",
     ),

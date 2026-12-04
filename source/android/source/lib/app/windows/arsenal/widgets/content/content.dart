@@ -120,7 +120,9 @@ class Content extends HookWidget {
 
       final Animation <double> fadeCurve = CurvedAnimation (
         parent: animation,
-        curve: isIncoming ? const Interval (0.20, 1.0, curve: Curves.easeOut) : const Interval (0.45, 1.0, curve: Curves.easeIn)
+        curve: isIncoming
+          ? const Interval (0.20, 1, curve: Curves.easeOut)
+          : const Interval (0.45, 1, curve: Curves.easeIn)
       );
 
       final Offset beginOffset = isIncoming
@@ -185,7 +187,7 @@ class Content extends HookWidget {
                         context.colors.windowBodyBack,
                         context.colors.windowBodyBack.withAlpha (0)
                       ],
-                      stops: const [0.0, 0.35, 1.0]
+                      stops: const [0, 0.35, 1]
                     )
                   )
                 )
@@ -207,7 +209,7 @@ class Content extends HookWidget {
                         context.colors.windowBodyBack,
                         context.colors.windowBodyBack.withAlpha (0)
                       ],
-                      stops: const [0.0, 0.35, 1.0]
+                      stops: const [0, 0.35, 1]
                     )
                   )
                 )

@@ -14,8 +14,10 @@ import 'models/icon/icon.dart';
 class TextFieldComponent extends HookWidget {
 
   final String hint;
+  final FocusNode? focusNode;
   final TextFieldIcon? iconFirst;
   final TextFieldIcon? iconSecond;
+  final bool isIconFirstVisible;
   final bool isPassword;
   final TextEditingController? controller;
   final ValueChanged <String>? onChanged;
@@ -26,8 +28,10 @@ class TextFieldComponent extends HookWidget {
   const TextFieldComponent (
     this.hint, {
     super.key,
+    this.focusNode,
     this.iconFirst,
     this.iconSecond,
+    this.isIconFirstVisible = true,
     this.isPassword = false,
     this.controller,
     this.onChanged,
@@ -38,7 +42,10 @@ class TextFieldComponent extends HookWidget {
 
   @override Widget build (BuildContext context) {
 
-    final FocusNode focusNode = useFocusNode ();
+    final FocusNode innerFocusNode = useFocusNode ();
+
+    final FocusNode focusNode = this.focusNode ?? innerFocusNode;
+
 
     useListenable (focusNode);
 
@@ -299,21 +306,24 @@ class TextFieldComponent extends HookWidget {
                 ),
                 border: OutlineInputBorder (
                   borderSide: BorderSide (
-                    width: 2.5,
+                    // width: 2.5,
+                    width: 2,
                     color: context.colors.textFieldBorder
                   ),
                   borderRadius: BorderRadius.circular (12)
                 ),
                 enabledBorder: OutlineInputBorder (
                   borderSide: BorderSide (
-                    width: 2.5,
+                    // width: 2.5,
+                    width: 2,
                     color: context.colors.textFieldBorder
                   ),
                   borderRadius: BorderRadius.circular (12)
                 ),
                 focusedBorder: OutlineInputBorder (
                   borderSide: BorderSide (
-                    width: 2.5,
+                    // width: 2.5,
+                    width: 2,
                     color: context.colors.textFieldBorder
                   ),
                   borderRadius: BorderRadius.circular (12)
@@ -331,33 +341,67 @@ class TextFieldComponent extends HookWidget {
                         mainAxisSize: MainAxisSize.min,
                         children: [
                           if (iconFirst case final iconFirst?) (
-                            Transform.translate (
-                              offset: iconFirst.offset,
-                              child: Transform.rotate (
-                                angle: iconFirst.angle * math.pi / 180,
-                                child: Presser (
-                                  onPress: onPressIconFirst,
-                                  isPressed: isPressedIconFirst,
-                                  child: PresserAnimator (
-                                    isPressed: isPressedIconFirst,
-                                    scaleRate: 0.9,
-                                    child: SvgPicture.asset (
-                                      iconFirst.asset,
-                                      width: iconFirst.size,
-                                      height: iconFirst.size,
-                                      colorFilter: ColorFilter.mode (
-                                        context.colors.textFieldIcon,
-                                        BlendMode.srcIn
+                            IgnorePointer (
+                              ignoring: !isIconFirstVisible,
+                              child: AnimatedSwitcher (
+                                duration: const Duration (milliseconds: 128),
+                                switchInCurve: Curves.easeOut,
+                                switchOutCurve: Curves.easeIn,
+                                child: (isIconFirstVisible) ? (
+                                  Row (
+                                    key: const ValueKey (true),
+                                    mainAxisSize: MainAxisSize.min,
+                                    children: [
+                                      Transform.translate (
+                                        offset: iconFirst.offset,
+                                        child: Transform.rotate (
+                                          angle: iconFirst.angle * math.pi / 180,
+                                          child: Presser (
+                                            onPress: onPressIconFirst,
+                                            isPressed: isPressedIconFirst,
+                                            child: PresserAnimator (
+                                              isPressed: isPressedIconFirst,
+                                              scaleRate: 0.9,
+                                              child: TweenAnimationBuilder <Color?> (
+                                                tween: ColorTween (
+                                                  end: (iconFirst.isActive)
+                                                    ? context.colors.textFieldIconActive
+                                                    : context.colors.textFieldIcon
+                                                ),
+                                                duration: const Duration (milliseconds: 128),
+                                                curve: Curves.easeOut,
+                                                builder: (BuildContext context, Color? color, Widget? child) {
+                                                  return (
+                                                    ColorFiltered (
+                                                      colorFilter: ColorFilter.mode (
+                                                        color ?? context.colors.textFieldIcon,
+                                                        BlendMode.srcIn
+                                                      ),
+                                                      child: child
+                                                    )
+                                                  );
+                                                },
+                                                child: SvgPicture.asset (
+                                                  iconFirst.asset,
+                                                  width: iconFirst.size,
+                                                  height: iconFirst.size
+                                                )
+                                              )
+                                            )
+                                          )
+                                        )
+                                      ),
+                                      const SizedBox (
+                                        width: 16
                                       )
-                                    )
+                                    ]
+                                  )
+                                ) : (
+                                  const SizedBox.shrink (
+                                    key: ValueKey (false)
                                   )
                                 )
                               )
-                            )
-                          ),
-                          if ((iconFirst != null) && (iconSecond != null)) (
-                            const SizedBox (
-                              width: 16
                             )
                           ),
                           if (iconSecond case final iconSecond?) (

@@ -15,7 +15,7 @@ extension OpenMenuExtension on AppMethods {
     final RenderBox? renderBox = context.findRenderObject () as RenderBox?;
 
 
-    if (renderBox == null || !renderBox.hasSize) {
+    if ((renderBox == null) || (!renderBox.hasSize)) {
 
       return;
 
@@ -115,8 +115,8 @@ class MenuPositionDelegate extends SingleChildLayoutDelegate {
 
   @override BoxConstraints getConstraintsForChild (BoxConstraints constraints) {
 
-    final double maxWidth = (constraints.maxWidth - safePadding.horizontal - screenMargin * 2).clamp(0.0, double.infinity);
-    final double maxHeight = (constraints.maxHeight - safePadding.vertical - screenMargin * 2).clamp(0.0, double.infinity);
+    final double maxWidth = (constraints.maxWidth - safePadding.horizontal - screenMargin * 2).clamp(0, double.infinity);
+    final double maxHeight = (constraints.maxHeight - safePadding.vertical - screenMargin * 2).clamp(0, double.infinity);
 
 
     return (
@@ -250,7 +250,7 @@ class MenuTransition extends StatelessWidget {
     }
 
 
-    final Animation <double> scaleAnimation = Tween<double>(begin: 0.975, end: 1.0).animate(
+    final Animation <double> scaleAnimation = Tween<double>(begin: 0.975, end: 1).animate(
       CurvedAnimation (
         parent: animation,
         curve: Curves.easeOut

@@ -48,7 +48,7 @@ class Choice extends HookWidget {
               mainAxisAlignment: MainAxisAlignment.end,
               spacing: 8,
               children: [
-                if (isChosen) ... [
+                if (isChosen) (
                   SvgPicture.asset (
                     context.icons.windowBodyActionChoiceVariant,
                     width: 12.5,
@@ -58,7 +58,7 @@ class Choice extends HookWidget {
                       BlendMode.srcIn
                     )
                   )
-                ],
+                ),
                 Text (
                   text,
                   style: TextStyle (

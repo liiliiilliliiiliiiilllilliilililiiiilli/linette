@@ -22,9 +22,9 @@ class KeyboardShift extends HookWidget {
   @override Widget build (BuildContext context) {
 
     final AnimationController shiftController = useAnimationController (
-      lowerBound: -2000.0,
-      upperBound: 0.0,
-      initialValue: 0.0
+      lowerBound: -2000,
+      upperBound: 0,
+      initialValue: 0
     );
 
     final ObjectRef <FocusNode?> activeNode = useRef (null);
@@ -39,7 +39,7 @@ class KeyboardShift extends HookWidget {
       initialFieldBottomY.value = null;
 
 
-      if (shiftController.value == 0.0) {
+      if (shiftController.value == 0) {
 
         return;
 
@@ -49,7 +49,7 @@ class KeyboardShift extends HookWidget {
       if (smooth) {
 
         shiftController.animateTo (
-          0.0,
+          0,
           duration: const Duration (
             milliseconds: 120
           ),
@@ -61,7 +61,7 @@ class KeyboardShift extends HookWidget {
       else {
 
         shiftController.stop ();
-        shiftController.value = 0.0;
+        shiftController.value = 0;
 
       }
 
@@ -133,11 +133,11 @@ class KeyboardShift extends HookWidget {
       final double screenHeight = MediaQuery.sizeOf (context).height;
       final double visibleHeight = screenHeight - keyboardHeight;
 
-      final double clampedThreshold = bottomThreshold.clamp (0.0, 1.0);
-      final double maxAllowedBottomY = visibleHeight * (1.0 - clampedThreshold);
+      final double clampedThreshold = bottomThreshold.clamp (0, 1);
+      final double maxAllowedBottomY = visibleHeight * (1 - clampedThreshold);
 
 
-      double nextShift = 0.0;
+      double nextShift = 0;
 
 
       if (savedBottomY > maxAllowedBottomY) {

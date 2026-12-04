@@ -53,7 +53,7 @@ class ArsenalWindow extends HookConsumerWidget {
               ),
               child: ConstrainedBox (
                 constraints: BoxConstraints (
-                  minHeight: (constraints.maxHeight - 20).clamp(0.0, double.infinity)
+                  minHeight: (constraints.maxHeight - 20).clamp(0, double.infinity)
                 ),
                 child: IntrinsicHeight (
                   child: Column (

@@ -82,7 +82,7 @@ class Link extends HookWidget {
                   color: color
                 )
               ),
-              if (iconRight case final iconRight?) ... [
+              if (iconRight case final iconRight?) (
                 Transform.translate (
                   offset: iconRight.offset,
                   child: Transform.rotate (
@@ -98,7 +98,7 @@ class Link extends HookWidget {
                     )
                   )
                 )
-              ]
+              )
             ]
           )
         )

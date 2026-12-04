@@ -12,9 +12,9 @@ class ChooseMenu extends StatelessWidget {
   final List <Choice> choices;
 
 
-  const ChooseMenu ({
-    super.key,
-    required this.choices
+  const ChooseMenu (
+    this.choices, {
+    super.key
   });
 
 
@@ -25,6 +25,9 @@ class ChooseMenu extends StatelessWidget {
       Material (
         color: Colors.transparent,
         child: Container (
+          constraints: const BoxConstraints (
+            minWidth: 110
+          ),
           decoration: BoxDecoration (
             border: Border.all (
               width: 2,

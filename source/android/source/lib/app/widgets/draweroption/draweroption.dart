@@ -102,7 +102,7 @@ class DrawerOption extends HookWidget {
                   Flexible (
                     child: Container ()
                   ),
-                  if (textRight case final textRight?) ... [
+                  if (textRight case final textRight?) (
                     Text (
                       textRight,
                       style: TextStyle (
@@ -112,8 +112,8 @@ class DrawerOption extends HookWidget {
                         color: context.colors.drawerOptionTextValue
                       )
                     )
-                  ]
-                  else ... [
+                  )
+                  else (
                     SvgPicture.asset (
                       context.icons.drawerOptionRight,
                       width: 14,
@@ -123,7 +123,7 @@ class DrawerOption extends HookWidget {
                         BlendMode.srcIn
                       )
                     )
-                  ]
+                  )
                 ]
               )
             )

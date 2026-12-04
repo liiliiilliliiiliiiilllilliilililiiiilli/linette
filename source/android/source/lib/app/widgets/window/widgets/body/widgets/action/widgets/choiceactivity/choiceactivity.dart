@@ -8,7 +8,6 @@ import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/icons/icons.dart';
 import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/menus/choose/choose.dart';
-import 'package:linette/app/menus/choose/widgets/choice/choice.dart';
 import 'package:linette/app/widgets/presser/presser.dart';
 
 
@@ -16,7 +15,7 @@ import 'package:linette/app/widgets/presser/presser.dart';
 class ChoiceActivity extends HookConsumerWidget {
 
   final String text;
-  final List <Choice> choices;
+  final ChooseMenu menu;
   final VoidCallback? onOpen;
   final VoidCallback? onClose;
 
@@ -24,7 +23,7 @@ class ChoiceActivity extends HookConsumerWidget {
   const ChoiceActivity (
     this.text, {
     super.key,
-    required this.choices,
+    required this.menu,
     this.onOpen,
     this.onClose
   });
@@ -38,9 +37,7 @@ class ChoiceActivity extends HookConsumerWidget {
     await context.methods.openMenu (
       context,
       ref,
-      menu: ChooseMenu (
-        choices: choices
-      ),
+      menu: menu,
       offsetStartPoint: Alignment.topRight
     );
 

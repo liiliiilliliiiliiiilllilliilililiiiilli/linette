@@ -685,6 +685,176 @@ class Texts {
     );
   }
 
+  /// `No`
+  String get pageControlBodySearchFilterOptionsVariantDefault {
+    return Intl.message(
+      'No',
+      name: 'pageControlBodySearchFilterOptionsVariantDefault',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Location`
+  String get pageControlBodySearchFilterOptions_1 {
+    return Intl.message(
+      'Location',
+      name: 'pageControlBodySearchFilterOptions_1',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Netherlands`
+  String get pageControlBodySearchFilterOptions_1_Variant_1 {
+    return Intl.message(
+      'Netherlands',
+      name: 'pageControlBodySearchFilterOptions_1_Variant_1',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Finland`
+  String get pageControlBodySearchFilterOptions_1_Variant_2 {
+    return Intl.message(
+      'Finland',
+      name: 'pageControlBodySearchFilterOptions_1_Variant_2',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Germany`
+  String get pageControlBodySearchFilterOptions_1_Variant_3 {
+    return Intl.message(
+      'Germany',
+      name: 'pageControlBodySearchFilterOptions_1_Variant_3',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Ping`
+  String get pageControlBodySearchFilterOptions_2 {
+    return Intl.message(
+      'Ping',
+      name: 'pageControlBodySearchFilterOptions_2',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `< 100ms`
+  String get pageControlBodySearchFilterOptions_2_Variant_1 {
+    return Intl.message(
+      '< 100ms',
+      name: 'pageControlBodySearchFilterOptions_2_Variant_1',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `< 500ms`
+  String get pageControlBodySearchFilterOptions_2_Variant_2 {
+    return Intl.message(
+      '< 500ms',
+      name: 'pageControlBodySearchFilterOptions_2_Variant_2',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `< 2500ms`
+  String get pageControlBodySearchFilterOptions_2_Variant_3 {
+    return Intl.message(
+      '< 2500ms',
+      name: 'pageControlBodySearchFilterOptions_2_Variant_3',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Uptime`
+  String get pageControlBodySearchFilterOptions_3 {
+    return Intl.message(
+      'Uptime',
+      name: 'pageControlBodySearchFilterOptions_3',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `< 1h`
+  String get pageControlBodySearchFilterOptions_3_Variant_1 {
+    return Intl.message(
+      '< 1h',
+      name: 'pageControlBodySearchFilterOptions_3_Variant_1',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `< 24h`
+  String get pageControlBodySearchFilterOptions_3_Variant_2 {
+    return Intl.message(
+      '< 24h',
+      name: 'pageControlBodySearchFilterOptions_3_Variant_2',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `< 96h`
+  String get pageControlBodySearchFilterOptions_3_Variant_3 {
+    return Intl.message(
+      '< 96h',
+      name: 'pageControlBodySearchFilterOptions_3_Variant_3',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Price`
+  String get pageControlBodySearchFilterOptions_4 {
+    return Intl.message(
+      'Price',
+      name: 'pageControlBodySearchFilterOptions_4',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `< 5₽`
+  String get pageControlBodySearchFilterOptions_4_Variant_1 {
+    return Intl.message(
+      '< 5₽',
+      name: 'pageControlBodySearchFilterOptions_4_Variant_1',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `< 15₽`
+  String get pageControlBodySearchFilterOptions_4_Variant_2 {
+    return Intl.message(
+      '< 15₽',
+      name: 'pageControlBodySearchFilterOptions_4_Variant_2',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `< 25₽`
+  String get pageControlBodySearchFilterOptions_4_Variant_3 {
+    return Intl.message(
+      '< 25₽',
+      name: 'pageControlBodySearchFilterOptions_4_Variant_3',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Top by quality`
   String get pageControlBodySortingTipsTips_1 {
     return Intl.message(

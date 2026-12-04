@@ -9,6 +9,7 @@ class AppColorsPalette {
   const AppColorsPalette._ ();
 
 
+  static const Color transparent = Color (0x00000000);
   static const Color cream = Color (0xfff2f2f2);
   static const Color black = Color (0xff000000);
   static const Color grey = Color (0xff808080);
@@ -17,13 +18,15 @@ class AppColorsPalette {
   static const Color green = Color (0xff4caf50);
   static const Color blue = Color (0xff0645ad);
   static const Color transparent_1_grey_1 = Color (0x40000000);
-  static const Color transparent_1_grey_3 = Color (0x40808080);
+  static const Color transparent_1_grey_2 = Color (0x40808080);
   static const Color transparent_2_grey_1 = Color (0x80000000);
-  static const Color transparent_2_grey_3 = Color (0x80070707);
-  static const Color transparent_2_grey_4 = Color (0x80ffffff);
+  static const Color transparent_2_grey_2 = Color (0x80070707);
+  static const Color transparent_2_grey_3 = Color (0x80ffffff);
   static const Color transparent_3_grey_1 = Color (0x94000000);
-  static const Color transparent_4_grey_1 = Color (0xc4808080);
-  static const Color transparent_4_green_2 = Color (0x808b9e80);
+  static const Color transparent_4_grey_1 = Color (0xc4070707);
+  static const Color transparent_4_grey_2 = Color (0xc4808080);
+  static const Color transparent_4_grey_3 = Color (0xc4fafafa);
+  static const Color transparent_4_green_1 = Color (0x808b9e80);
   static const Color grey_1 = Color (0xff010101);
   static const Color grey_2 = Color (0xff070707);
   static const Color grey_3 = Color (0xff0b0b0b);
@@ -31,15 +34,16 @@ class AppColorsPalette {
   static const Color grey_5 = Color (0xff101010);
   static const Color grey_6 = Color (0xff141414);
   static const Color grey_7 = Color (0xff171717);
-  static const Color grey_8 = Color (0xff1a1a1a);
-  static const Color grey_9 = Color (0xff202020);
-  static const Color grey_10 = Color (0xff292929);
-  static const Color grey_11 = Color (0xff303030);
-  static const Color grey_12 = Color (0xff404040);
-  static const Color grey_13 = Color (0xff8b8b8b);
-  static const Color grey_14 = Color (0xffbfbfbf);
-  static const Color grey_15 = Color (0xffcdcdcd);
-  static const Color grey_16 = Color (0xfffafafa);
+  static const Color grey_8 = Color (0xff191919);
+  static const Color grey_9 = Color (0xff1a1a1a);
+  static const Color grey_10 = Color (0xff202020);
+  static const Color grey_11 = Color (0xff292929);
+  static const Color grey_12 = Color (0xff303030);
+  static const Color grey_13 = Color (0xff404040);
+  static const Color grey_14 = Color (0xff8b8b8b);
+  static const Color grey_15 = Color (0xffbfbfbf);
+  static const Color grey_16 = Color (0xffcdcdcd);
+  static const Color grey_17 = Color (0xfffafafa);
   static const Color red_1 = Color (0xff110303);
   static const Color red_2 = Color (0xff450c0c);
   static const Color red_3 = Color (0xff8c465d);
@@ -166,6 +170,15 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color drawerTopBarBack;
   final Color drawerTopBarBorder;
   final Color drawerTopBarText;
+  final Color filterOptionBack;
+  final Color filterOptionBorder;
+  final Color filterOptionText;
+  final Color filterOptionTextChosen;
+  final Color filterOptionTextIcon;
+  final Color filterOptionTextIconChosen;
+  final Color filterOptionsBack;
+  final Color filterOptionsBorder;
+  final Color filterOptionsShadow;
   final Color line;
   final Color lineText;
   final Color linkExternal;
@@ -201,6 +214,7 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color textFieldCursor;
   final Color textFieldHint;
   final Color textFieldIcon;
+  final Color textFieldIconActive;
   final Color textFieldText;
   final Color windowBarrier;
   final Color windowBodyActionChoiceActivityBack;
@@ -327,6 +341,15 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.drawerTopBarBack,
     required this.drawerTopBarBorder,
     required this.drawerTopBarText,
+    required this.filterOptionBack,
+    required this.filterOptionBorder,
+    required this.filterOptionText,
+    required this.filterOptionTextChosen,
+    required this.filterOptionTextIcon,
+    required this.filterOptionTextIconChosen,
+    required this.filterOptionsBack,
+    required this.filterOptionsBorder,
+    required this.filterOptionsShadow,
     required this.line,
     required this.lineText,
     required this.linkExternal,
@@ -362,6 +385,7 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.textFieldCursor,
     required this.textFieldHint,
     required this.textFieldIcon,
+    required this.textFieldIconActive,
     required this.textFieldText,
     required this.windowBarrier,
     required this.windowBodyActionChoiceActivityBack,
@@ -408,10 +432,10 @@ class AppColors extends ThemeExtension <AppColors> {
     appBarBack: AppColorsPalette.grey_2,
     appBarBorder: AppColorsPalette.grey_7,
     appBarButtonBack: AppColorsPalette.black,
-    appBarButtonBorder: AppColorsPalette.grey_9,
+    appBarButtonBorder: AppColorsPalette.grey_10,
     appBarButtonIcon: AppColorsPalette.grey,
     appBarTitleElement: AppColorsPalette.green_11,
-    appBarTitleShadow: AppColorsPalette.transparent_4_grey_1,
+    appBarTitleShadow: AppColorsPalette.transparent_4_grey_2,
     appBarTitleText: AppColorsPalette.cream,
     arsenalBlockDecentralizationBack: AppColorsPalette.purple_1,
     arsenalBlockDecentralizationBorder: AppColorsPalette.purple_2,
@@ -432,11 +456,11 @@ class AppColors extends ThemeExtension <AppColors> {
     bodyBack: AppColorsPalette.black,
     bodyBackPrime: AppColorsPalette.grey_2,
     bodyTitleElement: AppColorsPalette.green_11,
-    bodyTitleShadow: AppColorsPalette.transparent_4_grey_1,
+    bodyTitleShadow: AppColorsPalette.transparent_4_grey_2,
     bodyTitleText: AppColorsPalette.cream,
-    bottomBarBack: AppColorsPalette.transparent_2_grey_3,
+    bottomBarBack: AppColorsPalette.transparent_2_grey_2,
     bottomBarBorder: AppColorsPalette.black,
-    bottomBarText: AppColorsPalette.grey_13,
+    bottomBarText: AppColorsPalette.grey_14,
     bottomBarTextPrime: AppColorsPalette.green_11,
     buttonBack: AppColorsPalette.green_11,
     buttonChooseConnection: AppColorsPalette.green_11,
@@ -450,18 +474,18 @@ class AppColors extends ThemeExtension <AppColors> {
     checkFill: AppColorsPalette.green_11,
     checkVote: AppColorsPalette.grey_3,
     circleBack: AppColorsPalette.black,
-    circleBorder: AppColorsPalette.grey_11,
-    connectionChoiceStatus: AppColorsPalette.grey_13,
+    circleBorder: AppColorsPalette.grey_12,
+    connectionChoiceStatus: AppColorsPalette.grey_14,
     connectionCountryName: AppColorsPalette.cream,
     connectionsBlockBack: AppColorsPalette.grey_3,
-    connectionsBlockBorder: AppColorsPalette.grey_9,
+    connectionsBlockBorder: AppColorsPalette.grey_10,
     connectionsBlockStataName: AppColorsPalette.grey,
     connectionsBlockStataValueBad: AppColorsPalette.red_3,
     connectionsBlockStataValueGood: AppColorsPalette.green_9,
     connectionsBlockStataValueMedium: AppColorsPalette.yellow_3,
     connectionsBlockTitle: AppColorsPalette.cream,
     connectionsBlockValue: AppColorsPalette.cream,
-    controllerBack: AppColorsPalette.transparent_2_grey_3,
+    controllerBack: AppColorsPalette.transparent_2_grey_2,
     controllerBorder: AppColorsPalette.black,
     controllerIndicatorBypassingActiveBack: AppColorsPalette.blue_3,
     controllerIndicatorBypassingBorder: AppColorsPalette.blue_1,
@@ -489,6 +513,15 @@ class AppColors extends ThemeExtension <AppColors> {
     drawerTopBarBack: AppColorsPalette.grey_2,
     drawerTopBarBorder: AppColorsPalette.grey_7,
     drawerTopBarText: AppColorsPalette.cream,
+    filterOptionBack: AppColorsPalette.grey_8,
+    filterOptionBorder: AppColorsPalette.transparent,
+    filterOptionText: AppColorsPalette.cream,
+    filterOptionTextChosen: AppColorsPalette.green_11,
+    filterOptionTextIcon: AppColorsPalette.cream,
+    filterOptionTextIconChosen: AppColorsPalette.green_11,
+    filterOptionsBack: AppColorsPalette.transparent_4_grey_1,
+    filterOptionsBorder: AppColorsPalette.green_4,
+    filterOptionsShadow: AppColorsPalette.black,
     line: AppColorsPalette.green_4,
     lineText: AppColorsPalette.cream,
     linkExternal: AppColorsPalette.blue_4,
@@ -500,10 +533,10 @@ class AppColors extends ThemeExtension <AppColors> {
     radioButtonBack: AppColorsPalette.black,
     radioButtonInsidesChosen: AppColorsPalette.green_11,
     radioButtonInsidesNotChosen: AppColorsPalette.black,
-    radioButtonOutsidesChosen: AppColorsPalette.transparent_4_green_2,
-    radioButtonOutsidesNotChosen: AppColorsPalette.transparent_1_grey_3,
+    radioButtonOutsidesChosen: AppColorsPalette.transparent_4_green_1,
+    radioButtonOutsidesNotChosen: AppColorsPalette.transparent_1_grey_2,
     sortingTipLeftBack: AppColorsPalette.grey_3,
-    sortingTipLeftBorder: AppColorsPalette.grey_10,
+    sortingTipLeftBorder: AppColorsPalette.grey_11,
     sortingTipLeftIcon: AppColorsPalette.cream,
     sortingTipRightIcon: AppColorsPalette.cream,
     sortingTipText: AppColorsPalette.cream,
@@ -512,67 +545,68 @@ class AppColors extends ThemeExtension <AppColors> {
     states: AppColorsPalette.grey,
     status: AppColorsPalette.cream,
     switchBackActive: AppColorsPalette.green_11,
-    switchBackNotActive: AppColorsPalette.grey_10,
+    switchBackNotActive: AppColorsPalette.grey_11,
     switchBorderActive: AppColorsPalette.green_11,
-    switchBorderNotActive: AppColorsPalette.grey_10,
+    switchBorderNotActive: AppColorsPalette.grey_11,
     switchTrackActive: AppColorsPalette.cream,
     switchTrackNotActive: AppColorsPalette.cream,
     tapHint: AppColorsPalette.green_10,
     textButton: AppColorsPalette.green_11,
     textFieldBack: AppColorsPalette.black,
-    textFieldBorder: AppColorsPalette.grey_9,
+    textFieldBorder: AppColorsPalette.grey_10,
     textFieldCursor: AppColorsPalette.green_11,
     textFieldHint: AppColorsPalette.grey,
     textFieldIcon: AppColorsPalette.grey,
+    textFieldIconActive: AppColorsPalette.green_11,
     textFieldText: AppColorsPalette.cream,
     windowBarrier: AppColorsPalette.transparent_2_grey_1,
-    windowBodyActionChoiceActivityBack: AppColorsPalette.grey_9,
+    windowBodyActionChoiceActivityBack: AppColorsPalette.grey_10,
     windowBodyActionChoiceActivityBorder: AppColorsPalette.black,
-    windowBodyActionChoiceActivitySeparator: AppColorsPalette.grey_11,
+    windowBodyActionChoiceActivitySeparator: AppColorsPalette.grey_12,
     windowBodyActionChoiceActivityTextChosen: AppColorsPalette.green_11,
     windowBodyActionChoiceActivityTextNotChosen: AppColorsPalette.grey,
     windowBodyActionCritical: AppColorsPalette.red_4,
     windowBodyActionRegular: AppColorsPalette.green_11,
     windowBodyBack: AppColorsPalette.grey_6,
-    windowBodySeparator: AppColorsPalette.grey_9,
+    windowBodySeparator: AppColorsPalette.grey_10,
     windowBodyStataName: AppColorsPalette.grey,
     windowBodyStataValue: AppColorsPalette.grey,
     windowBodyTabChosenBack: AppColorsPalette.black,
     windowBodyTabChosenBorder: AppColorsPalette.green_6,
     windowBodyTabChosenText: AppColorsPalette.green_12,
     windowBodyTabNotChosenBack: AppColorsPalette.black,
-    windowBodyTabNotChosenBorder: AppColorsPalette.grey_9,
+    windowBodyTabNotChosenBorder: AppColorsPalette.grey_10,
     windowBodyTabNotChosenText: AppColorsPalette.cream,
-    windowBodyTableBorder: AppColorsPalette.grey_11,
-    windowBodyTableSeparator: AppColorsPalette.grey_11,
+    windowBodyTableBorder: AppColorsPalette.grey_12,
+    windowBodyTableSeparator: AppColorsPalette.grey_12,
     windowBodyTableStataName: AppColorsPalette.grey,
     windowBodyTableStataValue: AppColorsPalette.cream,
     windowBodyText: AppColorsPalette.cream,
     windowBodyTextAuxiliary: AppColorsPalette.grey,
     windowBodyTextIcon: AppColorsPalette.grey,
     windowBodyTitle: AppColorsPalette.cream,
-    windowBodyUserAvaBorder: AppColorsPalette.grey_11,
-    windowBodyUserNameIcon: AppColorsPalette.grey_14,
+    windowBodyUserAvaBorder: AppColorsPalette.grey_12,
+    windowBodyUserNameIcon: AppColorsPalette.grey_15,
     windowBodyUserNameText: AppColorsPalette.cream,
     windowBodyUserSubscribers: AppColorsPalette.grey,
-    windowBottomTextDisabled: AppColorsPalette.grey_12,
+    windowBottomTextDisabled: AppColorsPalette.grey_13,
     windowBottomTextGreen: AppColorsPalette.green_11,
-    windowBottomTextGrey: AppColorsPalette.grey_14,
+    windowBottomTextGrey: AppColorsPalette.grey_15,
     windowBottomTextRed: AppColorsPalette.red_4,
     windowShadow: AppColorsPalette.transparent_1_grey_1,
-    windowTopBack: AppColorsPalette.grey_8,
+    windowTopBack: AppColorsPalette.grey_9,
     windowTopBorderBottom: AppColorsPalette.grey_4,
     windowTopText: AppColorsPalette.cream
   );
 
   static const AppColors lightGreen = AppColors (
-    appBarBack: AppColorsPalette.grey_16,
-    appBarBorder: AppColorsPalette.grey_15,
+    appBarBack: AppColorsPalette.grey_17,
+    appBarBorder: AppColorsPalette.grey_16,
     appBarButtonBack: AppColorsPalette.white,
-    appBarButtonBorder: AppColorsPalette.grey_15,
-    appBarButtonIcon: AppColorsPalette.grey_12,
+    appBarButtonBorder: AppColorsPalette.grey_16,
+    appBarButtonIcon: AppColorsPalette.grey_13,
     appBarTitleElement: AppColorsPalette.green_11,
-    appBarTitleShadow: AppColorsPalette.transparent_4_grey_1,
+    appBarTitleShadow: AppColorsPalette.transparent_4_grey_2,
     appBarTitleText: AppColorsPalette.black,
     arsenalBlockDecentralizationBack: AppColorsPalette.purple_6,
     arsenalBlockDecentralizationBorder: AppColorsPalette.purple_5,
@@ -589,14 +623,14 @@ class AppColors extends ThemeExtension <AppColors> {
     arsenalBlockStata: AppColorsPalette.black,
     arsenalBlockTitle: AppColorsPalette.black,
     blockBack: AppColorsPalette.white,
-    blockBorder: AppColorsPalette.grey_15,
+    blockBorder: AppColorsPalette.grey_16,
     bodyBack: AppColorsPalette.cream,
-    bodyBackPrime: AppColorsPalette.grey_16,
+    bodyBackPrime: AppColorsPalette.grey_17,
     bodyTitleElement: AppColorsPalette.green_11,
-    bodyTitleShadow: AppColorsPalette.transparent_4_grey_1,
+    bodyTitleShadow: AppColorsPalette.transparent_4_grey_2,
     bodyTitleText: AppColorsPalette.black,
-    bottomBarBack: AppColorsPalette.transparent_2_grey_4,
-    bottomBarBorder: AppColorsPalette.grey_15,
+    bottomBarBack: AppColorsPalette.transparent_2_grey_3,
+    bottomBarBorder: AppColorsPalette.grey_16,
     bottomBarText: AppColorsPalette.black,
     bottomBarTextPrime: AppColorsPalette.green_8,
     buttonBack: AppColorsPalette.black,
@@ -611,19 +645,19 @@ class AppColors extends ThemeExtension <AppColors> {
     checkFill: AppColorsPalette.green_11,
     checkVote: AppColorsPalette.cream,
     circleBack: AppColorsPalette.cream,
-    circleBorder: AppColorsPalette.grey_15,
-    connectionChoiceStatus: AppColorsPalette.grey_13,
+    circleBorder: AppColorsPalette.grey_16,
+    connectionChoiceStatus: AppColorsPalette.grey_14,
     connectionCountryName: AppColorsPalette.black,
     connectionsBlockBack: AppColorsPalette.white,
-    connectionsBlockBorder: AppColorsPalette.grey_15,
+    connectionsBlockBorder: AppColorsPalette.grey_16,
     connectionsBlockStataName: AppColorsPalette.black,
     connectionsBlockStataValueBad: AppColorsPalette.red_3,
     connectionsBlockStataValueGood: AppColorsPalette.green_9,
     connectionsBlockStataValueMedium: AppColorsPalette.yellow_3,
     connectionsBlockTitle: AppColorsPalette.black,
     connectionsBlockValue: AppColorsPalette.black,
-    controllerBack: AppColorsPalette.transparent_2_grey_4,
-    controllerBorder: AppColorsPalette.grey_15,
+    controllerBack: AppColorsPalette.transparent_2_grey_3,
+    controllerBorder: AppColorsPalette.grey_16,
     controllerIndicatorBypassingActiveBack: AppColorsPalette.blue_3,
     controllerIndicatorBypassingBorder: AppColorsPalette.blue_2,
     controllerIndicatorBypassingNotActiveBack: AppColorsPalette.cream,
@@ -640,17 +674,26 @@ class AppColors extends ThemeExtension <AppColors> {
     controllerIndicatorSpamBorder: AppColorsPalette.red_3,
     controllerIndicatorSpamNotActiveBack: AppColorsPalette.cream,
     drawerBack: AppColorsPalette.cream,
-    drawerBottomBarBack: AppColorsPalette.grey_16,
-    drawerBottomBarBorder: AppColorsPalette.grey_15,
+    drawerBottomBarBack: AppColorsPalette.grey_17,
+    drawerBottomBarBorder: AppColorsPalette.grey_16,
     drawerBottomBarText: AppColorsPalette.black,
     drawerOptionIconLeft: AppColorsPalette.black,
     drawerOptionIconRight: AppColorsPalette.black,
     drawerOptionText: AppColorsPalette.black,
     drawerOptionTextValue: AppColorsPalette.black,
-    drawerTopBarBack: AppColorsPalette.grey_16,
-    drawerTopBarBorder: AppColorsPalette.grey_15,
+    drawerTopBarBack: AppColorsPalette.grey_17,
+    drawerTopBarBorder: AppColorsPalette.grey_16,
     drawerTopBarText: AppColorsPalette.black,
-    line: AppColorsPalette.grey_15,
+    filterOptionBack: AppColorsPalette.white,
+    filterOptionBorder: AppColorsPalette.black,
+    filterOptionText: AppColorsPalette.black,
+    filterOptionTextChosen: AppColorsPalette.green_7,
+    filterOptionTextIcon: AppColorsPalette.black,
+    filterOptionTextIconChosen: AppColorsPalette.green_7,
+    filterOptionsBack: AppColorsPalette.transparent_4_grey_3,
+    filterOptionsBorder: AppColorsPalette.grey_16,
+    filterOptionsShadow: AppColorsPalette.cream,
+    line: AppColorsPalette.grey_16,
     lineText: AppColorsPalette.black,
     linkExternal: AppColorsPalette.blue,
     linkInternal: AppColorsPalette.green_11,
@@ -661,8 +704,8 @@ class AppColors extends ThemeExtension <AppColors> {
     radioButtonBack: AppColorsPalette.white,
     radioButtonInsidesChosen: AppColorsPalette.green_11,
     radioButtonInsidesNotChosen: AppColorsPalette.white,
-    radioButtonOutsidesChosen: AppColorsPalette.transparent_4_green_2,
-    radioButtonOutsidesNotChosen: AppColorsPalette.transparent_1_grey_3,
+    radioButtonOutsidesChosen: AppColorsPalette.transparent_4_green_1,
+    radioButtonOutsidesNotChosen: AppColorsPalette.transparent_1_grey_2,
     sortingTipLeftBack: AppColorsPalette.white,
     sortingTipLeftBorder: AppColorsPalette.grey,
     sortingTipLeftIcon: AppColorsPalette.black,
@@ -681,31 +724,32 @@ class AppColors extends ThemeExtension <AppColors> {
     tapHint: AppColorsPalette.black,
     textButton: AppColorsPalette.black,
     textFieldBack: AppColorsPalette.white,
-    textFieldBorder: AppColorsPalette.grey_15,
+    textFieldBorder: AppColorsPalette.grey_16,
     textFieldCursor: AppColorsPalette.green_11,
-    textFieldHint: AppColorsPalette.grey_12,
-    textFieldIcon: AppColorsPalette.grey_12,
+    textFieldHint: AppColorsPalette.grey_13,
+    textFieldIcon: AppColorsPalette.grey_13,
+    textFieldIconActive: AppColorsPalette.green_7,
     textFieldText: AppColorsPalette.black,
     windowBarrier: AppColorsPalette.transparent_2_grey_1,
     windowBodyActionChoiceActivityBack: AppColorsPalette.white,
     windowBodyActionChoiceActivityBorder: AppColorsPalette.black,
-    windowBodyActionChoiceActivitySeparator: AppColorsPalette.grey_15,
+    windowBodyActionChoiceActivitySeparator: AppColorsPalette.grey_16,
     windowBodyActionChoiceActivityTextChosen: AppColorsPalette.black,
     windowBodyActionChoiceActivityTextNotChosen: AppColorsPalette.black,
     windowBodyActionCritical: AppColorsPalette.red_4,
     windowBodyActionRegular: AppColorsPalette.black,
     windowBodyBack: AppColorsPalette.cream,
-    windowBodySeparator: AppColorsPalette.grey_15,
-    windowBodyStataName: AppColorsPalette.grey_12,
-    windowBodyStataValue: AppColorsPalette.grey_12,
+    windowBodySeparator: AppColorsPalette.grey_16,
+    windowBodyStataName: AppColorsPalette.grey_13,
+    windowBodyStataValue: AppColorsPalette.grey_13,
     windowBodyTabChosenBack: AppColorsPalette.green_14,
     windowBodyTabChosenBorder: AppColorsPalette.green_11,
     windowBodyTabChosenText: AppColorsPalette.black,
     windowBodyTabNotChosenBack: AppColorsPalette.white,
     windowBodyTabNotChosenBorder: AppColorsPalette.black,
     windowBodyTabNotChosenText: AppColorsPalette.black,
-    windowBodyTableBorder: AppColorsPalette.grey_11,
-    windowBodyTableSeparator: AppColorsPalette.grey_11,
+    windowBodyTableBorder: AppColorsPalette.grey_12,
+    windowBodyTableSeparator: AppColorsPalette.grey_12,
     windowBodyTableStataName: AppColorsPalette.grey,
     windowBodyTableStataValue: AppColorsPalette.black,
     windowBodyText: AppColorsPalette.black,
@@ -721,8 +765,8 @@ class AppColors extends ThemeExtension <AppColors> {
     windowBottomTextGrey: AppColorsPalette.black,
     windowBottomTextRed: AppColorsPalette.red_4,
     windowShadow: AppColorsPalette.transparent_1_grey_1,
-    windowTopBack: AppColorsPalette.grey_16,
-    windowTopBorderBottom: AppColorsPalette.grey_15,
+    windowTopBack: AppColorsPalette.grey_17,
+    windowTopBorderBottom: AppColorsPalette.grey_16,
     windowTopText: AppColorsPalette.black
   );
 
@@ -812,6 +856,15 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? drawerTopBarBack,
     Color? drawerTopBarBorder,
     Color? drawerTopBarText,
+    Color? filterOptionBack,
+    Color? filterOptionBorder,
+    Color? filterOptionText,
+    Color? filterOptionTextChosen,
+    Color? filterOptionTextIcon,
+    Color? filterOptionTextIconChosen,
+    Color? filterOptionsBack,
+    Color? filterOptionsBorder,
+    Color? filterOptionsShadow,
     Color? line,
     Color? lineText,
     Color? linkExternal,
@@ -847,6 +900,7 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? textFieldCursor,
     Color? textFieldHint,
     Color? textFieldIcon,
+    Color? textFieldIconActive,
     Color? textFieldText,
     Color? windowBarrier,
     Color? windowBodyActionChoiceActivityBack,
@@ -975,6 +1029,15 @@ class AppColors extends ThemeExtension <AppColors> {
         drawerTopBarBack: drawerTopBarBack ?? this.drawerTopBarBack,
         drawerTopBarBorder: drawerTopBarBorder ?? this.drawerTopBarBorder,
         drawerTopBarText: drawerTopBarText ?? this.drawerTopBarText,
+        filterOptionBack: filterOptionBack ?? this.filterOptionBack,
+        filterOptionBorder: filterOptionBorder ?? this.filterOptionBorder,
+        filterOptionText: filterOptionText ?? this.filterOptionText,
+        filterOptionTextChosen: filterOptionTextChosen ?? this.filterOptionTextChosen,
+        filterOptionTextIcon: filterOptionTextIcon ?? this.filterOptionTextIcon,
+        filterOptionTextIconChosen: filterOptionTextIconChosen ?? this.filterOptionTextIconChosen,
+        filterOptionsBack: filterOptionsBack ?? this.filterOptionsBack,
+        filterOptionsBorder: filterOptionsBorder ?? this.filterOptionsBorder,
+        filterOptionsShadow: filterOptionsShadow ?? this.filterOptionsShadow,
         line: line ?? this.line,
         lineText: lineText ?? this.lineText,
         linkExternal: linkExternal ?? this.linkExternal,
@@ -1010,6 +1073,7 @@ class AppColors extends ThemeExtension <AppColors> {
         textFieldCursor: textFieldCursor ?? this.textFieldCursor,
         textFieldHint: textFieldHint ?? this.textFieldHint,
         textFieldIcon: textFieldIcon ?? this.textFieldIcon,
+        textFieldIconActive: textFieldIconActive ?? this.textFieldIconActive,
         textFieldText: textFieldText ?? this.textFieldText,
         windowBarrier: windowBarrier ?? this.windowBarrier,
         windowBodyActionChoiceActivityBack: windowBodyActionChoiceActivityBack ?? this.windowBodyActionChoiceActivityBack,
@@ -1151,6 +1215,15 @@ class AppColors extends ThemeExtension <AppColors> {
         drawerTopBarBack: Color.lerp (drawerTopBarBack, other.drawerTopBarBack, t) ?? drawerTopBarBack,
         drawerTopBarBorder: Color.lerp (drawerTopBarBorder, other.drawerTopBarBorder, t) ?? drawerTopBarBorder,
         drawerTopBarText: Color.lerp (drawerTopBarText, other.drawerTopBarText, t) ?? drawerTopBarText,
+        filterOptionBack: Color.lerp (filterOptionBack, other.filterOptionBack, t) ?? filterOptionBack,
+        filterOptionBorder: Color.lerp (filterOptionBorder, other.filterOptionBorder, t) ?? filterOptionBorder,
+        filterOptionText: Color.lerp (filterOptionText, other.filterOptionText, t) ?? filterOptionText,
+        filterOptionTextChosen: Color.lerp (filterOptionTextChosen, other.filterOptionTextChosen, t) ?? filterOptionTextChosen,
+        filterOptionTextIcon: Color.lerp (filterOptionTextIcon, other.filterOptionTextIcon, t) ?? filterOptionTextIcon,
+        filterOptionTextIconChosen: Color.lerp (filterOptionTextIconChosen, other.filterOptionTextIconChosen, t) ?? filterOptionTextIconChosen,
+        filterOptionsBack: Color.lerp (filterOptionsBack, other.filterOptionsBack, t) ?? filterOptionsBack,
+        filterOptionsBorder: Color.lerp (filterOptionsBorder, other.filterOptionsBorder, t) ?? filterOptionsBorder,
+        filterOptionsShadow: Color.lerp (filterOptionsShadow, other.filterOptionsShadow, t) ?? filterOptionsShadow,
         line: Color.lerp (line, other.line, t) ?? line,
         lineText: Color.lerp (lineText, other.lineText, t) ?? lineText,
         linkExternal: Color.lerp (linkExternal, other.linkExternal, t) ?? linkExternal,
@@ -1186,6 +1259,7 @@ class AppColors extends ThemeExtension <AppColors> {
         textFieldCursor: Color.lerp (textFieldCursor, other.textFieldCursor, t) ?? textFieldCursor,
         textFieldHint: Color.lerp (textFieldHint, other.textFieldHint, t) ?? textFieldHint,
         textFieldIcon: Color.lerp (textFieldIcon, other.textFieldIcon, t) ?? textFieldIcon,
+        textFieldIconActive: Color.lerp (textFieldIconActive, other.textFieldIconActive, t) ?? textFieldIconActive,
         textFieldText: Color.lerp (textFieldText, other.textFieldText, t) ?? textFieldText,
         windowBarrier: Color.lerp (windowBarrier, other.windowBarrier, t) ?? windowBarrier,
         windowBodyActionChoiceActivityBack: Color.lerp (windowBodyActionChoiceActivityBack, other.windowBodyActionChoiceActivityBack, t) ?? windowBodyActionChoiceActivityBack,
