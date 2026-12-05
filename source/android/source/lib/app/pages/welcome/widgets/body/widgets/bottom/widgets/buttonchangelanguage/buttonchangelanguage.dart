@@ -39,8 +39,8 @@ class ButtonChangeLanguage extends StatelessWidget {
     return (
 
       TextButtonComponent (
+        context.texts.pageWelcomeBodyBottomChangeLanguage,
         onPress: onPress,
-        text: context.texts.pageWelcomeBodyBottomChangeLanguage,
         icons: TextButtonIcons (
           left: TextButtonIcon (context.icons.buttonChangeLanguage)
         )

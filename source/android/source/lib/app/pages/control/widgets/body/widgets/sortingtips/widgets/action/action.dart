@@ -62,8 +62,8 @@ class ActionTipComponent extends HookWidget {
         child: Transform.translate (
           offset: const Offset ((15.5 + 8) / 2, 0),
           child: TextButtonComponent (
+            context.texts.pageControlBodySortingTipsAction,
             onPress: onPress,
-            text: context.texts.pageControlBodySortingTipsAction,
             icons: TextButtonIcons (
               right: TextButtonIcon (
                 context.icons.buttonTurnOnPlatform,

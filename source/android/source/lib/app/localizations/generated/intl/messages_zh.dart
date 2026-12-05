@@ -20,7 +20,7 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'zh';
 
-  static String m0(num) => "${num} 在线";
+  static String m0(num) => "更多 (${num})";
 
   static String m1(num) => "${num} 位用户";
 
@@ -35,16 +35,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "menuControllerHint": MessageLookupByLibrary.simpleMessage(
       "彩色指示灯显示应用模式的运行状态。",
     ),
-    "pageConnectionsAppBar": MessageLookupByLibrary.simpleMessage("选择服务器"),
-    "pageConnectionsBodyConnectionsCountryFinland":
-        MessageLookupByLibrary.simpleMessage("芬兰"),
-    "pageConnectionsBodyConnectionsCountryGermany":
-        MessageLookupByLibrary.simpleMessage("德国"),
-    "pageConnectionsBodyConnectionsCountryNetherlands":
-        MessageLookupByLibrary.simpleMessage("荷兰"),
-    "pageConnectionsBodyConnectionsIsChosen":
-        MessageLookupByLibrary.simpleMessage("已选"),
-    "pageConnectionsBodyLiner": m0,
     "pageControlAppBar": MessageLookupByLibrary.simpleMessage("控制面板"),
     "pageControlBodyArsenalBlocksDecentralizationGraph":
         MessageLookupByLibrary.simpleMessage("[图表]"),
@@ -107,7 +97,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageControlBodyConnectionsBlocksSavedValue":
         MessageLookupByLibrary.simpleMessage("42"),
     "pageControlBodyPublishButton": MessageLookupByLibrary.simpleMessage("发布"),
-    "pageControlBodySearch": MessageLookupByLibrary.simpleMessage("搜索"),
     "pageControlBodySearchFilterOptionsVariantDefault":
         MessageLookupByLibrary.simpleMessage("不"),
     "pageControlBodySearchFilterOptions_1":
@@ -142,6 +131,7 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("< 15₽"),
     "pageControlBodySearchFilterOptions_4_Variant_3":
         MessageLookupByLibrary.simpleMessage("< 25₽"),
+    "pageControlBodySearchHint": MessageLookupByLibrary.simpleMessage("搜索"),
     "pageControlBodySortingTipsAction": MessageLookupByLibrary.simpleMessage(
       "平台功能已禁用。\n更改",
     ),
@@ -182,6 +172,91 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageHomeDrawerCenterNet": MessageLookupByLibrary.simpleMessage("网络参数"),
     "pageHomeDrawerCenterWallet": MessageLookupByLibrary.simpleMessage("钱包"),
     "pageHomeDrawerTop": MessageLookupByLibrary.simpleMessage("选项"),
+    "pageResultsAppBar": MessageLookupByLibrary.simpleMessage("结果"),
+    "pageResultsBodyConnectionGroupsAction": m0,
+    "pageResultsBodyConnectionGroups_1_Connection_1_Country":
+        MessageLookupByLibrary.simpleMessage("荷兰"),
+    "pageResultsBodyConnectionGroups_1_Connection_1_Parameters":
+        MessageLookupByLibrary.simpleMessage("14毫秒 / ~5小时"),
+    "pageResultsBodyConnectionGroups_1_Connection_1_Price":
+        MessageLookupByLibrary.simpleMessage("3 条广告 / 29₽"),
+    "pageResultsBodyConnectionGroups_1_Connection_2_Country":
+        MessageLookupByLibrary.simpleMessage("芬兰"),
+    "pageResultsBodyConnectionGroups_1_Connection_2_Parameters":
+        MessageLookupByLibrary.simpleMessage("128毫秒 / ~3小时"),
+    "pageResultsBodyConnectionGroups_1_Connection_2_Price":
+        MessageLookupByLibrary.simpleMessage("1 条广告 / 15 ₽"),
+    "pageResultsBodyConnectionGroups_1_Connection_3_Country":
+        MessageLookupByLibrary.simpleMessage("德国"),
+    "pageResultsBodyConnectionGroups_1_Connection_3_Parameters":
+        MessageLookupByLibrary.simpleMessage("209毫秒 / 4分钟"),
+    "pageResultsBodyConnectionGroups_1_Connection_3_Price":
+        MessageLookupByLibrary.simpleMessage("免费"),
+    "pageResultsBodyConnectionGroups_1_UserName":
+        MessageLookupByLibrary.simpleMessage("@fenix_go"),
+    "pageResultsBodyConnectionGroups_1_UserSubscribers":
+        MessageLookupByLibrary.simpleMessage("75 位用户"),
+    "pageResultsBodyConnectionGroups_2_Connection_1_Country":
+        MessageLookupByLibrary.simpleMessage("德国"),
+    "pageResultsBodyConnectionGroups_2_Connection_1_Parameters":
+        MessageLookupByLibrary.simpleMessage("25毫秒 / ~2小时"),
+    "pageResultsBodyConnectionGroups_2_Connection_1_Price":
+        MessageLookupByLibrary.simpleMessage("2 条广告 / 25₽"),
+    "pageResultsBodyConnectionGroups_2_Connection_2_Country":
+        MessageLookupByLibrary.simpleMessage("德国"),
+    "pageResultsBodyConnectionGroups_2_Connection_2_Parameters":
+        MessageLookupByLibrary.simpleMessage("101毫秒 / ~3小时"),
+    "pageResultsBodyConnectionGroups_2_Connection_2_Price":
+        MessageLookupByLibrary.simpleMessage("1 条广告 / 15 ₽"),
+    "pageResultsBodyConnectionGroups_2_Connection_3_Country":
+        MessageLookupByLibrary.simpleMessage("德国"),
+    "pageResultsBodyConnectionGroups_2_Connection_3_Parameters":
+        MessageLookupByLibrary.simpleMessage("1400毫秒 / 8分钟"),
+    "pageResultsBodyConnectionGroups_2_Connection_3_Price":
+        MessageLookupByLibrary.simpleMessage("免费"),
+    "pageResultsBodyConnectionGroups_2_UserName":
+        MessageLookupByLibrary.simpleMessage("@nyan_cat"),
+    "pageResultsBodyConnectionGroups_2_UserSubscribers":
+        MessageLookupByLibrary.simpleMessage("127 位用户"),
+    "pageResultsBodyLiner": MessageLookupByLibrary.simpleMessage("191 台服务器在线"),
+    "pageResultsBodySearchFilterOptionsVariantDefault":
+        MessageLookupByLibrary.simpleMessage("无"),
+    "pageResultsBodySearchFilterOptions_1":
+        MessageLookupByLibrary.simpleMessage("地区"),
+    "pageResultsBodySearchFilterOptions_1_Variant_1":
+        MessageLookupByLibrary.simpleMessage("荷兰"),
+    "pageResultsBodySearchFilterOptions_1_Variant_2":
+        MessageLookupByLibrary.simpleMessage("芬兰"),
+    "pageResultsBodySearchFilterOptions_1_Variant_3":
+        MessageLookupByLibrary.simpleMessage("德国"),
+    "pageResultsBodySearchFilterOptions_2":
+        MessageLookupByLibrary.simpleMessage("延迟"),
+    "pageResultsBodySearchFilterOptions_2_Variant_1":
+        MessageLookupByLibrary.simpleMessage("< 100毫秒"),
+    "pageResultsBodySearchFilterOptions_2_Variant_2":
+        MessageLookupByLibrary.simpleMessage("< 500毫秒"),
+    "pageResultsBodySearchFilterOptions_2_Variant_3":
+        MessageLookupByLibrary.simpleMessage("< 2500毫秒"),
+    "pageResultsBodySearchFilterOptions_3":
+        MessageLookupByLibrary.simpleMessage("在线时长"),
+    "pageResultsBodySearchFilterOptions_3_Variant_1":
+        MessageLookupByLibrary.simpleMessage("< 1小时"),
+    "pageResultsBodySearchFilterOptions_3_Variant_2":
+        MessageLookupByLibrary.simpleMessage("< 24小时"),
+    "pageResultsBodySearchFilterOptions_3_Variant_3":
+        MessageLookupByLibrary.simpleMessage("< 96小时"),
+    "pageResultsBodySearchFilterOptions_4":
+        MessageLookupByLibrary.simpleMessage("价格"),
+    "pageResultsBodySearchFilterOptions_4_Variant_1":
+        MessageLookupByLibrary.simpleMessage("< 5₽"),
+    "pageResultsBodySearchFilterOptions_4_Variant_2":
+        MessageLookupByLibrary.simpleMessage("< 15₽"),
+    "pageResultsBodySearchFilterOptions_4_Variant_3":
+        MessageLookupByLibrary.simpleMessage("< 25₽"),
+    "pageResultsBodySearchHint": MessageLookupByLibrary.simpleMessage("搜索"),
+    "pageResultsBodySearchText": MessageLookupByLibrary.simpleMessage(
+      "荷兰 tropic_rain",
+    ),
     "pageWelcomeBodyBottomChangeLanguage": MessageLookupByLibrary.simpleMessage(
       "更改语言",
     ),

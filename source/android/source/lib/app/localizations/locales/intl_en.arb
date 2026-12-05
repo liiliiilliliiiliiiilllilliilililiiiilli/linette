@@ -30,20 +30,6 @@
 	"pageHomeDrawerCenterWallet": "Wallet",
 	"pageHomeDrawerBottom": "Start the system on app launch",
 
-	"pageConnectionsAppBar": "Choose the server",
-	"pageConnectionsBodyLiner": "{num} online",
-	"@pageConnectionsBodyLiner": {
-		"placeholders": {
-			"num": {
-				"type": "int"
-			}
-		}
-	},
-	"pageConnectionsBodyConnectionsCountryNetherlands": "Netherlands",
-	"pageConnectionsBodyConnectionsCountryFinland": "Finland",
-	"pageConnectionsBodyConnectionsCountryGermany": "Germany",
-	"pageConnectionsBodyConnectionsIsChosen": "Chosen",
-
 	"pageControlAppBar": "Control panel",
 	"pageControlBodyArsenalBlocksExchangeTitle": "Data Exchange",
 	"pageControlBodyArsenalBlocksExchangeStata_1_Name": "Participants: ",
@@ -76,8 +62,7 @@
 	"pageControlBodyConnectionsBlocksPublishedStata_2_Value": "127",
 	"pageControlBodyConnectionsBlocksPublishedValue": "17",
 	"pageControlBodyPublishButton": "Publish",
-	"pageControlBodySearch": "Search",
-
+	"pageControlBodySearchHint": "Search",
 	"pageControlBodySearchFilterOptionsVariantDefault": "No",
 	"pageControlBodySearchFilterOptions_1": "Location",
 	"pageControlBodySearchFilterOptions_1_Variant_1": "Netherlands",
@@ -95,11 +80,62 @@
 	"pageControlBodySearchFilterOptions_4_Variant_1": "< 5₽",
 	"pageControlBodySearchFilterOptions_4_Variant_2": "< 15₽",
 	"pageControlBodySearchFilterOptions_4_Variant_3": "< 25₽",
-
 	"pageControlBodySortingTipsTips_1": "Top by quality",
 	"pageControlBodySortingTipsTips_2": "Top by price",
 	"pageControlBodySortingTipsTips_3": "Top by balance",
 	"pageControlBodySortingTipsAction": "Platform feature is disabled.\nChange",
+
+	"pageResultsAppBar": "Results",
+	"pageResultsBodySearchHint": "Search",
+	"pageResultsBodySearchText": "Netherlands tropic_rain",
+	"pageResultsBodySearchFilterOptionsVariantDefault": "None",
+	"pageResultsBodySearchFilterOptions_1": "Location",
+	"pageResultsBodySearchFilterOptions_1_Variant_1": "Netherlands",
+	"pageResultsBodySearchFilterOptions_1_Variant_2": "Finland",
+	"pageResultsBodySearchFilterOptions_1_Variant_3": "Germany",
+	"pageResultsBodySearchFilterOptions_2": "Ping",
+	"pageResultsBodySearchFilterOptions_2_Variant_1": "< 100ms",
+	"pageResultsBodySearchFilterOptions_2_Variant_2": "< 500ms",
+	"pageResultsBodySearchFilterOptions_2_Variant_3": "< 2500ms",
+	"pageResultsBodySearchFilterOptions_3": "Uptime",
+	"pageResultsBodySearchFilterOptions_3_Variant_1": "< 1h",
+	"pageResultsBodySearchFilterOptions_3_Variant_2": "< 24h",
+	"pageResultsBodySearchFilterOptions_3_Variant_3": "< 96h",
+	"pageResultsBodySearchFilterOptions_4": "Price",
+	"pageResultsBodySearchFilterOptions_4_Variant_1": "< 5₽",
+	"pageResultsBodySearchFilterOptions_4_Variant_2": "< 15₽",
+	"pageResultsBodySearchFilterOptions_4_Variant_3": "< 25₽",
+	"pageResultsBodyLiner": "191 servers online",
+	"pageResultsBodyConnectionGroupsAction": "More ({num})",
+	"@pageResultsBodyConnectionGroupsAction": {
+		"placeholders": {
+			"num": {
+				"type": "int"
+			}
+		}
+	},
+	"pageResultsBodyConnectionGroups_1_UserName": "@fenix_go",
+	"pageResultsBodyConnectionGroups_1_UserSubscribers": "75 users",
+	"pageResultsBodyConnectionGroups_1_Connection_1_Country": "Netherlands",
+	"pageResultsBodyConnectionGroups_1_Connection_1_Parameters": "14ms / ~5h",
+	"pageResultsBodyConnectionGroups_1_Connection_1_Price": "3 ads / 29₽",
+	"pageResultsBodyConnectionGroups_1_Connection_2_Country": "Finland",
+	"pageResultsBodyConnectionGroups_1_Connection_2_Parameters": "128ms / ~3h",
+	"pageResultsBodyConnectionGroups_1_Connection_2_Price": "1 ad / 15 ₽",
+	"pageResultsBodyConnectionGroups_1_Connection_3_Country": "Germany",
+	"pageResultsBodyConnectionGroups_1_Connection_3_Parameters": "209ms / 4m",
+	"pageResultsBodyConnectionGroups_1_Connection_3_Price": "free",
+	"pageResultsBodyConnectionGroups_2_UserName": "@nyan_cat",
+	"pageResultsBodyConnectionGroups_2_UserSubscribers": "127 users",
+	"pageResultsBodyConnectionGroups_2_Connection_1_Country": "Germany",
+	"pageResultsBodyConnectionGroups_2_Connection_1_Parameters": "25ms / ~2h",
+	"pageResultsBodyConnectionGroups_2_Connection_1_Price": "2 ads / 25₽",
+	"pageResultsBodyConnectionGroups_2_Connection_2_Country": "Germany",
+	"pageResultsBodyConnectionGroups_2_Connection_2_Parameters": "101ms / ~3h",
+	"pageResultsBodyConnectionGroups_2_Connection_2_Price": "1 ad / 15 ₽",
+	"pageResultsBodyConnectionGroups_2_Connection_3_Country": "Germany",
+	"pageResultsBodyConnectionGroups_2_Connection_3_Parameters": "1400ms / 8m",
+	"pageResultsBodyConnectionGroups_2_Connection_3_Price": "free",
 
 	"windowHintTitle": "Which purpose does this app have?",
 	"windowHintBody": "If you are facing issues accessing remote resources or want to keep your personal data confidential on an insecure network, one solution might be a reliable VPN connection.\n\nVPN (Virtual Private Network) is an inter-network communication technology for creating secure virtual communication channels. Encrypted traffic data is protected by cryptographic methods so that if an attacker intercepts it, decrypting it would take millions and millions of years.\n\nBesides VPN, there are many other ways to protect yourself online, such as network proxies or changing your IP address. Almost all of them share the working principles of VPN and also have a range of separate communication protocols designed for better performance in specific scenarios (corporate, personal solutions, or other specialized areas).\n\nDespite their broad capabilities, such technologies are based on simple mathematical principles and are not complicated to implement. If you wish, you can deploy your own VPN server or set up a private proxy – this is the best way to maintain control and privacy over your data.\n\nLinette is the same kind of network provider that you could become for yourself if you thoroughly study cybersecurity and the basics of programming.\n\nRemember: no one can physically perceive information, but anyone can bring to life any idea based on that information.",

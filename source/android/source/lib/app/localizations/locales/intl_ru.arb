@@ -30,20 +30,6 @@
 	"pageHomeDrawerCenterWallet": "Кошелек",
 	"pageHomeDrawerBottom": "Включение системы при запуске приложения",
 
-	"pageConnectionsAppBar": "Выберите сервер",
-	"pageConnectionsBodyLiner": "{num} онлайн",
-	"@pageConnectionsBodyLiner": {
-		"placeholders": {
-			"num": {
-				"type": "int"
-			}
-		}
-	},
-	"pageConnectionsBodyConnectionsCountryNetherlands": "Нидерланды",
-	"pageConnectionsBodyConnectionsCountryFinland": "Финляндия",
-	"pageConnectionsBodyConnectionsCountryGermany": "Германия",
-	"pageConnectionsBodyConnectionsIsChosen": "Выбран",
-
 	"pageControlAppBar": "Управление",
 	"pageControlBodyArsenalBlocksExchangeTitle": "Обмен данными",
 	"pageControlBodyArsenalBlocksExchangeStata_1_Name": "Участники: ",
@@ -76,8 +62,7 @@
 	"pageControlBodyConnectionsBlocksPublishedStata_2_Value": "127",
 	"pageControlBodyConnectionsBlocksPublishedValue": "17",
 	"pageControlBodyPublishButton": "Опубликовать",
-	"pageControlBodySearch": "Поиск",
-
+	"pageControlBodySearchHint": "Поиск",
 	"pageControlBodySearchFilterOptionsVariantDefault": "Нет",
 	"pageControlBodySearchFilterOptions_1": "Локация",
 	"pageControlBodySearchFilterOptions_1_Variant_1": "Нидерланды",
@@ -95,11 +80,62 @@
 	"pageControlBodySearchFilterOptions_4_Variant_1": "< 5₽",
 	"pageControlBodySearchFilterOptions_4_Variant_2": "< 15₽",
 	"pageControlBodySearchFilterOptions_4_Variant_3": "< 25₽",
-
 	"pageControlBodySortingTipsTips_1": "Топ по качеству",
 	"pageControlBodySortingTipsTips_2": "Топ по цене",
 	"pageControlBodySortingTipsTips_3": "Топ по балансу",
 	"pageControlBodySortingTipsAction": "Функция платформы отключена.\nИзменить",
+
+	"pageResultsAppBar": "Результаты",
+	"pageResultsBodySearchHint": "Поиск",
+	"pageResultsBodySearchText": "Нидерланды tropic_rain",
+	"pageResultsBodySearchFilterOptionsVariantDefault": "Нет",
+	"pageResultsBodySearchFilterOptions_1": "Локация",
+	"pageResultsBodySearchFilterOptions_1_Variant_1": "Нидерланды",
+	"pageResultsBodySearchFilterOptions_1_Variant_2": "Финляндия",
+	"pageResultsBodySearchFilterOptions_1_Variant_3": "Германия",
+	"pageResultsBodySearchFilterOptions_2": "Пинг",
+	"pageResultsBodySearchFilterOptions_2_Variant_1": "< 100мс",
+	"pageResultsBodySearchFilterOptions_2_Variant_2": "< 500мс",
+	"pageResultsBodySearchFilterOptions_2_Variant_3": "< 2500мс",
+	"pageResultsBodySearchFilterOptions_3": "Аптайм",
+	"pageResultsBodySearchFilterOptions_3_Variant_1": "< 1ч",
+	"pageResultsBodySearchFilterOptions_3_Variant_2": "< 24ч",
+	"pageResultsBodySearchFilterOptions_3_Variant_3": "< 96ч",
+	"pageResultsBodySearchFilterOptions_4": "Цена",
+	"pageResultsBodySearchFilterOptions_4_Variant_1": "< 5₽",
+	"pageResultsBodySearchFilterOptions_4_Variant_2": "< 15₽",
+	"pageResultsBodySearchFilterOptions_4_Variant_3": "< 25₽",
+	"pageResultsBodyLiner": "191 серверов онлайн",
+	"pageResultsBodyConnectionGroupsAction": "Больше ({num})",
+	"@pageResultsBodyConnectionGroupsAction": {
+		"placeholders": {
+			"num": {
+				"type": "int"
+			}
+		}
+	},
+	"pageResultsBodyConnectionGroups_1_UserName": "@fenix_go",
+	"pageResultsBodyConnectionGroups_1_UserSubscribers": "75 пользователей",
+	"pageResultsBodyConnectionGroups_1_Connection_1_Country": "Нидерланды",
+	"pageResultsBodyConnectionGroups_1_Connection_1_Parameters": "14мс / ~5ч",
+	"pageResultsBodyConnectionGroups_1_Connection_1_Price": "3 рекламы / 29₽",
+	"pageResultsBodyConnectionGroups_1_Connection_2_Country": "Финляндия",
+	"pageResultsBodyConnectionGroups_1_Connection_2_Parameters": "128мс / ~3ч",
+	"pageResultsBodyConnectionGroups_1_Connection_2_Price": "1 реклама / 15 ₽",
+	"pageResultsBodyConnectionGroups_1_Connection_3_Country": "Германия",
+	"pageResultsBodyConnectionGroups_1_Connection_3_Parameters": "209мс / 4мин",
+	"pageResultsBodyConnectionGroups_1_Connection_3_Price": "бесплатно",
+	"pageResultsBodyConnectionGroups_2_UserName": "@nyan_cat",
+	"pageResultsBodyConnectionGroups_2_UserSubscribers": "127 пользователей",
+	"pageResultsBodyConnectionGroups_2_Connection_1_Country": "Германия",
+	"pageResultsBodyConnectionGroups_2_Connection_1_Parameters": "25мс / ~2ч",
+	"pageResultsBodyConnectionGroups_2_Connection_1_Price": "2 рекламы / 25₽",
+	"pageResultsBodyConnectionGroups_2_Connection_2_Country": "Германия",
+	"pageResultsBodyConnectionGroups_2_Connection_2_Parameters": "101мс / ~3ч",
+	"pageResultsBodyConnectionGroups_2_Connection_2_Price": "1 реклама / 15 ₽",
+	"pageResultsBodyConnectionGroups_2_Connection_3_Country": "Германия",
+	"pageResultsBodyConnectionGroups_2_Connection_3_Parameters": "1400мс / 8мин",
+	"pageResultsBodyConnectionGroups_2_Connection_3_Price": "бесплатно",
 
 	"windowHintTitle": "Для чего создано это приложение?",
 	"windowHintBody": "Если вы сталкиваетесь с проблемами доступа к удаленным ресурсам или хотите сохранить конфиденциальность личных данных в небезопасной сети, одним из решений может стать надежное VPN соединение.\n\nVPN (Virtual Private Network) - технология межсетевой коммуникации для создания безопасных виртуальных каналов связи. Шифруемые данные трафика защищены криптографическими методами так, что злоумышленнику при перехвате на их дешифровку потребуются миллионы и миллионы лет.\n\nПомимо VPN сущетсвует множество иных способов обезопасить себя в сети, например сетевые прокси или изменение IP адреса. Почти каждый из них разделяет принципы работы VPN, а также имеет ряд отдельных протоколов связи, разработанных для лучшей работы в определенных сценариях (корпоративные, персональные решения или иные специфические области).\n\nНесмотря на свои широкие возможности, такие технологии основаны на простых математических принципах и несложны в реализации. При желании, вы можете развернуть свой собственный VPN сервер или настроить приватный прокси - это лучший способ сохранить контроль и приватность Ваших данных.\n\nLinette - такой же сетевой провайдер, каким вы можете стать для самих себя, если внимательно изучите кибербезопасность и основы программирования.\n\nПомните: никто не может ощутить информацию физически, но кто угодно может воплотить любую идею, основанную на этой информации.",

@@ -14,8 +14,8 @@ import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/modules/texts/texts.dart';
 import 'package:linette/app/pages/welcome/welcome.dart';
 import 'package:linette/app/pages/home/home.dart';
-// import 'package:linette/app/pages/connections/connections.dart';
 import 'package:linette/app/pages/control/control.dart';
+import 'package:linette/app/pages/results/results.dart';
 import 'package:linette/app/widgets/multitouchblocker/multitouchblocker.dart';
 
 
@@ -48,8 +48,8 @@ class App extends HookConsumerWidget {
     final Map <String, Widget Function (BuildContext)> routes = {
       WelcomePage.address: (context) => const WelcomePage (),
       HomePage.address: (context) => const HomePage (),
-      // ConnectionsPage.address: (context) => const ConnectionsPage (),
-      ControlPage.address: (context) => const ControlPage ()
+      ControlPage.address: (context) => const ControlPage (),
+      ResultsPage.address: (context) => const ResultsPage ()
     };
 
 
@@ -201,6 +201,7 @@ class App extends HookConsumerWidget {
                 'assets/images/icons/common/hot_air_baloon.svg',
                 'assets/images/icons/common/info.svg',
                 'assets/images/icons/common/language.svg',
+                'assets/images/icons/common/lava.png',
                 'assets/images/icons/common/letter.svg',
                 'assets/images/icons/common/location.svg',
                 'assets/images/icons/common/loop.svg',
@@ -273,6 +274,11 @@ class App extends HookConsumerWidget {
             }
           ),
           brightness: appBrightness,
+          appBarTheme: const AppBarTheme (  // Отключение автоматического изменения цвета AppBar при прокрутках
+            elevation: 0,
+            scrolledUnderElevation: 0,
+            surfaceTintColor: Colors.transparent
+          ),
           extensions: [
             appColors,
             appIcons

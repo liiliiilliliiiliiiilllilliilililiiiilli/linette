@@ -20,7 +20,7 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'en';
 
-  static String m0(num) => "${num} online";
+  static String m0(num) => "More (${num})";
 
   static String m1(num) => "${num} users";
 
@@ -43,18 +43,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "menuControllerHint": MessageLookupByLibrary.simpleMessage(
       "Colored indicators show the activity of app modes.",
     ),
-    "pageConnectionsAppBar": MessageLookupByLibrary.simpleMessage(
-      "Choose the server",
-    ),
-    "pageConnectionsBodyConnectionsCountryFinland":
-        MessageLookupByLibrary.simpleMessage("Finland"),
-    "pageConnectionsBodyConnectionsCountryGermany":
-        MessageLookupByLibrary.simpleMessage("Germany"),
-    "pageConnectionsBodyConnectionsCountryNetherlands":
-        MessageLookupByLibrary.simpleMessage("Netherlands"),
-    "pageConnectionsBodyConnectionsIsChosen":
-        MessageLookupByLibrary.simpleMessage("Chosen"),
-    "pageConnectionsBodyLiner": m0,
     "pageControlAppBar": MessageLookupByLibrary.simpleMessage("Control panel"),
     "pageControlBodyArsenalBlocksDecentralizationGraph":
         MessageLookupByLibrary.simpleMessage("[chart]"),
@@ -119,7 +107,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageControlBodyPublishButton": MessageLookupByLibrary.simpleMessage(
       "Publish",
     ),
-    "pageControlBodySearch": MessageLookupByLibrary.simpleMessage("Search"),
     "pageControlBodySearchFilterOptionsVariantDefault":
         MessageLookupByLibrary.simpleMessage("No"),
     "pageControlBodySearchFilterOptions_1":
@@ -154,6 +141,7 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("< 15₽"),
     "pageControlBodySearchFilterOptions_4_Variant_3":
         MessageLookupByLibrary.simpleMessage("< 25₽"),
+    "pageControlBodySearchHint": MessageLookupByLibrary.simpleMessage("Search"),
     "pageControlBodySortingTipsAction": MessageLookupByLibrary.simpleMessage(
       "Platform feature is disabled.\nChange",
     ),
@@ -212,6 +200,93 @@ class MessageLookup extends MessageLookupByLibrary {
       "Wallet",
     ),
     "pageHomeDrawerTop": MessageLookupByLibrary.simpleMessage("Options"),
+    "pageResultsAppBar": MessageLookupByLibrary.simpleMessage("Results"),
+    "pageResultsBodyConnectionGroupsAction": m0,
+    "pageResultsBodyConnectionGroups_1_Connection_1_Country":
+        MessageLookupByLibrary.simpleMessage("Netherlands"),
+    "pageResultsBodyConnectionGroups_1_Connection_1_Parameters":
+        MessageLookupByLibrary.simpleMessage("14ms / ~5h"),
+    "pageResultsBodyConnectionGroups_1_Connection_1_Price":
+        MessageLookupByLibrary.simpleMessage("3 ads / 29₽"),
+    "pageResultsBodyConnectionGroups_1_Connection_2_Country":
+        MessageLookupByLibrary.simpleMessage("Finland"),
+    "pageResultsBodyConnectionGroups_1_Connection_2_Parameters":
+        MessageLookupByLibrary.simpleMessage("128ms / ~3h"),
+    "pageResultsBodyConnectionGroups_1_Connection_2_Price":
+        MessageLookupByLibrary.simpleMessage("1 ad / 15 ₽"),
+    "pageResultsBodyConnectionGroups_1_Connection_3_Country":
+        MessageLookupByLibrary.simpleMessage("Germany"),
+    "pageResultsBodyConnectionGroups_1_Connection_3_Parameters":
+        MessageLookupByLibrary.simpleMessage("209ms / 4m"),
+    "pageResultsBodyConnectionGroups_1_Connection_3_Price":
+        MessageLookupByLibrary.simpleMessage("free"),
+    "pageResultsBodyConnectionGroups_1_UserName":
+        MessageLookupByLibrary.simpleMessage("@fenix_go"),
+    "pageResultsBodyConnectionGroups_1_UserSubscribers":
+        MessageLookupByLibrary.simpleMessage("75 users"),
+    "pageResultsBodyConnectionGroups_2_Connection_1_Country":
+        MessageLookupByLibrary.simpleMessage("Germany"),
+    "pageResultsBodyConnectionGroups_2_Connection_1_Parameters":
+        MessageLookupByLibrary.simpleMessage("25ms / ~2h"),
+    "pageResultsBodyConnectionGroups_2_Connection_1_Price":
+        MessageLookupByLibrary.simpleMessage("2 ads / 25₽"),
+    "pageResultsBodyConnectionGroups_2_Connection_2_Country":
+        MessageLookupByLibrary.simpleMessage("Germany"),
+    "pageResultsBodyConnectionGroups_2_Connection_2_Parameters":
+        MessageLookupByLibrary.simpleMessage("101ms / ~3h"),
+    "pageResultsBodyConnectionGroups_2_Connection_2_Price":
+        MessageLookupByLibrary.simpleMessage("1 ad / 15 ₽"),
+    "pageResultsBodyConnectionGroups_2_Connection_3_Country":
+        MessageLookupByLibrary.simpleMessage("Germany"),
+    "pageResultsBodyConnectionGroups_2_Connection_3_Parameters":
+        MessageLookupByLibrary.simpleMessage("1400ms / 8m"),
+    "pageResultsBodyConnectionGroups_2_Connection_3_Price":
+        MessageLookupByLibrary.simpleMessage("free"),
+    "pageResultsBodyConnectionGroups_2_UserName":
+        MessageLookupByLibrary.simpleMessage("@nyan_cat"),
+    "pageResultsBodyConnectionGroups_2_UserSubscribers":
+        MessageLookupByLibrary.simpleMessage("127 users"),
+    "pageResultsBodyLiner": MessageLookupByLibrary.simpleMessage(
+      "191 servers online",
+    ),
+    "pageResultsBodySearchFilterOptionsVariantDefault":
+        MessageLookupByLibrary.simpleMessage("None"),
+    "pageResultsBodySearchFilterOptions_1":
+        MessageLookupByLibrary.simpleMessage("Location"),
+    "pageResultsBodySearchFilterOptions_1_Variant_1":
+        MessageLookupByLibrary.simpleMessage("Netherlands"),
+    "pageResultsBodySearchFilterOptions_1_Variant_2":
+        MessageLookupByLibrary.simpleMessage("Finland"),
+    "pageResultsBodySearchFilterOptions_1_Variant_3":
+        MessageLookupByLibrary.simpleMessage("Germany"),
+    "pageResultsBodySearchFilterOptions_2":
+        MessageLookupByLibrary.simpleMessage("Ping"),
+    "pageResultsBodySearchFilterOptions_2_Variant_1":
+        MessageLookupByLibrary.simpleMessage("< 100ms"),
+    "pageResultsBodySearchFilterOptions_2_Variant_2":
+        MessageLookupByLibrary.simpleMessage("< 500ms"),
+    "pageResultsBodySearchFilterOptions_2_Variant_3":
+        MessageLookupByLibrary.simpleMessage("< 2500ms"),
+    "pageResultsBodySearchFilterOptions_3":
+        MessageLookupByLibrary.simpleMessage("Uptime"),
+    "pageResultsBodySearchFilterOptions_3_Variant_1":
+        MessageLookupByLibrary.simpleMessage("< 1h"),
+    "pageResultsBodySearchFilterOptions_3_Variant_2":
+        MessageLookupByLibrary.simpleMessage("< 24h"),
+    "pageResultsBodySearchFilterOptions_3_Variant_3":
+        MessageLookupByLibrary.simpleMessage("< 96h"),
+    "pageResultsBodySearchFilterOptions_4":
+        MessageLookupByLibrary.simpleMessage("Price"),
+    "pageResultsBodySearchFilterOptions_4_Variant_1":
+        MessageLookupByLibrary.simpleMessage("< 5₽"),
+    "pageResultsBodySearchFilterOptions_4_Variant_2":
+        MessageLookupByLibrary.simpleMessage("< 15₽"),
+    "pageResultsBodySearchFilterOptions_4_Variant_3":
+        MessageLookupByLibrary.simpleMessage("< 25₽"),
+    "pageResultsBodySearchHint": MessageLookupByLibrary.simpleMessage("Search"),
+    "pageResultsBodySearchText": MessageLookupByLibrary.simpleMessage(
+      "Netherlands tropic_rain",
+    ),
     "pageWelcomeBodyBottomChangeLanguage": MessageLookupByLibrary.simpleMessage(
       "Change language",
     ),

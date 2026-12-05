@@ -295,66 +295,6 @@ class Texts {
     );
   }
 
-  /// `Choose the server`
-  String get pageConnectionsAppBar {
-    return Intl.message(
-      'Choose the server',
-      name: 'pageConnectionsAppBar',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `{num} online`
-  String pageConnectionsBodyLiner(int num) {
-    return Intl.message(
-      '$num online',
-      name: 'pageConnectionsBodyLiner',
-      desc: '',
-      args: [num],
-    );
-  }
-
-  /// `Netherlands`
-  String get pageConnectionsBodyConnectionsCountryNetherlands {
-    return Intl.message(
-      'Netherlands',
-      name: 'pageConnectionsBodyConnectionsCountryNetherlands',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Finland`
-  String get pageConnectionsBodyConnectionsCountryFinland {
-    return Intl.message(
-      'Finland',
-      name: 'pageConnectionsBodyConnectionsCountryFinland',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Germany`
-  String get pageConnectionsBodyConnectionsCountryGermany {
-    return Intl.message(
-      'Germany',
-      name: 'pageConnectionsBodyConnectionsCountryGermany',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Chosen`
-  String get pageConnectionsBodyConnectionsIsChosen {
-    return Intl.message(
-      'Chosen',
-      name: 'pageConnectionsBodyConnectionsIsChosen',
-      desc: '',
-      args: [],
-    );
-  }
-
   /// `Control panel`
   String get pageControlAppBar {
     return Intl.message(
@@ -676,10 +616,10 @@ class Texts {
   }
 
   /// `Search`
-  String get pageControlBodySearch {
+  String get pageControlBodySearchHint {
     return Intl.message(
       'Search',
-      name: 'pageControlBodySearch',
+      name: 'pageControlBodySearchHint',
       desc: '',
       args: [],
     );
@@ -890,6 +830,446 @@ class Texts {
     return Intl.message(
       'Platform feature is disabled.\nChange',
       name: 'pageControlBodySortingTipsAction',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Results`
+  String get pageResultsAppBar {
+    return Intl.message(
+      'Results',
+      name: 'pageResultsAppBar',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Search`
+  String get pageResultsBodySearchHint {
+    return Intl.message(
+      'Search',
+      name: 'pageResultsBodySearchHint',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Netherlands tropic_rain`
+  String get pageResultsBodySearchText {
+    return Intl.message(
+      'Netherlands tropic_rain',
+      name: 'pageResultsBodySearchText',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `None`
+  String get pageResultsBodySearchFilterOptionsVariantDefault {
+    return Intl.message(
+      'None',
+      name: 'pageResultsBodySearchFilterOptionsVariantDefault',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Location`
+  String get pageResultsBodySearchFilterOptions_1 {
+    return Intl.message(
+      'Location',
+      name: 'pageResultsBodySearchFilterOptions_1',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Netherlands`
+  String get pageResultsBodySearchFilterOptions_1_Variant_1 {
+    return Intl.message(
+      'Netherlands',
+      name: 'pageResultsBodySearchFilterOptions_1_Variant_1',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Finland`
+  String get pageResultsBodySearchFilterOptions_1_Variant_2 {
+    return Intl.message(
+      'Finland',
+      name: 'pageResultsBodySearchFilterOptions_1_Variant_2',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Germany`
+  String get pageResultsBodySearchFilterOptions_1_Variant_3 {
+    return Intl.message(
+      'Germany',
+      name: 'pageResultsBodySearchFilterOptions_1_Variant_3',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Ping`
+  String get pageResultsBodySearchFilterOptions_2 {
+    return Intl.message(
+      'Ping',
+      name: 'pageResultsBodySearchFilterOptions_2',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `< 100ms`
+  String get pageResultsBodySearchFilterOptions_2_Variant_1 {
+    return Intl.message(
+      '< 100ms',
+      name: 'pageResultsBodySearchFilterOptions_2_Variant_1',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `< 500ms`
+  String get pageResultsBodySearchFilterOptions_2_Variant_2 {
+    return Intl.message(
+      '< 500ms',
+      name: 'pageResultsBodySearchFilterOptions_2_Variant_2',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `< 2500ms`
+  String get pageResultsBodySearchFilterOptions_2_Variant_3 {
+    return Intl.message(
+      '< 2500ms',
+      name: 'pageResultsBodySearchFilterOptions_2_Variant_3',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Uptime`
+  String get pageResultsBodySearchFilterOptions_3 {
+    return Intl.message(
+      'Uptime',
+      name: 'pageResultsBodySearchFilterOptions_3',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `< 1h`
+  String get pageResultsBodySearchFilterOptions_3_Variant_1 {
+    return Intl.message(
+      '< 1h',
+      name: 'pageResultsBodySearchFilterOptions_3_Variant_1',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `< 24h`
+  String get pageResultsBodySearchFilterOptions_3_Variant_2 {
+    return Intl.message(
+      '< 24h',
+      name: 'pageResultsBodySearchFilterOptions_3_Variant_2',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `< 96h`
+  String get pageResultsBodySearchFilterOptions_3_Variant_3 {
+    return Intl.message(
+      '< 96h',
+      name: 'pageResultsBodySearchFilterOptions_3_Variant_3',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Price`
+  String get pageResultsBodySearchFilterOptions_4 {
+    return Intl.message(
+      'Price',
+      name: 'pageResultsBodySearchFilterOptions_4',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `< 5₽`
+  String get pageResultsBodySearchFilterOptions_4_Variant_1 {
+    return Intl.message(
+      '< 5₽',
+      name: 'pageResultsBodySearchFilterOptions_4_Variant_1',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `< 15₽`
+  String get pageResultsBodySearchFilterOptions_4_Variant_2 {
+    return Intl.message(
+      '< 15₽',
+      name: 'pageResultsBodySearchFilterOptions_4_Variant_2',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `< 25₽`
+  String get pageResultsBodySearchFilterOptions_4_Variant_3 {
+    return Intl.message(
+      '< 25₽',
+      name: 'pageResultsBodySearchFilterOptions_4_Variant_3',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `191 servers online`
+  String get pageResultsBodyLiner {
+    return Intl.message(
+      '191 servers online',
+      name: 'pageResultsBodyLiner',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `More ({num})`
+  String pageResultsBodyConnectionGroupsAction(int num) {
+    return Intl.message(
+      'More ($num)',
+      name: 'pageResultsBodyConnectionGroupsAction',
+      desc: '',
+      args: [num],
+    );
+  }
+
+  /// `@fenix_go`
+  String get pageResultsBodyConnectionGroups_1_UserName {
+    return Intl.message(
+      '@fenix_go',
+      name: 'pageResultsBodyConnectionGroups_1_UserName',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `75 users`
+  String get pageResultsBodyConnectionGroups_1_UserSubscribers {
+    return Intl.message(
+      '75 users',
+      name: 'pageResultsBodyConnectionGroups_1_UserSubscribers',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Netherlands`
+  String get pageResultsBodyConnectionGroups_1_Connection_1_Country {
+    return Intl.message(
+      'Netherlands',
+      name: 'pageResultsBodyConnectionGroups_1_Connection_1_Country',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `14ms / ~5h`
+  String get pageResultsBodyConnectionGroups_1_Connection_1_Parameters {
+    return Intl.message(
+      '14ms / ~5h',
+      name: 'pageResultsBodyConnectionGroups_1_Connection_1_Parameters',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `3 ads / 29₽`
+  String get pageResultsBodyConnectionGroups_1_Connection_1_Price {
+    return Intl.message(
+      '3 ads / 29₽',
+      name: 'pageResultsBodyConnectionGroups_1_Connection_1_Price',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Finland`
+  String get pageResultsBodyConnectionGroups_1_Connection_2_Country {
+    return Intl.message(
+      'Finland',
+      name: 'pageResultsBodyConnectionGroups_1_Connection_2_Country',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `128ms / ~3h`
+  String get pageResultsBodyConnectionGroups_1_Connection_2_Parameters {
+    return Intl.message(
+      '128ms / ~3h',
+      name: 'pageResultsBodyConnectionGroups_1_Connection_2_Parameters',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `1 ad / 15 ₽`
+  String get pageResultsBodyConnectionGroups_1_Connection_2_Price {
+    return Intl.message(
+      '1 ad / 15 ₽',
+      name: 'pageResultsBodyConnectionGroups_1_Connection_2_Price',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Germany`
+  String get pageResultsBodyConnectionGroups_1_Connection_3_Country {
+    return Intl.message(
+      'Germany',
+      name: 'pageResultsBodyConnectionGroups_1_Connection_3_Country',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `209ms / 4m`
+  String get pageResultsBodyConnectionGroups_1_Connection_3_Parameters {
+    return Intl.message(
+      '209ms / 4m',
+      name: 'pageResultsBodyConnectionGroups_1_Connection_3_Parameters',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `free`
+  String get pageResultsBodyConnectionGroups_1_Connection_3_Price {
+    return Intl.message(
+      'free',
+      name: 'pageResultsBodyConnectionGroups_1_Connection_3_Price',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `@nyan_cat`
+  String get pageResultsBodyConnectionGroups_2_UserName {
+    return Intl.message(
+      '@nyan_cat',
+      name: 'pageResultsBodyConnectionGroups_2_UserName',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `127 users`
+  String get pageResultsBodyConnectionGroups_2_UserSubscribers {
+    return Intl.message(
+      '127 users',
+      name: 'pageResultsBodyConnectionGroups_2_UserSubscribers',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Germany`
+  String get pageResultsBodyConnectionGroups_2_Connection_1_Country {
+    return Intl.message(
+      'Germany',
+      name: 'pageResultsBodyConnectionGroups_2_Connection_1_Country',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `25ms / ~2h`
+  String get pageResultsBodyConnectionGroups_2_Connection_1_Parameters {
+    return Intl.message(
+      '25ms / ~2h',
+      name: 'pageResultsBodyConnectionGroups_2_Connection_1_Parameters',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `2 ads / 25₽`
+  String get pageResultsBodyConnectionGroups_2_Connection_1_Price {
+    return Intl.message(
+      '2 ads / 25₽',
+      name: 'pageResultsBodyConnectionGroups_2_Connection_1_Price',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Germany`
+  String get pageResultsBodyConnectionGroups_2_Connection_2_Country {
+    return Intl.message(
+      'Germany',
+      name: 'pageResultsBodyConnectionGroups_2_Connection_2_Country',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `101ms / ~3h`
+  String get pageResultsBodyConnectionGroups_2_Connection_2_Parameters {
+    return Intl.message(
+      '101ms / ~3h',
+      name: 'pageResultsBodyConnectionGroups_2_Connection_2_Parameters',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `1 ad / 15 ₽`
+  String get pageResultsBodyConnectionGroups_2_Connection_2_Price {
+    return Intl.message(
+      '1 ad / 15 ₽',
+      name: 'pageResultsBodyConnectionGroups_2_Connection_2_Price',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Germany`
+  String get pageResultsBodyConnectionGroups_2_Connection_3_Country {
+    return Intl.message(
+      'Germany',
+      name: 'pageResultsBodyConnectionGroups_2_Connection_3_Country',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `1400ms / 8m`
+  String get pageResultsBodyConnectionGroups_2_Connection_3_Parameters {
+    return Intl.message(
+      '1400ms / 8m',
+      name: 'pageResultsBodyConnectionGroups_2_Connection_3_Parameters',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `free`
+  String get pageResultsBodyConnectionGroups_2_Connection_3_Price {
+    return Intl.message(
+      'free',
+      name: 'pageResultsBodyConnectionGroups_2_Connection_3_Price',
       desc: '',
       args: [],
     );

@@ -71,6 +71,7 @@ class Spam extends HookConsumerWidget {
 
       final BuildContext? activityContext = key.currentContext;
 
+
       if (activityContext == null) {
 
         return;

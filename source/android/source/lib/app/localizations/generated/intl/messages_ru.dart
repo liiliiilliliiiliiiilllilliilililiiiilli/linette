@@ -20,7 +20,7 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'ru';
 
-  static String m0(num) => "${num} онлайн";
+  static String m0(num) => "Больше (${num})";
 
   static String m1(num) => "${num} пользователей";
 
@@ -39,18 +39,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "menuControllerHint": MessageLookupByLibrary.simpleMessage(
       "Цветные индикаторы показывают активность режимов приложения.",
     ),
-    "pageConnectionsAppBar": MessageLookupByLibrary.simpleMessage(
-      "Выберите сервер",
-    ),
-    "pageConnectionsBodyConnectionsCountryFinland":
-        MessageLookupByLibrary.simpleMessage("Финляндия"),
-    "pageConnectionsBodyConnectionsCountryGermany":
-        MessageLookupByLibrary.simpleMessage("Германия"),
-    "pageConnectionsBodyConnectionsCountryNetherlands":
-        MessageLookupByLibrary.simpleMessage("Нидерланды"),
-    "pageConnectionsBodyConnectionsIsChosen":
-        MessageLookupByLibrary.simpleMessage("Выбран"),
-    "pageConnectionsBodyLiner": m0,
     "pageControlAppBar": MessageLookupByLibrary.simpleMessage("Управление"),
     "pageControlBodyArsenalBlocksDecentralizationGraph":
         MessageLookupByLibrary.simpleMessage("[график]"),
@@ -115,7 +103,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageControlBodyPublishButton": MessageLookupByLibrary.simpleMessage(
       "Опубликовать",
     ),
-    "pageControlBodySearch": MessageLookupByLibrary.simpleMessage("Поиск"),
     "pageControlBodySearchFilterOptionsVariantDefault":
         MessageLookupByLibrary.simpleMessage("Нет"),
     "pageControlBodySearchFilterOptions_1":
@@ -150,6 +137,7 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("< 15₽"),
     "pageControlBodySearchFilterOptions_4_Variant_3":
         MessageLookupByLibrary.simpleMessage("< 25₽"),
+    "pageControlBodySearchHint": MessageLookupByLibrary.simpleMessage("Поиск"),
     "pageControlBodySortingTipsAction": MessageLookupByLibrary.simpleMessage(
       "Функция платформы отключена.\nИзменить",
     ),
@@ -210,6 +198,93 @@ class MessageLookup extends MessageLookupByLibrary {
       "Кошелек",
     ),
     "pageHomeDrawerTop": MessageLookupByLibrary.simpleMessage("Опции"),
+    "pageResultsAppBar": MessageLookupByLibrary.simpleMessage("Результаты"),
+    "pageResultsBodyConnectionGroupsAction": m0,
+    "pageResultsBodyConnectionGroups_1_Connection_1_Country":
+        MessageLookupByLibrary.simpleMessage("Нидерланды"),
+    "pageResultsBodyConnectionGroups_1_Connection_1_Parameters":
+        MessageLookupByLibrary.simpleMessage("14мс / ~5ч"),
+    "pageResultsBodyConnectionGroups_1_Connection_1_Price":
+        MessageLookupByLibrary.simpleMessage("3 рекламы / 29₽"),
+    "pageResultsBodyConnectionGroups_1_Connection_2_Country":
+        MessageLookupByLibrary.simpleMessage("Финляндия"),
+    "pageResultsBodyConnectionGroups_1_Connection_2_Parameters":
+        MessageLookupByLibrary.simpleMessage("128мс / ~3ч"),
+    "pageResultsBodyConnectionGroups_1_Connection_2_Price":
+        MessageLookupByLibrary.simpleMessage("1 реклама / 15 ₽"),
+    "pageResultsBodyConnectionGroups_1_Connection_3_Country":
+        MessageLookupByLibrary.simpleMessage("Германия"),
+    "pageResultsBodyConnectionGroups_1_Connection_3_Parameters":
+        MessageLookupByLibrary.simpleMessage("209мс / 4мин"),
+    "pageResultsBodyConnectionGroups_1_Connection_3_Price":
+        MessageLookupByLibrary.simpleMessage("бесплатно"),
+    "pageResultsBodyConnectionGroups_1_UserName":
+        MessageLookupByLibrary.simpleMessage("@fenix_go"),
+    "pageResultsBodyConnectionGroups_1_UserSubscribers":
+        MessageLookupByLibrary.simpleMessage("75 пользователей"),
+    "pageResultsBodyConnectionGroups_2_Connection_1_Country":
+        MessageLookupByLibrary.simpleMessage("Германия"),
+    "pageResultsBodyConnectionGroups_2_Connection_1_Parameters":
+        MessageLookupByLibrary.simpleMessage("25мс / ~2ч"),
+    "pageResultsBodyConnectionGroups_2_Connection_1_Price":
+        MessageLookupByLibrary.simpleMessage("2 рекламы / 25₽"),
+    "pageResultsBodyConnectionGroups_2_Connection_2_Country":
+        MessageLookupByLibrary.simpleMessage("Германия"),
+    "pageResultsBodyConnectionGroups_2_Connection_2_Parameters":
+        MessageLookupByLibrary.simpleMessage("101мс / ~3ч"),
+    "pageResultsBodyConnectionGroups_2_Connection_2_Price":
+        MessageLookupByLibrary.simpleMessage("1 реклама / 15 ₽"),
+    "pageResultsBodyConnectionGroups_2_Connection_3_Country":
+        MessageLookupByLibrary.simpleMessage("Германия"),
+    "pageResultsBodyConnectionGroups_2_Connection_3_Parameters":
+        MessageLookupByLibrary.simpleMessage("1400мс / 8мин"),
+    "pageResultsBodyConnectionGroups_2_Connection_3_Price":
+        MessageLookupByLibrary.simpleMessage("бесплатно"),
+    "pageResultsBodyConnectionGroups_2_UserName":
+        MessageLookupByLibrary.simpleMessage("@nyan_cat"),
+    "pageResultsBodyConnectionGroups_2_UserSubscribers":
+        MessageLookupByLibrary.simpleMessage("127 пользователей"),
+    "pageResultsBodyLiner": MessageLookupByLibrary.simpleMessage(
+      "191 серверов онлайн",
+    ),
+    "pageResultsBodySearchFilterOptionsVariantDefault":
+        MessageLookupByLibrary.simpleMessage("Нет"),
+    "pageResultsBodySearchFilterOptions_1":
+        MessageLookupByLibrary.simpleMessage("Локация"),
+    "pageResultsBodySearchFilterOptions_1_Variant_1":
+        MessageLookupByLibrary.simpleMessage("Нидерланды"),
+    "pageResultsBodySearchFilterOptions_1_Variant_2":
+        MessageLookupByLibrary.simpleMessage("Финляндия"),
+    "pageResultsBodySearchFilterOptions_1_Variant_3":
+        MessageLookupByLibrary.simpleMessage("Германия"),
+    "pageResultsBodySearchFilterOptions_2":
+        MessageLookupByLibrary.simpleMessage("Пинг"),
+    "pageResultsBodySearchFilterOptions_2_Variant_1":
+        MessageLookupByLibrary.simpleMessage("< 100мс"),
+    "pageResultsBodySearchFilterOptions_2_Variant_2":
+        MessageLookupByLibrary.simpleMessage("< 500мс"),
+    "pageResultsBodySearchFilterOptions_2_Variant_3":
+        MessageLookupByLibrary.simpleMessage("< 2500мс"),
+    "pageResultsBodySearchFilterOptions_3":
+        MessageLookupByLibrary.simpleMessage("Аптайм"),
+    "pageResultsBodySearchFilterOptions_3_Variant_1":
+        MessageLookupByLibrary.simpleMessage("< 1ч"),
+    "pageResultsBodySearchFilterOptions_3_Variant_2":
+        MessageLookupByLibrary.simpleMessage("< 24ч"),
+    "pageResultsBodySearchFilterOptions_3_Variant_3":
+        MessageLookupByLibrary.simpleMessage("< 96ч"),
+    "pageResultsBodySearchFilterOptions_4":
+        MessageLookupByLibrary.simpleMessage("Цена"),
+    "pageResultsBodySearchFilterOptions_4_Variant_1":
+        MessageLookupByLibrary.simpleMessage("< 5₽"),
+    "pageResultsBodySearchFilterOptions_4_Variant_2":
+        MessageLookupByLibrary.simpleMessage("< 15₽"),
+    "pageResultsBodySearchFilterOptions_4_Variant_3":
+        MessageLookupByLibrary.simpleMessage("< 25₽"),
+    "pageResultsBodySearchHint": MessageLookupByLibrary.simpleMessage("Поиск"),
+    "pageResultsBodySearchText": MessageLookupByLibrary.simpleMessage(
+      "Нидерланды tropic_rain",
+    ),
     "pageWelcomeBodyBottomChangeLanguage": MessageLookupByLibrary.simpleMessage(
       "Изменить язык",
     ),

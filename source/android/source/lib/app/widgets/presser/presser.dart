@@ -6,7 +6,7 @@ import 'package:flutter/material.dart';
 
 class Presser extends StatelessWidget {
 
-  final void Function () onPress;
+  final void Function ()? onPress;
   final ValueNotifier <bool> isPressed;
   final void Function (TapDownDetails details)? onTapDown;
   final void Function (TapUpDetails details)? onTapUp;
@@ -43,7 +43,7 @@ class Presser extends StatelessWidget {
 
       isPressed.value = false;
 
-      onPress ();
+      onPress?.call ();
 
     }
 

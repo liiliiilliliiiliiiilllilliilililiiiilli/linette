@@ -1,6 +1,7 @@
 // Button global widget
 
 import 'dart:async';
+import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:flutter_svg/svg.dart';
@@ -111,7 +112,7 @@ class ButtonComponent extends HookWidget {
                         child: Transform.translate (
                           offset: iconRight.offset,
                           child: Transform.rotate (
-                            angle: iconRight.angle,
+                            angle: iconRight.angle * math.pi / 180,
                             child: SvgPicture.asset (
                               iconRight.asset,
                               width: iconRight.size,
@@ -132,8 +133,8 @@ class ButtonComponent extends HookWidget {
                   height: 40,
                   padding: EdgeInsets.only (
                     top: 7.5,
-                    left: (iconsInner?.left != null) ? 12 : 16.5,
-                    right: (iconsInner?.right != null) ? 12 : 16.5,
+                    left: iconsInner?.left != null ? 12 : 16.5,
+                    right: iconsInner?.right != null ? 12 : 16.5,
                     bottom: 7.5
                   ),
                   decoration: BoxDecoration (
@@ -148,7 +149,7 @@ class ButtonComponent extends HookWidget {
                           Transform.translate (
                             offset: iconInnerLeft.offset,
                             child: Transform.rotate (
-                              angle: iconInnerLeft.angle,
+                              angle: iconInnerLeft.angle * math.pi / 180,
                               child: SvgPicture.asset (
                                 iconInnerLeft.asset,
                                 width: iconInnerLeft.size,
@@ -176,7 +177,7 @@ class ButtonComponent extends HookWidget {
                           Transform.translate (
                             offset: iconInnerRight.offset,
                             child: Transform.rotate (
-                              angle: iconInnerRight.angle,
+                              angle: iconInnerRight.angle * math.pi / 180,
                               child: SvgPicture.asset (
                                 iconInnerRight.asset,
                                 width: iconInnerRight.size,
@@ -200,7 +201,7 @@ class ButtonComponent extends HookWidget {
                       child: Transform.translate (
                         offset: iconRight.offset,
                         child: Transform.rotate (
-                          angle: iconRight.angle,
+                          angle: iconRight.angle * math.pi / 180,
                           child: SvgPicture.asset (
                             iconRight.asset,
                             width: iconRight.size,

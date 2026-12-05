@@ -51,9 +51,9 @@ class TitleComponent extends HookWidget {
                       begin: const Alignment (1, 0),
                       end: const Alignment (-1, 0),
                       stops: [
-                        (transformValue - glowWidth).clamp (0, 1),
+                        (transformValue - glowWidth).clamp(0, 1),
                         transformValue.clamp (0, 1),
-                        (transformValue + glowWidth).clamp (0, 1)
+                        (transformValue + glowWidth).clamp(0, 1)
                       ],
                       colors: [
                         context.colors.appBarTitleText,

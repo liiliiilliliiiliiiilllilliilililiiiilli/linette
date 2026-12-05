@@ -1,5 +1,6 @@
 // Text button global widget
 
+import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:flutter_svg/svg.dart';
@@ -13,15 +14,15 @@ import 'models/icons/icons.dart';
 
 class TextButtonComponent extends HookWidget {
 
-  final void Function () onPress;
   final String text;
+  final void Function ()? onPress;
   final TextButtonIcons? icons;
 
 
-  const TextButtonComponent ({
+  const TextButtonComponent (
+    this.text, {
     super.key,
     required this.onPress,
-    required this.text,
     this.icons
   });
 
@@ -51,7 +52,7 @@ class TextButtonComponent extends HookWidget {
                     Transform.translate (
                       offset: iconsLeft.offset,
                       child: Transform.rotate (
-                        angle: iconsLeft.angle,
+                        angle: iconsLeft.angle * math.pi / 180,
                         child: SvgPicture.asset (
                           iconsLeft.asset,
                           width: iconsLeft.size,
@@ -83,7 +84,7 @@ class TextButtonComponent extends HookWidget {
                     Transform.translate (
                       offset: iconsRight.offset,
                       child: Transform.rotate (
-                        angle: iconsRight.angle,
+                        angle: iconsRight.angle * math.pi / 180,
                         child: SvgPicture.asset (
                           iconsRight.asset,
                           width: iconsRight.size,
