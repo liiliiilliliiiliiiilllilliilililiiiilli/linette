@@ -52,7 +52,7 @@
 	"pageControlBodyConnectionsBlocksSavedTitle": "已保存的连接",
 	"pageControlBodyConnectionsBlocksSavedStata_1_Name": "可用：",
 	"pageControlBodyConnectionsBlocksSavedStata_1_Value": "74%",
-	"pageControlBodyConnectionsBlocksSavedStata_2_Name": "最后更新：",
+	"pageControlBodyConnectionsBlocksSavedStata_2_Name": "已更新：",
 	"pageControlBodyConnectionsBlocksSavedStata_2_Value": "3天前",
 	"pageControlBodyConnectionsBlocksSavedValue": "42",
 	"pageControlBodyConnectionsBlocksPublishedTitle": "已发布的连接",

@@ -93,7 +93,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageControlBodyConnectionsBlocksSavedStata_1_Value":
         MessageLookupByLibrary.simpleMessage("74%"),
     "pageControlBodyConnectionsBlocksSavedStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("Последнее обновление: "),
+        MessageLookupByLibrary.simpleMessage("Обновлено: "),
     "pageControlBodyConnectionsBlocksSavedStata_2_Value":
         MessageLookupByLibrary.simpleMessage("3д назад"),
     "pageControlBodyConnectionsBlocksSavedTitle":

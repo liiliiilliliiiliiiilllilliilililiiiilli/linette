@@ -515,10 +515,10 @@ class Texts {
     );
   }
 
-  /// `Last updated: `
+  /// `Updated: `
   String get pageControlBodyConnectionsBlocksSavedStata_2_Name {
     return Intl.message(
-      'Last updated: ',
+      'Updated: ',
       name: 'pageControlBodyConnectionsBlocksSavedStata_2_Name',
       desc: '',
       args: [],

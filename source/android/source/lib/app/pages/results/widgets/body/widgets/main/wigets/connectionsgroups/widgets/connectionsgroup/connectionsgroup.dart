@@ -39,7 +39,9 @@ class ConnectionsGroup extends HookConsumerWidget {
 
 		void onPressAction () {
 
-			connectionsAmountToShow.value += 3;
+			connectionsAmountToShow.value += ((connections.length - connectionsAmountToShow.value) == 4)
+        ? 4
+        : 3;
 
 		}
 
