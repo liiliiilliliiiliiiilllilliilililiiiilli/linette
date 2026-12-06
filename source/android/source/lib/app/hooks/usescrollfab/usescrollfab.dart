@@ -13,14 +13,14 @@ enum ScrollFabMode {
 
 
 
-class UseScrollFabResult {
+class ScrollFab {
 
   final ScrollFabMode mode;
   final void Function () onPress;
   final bool Function (ScrollNotification) onNotification;
 
 
-  const UseScrollFabResult ({
+  const ScrollFab ({
     required this.mode,
     required this.onPress,
     required this.onNotification
@@ -30,7 +30,7 @@ class UseScrollFabResult {
 
 
 
-UseScrollFabResult useScrollFab (ScrollController controller, {double threshold = 120, Duration duration = const Duration (milliseconds: 300)}) {
+ScrollFab useScrollFab (ScrollController scrollController, {double threshold = 120, Duration duration = const Duration (milliseconds: 300)}) {
 
   final BuildContext context = useContext ();
 
@@ -46,7 +46,7 @@ UseScrollFabResult useScrollFab (ScrollController controller, {double threshold 
 
   void sync () {
 
-    if (!controller.hasClients) {
+    if (!scrollController.hasClients) {
 
       mode.value = ScrollFabMode.hidden;
 
@@ -56,13 +56,11 @@ UseScrollFabResult useScrollFab (ScrollController controller, {double threshold 
     }
 
 
-    mode.value = (controller.offset > threshold)
+    mode.value = (scrollController.offset > threshold)
       ? ScrollFabMode.toTop
-      : (
-          (savedOffset.value != null)
-            ? ScrollFabMode.toSaved
-            : ScrollFabMode.hidden
-        );
+      : (savedOffset.value != null)
+        ? ScrollFabMode.toSaved
+        : ScrollFabMode.hidden;
 
   }
 
@@ -76,7 +74,7 @@ UseScrollFabResult useScrollFab (ScrollController controller, {double threshold 
     }
 
 
-    // Пользователь взялся за список сам - предложение вернуться отменяется:
+    // Предложение вернуться отменяется, если пользователь взялся за список сам:
 
     if ((notification is ScrollStartNotification) && (notification.dragDetails != null)) {
 
@@ -101,7 +99,7 @@ UseScrollFabResult useScrollFab (ScrollController controller, {double threshold 
 
   Future <void> onPress () async {
 
-    if ((!controller.hasClients) || (mode.value == ScrollFabMode.hidden)) {
+    if ((!scrollController.hasClients) || (mode.value == ScrollFabMode.hidden)) {
 
       return;
 
@@ -113,7 +111,7 @@ UseScrollFabResult useScrollFab (ScrollController controller, {double threshold 
 
     if (mode.value == ScrollFabMode.toTop) {
 
-      savedOffset.value = controller.offset;
+      savedOffset.value = scrollController.offset;
 
       target = 0;
 
@@ -121,9 +119,10 @@ UseScrollFabResult useScrollFab (ScrollController controller, {double threshold 
 
     else {
 
-      // Список мог стать короче - не уезжаем за пределы:
+      // Не уезжаем за пределы, если список мог стать короче:
 
-      target = (savedOffset.value ?? 0).clamp(0.0, controller.position.maxScrollExtent);
+      target = (savedOffset.value ?? 0).clamp(0.0, scrollController.position.maxScrollExtent);
+
       savedOffset.value = null;
 
     }
@@ -132,7 +131,7 @@ UseScrollFabResult useScrollFab (ScrollController controller, {double threshold 
     isProgrammatic.value = true;
 
 
-    await controller.animateTo (
+    await scrollController.animateTo (
       target,
       duration: duration,
       curve: Curves.easeOutCubic
@@ -154,10 +153,14 @@ UseScrollFabResult useScrollFab (ScrollController controller, {double threshold 
   }
 
 
-  return UseScrollFabResult (
-    mode: mode.value,
-    onPress: onPress,
-    onNotification: onNotification
+  return (
+
+    ScrollFab (
+      mode: mode.value,
+      onPress: onPress,
+      onNotification: onNotification
+    )
+
   );
 
 }

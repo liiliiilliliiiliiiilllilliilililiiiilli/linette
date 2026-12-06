@@ -14,14 +14,14 @@ import 'package:linette/app/widgets/swiper/swiper.dart';
 
 class FloatingActionButtonComponent extends HookWidget {
 
-  final ScrollFabMode mode;
   final void Function () onPress;
+  final ScrollFabMode scrollFabMode;
 
 
   const FloatingActionButtonComponent ({
     super.key,
-    required this.mode,
-    required this.onPress
+    required this.onPress,
+    required this.scrollFabMode
   });
 
 
@@ -34,20 +34,69 @@ class FloatingActionButtonComponent extends HookWidget {
     }
 
 
-    final bool isVisible = (mode != ScrollFabMode.hidden);
-
-
     final ObjectRef <bool> wasToTop = useRef (true);
+
+
+    final bool isVisible = (scrollFabMode != ScrollFabMode.hidden);
 
 
     if (isVisible) {
 
-      wasToTop.value = (mode == ScrollFabMode.toTop);
+      wasToTop.value = (scrollFabMode == ScrollFabMode.toTop);
 
     }
 
 
-    final bool isToTop = wasToTop.value;
+    final bool ignoring;
+
+    final double opacity;
+
+
+    switch (isVisible) {
+
+      case (true) :
+
+        ignoring = false;
+
+        opacity = 1;
+
+        break;
+
+      case (false) :
+
+        ignoring = true;
+
+        opacity = 0;
+
+        break;
+
+    }
+
+
+    final String text;
+
+    final double angle;
+
+
+    switch (wasToTop.value) {
+
+      case (true) :
+
+        text = context.texts.pageResultsFloatingActionButtonUp;
+
+        angle = -90;
+
+        break;
+
+      case (false) :
+
+        text = context.texts.pageResultsFloatingActionButtonDown;
+
+        angle = 90;
+
+        break;
+
+    }
 
 
     return (
@@ -55,9 +104,9 @@ class FloatingActionButtonComponent extends HookWidget {
       SwiperComponent (
         onSwipeLeft: onSwipeLeft,
         child: IgnorePointer (
-          ignoring: !isVisible,
+          ignoring: ignoring,
           child: AnimatedOpacity (
-            opacity: isVisible ? 1 : 0,
+            opacity: opacity,
             duration: const Duration (milliseconds: 250),
             curve: Curves.easeInOut,
             child: ClipRect (
@@ -68,15 +117,13 @@ class FloatingActionButtonComponent extends HookWidget {
                 child: AnimatedSwitcher (
                   duration: const Duration (milliseconds: 0),
                   child: ButtonComponent (
-                    key: ValueKey (isToTop),
-                    isToTop
-                      ? context.texts.pageResultsFloatingActionButtonUp
-                      : context.texts.pageResultsFloatingActionButtonDown,
+                    key: ValueKey (wasToTop.value),
+                    text,
                     onPress: onPress,
                     iconsInner: ButtonIcons (
                       left: ButtonIcon (
                         context.icons.buttonAppBarBack,
-                        angle: isToTop ? -90 : 90
+                        angle: angle
                       )
                     )
                   )

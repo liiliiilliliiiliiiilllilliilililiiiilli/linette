@@ -237,6 +237,26 @@ class LinerTextField extends HookWidget {
     }, [focusNode, isMenuOpen, hadFocusBeforeMenu, updateVisibility]);
 
 
+    void onIconSecondPress () async {
+
+      focusNode.unfocus ();
+
+
+      await Future.delayed (const Duration (milliseconds: 150));
+
+
+      if (!context.mounted) {
+
+        return;
+
+      }
+
+
+      iconSecondOnPress?.call ();
+
+    }
+
+
     useEffect (() {
 
       void onFocusChanged () => updateVisibility ();
@@ -347,7 +367,7 @@ class LinerTextField extends HookWidget {
                     iconSecond: TextFieldIcon (
                       context.icons.textFileldActionSearch,
                       size: 15,
-                      onPress: iconSecondOnPress
+                      onPress: onIconSecondPress
                     ),
                     paddingHorizontal: 13.25,
                     paddingVertical: 13.25

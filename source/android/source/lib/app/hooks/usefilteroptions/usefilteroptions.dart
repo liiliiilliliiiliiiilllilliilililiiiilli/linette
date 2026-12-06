@@ -10,7 +10,7 @@ import 'package:linette/app/widgets/linertextfield/widgets/filteroptions/widgets
 
 
 
-class FilterOptionSpec {  // Описание одного фильтра: заголовок + подписи вариантов (0-й — «по умолчанию»)
+class FilterOptionSpec {  // Описание одного фильтра: заголовок и подписи вариантов (0-й - "по умолчанию")
 
   final String title;
   final List <String> choices;
@@ -31,9 +31,7 @@ class FilterOptionsController extends ChangeNotifier {  // Контроллер 
   final List <int> _choicesMemory;
 
 
-  FilterOptionsController (int optionCount)
-    : _choices = List <int>.filled (optionCount, 0),
-      _choicesMemory = List <int>.filled (optionCount, 0);
+  FilterOptionsController (int optionCount) : _choices = List<int>.filled(optionCount, 0), _choicesMemory = List<int>.filled(optionCount, 0);
 
 
   int get optionCount => _choices.length;
@@ -44,9 +42,9 @@ class FilterOptionsController extends ChangeNotifier {  // Контроллер 
   bool isActive (int index) => _choices [index] != 0;
 
 
-  bool get hasActiveFilters => _choices.any ((c) => c != 0);
+  bool get hasActiveFilters => _choices.any ((c) => (c != 0));
 
-  bool get hasMemory => _choicesMemory.any ((c) => c != 0);
+  bool get hasMemory => _choicesMemory.any ((c) => (c != 0));
 
 
   bool get isIconFirstActive => hasActiveFilters;
@@ -59,7 +57,7 @@ class FilterOptionsController extends ChangeNotifier {  // Контроллер 
     _choices [optionIndex] = choiceIndex;
 
 
-    // Ручной выбор варианта = новая конфигурация, сохранённая больше не актуальна:
+    // Ручной выбор варианта = новая конфигурация, сохраненная больше не актуальна:
 
     if (choiceIndex != 0) {
 
@@ -84,6 +82,7 @@ class FilterOptionsController extends ChangeNotifier {  // Контроллер 
       for (int i = 0; i < _choices.length; i ++) {
 
         _choicesMemory [i] = _choices [i];
+
         _choices [i] = 0;
 
       }
@@ -95,6 +94,7 @@ class FilterOptionsController extends ChangeNotifier {  // Контроллер 
       for (int i = 0; i < _choices.length; i ++) {
 
         _choices [i] = _choicesMemory [i];
+
         _choicesMemory [i] = 0;
 
       }
@@ -179,7 +179,6 @@ UseFilterOptionsResult useFilterOptions (List <FilterOptionSpec> specs) {
 
     controller.selectChoice (optionIndex, choiceIndex);
 
-
     context.methods.navigateBack (context);
 
   }
@@ -193,9 +192,9 @@ UseFilterOptionsResult useFilterOptions (List <FilterOptionSpec> specs) {
         specs [i].title,
         isActive: controller.isActive (i),
         menu: ChooseMenu ([
-          for (int j = 0; j < specs [i].choices.length; j ++)
+          for (int j = 0; j < specs[i].choices.length; j ++)
             Choice (
-              specs [i].choices [j],
+              specs[i].choices[j],
               onPress: () => handleChoice (i, j),
               isChosen: controller.choice (i) == j
             )
@@ -207,13 +206,17 @@ UseFilterOptionsResult useFilterOptions (List <FilterOptionSpec> specs) {
   ]);
 
 
-  return UseFilterOptionsResult (
-    controller: controller,
-    filterOptions: filterOptions,
-    isIconFirstVisible: controller.isIconFirstVisible && isFieldActive.value,
-    isIconFirstActive: controller.isIconFirstActive,
-    onActiveChanged: onActiveChanged,
-    iconFirstOnPress: controller.toggleIconFirst
+  return (
+
+    UseFilterOptionsResult (
+      controller: controller,
+      filterOptions: filterOptions,
+      isIconFirstVisible: controller.isIconFirstVisible && isFieldActive.value,
+      isIconFirstActive: controller.isIconFirstActive,
+      onActiveChanged: onActiveChanged,
+      iconFirstOnPress: controller.toggleIconFirst
+    )
+
   );
 
 }

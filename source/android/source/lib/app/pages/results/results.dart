@@ -25,22 +25,22 @@ class ResultsPage extends HookWidget {
 
     final ScrollController scrollController = useScrollController ();
 
-    final UseScrollFabResult fab = useScrollFab (scrollController);
+    final ScrollFab scrollFab = useScrollFab (scrollController);
 
 
     return (
 
       PageWrapper (
-        child: NotificationListener <ScrollNotification> (  // Для floating action button
-          onNotification: fab.onNotification,
+        child: NotificationListener <ScrollNotification> (  // Для контроля floating action button
+          onNotification: scrollFab.onNotification,
           child: Scaffold (
             appBar: const AppBarComponent (),
             body: BodyComponent (
               scrollController: scrollController
             ),
             floatingActionButton: FloatingActionButtonComponent (
-              mode: fab.mode,
-              onPress: fab.onPress
+              onPress: scrollFab.onPress,
+              scrollFabMode: scrollFab.mode
             ),
             backgroundColor: context.colors.bodyBackPrime,
             resizeToAvoidBottomInset: false

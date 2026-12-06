@@ -27,141 +27,143 @@ class MainComponent extends HookConsumerWidget {
     return (
 
       ConnectionGroups (
-        scrollController: scrollController, [
-        ConnectionsGroup (
-          userAva: context.icons.connectionsGroup_1_Ava,
-          userName: context.texts.pageResultsBodyConnectionGroups_1_UserName,
-          userSubscribers: context.texts.pageResultsBodyConnectionGroups_1_UserSubscribers,
-          connections: [
-            Connection (
-              flag: context.icons.connectionFlagNetherlands,
-              country: context.texts.pageResultsBodyConnectionGroups_1_Connection_1_Country,
-              parameters: context.texts.pageResultsBodyConnectionGroups_1_Connection_1_Parameters,
-              firstParameterQuality: Quality.good,
-              price: context.texts.pageResultsBodyConnectionGroups_1_Connection_1_Price
-            ),
-            Connection (
-              flag: context.icons.connectionFlagFinland,
-              country: context.texts.pageResultsBodyConnectionGroups_1_Connection_2_Country,
-              parameters: context.texts.pageResultsBodyConnectionGroups_1_Connection_2_Parameters,
-              firstParameterQuality: Quality.good,
-              price: context.texts.pageResultsBodyConnectionGroups_1_Connection_2_Price
-            ),
-            Connection (
-              flag: context.icons.connectionFlagGermany,
-              country: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Country,
-              parameters: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Parameters,
-              firstParameterQuality: Quality.medium,
-              price: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Price
-            ),
-            Connection (
-              flag: context.icons.connectionFlagGermany,
-              country: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Country,
-              parameters: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Parameters,
-              firstParameterQuality: Quality.medium,
-              price: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Price
-            ),
-            Connection (
-              flag: context.icons.connectionFlagGermany,
-              country: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Country,
-              parameters: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Parameters,
-              firstParameterQuality: Quality.medium,
-              price: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Price
-            ),
-            Connection (
-              flag: context.icons.connectionFlagGermany,
-              country: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Country,
-              parameters: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Parameters,
-              firstParameterQuality: Quality.medium,
-              price: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Price
-            ),
-            Connection (
-              flag: context.icons.connectionFlagGermany,
-              country: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Country,
-              parameters: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Parameters,
-              firstParameterQuality: Quality.medium,
-              price: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Price
-            ),
-            Connection (
-              flag: context.icons.connectionFlagGermany,
-              country: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Country,
-              parameters: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Parameters,
-              firstParameterQuality: Quality.medium,
-              price: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Price
-            )
-          ]
-        ),
-        ConnectionsGroup (
-          userAva: context.icons.connectionsGroup_2_Ava,
-          userName: context.texts.pageResultsBodyConnectionGroups_2_UserName,
-          userSubscribers: context.texts.pageResultsBodyConnectionGroups_2_UserSubscribers,
-          connections: [
-            Connection (
-              flag: context.icons.connectionFlagGermany,
-              country: context.texts.pageResultsBodyConnectionGroups_2_Connection_1_Country,
-              parameters: context.texts.pageResultsBodyConnectionGroups_2_Connection_1_Parameters,
-              firstParameterQuality: Quality.good,
-              price: context.texts.pageResultsBodyConnectionGroups_2_Connection_1_Price
-            ),
-            Connection (
-              flag: context.icons.connectionFlagGermany,
-              country: context.texts.pageResultsBodyConnectionGroups_2_Connection_2_Country,
-              parameters: context.texts.pageResultsBodyConnectionGroups_2_Connection_2_Parameters,
-              firstParameterQuality: Quality.medium,
-              price: context.texts.pageResultsBodyConnectionGroups_2_Connection_2_Price
-            ),
-            Connection (
-              flag: context.icons.connectionFlagGermany,
-              country: context.texts.pageResultsBodyConnectionGroups_2_Connection_3_Country,
-              parameters: context.texts.pageResultsBodyConnectionGroups_2_Connection_3_Parameters,
-              firstParameterQuality: Quality.bad,
-              price: context.texts.pageResultsBodyConnectionGroups_2_Connection_3_Price
-            ),
-            Connection (
-              flag: context.icons.connectionFlagGermany,
-              country: context.texts.pageResultsBodyConnectionGroups_2_Connection_3_Country,
-              parameters: context.texts.pageResultsBodyConnectionGroups_2_Connection_3_Parameters,
-              firstParameterQuality: Quality.bad,
-              price: context.texts.pageResultsBodyConnectionGroups_2_Connection_3_Price
-            ),
-            Connection (
-              flag: context.icons.connectionFlagGermany,
-              country: context.texts.pageResultsBodyConnectionGroups_2_Connection_3_Country,
-              parameters: context.texts.pageResultsBodyConnectionGroups_2_Connection_3_Parameters,
-              firstParameterQuality: Quality.bad,
-              price: context.texts.pageResultsBodyConnectionGroups_2_Connection_3_Price
-            )
-          ]
-        ),
-        ConnectionsGroup (
-          userAva: context.icons.connectionsGroup_2_Ava,
-          userName: context.texts.pageResultsBodyConnectionGroups_2_UserName,
-          userSubscribers: context.texts.pageResultsBodyConnectionGroups_2_UserSubscribers,
-          connections: [
-            Connection (
-              flag: context.icons.connectionFlagGermany,
-              country: context.texts.pageResultsBodyConnectionGroups_2_Connection_1_Country,
-              parameters: context.texts.pageResultsBodyConnectionGroups_2_Connection_1_Parameters,
-              firstParameterQuality: Quality.good,
-              price: context.texts.pageResultsBodyConnectionGroups_2_Connection_1_Price
-            ),
-            Connection (
-              flag: context.icons.connectionFlagGermany,
-              country: context.texts.pageResultsBodyConnectionGroups_2_Connection_2_Country,
-              parameters: context.texts.pageResultsBodyConnectionGroups_2_Connection_2_Parameters,
-              firstParameterQuality: Quality.medium,
-              price: context.texts.pageResultsBodyConnectionGroups_2_Connection_2_Price
-            ),
-            Connection (
-              flag: context.icons.connectionFlagGermany,
-              country: context.texts.pageResultsBodyConnectionGroups_2_Connection_3_Country,
-              parameters: context.texts.pageResultsBodyConnectionGroups_2_Connection_3_Parameters,
-              firstParameterQuality: Quality.bad,
-              price: context.texts.pageResultsBodyConnectionGroups_2_Connection_3_Price
-            )
-          ]
-        )
-      ])
+        scrollController: scrollController,
+        groups: [
+          ConnectionsGroup (
+            userAva: context.icons.connectionsGroup_1_Ava,
+            userName: context.texts.pageResultsBodyConnectionGroups_1_UserName,
+            userSubscribers: context.texts.pageResultsBodyConnectionGroups_1_UserSubscribers,
+            connections: [
+              Connection (
+                flag: context.icons.connectionFlagNetherlands,
+                country: context.texts.pageResultsBodyConnectionGroups_1_Connection_1_Country,
+                parameters: context.texts.pageResultsBodyConnectionGroups_1_Connection_1_Parameters,
+                firstParameterQuality: Quality.good,
+                price: context.texts.pageResultsBodyConnectionGroups_1_Connection_1_Price
+              ),
+              Connection (
+                flag: context.icons.connectionFlagFinland,
+                country: context.texts.pageResultsBodyConnectionGroups_1_Connection_2_Country,
+                parameters: context.texts.pageResultsBodyConnectionGroups_1_Connection_2_Parameters,
+                firstParameterQuality: Quality.good,
+                price: context.texts.pageResultsBodyConnectionGroups_1_Connection_2_Price
+              ),
+              Connection (
+                flag: context.icons.connectionFlagGermany,
+                country: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Country,
+                parameters: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Parameters,
+                firstParameterQuality: Quality.medium,
+                price: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Price
+              ),
+              Connection (
+                flag: context.icons.connectionFlagGermany,
+                country: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Country,
+                parameters: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Parameters,
+                firstParameterQuality: Quality.medium,
+                price: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Price
+              ),
+              Connection (
+                flag: context.icons.connectionFlagGermany,
+                country: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Country,
+                parameters: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Parameters,
+                firstParameterQuality: Quality.medium,
+                price: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Price
+              ),
+              Connection (
+                flag: context.icons.connectionFlagGermany,
+                country: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Country,
+                parameters: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Parameters,
+                firstParameterQuality: Quality.medium,
+                price: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Price
+              ),
+              Connection (
+                flag: context.icons.connectionFlagGermany,
+                country: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Country,
+                parameters: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Parameters,
+                firstParameterQuality: Quality.medium,
+                price: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Price
+              ),
+              Connection (
+                flag: context.icons.connectionFlagGermany,
+                country: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Country,
+                parameters: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Parameters,
+                firstParameterQuality: Quality.medium,
+                price: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Price
+              )
+            ]
+          ),
+          ConnectionsGroup (
+            userAva: context.icons.connectionsGroup_2_Ava,
+            userName: context.texts.pageResultsBodyConnectionGroups_2_UserName,
+            userSubscribers: context.texts.pageResultsBodyConnectionGroups_2_UserSubscribers,
+            connections: [
+              Connection (
+                flag: context.icons.connectionFlagGermany,
+                country: context.texts.pageResultsBodyConnectionGroups_2_Connection_1_Country,
+                parameters: context.texts.pageResultsBodyConnectionGroups_2_Connection_1_Parameters,
+                firstParameterQuality: Quality.good,
+                price: context.texts.pageResultsBodyConnectionGroups_2_Connection_1_Price
+              ),
+              Connection (
+                flag: context.icons.connectionFlagGermany,
+                country: context.texts.pageResultsBodyConnectionGroups_2_Connection_2_Country,
+                parameters: context.texts.pageResultsBodyConnectionGroups_2_Connection_2_Parameters,
+                firstParameterQuality: Quality.medium,
+                price: context.texts.pageResultsBodyConnectionGroups_2_Connection_2_Price
+              ),
+              Connection (
+                flag: context.icons.connectionFlagGermany,
+                country: context.texts.pageResultsBodyConnectionGroups_2_Connection_3_Country,
+                parameters: context.texts.pageResultsBodyConnectionGroups_2_Connection_3_Parameters,
+                firstParameterQuality: Quality.bad,
+                price: context.texts.pageResultsBodyConnectionGroups_2_Connection_3_Price
+              ),
+              Connection (
+                flag: context.icons.connectionFlagGermany,
+                country: context.texts.pageResultsBodyConnectionGroups_2_Connection_3_Country,
+                parameters: context.texts.pageResultsBodyConnectionGroups_2_Connection_3_Parameters,
+                firstParameterQuality: Quality.bad,
+                price: context.texts.pageResultsBodyConnectionGroups_2_Connection_3_Price
+              ),
+              Connection (
+                flag: context.icons.connectionFlagGermany,
+                country: context.texts.pageResultsBodyConnectionGroups_2_Connection_3_Country,
+                parameters: context.texts.pageResultsBodyConnectionGroups_2_Connection_3_Parameters,
+                firstParameterQuality: Quality.bad,
+                price: context.texts.pageResultsBodyConnectionGroups_2_Connection_3_Price
+              )
+            ]
+          ),
+          ConnectionsGroup (
+            userAva: context.icons.connectionsGroup_2_Ava,
+            userName: context.texts.pageResultsBodyConnectionGroups_2_UserName,
+            userSubscribers: context.texts.pageResultsBodyConnectionGroups_2_UserSubscribers,
+            connections: [
+              Connection (
+                flag: context.icons.connectionFlagGermany,
+                country: context.texts.pageResultsBodyConnectionGroups_2_Connection_1_Country,
+                parameters: context.texts.pageResultsBodyConnectionGroups_2_Connection_1_Parameters,
+                firstParameterQuality: Quality.good,
+                price: context.texts.pageResultsBodyConnectionGroups_2_Connection_1_Price
+              ),
+              Connection (
+                flag: context.icons.connectionFlagGermany,
+                country: context.texts.pageResultsBodyConnectionGroups_2_Connection_2_Country,
+                parameters: context.texts.pageResultsBodyConnectionGroups_2_Connection_2_Parameters,
+                firstParameterQuality: Quality.medium,
+                price: context.texts.pageResultsBodyConnectionGroups_2_Connection_2_Price
+              ),
+              Connection (
+                flag: context.icons.connectionFlagGermany,
+                country: context.texts.pageResultsBodyConnectionGroups_2_Connection_3_Country,
+                parameters: context.texts.pageResultsBodyConnectionGroups_2_Connection_3_Parameters,
+                firstParameterQuality: Quality.bad,
+                price: context.texts.pageResultsBodyConnectionGroups_2_Connection_3_Price
+              )
+            ]
+          )
+        ]
+      )
 
     );
 
