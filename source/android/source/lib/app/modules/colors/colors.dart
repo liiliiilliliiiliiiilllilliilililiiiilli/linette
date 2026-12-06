@@ -86,17 +86,6 @@ class AppColorsPalette {
 class AppColors extends ThemeExtension <AppColors> {
 
   final Color appBarBack;
-
-  final Color connectionUserBack;
-  final Color connectionUserBorder;
-  final Color connectionUserStats;
-
-  final Color connectionBack;
-  final Color connectionBorder;
-  final Color connectionStatsGood;
-  final Color connectionStatsMedium;
-  final Color connectionStatsBad;
-
   final Color appBarBorder;
   final Color appBarButtonBack;
   final Color appBarButtonBorder;
@@ -142,8 +131,18 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color checkVote;
   final Color circleBack;
   final Color circleBorder;
+  final Color connectionBack;
+  final Color connectionBorder;
   final Color connectionChoiceStatus;
   final Color connectionCountryName;
+  final Color connectionIconRight;
+  final Color connectionStatsBad;
+  final Color connectionStatsGood;
+  final Color connectionStatsMedium;
+  final Color connectionUserBack;
+  final Color connectionUserBorder;
+  final Color connectionUserIconRight;
+  final Color connectionUserStats;
   final Color connectionsBlockBack;
   final Color connectionsBlockBorder;
   final Color connectionsBlockStataName;
@@ -180,12 +179,14 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color drawerTopBarBack;
   final Color drawerTopBarBorder;
   final Color drawerTopBarText;
-  final Color filterOptionBack;
-  final Color filterOptionBorder;
-  final Color filterOptionText;
+  final Color filterOptionBackChosen;
+  final Color filterOptionBorderChosen;
+  final Color filterOptionBackNotChosen;
+  final Color filterOptionBorderNotChosen;
+  final Color filterOptionTextNotChosen;
   final Color filterOptionTextChosen;
-  final Color filterOptionTextIcon;
   final Color filterOptionTextIconChosen;
+  final Color filterOptionTextIconNotChosen;
   final Color filterOptionsBack;
   final Color filterOptionsBorder;
   final Color filterOptionsShadowInsise;
@@ -268,17 +269,6 @@ class AppColors extends ThemeExtension <AppColors> {
 
   const AppColors ({
     required this.appBarBack,
-
-    required this.connectionUserBack,
-    required this.connectionUserBorder,
-    required this.connectionUserStats,
-
-    required this.connectionBack,
-    required this.connectionBorder,
-    required this.connectionStatsGood,
-    required this.connectionStatsMedium,
-    required this.connectionStatsBad,
-
     required this.appBarBorder,
     required this.appBarButtonBack,
     required this.appBarButtonBorder,
@@ -324,8 +314,18 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.checkVote,
     required this.circleBack,
     required this.circleBorder,
+    required this.connectionBack,
+    required this.connectionBorder,
     required this.connectionChoiceStatus,
     required this.connectionCountryName,
+    required this.connectionIconRight,
+    required this.connectionStatsBad,
+    required this.connectionStatsGood,
+    required this.connectionStatsMedium,
+    required this.connectionUserBack,
+    required this.connectionUserBorder,
+    required this.connectionUserIconRight,
+    required this.connectionUserStats,
     required this.connectionsBlockBack,
     required this.connectionsBlockBorder,
     required this.connectionsBlockStataName,
@@ -362,11 +362,13 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.drawerTopBarBack,
     required this.drawerTopBarBorder,
     required this.drawerTopBarText,
-    required this.filterOptionBack,
-    required this.filterOptionBorder,
-    required this.filterOptionText,
+    required this.filterOptionBackChosen,
+    required this.filterOptionBorderChosen,
+    required this.filterOptionBackNotChosen,
+    required this.filterOptionBorderNotChosen,
+    required this.filterOptionTextNotChosen,
     required this.filterOptionTextChosen,
-    required this.filterOptionTextIcon,
+    required this.filterOptionTextIconNotChosen,
     required this.filterOptionTextIconChosen,
     required this.filterOptionsBack,
     required this.filterOptionsBorder,
@@ -451,17 +453,6 @@ class AppColors extends ThemeExtension <AppColors> {
 
   static const AppColors darkGreen = AppColors (
     appBarBack: AppColorsPalette.grey_2,
-
-    connectionUserBack: AppColorsPalette.grey_3,
-    connectionUserBorder: AppColorsPalette.grey_11,
-    connectionUserStats: AppColorsPalette.grey,
-
-    connectionBack: AppColorsPalette.grey_3,
-    connectionBorder: AppColorsPalette.grey_11,
-    connectionStatsGood: AppColorsPalette.green_9,
-    connectionStatsMedium: AppColorsPalette.yellow_3,
-    connectionStatsBad: AppColorsPalette.red_3,
-
     appBarBorder: AppColorsPalette.grey_8,
     appBarButtonBack: AppColorsPalette.black,
     appBarButtonBorder: AppColorsPalette.grey_11,
@@ -507,8 +498,18 @@ class AppColors extends ThemeExtension <AppColors> {
     checkVote: AppColorsPalette.grey_3,
     circleBack: AppColorsPalette.black,
     circleBorder: AppColorsPalette.grey_13,
+    connectionBack: AppColorsPalette.grey_3,
+    connectionBorder: AppColorsPalette.grey_11,
     connectionChoiceStatus: AppColorsPalette.grey_15,
     connectionCountryName: AppColorsPalette.cream,
+    connectionIconRight: AppColorsPalette.grey,
+    connectionStatsBad: AppColorsPalette.red_3,
+    connectionStatsGood: AppColorsPalette.green_9,
+    connectionStatsMedium: AppColorsPalette.yellow_3,
+    connectionUserBack: AppColorsPalette.grey_3,
+    connectionUserBorder: AppColorsPalette.grey_11,
+    connectionUserIconRight: AppColorsPalette.grey,
+    connectionUserStats: AppColorsPalette.grey,
     connectionsBlockBack: AppColorsPalette.grey_3,
     connectionsBlockBorder: AppColorsPalette.grey_11,
     connectionsBlockStataName: AppColorsPalette.grey,
@@ -545,11 +546,13 @@ class AppColors extends ThemeExtension <AppColors> {
     drawerTopBarBack: AppColorsPalette.grey_2,
     drawerTopBarBorder: AppColorsPalette.grey_8,
     drawerTopBarText: AppColorsPalette.cream,
-    filterOptionBack: AppColorsPalette.grey_9,
-    filterOptionBorder: AppColorsPalette.transparent,
-    filterOptionText: AppColorsPalette.cream,
+    filterOptionBackChosen: AppColorsPalette.grey_9,
+    filterOptionBorderChosen: AppColorsPalette.transparent,
+    filterOptionBackNotChosen: AppColorsPalette.grey_9,
+    filterOptionBorderNotChosen: AppColorsPalette.transparent,
+    filterOptionTextNotChosen: AppColorsPalette.cream,
     filterOptionTextChosen: AppColorsPalette.green_11,
-    filterOptionTextIcon: AppColorsPalette.cream,
+    filterOptionTextIconNotChosen: AppColorsPalette.cream,
     filterOptionTextIconChosen: AppColorsPalette.green_11,
     filterOptionsBack: AppColorsPalette.grey_2,
     filterOptionsBorder: AppColorsPalette.green_4,
@@ -633,17 +636,6 @@ class AppColors extends ThemeExtension <AppColors> {
 
   static const AppColors lightGreen = AppColors (
     appBarBack: AppColorsPalette.grey_18,
-
-    connectionUserBack: AppColorsPalette.white,
-    connectionUserBorder: AppColorsPalette.grey_17,
-    connectionUserStats: AppColorsPalette.grey,
-
-    connectionBack: AppColorsPalette.white,
-    connectionBorder: AppColorsPalette.grey_17,
-    connectionStatsGood: AppColorsPalette.green_9,
-    connectionStatsMedium: AppColorsPalette.yellow_3,
-    connectionStatsBad: AppColorsPalette.red_3,
-
     appBarBorder: AppColorsPalette.grey_17,
     appBarButtonBack: AppColorsPalette.white,
     appBarButtonBorder: AppColorsPalette.grey_17,
@@ -689,8 +681,18 @@ class AppColors extends ThemeExtension <AppColors> {
     checkVote: AppColorsPalette.cream,
     circleBack: AppColorsPalette.cream,
     circleBorder: AppColorsPalette.grey_17,
+    connectionBack: AppColorsPalette.white,
+    connectionBorder: AppColorsPalette.grey_17,
     connectionChoiceStatus: AppColorsPalette.grey_15,
     connectionCountryName: AppColorsPalette.black,
+    connectionIconRight: AppColorsPalette.black,
+    connectionStatsBad: AppColorsPalette.red_3,
+    connectionStatsGood: AppColorsPalette.green_9,
+    connectionStatsMedium: AppColorsPalette.yellow_3,
+    connectionUserBack: AppColorsPalette.white,
+    connectionUserBorder: AppColorsPalette.grey_17,
+    connectionUserIconRight: AppColorsPalette.black,
+    connectionUserStats: AppColorsPalette.black,
     connectionsBlockBack: AppColorsPalette.white,
     connectionsBlockBorder: AppColorsPalette.grey_17,
     connectionsBlockStataName: AppColorsPalette.black,
@@ -727,12 +729,14 @@ class AppColors extends ThemeExtension <AppColors> {
     drawerTopBarBack: AppColorsPalette.grey_18,
     drawerTopBarBorder: AppColorsPalette.grey_17,
     drawerTopBarText: AppColorsPalette.black,
-    filterOptionBack: AppColorsPalette.white,
-    filterOptionBorder: AppColorsPalette.black,
-    filterOptionText: AppColorsPalette.black,
+    filterOptionBackChosen: AppColorsPalette.white,
+    filterOptionBorderChosen: AppColorsPalette.black,
+    filterOptionBackNotChosen: AppColorsPalette.white,
+    filterOptionBorderNotChosen: AppColorsPalette.black,
     filterOptionTextChosen: AppColorsPalette.green_7,
-    filterOptionTextIcon: AppColorsPalette.black,
     filterOptionTextIconChosen: AppColorsPalette.green_7,
+    filterOptionTextIconNotChosen: AppColorsPalette.black,
+    filterOptionTextNotChosen: AppColorsPalette.black,
     filterOptionsBack: AppColorsPalette.grey_18,
     filterOptionsBorder: AppColorsPalette.grey_17,
     filterOptionsShadowInsise: AppColorsPalette.grey_18,
@@ -816,17 +820,6 @@ class AppColors extends ThemeExtension <AppColors> {
 
   @override AppColors copyWith ({
     Color? appBarBack,
-
-    Color? connectionUserBack,
-    Color? connectionUserBorder,
-    Color? connectionUserStats,
-
-    Color? connectionBack,
-    Color? connectionBorder,
-    Color? connectionStatsGood,
-    Color? connectionStatsMedium,
-    Color? connectionStatsBad,
-
     Color? appBarBorder,
     Color? appBarButtonBack,
     Color? appBarButtonBorder,
@@ -872,8 +865,18 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? checkVote,
     Color? circleBack,
     Color? circleBorder,
+    Color? connectionBack,
+    Color? connectionBorder,
     Color? connectionChoiceStatus,
     Color? connectionCountryName,
+    Color? connectionIconRight,
+    Color? connectionStatsBad,
+    Color? connectionStatsGood,
+    Color? connectionStatsMedium,
+    Color? connectionUserBack,
+    Color? connectionUserBorder,
+    Color? connectionUserIconRight,
+    Color? connectionUserStats,
     Color? connectionsBlockBack,
     Color? connectionsBlockBorder,
     Color? connectionsBlockStataName,
@@ -910,11 +913,13 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? drawerTopBarBack,
     Color? drawerTopBarBorder,
     Color? drawerTopBarText,
-    Color? filterOptionBack,
-    Color? filterOptionBorder,
-    Color? filterOptionText,
+    Color? filterOptionBackChosen,
+    Color? filterOptionBorderChosen,
+    Color? filterOptionBackNotChosen,
+    Color? filterOptionBorderNotChosen,
+    Color? filterOptionTextNotChosen,
     Color? filterOptionTextChosen,
-    Color? filterOptionTextIcon,
+    Color? filterOptionTextIconNotChosen,
     Color? filterOptionTextIconChosen,
     Color? filterOptionsBack,
     Color? filterOptionsBorder,
@@ -1000,17 +1005,6 @@ class AppColors extends ThemeExtension <AppColors> {
 
       AppColors (
         appBarBack: appBarBack ?? this.appBarBack,
-
-        connectionUserBack: connectionUserBack ?? this.connectionUserBack,
-        connectionUserBorder: connectionUserBorder ?? this.connectionUserBorder,
-        connectionUserStats: connectionUserStats ?? this.connectionUserStats,
-
-        connectionBack: connectionBack ?? this.connectionBack,
-        connectionBorder: connectionBorder ?? this.connectionBorder,
-        connectionStatsGood: connectionStatsGood ?? this.connectionStatsGood,
-        connectionStatsMedium: connectionStatsMedium ?? this.connectionStatsMedium,
-        connectionStatsBad: connectionStatsBad ?? this.connectionStatsBad,
-
         appBarBorder: appBarBorder ?? this.appBarBorder,
         appBarButtonBack: appBarButtonBack ?? this.appBarButtonBack,
         appBarButtonBorder: appBarButtonBorder ?? this.appBarButtonBorder,
@@ -1056,8 +1050,18 @@ class AppColors extends ThemeExtension <AppColors> {
         checkVote: checkVote ?? this.checkVote,
         circleBack: circleBack ?? this.circleBack,
         circleBorder: circleBorder ?? this.circleBorder,
+        connectionBack: connectionBack ?? this.connectionBack,
+        connectionBorder: connectionBorder ?? this.connectionBorder,
         connectionChoiceStatus: connectionChoiceStatus ?? this.connectionChoiceStatus,
         connectionCountryName: connectionCountryName ?? this.connectionCountryName,
+        connectionIconRight: connectionIconRight ?? this.connectionIconRight,
+        connectionStatsBad: connectionStatsBad ?? this.connectionStatsBad,
+        connectionStatsGood: connectionStatsGood ?? this.connectionStatsGood,
+        connectionStatsMedium: connectionStatsMedium ?? this.connectionStatsMedium,
+        connectionUserBack: connectionUserBack ?? this.connectionUserBack,
+        connectionUserBorder: connectionUserBorder ?? this.connectionUserBorder,
+        connectionUserIconRight: connectionUserIconRight ?? this.connectionUserIconRight,
+        connectionUserStats: connectionUserStats ?? this.connectionUserStats,
         connectionsBlockBack: connectionsBlockBack ?? this.connectionsBlockBack,
         connectionsBlockBorder: connectionsBlockBorder ?? this.connectionsBlockBorder,
         connectionsBlockStataName: connectionsBlockStataName ?? this.connectionsBlockStataName,
@@ -1094,11 +1098,13 @@ class AppColors extends ThemeExtension <AppColors> {
         drawerTopBarBack: drawerTopBarBack ?? this.drawerTopBarBack,
         drawerTopBarBorder: drawerTopBarBorder ?? this.drawerTopBarBorder,
         drawerTopBarText: drawerTopBarText ?? this.drawerTopBarText,
-        filterOptionBack: filterOptionBack ?? this.filterOptionBack,
-        filterOptionBorder: filterOptionBorder ?? this.filterOptionBorder,
-        filterOptionText: filterOptionText ?? this.filterOptionText,
+        filterOptionBackChosen: filterOptionBackChosen ?? this.filterOptionBackChosen,
+        filterOptionBorderChosen: filterOptionBorderChosen ?? this.filterOptionBorderChosen,
+        filterOptionBackNotChosen: filterOptionBackNotChosen ?? this.filterOptionBackNotChosen,
+        filterOptionBorderNotChosen: filterOptionBorderNotChosen ?? this.filterOptionBorderNotChosen,
+        filterOptionTextNotChosen: filterOptionTextNotChosen ?? this.filterOptionTextNotChosen,
         filterOptionTextChosen: filterOptionTextChosen ?? this.filterOptionTextChosen,
-        filterOptionTextIcon: filterOptionTextIcon ?? this.filterOptionTextIcon,
+        filterOptionTextIconNotChosen: filterOptionTextIconNotChosen ?? this.filterOptionTextIconNotChosen,
         filterOptionTextIconChosen: filterOptionTextIconChosen ?? this.filterOptionTextIconChosen,
         filterOptionsBack: filterOptionsBack ?? this.filterOptionsBack,
         filterOptionsBorder: filterOptionsBorder ?? this.filterOptionsBorder,
@@ -1197,17 +1203,6 @@ class AppColors extends ThemeExtension <AppColors> {
 
       AppColors (
         appBarBack: Color.lerp (appBarBack, other.appBarBack, t) ?? appBarBack,
-
-        connectionUserBack: Color.lerp (connectionUserBack, other.connectionUserBack, t) ?? connectionUserBack,
-        connectionUserBorder: Color.lerp (connectionUserBorder, other.connectionUserBorder, t) ?? connectionUserBorder,
-        connectionUserStats: Color.lerp (connectionUserStats, other.connectionUserStats, t) ?? connectionUserStats,
-
-        connectionBack: Color.lerp (connectionBack, other.connectionBack, t) ?? connectionBack,
-        connectionBorder: Color.lerp (connectionBorder, other.connectionBorder, t) ?? connectionBorder,
-        connectionStatsGood: Color.lerp (connectionStatsGood, other.connectionStatsGood, t) ?? connectionStatsGood,
-        connectionStatsMedium: Color.lerp (connectionStatsMedium, other.connectionStatsMedium, t) ?? connectionStatsMedium,
-        connectionStatsBad: Color.lerp (connectionStatsBad, other.connectionStatsBad, t) ?? connectionStatsBad,
-
         appBarBorder: Color.lerp (appBarBorder, other.appBarBorder, t) ?? appBarBorder,
         appBarButtonBack: Color.lerp (appBarButtonBack, other.appBarButtonBack, t) ?? appBarButtonBack,
         appBarButtonBorder: Color.lerp (appBarButtonBorder, other.appBarButtonBorder, t) ?? appBarButtonBorder,
@@ -1253,8 +1248,18 @@ class AppColors extends ThemeExtension <AppColors> {
         checkVote: Color.lerp (checkVote, other.checkVote, t) ?? checkVote,
         circleBack: Color.lerp (circleBack, other.circleBack, t) ?? circleBack,
         circleBorder: Color.lerp (circleBorder, other.circleBorder, t) ?? circleBorder,
+        connectionBack: Color.lerp (connectionBack, other.connectionBack, t) ?? connectionBack,
+        connectionBorder: Color.lerp (connectionBorder, other.connectionBorder, t) ?? connectionBorder,
         connectionChoiceStatus: Color.lerp (connectionChoiceStatus, other.connectionChoiceStatus, t) ?? connectionChoiceStatus,
         connectionCountryName: Color.lerp (connectionCountryName, other.connectionCountryName, t) ?? connectionCountryName,
+        connectionIconRight: Color.lerp (connectionIconRight, other.connectionIconRight, t) ?? connectionIconRight,
+        connectionStatsBad: Color.lerp (connectionStatsBad, other.connectionStatsBad, t) ?? connectionStatsBad,
+        connectionStatsGood: Color.lerp (connectionStatsGood, other.connectionStatsGood, t) ?? connectionStatsGood,
+        connectionStatsMedium: Color.lerp (connectionStatsMedium, other.connectionStatsMedium, t) ?? connectionStatsMedium,
+        connectionUserBack: Color.lerp (connectionUserBack, other.connectionUserBack, t) ?? connectionUserBack,
+        connectionUserBorder: Color.lerp (connectionUserBorder, other.connectionUserBorder, t) ?? connectionUserBorder,
+        connectionUserIconRight: Color.lerp (connectionUserIconRight, other.connectionUserIconRight, t) ?? connectionUserIconRight,
+        connectionUserStats: Color.lerp (connectionUserStats, other.connectionUserStats, t) ?? connectionUserStats,
         connectionsBlockBack: Color.lerp (connectionsBlockBack, other.connectionsBlockBack, t) ?? connectionsBlockBack,
         connectionsBlockBorder: Color.lerp (connectionsBlockBorder, other.connectionsBlockBorder, t) ?? connectionsBlockBorder,
         connectionsBlockStataName: Color.lerp (connectionsBlockStataName, other.connectionsBlockStataName, t) ?? connectionsBlockStataName,
@@ -1291,11 +1296,13 @@ class AppColors extends ThemeExtension <AppColors> {
         drawerTopBarBack: Color.lerp (drawerTopBarBack, other.drawerTopBarBack, t) ?? drawerTopBarBack,
         drawerTopBarBorder: Color.lerp (drawerTopBarBorder, other.drawerTopBarBorder, t) ?? drawerTopBarBorder,
         drawerTopBarText: Color.lerp (drawerTopBarText, other.drawerTopBarText, t) ?? drawerTopBarText,
-        filterOptionBack: Color.lerp (filterOptionBack, other.filterOptionBack, t) ?? filterOptionBack,
-        filterOptionBorder: Color.lerp (filterOptionBorder, other.filterOptionBorder, t) ?? filterOptionBorder,
-        filterOptionText: Color.lerp (filterOptionText, other.filterOptionText, t) ?? filterOptionText,
+        filterOptionBackChosen: Color.lerp (filterOptionBackChosen, other.filterOptionBackChosen, t) ?? filterOptionBackChosen,
+        filterOptionBorderChosen: Color.lerp (filterOptionBorderChosen, other.filterOptionBorderChosen, t) ?? filterOptionBorderChosen,
+        filterOptionBackNotChosen: Color.lerp (filterOptionBackNotChosen, other.filterOptionBackNotChosen, t) ?? filterOptionBackNotChosen,
+        filterOptionBorderNotChosen: Color.lerp (filterOptionBorderNotChosen, other.filterOptionBorderNotChosen, t) ?? filterOptionBorderNotChosen,
+        filterOptionTextNotChosen: Color.lerp (filterOptionTextNotChosen, other.filterOptionTextNotChosen, t) ?? filterOptionTextNotChosen,
         filterOptionTextChosen: Color.lerp (filterOptionTextChosen, other.filterOptionTextChosen, t) ?? filterOptionTextChosen,
-        filterOptionTextIcon: Color.lerp (filterOptionTextIcon, other.filterOptionTextIcon, t) ?? filterOptionTextIcon,
+        filterOptionTextIconNotChosen: Color.lerp (filterOptionTextIconNotChosen, other.filterOptionTextIconNotChosen, t) ?? filterOptionTextIconNotChosen,
         filterOptionTextIconChosen: Color.lerp (filterOptionTextIconChosen, other.filterOptionTextIconChosen, t) ?? filterOptionTextIconChosen,
         filterOptionsBack: Color.lerp (filterOptionsBack, other.filterOptionsBack, t) ?? filterOptionsBack,
         filterOptionsBorder: Color.lerp (filterOptionsBorder, other.filterOptionsBorder, t) ?? filterOptionsBorder,

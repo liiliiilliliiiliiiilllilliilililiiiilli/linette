@@ -605,16 +605,6 @@ class Texts {
     );
   }
 
-  /// `Publish`
-  String get pageControlBodyPublishButton {
-    return Intl.message(
-      'Publish',
-      name: 'pageControlBodyPublishButton',
-      desc: '',
-      args: [],
-    );
-  }
-
   /// `Search`
   String get pageControlBodySearchHint {
     return Intl.message(
@@ -830,6 +820,16 @@ class Texts {
     return Intl.message(
       'Platform feature is disabled.\nChange',
       name: 'pageControlBodySortingTipsAction',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Publish`
+  String get pageControlFloatingActionButton {
+    return Intl.message(
+      'Publish',
+      name: 'pageControlFloatingActionButton',
       desc: '',
       args: [],
     );
@@ -1065,10 +1065,10 @@ class Texts {
     );
   }
 
-  /// `75 users`
+  /// `75 subscribers`
   String get pageResultsBodyConnectionGroups_1_UserSubscribers {
     return Intl.message(
-      '75 users',
+      '75 subscribers',
       name: 'pageResultsBodyConnectionGroups_1_UserSubscribers',
       desc: '',
       args: [],
@@ -1175,10 +1175,10 @@ class Texts {
     );
   }
 
-  /// `127 users`
+  /// `127 subscribers`
   String get pageResultsBodyConnectionGroups_2_UserSubscribers {
     return Intl.message(
-      '127 users',
+      '127 subscribers',
       name: 'pageResultsBodyConnectionGroups_2_UserSubscribers',
       desc: '',
       args: [],
@@ -1270,6 +1270,26 @@ class Texts {
     return Intl.message(
       'free',
       name: 'pageResultsBodyConnectionGroups_2_Connection_3_Price',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Top`
+  String get pageResultsFloatingActionButtonUp {
+    return Intl.message(
+      'Top',
+      name: 'pageResultsFloatingActionButtonUp',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Return`
+  String get pageResultsFloatingActionButtonDown {
+    return Intl.message(
+      'Return',
+      name: 'pageResultsFloatingActionButtonDown',
       desc: '',
       args: [],
     );
@@ -2825,10 +2845,10 @@ class Texts {
     );
   }
 
-  /// `{num} users`
+  /// `{num} subscribers`
   String windowAccountEnteredBodyUserUsersNum(int num) {
     return Intl.message(
-      '$num users',
+      '$num subscribers',
       name: 'windowAccountEnteredBodyUserUsersNum',
       desc: '',
       args: [num],

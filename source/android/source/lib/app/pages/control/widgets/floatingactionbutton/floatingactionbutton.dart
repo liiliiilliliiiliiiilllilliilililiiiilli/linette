@@ -31,7 +31,7 @@ class FloatingActionButtonComponent extends StatelessWidget {
       SwiperComponent (
         onSwipeLeft: onSwipeLeft,
         child: ButtonComponent (
-          context.texts.pageControlBodyPublishButton,
+          context.texts.pageControlFloatingActionButton,
           onPress: () {},
           iconsInner: ButtonIcons (
             left: ButtonIcon (context.icons.buttonFloatingActionControl)

@@ -13,8 +13,12 @@ import 'package:linette/app/widgets/swiper/swiper.dart';
 
 class BodyComponent extends HookConsumerWidget {
 
+  final ScrollController scrollController;
+
+
   const BodyComponent ({
-    super.key
+    super.key,
+    required this.scrollController
   });
 
 
@@ -36,18 +40,15 @@ class BodyComponent extends HookConsumerWidget {
             top: 30
           ),
           color: context.colors.bodyBack,
-          child: const Column (
+          child: Column (
+            spacing: 16,
             children: [
-              SearchComponent (),
-              SizedBox (
-                height: 24
-              ),
-              LinerComponent (),
-              SizedBox (
-                height: 10
-              ),
+              const SearchComponent (),
+              const LinerComponent (),
               Expanded (
-                child: MainComponent ()
+                child: MainComponent (
+                  scrollController: scrollController
+                )
               )
             ]
           )

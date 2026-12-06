@@ -12,71 +12,108 @@ import 'widgets/action/action.dart';
 
 class ConnectionsGroup extends HookConsumerWidget {
 
-  final String userAva;
-  final String userName;
-  final String userSubscribers;
-  final List <Connection> connections;
+	final String userAva;
+	final String userName;
+	final String userSubscribers;
+	final List <Connection> connections;
 
 
-  const ConnectionsGroup ({
-    super.key,
-    required this.userAva,
-    required this.userName,
-    required this.userSubscribers,
-    required this.connections
-  });
+	const ConnectionsGroup ({
+		super.key,
+		required this.userAva,
+		required this.userName,
+		required this.userSubscribers,
+		required this.connections
+	});
 
 
-  @override Widget build (BuildContext context, WidgetRef ref) {
+	@override Widget build (BuildContext context, WidgetRef ref) {
 
-    final ValueNotifier <int> connectionsAmountToShow = useState (3);
-
-
-    void onPressAction () {
-
-      connectionsAmountToShow.value += 3;
-
-    }
+		final int initialConnectionsAmount = (connections.length == 4)
+      ? 4
+      : 3;
 
 
-    return (
+		final ValueNotifier <int> connectionsAmountToShow = useState (initialConnectionsAmount);
 
-      Column (
-        spacing: 16,
-        children: [
-          User (
-            ava: userAva,
-            name: userName,
-            subscribers: userSubscribers
-          ),
-          Padding (
-            padding: const EdgeInsets.symmetric (
-              horizontal: 8
-            ),
-            child: Column (
-              crossAxisAlignment: CrossAxisAlignment.end,
-              spacing: 8,
-              children: [
-                ... connections.take (connectionsAmountToShow.value),
-                if (connections.length > connectionsAmountToShow.value) (
-                  Padding (
-                    padding: const EdgeInsets.only (
-                      right: 16
-                    ),
-                    child: ActionComponent (
-                      context.texts.pageResultsBodyConnectionGroupsAction (connections.length - connectionsAmountToShow.value),
-                      onPress: onPressAction
+
+		void onPressAction () {
+
+			connectionsAmountToShow.value += 3;
+
+		}
+
+
+		final List <Connection> visibleConnections = connections.take(connectionsAmountToShow.value).toList();
+
+
+		return (
+
+			Column (
+				spacing: 12,
+				children: [
+					User (
+						ava: userAva,
+						name: userName,
+						subscribers: userSubscribers
+					),
+					Padding (
+						padding: const EdgeInsets.symmetric (
+							horizontal: 16
+						),
+						child: AnimatedSize (
+							duration: const Duration (
+								milliseconds: 300
+							),
+							curve: Curves.easeInOutCubic,
+							alignment: Alignment.topCenter,
+							clipBehavior: Clip.hardEdge,
+              child: Column (
+                crossAxisAlignment: CrossAxisAlignment.end,
+                spacing: 8,
+                children: [
+                  for (int index = 0; index < visibleConnections.length; index ++) (
+                    index < initialConnectionsAmount
+                      ? visibleConnections [index]
+                      : TweenAnimationBuilder <double> (
+                          key: ValueKey (index),
+                          tween: Tween (begin: 0.0, end: 1.0),
+                          duration: const Duration (
+                            milliseconds: 350
+                          ),
+                          curve: Curves.easeOut,
+                          builder: (BuildContext context, double value, Widget? child) {
+                            return (
+                              Opacity (
+                                opacity: value,
+                                child: child
+                              )
+                            );
+                          },
+                          child: visibleConnections [index]
+                        )
+                  ),
+                  if (connections.length > connectionsAmountToShow.value) (
+                    Padding (
+                      key: const ValueKey ('action'),
+                      padding: const EdgeInsets.only (
+                        right: 16
+                      ),
+                      child: ActionComponent (
+                        context.texts.pageResultsBodyConnectionGroupsAction (connections.length - connectionsAmountToShow.value),
+                        onPress: onPressAction
+                      )
                     )
                   )
-                )
-              ]
+                ]
+              )
             )
-          )
-        ]
-      )
+					)
+				]
+			)
 
-    );
+		);
 
-  }
+	}
 
 }

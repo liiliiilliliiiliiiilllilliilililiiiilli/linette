@@ -10,11 +10,13 @@ import 'widgets/connectionsgroup/connectionsgroup.dart';
 class ConnectionGroups extends HookConsumerWidget {
 
   final List <ConnectionsGroup> groups;
+  final ScrollController scrollController;
 
 
   const ConnectionGroups (
     this.groups, {
-    super.key
+    super.key,
+    required this.scrollController
   });
 
 
@@ -26,19 +28,20 @@ class ConnectionGroups extends HookConsumerWidget {
         fit: StackFit.expand,
         children: [
           SingleChildScrollView (
+            controller: scrollController,
             scrollDirection: Axis.vertical,
             padding: const EdgeInsets.symmetric (
               vertical: 14,
               horizontal: 8
             ),
             child: Column (
-              spacing: 32,
+              spacing: 16,
               children: groups
             )
           ),
           Positioned (
             height: 14,
-            top: 0,
+            top: -1,
             left: 0,
             right: 0,
             child: IgnorePointer (

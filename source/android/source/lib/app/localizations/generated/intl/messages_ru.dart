@@ -22,7 +22,7 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m0(num) => "Больше (${num})";
 
-  static String m1(num) => "${num} пользователей";
+  static String m1(num) => "${num} абонентов";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -100,9 +100,6 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("Сохраненные подключения"),
     "pageControlBodyConnectionsBlocksSavedValue":
         MessageLookupByLibrary.simpleMessage("42"),
-    "pageControlBodyPublishButton": MessageLookupByLibrary.simpleMessage(
-      "Опубликовать",
-    ),
     "pageControlBodySearchFilterOptionsVariantDefault":
         MessageLookupByLibrary.simpleMessage("Нет"),
     "pageControlBodySearchFilterOptions_1":
@@ -149,6 +146,9 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pageControlBodySortingTipsTips_3": MessageLookupByLibrary.simpleMessage(
       "Топ по балансу",
+    ),
+    "pageControlFloatingActionButton": MessageLookupByLibrary.simpleMessage(
+      "Опубликовать",
     ),
     "pageHomeAppBar": MessageLookupByLibrary.simpleMessage("Linette"),
     "pageHomeBodyBottom": MessageLookupByLibrary.simpleMessage(
@@ -221,7 +221,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageResultsBodyConnectionGroups_1_UserName":
         MessageLookupByLibrary.simpleMessage("@fenix_go"),
     "pageResultsBodyConnectionGroups_1_UserSubscribers":
-        MessageLookupByLibrary.simpleMessage("75 пользователей"),
+        MessageLookupByLibrary.simpleMessage("75 абонентов"),
     "pageResultsBodyConnectionGroups_2_Connection_1_Country":
         MessageLookupByLibrary.simpleMessage("Германия"),
     "pageResultsBodyConnectionGroups_2_Connection_1_Parameters":
@@ -243,7 +243,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageResultsBodyConnectionGroups_2_UserName":
         MessageLookupByLibrary.simpleMessage("@nyan_cat"),
     "pageResultsBodyConnectionGroups_2_UserSubscribers":
-        MessageLookupByLibrary.simpleMessage("127 пользователей"),
+        MessageLookupByLibrary.simpleMessage("127 абонентов"),
     "pageResultsBodyLiner": MessageLookupByLibrary.simpleMessage(
       "191 серверов онлайн",
     ),
@@ -284,6 +284,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageResultsBodySearchHint": MessageLookupByLibrary.simpleMessage("Поиск"),
     "pageResultsBodySearchText": MessageLookupByLibrary.simpleMessage(
       "Нидерланды tropic_rain",
+    ),
+    "pageResultsFloatingActionButtonDown": MessageLookupByLibrary.simpleMessage(
+      "Вернуться",
+    ),
+    "pageResultsFloatingActionButtonUp": MessageLookupByLibrary.simpleMessage(
+      "Наверх",
     ),
     "pageWelcomeBodyBottomChangeLanguage": MessageLookupByLibrary.simpleMessage(
       "Изменить язык",

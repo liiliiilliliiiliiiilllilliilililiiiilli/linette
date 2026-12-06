@@ -61,7 +61,6 @@
 	"pageControlBodyConnectionsBlocksPublishedStata_2_Name": "Users: ",
 	"pageControlBodyConnectionsBlocksPublishedStata_2_Value": "127",
 	"pageControlBodyConnectionsBlocksPublishedValue": "17",
-	"pageControlBodyPublishButton": "Publish",
 	"pageControlBodySearchHint": "Search",
 	"pageControlBodySearchFilterOptionsVariantDefault": "No",
 	"pageControlBodySearchFilterOptions_1": "Location",
@@ -84,6 +83,7 @@
 	"pageControlBodySortingTipsTips_2": "Top by price",
 	"pageControlBodySortingTipsTips_3": "Top by balance",
 	"pageControlBodySortingTipsAction": "Platform feature is disabled.\nChange",
+	"pageControlFloatingActionButton": "Publish",
 
 	"pageResultsAppBar": "Results",
 	"pageResultsBodySearchHint": "Search",
@@ -115,7 +115,7 @@
 		}
 	},
 	"pageResultsBodyConnectionGroups_1_UserName": "@fenix_go",
-	"pageResultsBodyConnectionGroups_1_UserSubscribers": "75 users",
+	"pageResultsBodyConnectionGroups_1_UserSubscribers": "75 subscribers",
 	"pageResultsBodyConnectionGroups_1_Connection_1_Country": "Netherlands",
 	"pageResultsBodyConnectionGroups_1_Connection_1_Parameters": "14ms / ~5h",
 	"pageResultsBodyConnectionGroups_1_Connection_1_Price": "3 ads / 29₽",
@@ -126,7 +126,7 @@
 	"pageResultsBodyConnectionGroups_1_Connection_3_Parameters": "209ms / 4m",
 	"pageResultsBodyConnectionGroups_1_Connection_3_Price": "free",
 	"pageResultsBodyConnectionGroups_2_UserName": "@nyan_cat",
-	"pageResultsBodyConnectionGroups_2_UserSubscribers": "127 users",
+	"pageResultsBodyConnectionGroups_2_UserSubscribers": "127 subscribers",
 	"pageResultsBodyConnectionGroups_2_Connection_1_Country": "Germany",
 	"pageResultsBodyConnectionGroups_2_Connection_1_Parameters": "25ms / ~2h",
 	"pageResultsBodyConnectionGroups_2_Connection_1_Price": "2 ads / 25₽",
@@ -136,6 +136,8 @@
 	"pageResultsBodyConnectionGroups_2_Connection_3_Country": "Germany",
 	"pageResultsBodyConnectionGroups_2_Connection_3_Parameters": "1400ms / 8m",
 	"pageResultsBodyConnectionGroups_2_Connection_3_Price": "free",
+	"pageResultsFloatingActionButtonUp": "Top",
+	"pageResultsFloatingActionButtonDown": "Return",
 
 	"windowHintTitle": "Which purpose does this app have?",
 	"windowHintBody": "If you are facing issues accessing remote resources or want to keep your personal data confidential on an insecure network, one solution might be a reliable VPN connection.\n\nVPN (Virtual Private Network) is an inter-network communication technology for creating secure virtual communication channels. Encrypted traffic data is protected by cryptographic methods so that if an attacker intercepts it, decrypting it would take millions and millions of years.\n\nBesides VPN, there are many other ways to protect yourself online, such as network proxies or changing your IP address. Almost all of them share the working principles of VPN and also have a range of separate communication protocols designed for better performance in specific scenarios (corporate, personal solutions, or other specialized areas).\n\nDespite their broad capabilities, such technologies are based on simple mathematical principles and are not complicated to implement. If you wish, you can deploy your own VPN server or set up a private proxy – this is the best way to maintain control and privacy over your data.\n\nLinette is the same kind of network provider that you could become for yourself if you thoroughly study cybersecurity and the basics of programming.\n\nRemember: no one can physically perceive information, but anyone can bring to life any idea based on that information.",
@@ -305,7 +307,7 @@
 
 	"windowAccountEnteredTitle": "Account",
 	"windowAccountEnteredBodyUserName": "@nyan_cat",
-	"windowAccountEnteredBodyUserUsersNum": "{num} users",
+	"windowAccountEnteredBodyUserUsersNum": "{num} subscribers",
 	"@windowAccountEnteredBodyUserUsersNum": {
 		"placeholders": {
 			"num": {

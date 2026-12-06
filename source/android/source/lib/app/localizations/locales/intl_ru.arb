@@ -61,7 +61,6 @@
 	"pageControlBodyConnectionsBlocksPublishedStata_2_Name": "Пользователи: ",
 	"pageControlBodyConnectionsBlocksPublishedStata_2_Value": "127",
 	"pageControlBodyConnectionsBlocksPublishedValue": "17",
-	"pageControlBodyPublishButton": "Опубликовать",
 	"pageControlBodySearchHint": "Поиск",
 	"pageControlBodySearchFilterOptionsVariantDefault": "Нет",
 	"pageControlBodySearchFilterOptions_1": "Локация",
@@ -84,6 +83,7 @@
 	"pageControlBodySortingTipsTips_2": "Топ по цене",
 	"pageControlBodySortingTipsTips_3": "Топ по балансу",
 	"pageControlBodySortingTipsAction": "Функция платформы отключена.\nИзменить",
+	"pageControlFloatingActionButton": "Опубликовать",
 
 	"pageResultsAppBar": "Результаты",
 	"pageResultsBodySearchHint": "Поиск",
@@ -115,7 +115,7 @@
 		}
 	},
 	"pageResultsBodyConnectionGroups_1_UserName": "@fenix_go",
-	"pageResultsBodyConnectionGroups_1_UserSubscribers": "75 пользователей",
+	"pageResultsBodyConnectionGroups_1_UserSubscribers": "75 абонентов",
 	"pageResultsBodyConnectionGroups_1_Connection_1_Country": "Нидерланды",
 	"pageResultsBodyConnectionGroups_1_Connection_1_Parameters": "14мс / ~5ч",
 	"pageResultsBodyConnectionGroups_1_Connection_1_Price": "3 рекламы / 29₽",
@@ -126,7 +126,7 @@
 	"pageResultsBodyConnectionGroups_1_Connection_3_Parameters": "209мс / 4мин",
 	"pageResultsBodyConnectionGroups_1_Connection_3_Price": "бесплатно",
 	"pageResultsBodyConnectionGroups_2_UserName": "@nyan_cat",
-	"pageResultsBodyConnectionGroups_2_UserSubscribers": "127 пользователей",
+	"pageResultsBodyConnectionGroups_2_UserSubscribers": "127 абонентов",
 	"pageResultsBodyConnectionGroups_2_Connection_1_Country": "Германия",
 	"pageResultsBodyConnectionGroups_2_Connection_1_Parameters": "25мс / ~2ч",
 	"pageResultsBodyConnectionGroups_2_Connection_1_Price": "2 рекламы / 25₽",
@@ -136,6 +136,8 @@
 	"pageResultsBodyConnectionGroups_2_Connection_3_Country": "Германия",
 	"pageResultsBodyConnectionGroups_2_Connection_3_Parameters": "1400мс / 8мин",
 	"pageResultsBodyConnectionGroups_2_Connection_3_Price": "бесплатно",
+	"pageResultsFloatingActionButtonUp": "Наверх",
+	"pageResultsFloatingActionButtonDown": "Вернуться",
 
 	"windowHintTitle": "Для чего создано это приложение?",
 	"windowHintBody": "Если вы сталкиваетесь с проблемами доступа к удаленным ресурсам или хотите сохранить конфиденциальность личных данных в небезопасной сети, одним из решений может стать надежное VPN соединение.\n\nVPN (Virtual Private Network) - технология межсетевой коммуникации для создания безопасных виртуальных каналов связи. Шифруемые данные трафика защищены криптографическими методами так, что злоумышленнику при перехвате на их дешифровку потребуются миллионы и миллионы лет.\n\nПомимо VPN сущетсвует множество иных способов обезопасить себя в сети, например сетевые прокси или изменение IP адреса. Почти каждый из них разделяет принципы работы VPN, а также имеет ряд отдельных протоколов связи, разработанных для лучшей работы в определенных сценариях (корпоративные, персональные решения или иные специфические области).\n\nНесмотря на свои широкие возможности, такие технологии основаны на простых математических принципах и несложны в реализации. При желании, вы можете развернуть свой собственный VPN сервер или настроить приватный прокси - это лучший способ сохранить контроль и приватность Ваших данных.\n\nLinette - такой же сетевой провайдер, каким вы можете стать для самих себя, если внимательно изучите кибербезопасность и основы программирования.\n\nПомните: никто не может ощутить информацию физически, но кто угодно может воплотить любую идею, основанную на этой информации.",
@@ -305,7 +307,7 @@
 
 	"windowAccountEnteredTitle": "Аккаунт",
 	"windowAccountEnteredBodyUserName": "@nyan_cat",
-	"windowAccountEnteredBodyUserUsersNum": "{num} пользователей",
+	"windowAccountEnteredBodyUserUsersNum": "{num} абонентов",
 	"@windowAccountEnteredBodyUserUsersNum": {
 		"placeholders": {
 			"num": {

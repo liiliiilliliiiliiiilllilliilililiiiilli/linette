@@ -57,13 +57,33 @@ class FilterOption extends HookConsumerWidget {
     }
 
 
-    final Color colorText = isActive
-      ? context.colors.filterOptionTextChosen
-      : context.colors.filterOptionText;
+    final Color colorBack;
+    final Color colorBorder;
+    final Color colorText;
+    final Color colorIcon;
 
-    final Color colorIcon = isActive
-      ? context.colors.filterOptionTextIconChosen
-      : context.colors.filterOptionTextIcon;
+
+    switch (isActive) {
+
+      case true:
+
+        colorBack = context.colors.filterOptionBackChosen;
+        colorBorder = context.colors.filterOptionBorderChosen;
+        colorText = context.colors.filterOptionTextChosen;
+        colorIcon = context.colors.filterOptionTextIconChosen;
+
+        break;
+
+      case false:
+
+        colorBack = context.colors.filterOptionBackNotChosen;
+        colorBorder = context.colors.filterOptionBorderNotChosen;
+        colorText = context.colors.filterOptionTextNotChosen;
+        colorIcon = context.colors.filterOptionTextIconNotChosen;
+
+        break;
+
+    }
 
 
     return (
@@ -79,10 +99,10 @@ class FilterOption extends HookConsumerWidget {
               decoration: BoxDecoration (
                 border: Border.all (
                   width: 2,
-                  color: context.colors.filterOptionBorder
+                  color: colorBorder
                 ),
                 borderRadius: BorderRadius.circular (8),
-                color: context.colors.filterOptionBack
+                color: colorBack
               ),
               padding: const EdgeInsets.symmetric (
                 horizontal: 12,
@@ -113,7 +133,7 @@ class FilterOption extends HookConsumerWidget {
                       return (
                         ColorFiltered (
                           colorFilter: ColorFilter.mode (
-                            color ?? context.colors.filterOptionTextIcon,
+                            color ?? context.colors.filterOptionTextIconChosen,
                             BlendMode.srcIn
                           ),
                           child: child

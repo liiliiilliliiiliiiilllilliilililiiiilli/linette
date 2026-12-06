@@ -22,7 +22,7 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m0(num) => "More (${num})";
 
-  static String m1(num) => "${num} users";
+  static String m1(num) => "${num} subscribers";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -104,9 +104,6 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("Saved connections"),
     "pageControlBodyConnectionsBlocksSavedValue":
         MessageLookupByLibrary.simpleMessage("42"),
-    "pageControlBodyPublishButton": MessageLookupByLibrary.simpleMessage(
-      "Publish",
-    ),
     "pageControlBodySearchFilterOptionsVariantDefault":
         MessageLookupByLibrary.simpleMessage("No"),
     "pageControlBodySearchFilterOptions_1":
@@ -153,6 +150,9 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pageControlBodySortingTipsTips_3": MessageLookupByLibrary.simpleMessage(
       "Top by balance",
+    ),
+    "pageControlFloatingActionButton": MessageLookupByLibrary.simpleMessage(
+      "Publish",
     ),
     "pageHomeAppBar": MessageLookupByLibrary.simpleMessage("Linette"),
     "pageHomeBodyBottom": MessageLookupByLibrary.simpleMessage("No connection"),
@@ -223,7 +223,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageResultsBodyConnectionGroups_1_UserName":
         MessageLookupByLibrary.simpleMessage("@fenix_go"),
     "pageResultsBodyConnectionGroups_1_UserSubscribers":
-        MessageLookupByLibrary.simpleMessage("75 users"),
+        MessageLookupByLibrary.simpleMessage("75 subscribers"),
     "pageResultsBodyConnectionGroups_2_Connection_1_Country":
         MessageLookupByLibrary.simpleMessage("Germany"),
     "pageResultsBodyConnectionGroups_2_Connection_1_Parameters":
@@ -245,7 +245,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageResultsBodyConnectionGroups_2_UserName":
         MessageLookupByLibrary.simpleMessage("@nyan_cat"),
     "pageResultsBodyConnectionGroups_2_UserSubscribers":
-        MessageLookupByLibrary.simpleMessage("127 users"),
+        MessageLookupByLibrary.simpleMessage("127 subscribers"),
     "pageResultsBodyLiner": MessageLookupByLibrary.simpleMessage(
       "191 servers online",
     ),
@@ -286,6 +286,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageResultsBodySearchHint": MessageLookupByLibrary.simpleMessage("Search"),
     "pageResultsBodySearchText": MessageLookupByLibrary.simpleMessage(
       "Netherlands tropic_rain",
+    ),
+    "pageResultsFloatingActionButtonDown": MessageLookupByLibrary.simpleMessage(
+      "Return",
+    ),
+    "pageResultsFloatingActionButtonUp": MessageLookupByLibrary.simpleMessage(
+      "Top",
     ),
     "pageWelcomeBodyBottomChangeLanguage": MessageLookupByLibrary.simpleMessage(
       "Change language",

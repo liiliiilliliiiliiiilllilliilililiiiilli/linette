@@ -22,7 +22,7 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m0(num) => "更多 (${num})";
 
-  static String m1(num) => "${num} 位用户";
+  static String m1(num) => "${num} 位订阅者";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -96,7 +96,6 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("已保存的连接"),
     "pageControlBodyConnectionsBlocksSavedValue":
         MessageLookupByLibrary.simpleMessage("42"),
-    "pageControlBodyPublishButton": MessageLookupByLibrary.simpleMessage("发布"),
     "pageControlBodySearchFilterOptionsVariantDefault":
         MessageLookupByLibrary.simpleMessage("不"),
     "pageControlBodySearchFilterOptions_1":
@@ -143,6 +142,9 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pageControlBodySortingTipsTips_3": MessageLookupByLibrary.simpleMessage(
       "按综合排序",
+    ),
+    "pageControlFloatingActionButton": MessageLookupByLibrary.simpleMessage(
+      "发布",
     ),
     "pageHomeAppBar": MessageLookupByLibrary.simpleMessage("Linette"),
     "pageHomeBodyBottom": MessageLookupByLibrary.simpleMessage("无连接"),
@@ -195,7 +197,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageResultsBodyConnectionGroups_1_UserName":
         MessageLookupByLibrary.simpleMessage("@fenix_go"),
     "pageResultsBodyConnectionGroups_1_UserSubscribers":
-        MessageLookupByLibrary.simpleMessage("75 位用户"),
+        MessageLookupByLibrary.simpleMessage("75 位订阅者"),
     "pageResultsBodyConnectionGroups_2_Connection_1_Country":
         MessageLookupByLibrary.simpleMessage("德国"),
     "pageResultsBodyConnectionGroups_2_Connection_1_Parameters":
@@ -217,7 +219,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageResultsBodyConnectionGroups_2_UserName":
         MessageLookupByLibrary.simpleMessage("@nyan_cat"),
     "pageResultsBodyConnectionGroups_2_UserSubscribers":
-        MessageLookupByLibrary.simpleMessage("127 位用户"),
+        MessageLookupByLibrary.simpleMessage("127 位订阅者"),
     "pageResultsBodyLiner": MessageLookupByLibrary.simpleMessage("191 台服务器在线"),
     "pageResultsBodySearchFilterOptionsVariantDefault":
         MessageLookupByLibrary.simpleMessage("无"),
@@ -256,6 +258,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageResultsBodySearchHint": MessageLookupByLibrary.simpleMessage("搜索"),
     "pageResultsBodySearchText": MessageLookupByLibrary.simpleMessage(
       "荷兰 tropic_rain",
+    ),
+    "pageResultsFloatingActionButtonDown": MessageLookupByLibrary.simpleMessage(
+      "返回",
+    ),
+    "pageResultsFloatingActionButtonUp": MessageLookupByLibrary.simpleMessage(
+      "顶部",
     ),
     "pageWelcomeBodyBottomChangeLanguage": MessageLookupByLibrary.simpleMessage(
       "更改语言",

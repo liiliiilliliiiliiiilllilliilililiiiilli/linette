@@ -49,7 +49,7 @@ class User extends HookWidget {
             padding: const EdgeInsets.only (
               left: 16 + 4,
               top: 14,
-              right: 32 + 4,
+              right: 16 + 4,
               bottom: 14
             ),
             decoration: BoxDecoration (
