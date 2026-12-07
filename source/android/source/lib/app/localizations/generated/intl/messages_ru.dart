@@ -22,7 +22,9 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m0(num) => "Больше (${num})";
 
-  static String m1(num) => "${num} абонентов";
+  static String m1(num) => "${num} сервера";
+
+  static String m2(num) => "${num} абонентов";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -291,6 +293,70 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageResultsFloatingActionButtonUp": MessageLookupByLibrary.simpleMessage(
       "Наверх",
     ),
+    "pageSavedAppBar": MessageLookupByLibrary.simpleMessage("Сохраненное"),
+    "pageSavedBodyAction": MessageLookupByLibrary.simpleMessage(
+      "Настройки обхода и подключений",
+    ),
+    "pageSavedBodyConnectionGroups_1_Connection_1_Country":
+        MessageLookupByLibrary.simpleMessage("Нидерланды"),
+    "pageSavedBodyConnectionGroups_1_Connection_1_Parameters":
+        MessageLookupByLibrary.simpleMessage("14мс / ~5ч"),
+    "pageSavedBodyConnectionGroups_1_Connection_1_Price":
+        MessageLookupByLibrary.simpleMessage("3 рекламы / 29₽"),
+    "pageSavedBodyConnectionGroups_1_Connection_2_Country":
+        MessageLookupByLibrary.simpleMessage("Финляндия"),
+    "pageSavedBodyConnectionGroups_1_Connection_2_Parameters":
+        MessageLookupByLibrary.simpleMessage("128мс / ~3ч"),
+    "pageSavedBodyConnectionGroups_1_Connection_2_Price":
+        MessageLookupByLibrary.simpleMessage("1 реклама / 15 ₽"),
+    "pageSavedBodyConnectionGroups_1_Connection_3_Country":
+        MessageLookupByLibrary.simpleMessage("Германия"),
+    "pageSavedBodyConnectionGroups_1_Connection_3_Parameters":
+        MessageLookupByLibrary.simpleMessage("209мс / 4мин"),
+    "pageSavedBodyConnectionGroups_1_Connection_3_Price":
+        MessageLookupByLibrary.simpleMessage("бесплатно"),
+    "pageSavedBodyConnectionGroups_1_UserName":
+        MessageLookupByLibrary.simpleMessage("@fenix_go"),
+    "pageSavedBodyConnectionGroups_1_UserSubscribers":
+        MessageLookupByLibrary.simpleMessage("75 абонентов"),
+    "pageSavedBodyConnectionGroups_2_Connection_1_Country":
+        MessageLookupByLibrary.simpleMessage("Германия"),
+    "pageSavedBodyConnectionGroups_2_Connection_1_Parameters":
+        MessageLookupByLibrary.simpleMessage("25мс / ~2ч"),
+    "pageSavedBodyConnectionGroups_2_Connection_1_Price":
+        MessageLookupByLibrary.simpleMessage("2 рекламы / 25₽"),
+    "pageSavedBodyConnectionGroups_2_Connection_2_Country":
+        MessageLookupByLibrary.simpleMessage("Германия"),
+    "pageSavedBodyConnectionGroups_2_Connection_2_Parameters":
+        MessageLookupByLibrary.simpleMessage("101мс / ~3ч"),
+    "pageSavedBodyConnectionGroups_2_Connection_2_Price":
+        MessageLookupByLibrary.simpleMessage("1 реклама / 15 ₽"),
+    "pageSavedBodyConnectionGroups_2_Connection_3_Country":
+        MessageLookupByLibrary.simpleMessage("Германия"),
+    "pageSavedBodyConnectionGroups_2_Connection_3_Parameters":
+        MessageLookupByLibrary.simpleMessage("1400мс / 8мин"),
+    "pageSavedBodyConnectionGroups_2_Connection_3_Price":
+        MessageLookupByLibrary.simpleMessage("бесплатно"),
+    "pageSavedBodyConnectionGroups_2_UserName":
+        MessageLookupByLibrary.simpleMessage("@nyan_cat"),
+    "pageSavedBodyConnectionGroups_2_UserSubscribers":
+        MessageLookupByLibrary.simpleMessage("127 абонентов"),
+    "pageSavedBodyHint": MessageLookupByLibrary.simpleMessage(
+      "При использовании платформы подключения к серверам сохраняются на устройстве в локальном хранилище. Хранилище можно экспортировать и импортировать единым файлом. Также конфигурации можно устанавливать вручную путем ввода данных целевых серверов.",
+    ),
+    "pageSavedBodyLiner": m1,
+    "pageSavedBodyListActionLeft": MessageLookupByLibrary.simpleMessage(
+      "Выбрать",
+    ),
+    "pageSavedBodyListActionLeftActive": MessageLookupByLibrary.simpleMessage(
+      "Отмена",
+    ),
+    "pageSavedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
+      "Удалить все",
+    ),
+    "pageSavedBodyStats": MessageLookupByLibrary.simpleMessage(
+      "Рабочие: 32 из 42 (74%)\nОнлайн: 21 из 42 (51%)\nПоследнее обновление: 3д назад",
+    ),
     "pageWelcomeBodyBottomChangeLanguage": MessageLookupByLibrary.simpleMessage(
       "Изменить язык",
     ),
@@ -320,7 +386,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowAccountEnteredBodyUserName": MessageLookupByLibrary.simpleMessage(
       "@nyan_cat",
     ),
-    "windowAccountEnteredBodyUserUsersNum": m1,
+    "windowAccountEnteredBodyUserUsersNum": m2,
     "windowAccountEnteredTitle": MessageLookupByLibrary.simpleMessage(
       "Аккаунт",
     ),

@@ -16,6 +16,7 @@ import 'package:linette/app/pages/welcome/welcome.dart';
 import 'package:linette/app/pages/home/home.dart';
 import 'package:linette/app/pages/control/control.dart';
 import 'package:linette/app/pages/results/results.dart';
+import 'package:linette/app/pages/saved/saved.dart';
 import 'package:linette/app/widgets/multitouchblocker/multitouchblocker.dart';
 
 
@@ -49,7 +50,8 @@ class App extends HookConsumerWidget {
       WelcomePage.address: (context) => const WelcomePage (),
       HomePage.address: (context) => const HomePage (),
       ControlPage.address: (context) => const ControlPage (),
-      ResultsPage.address: (context) => const ResultsPage ()
+      ResultsPage.address: (context) => const ResultsPage (),
+      SavedPage.address: (context) => const SavedPage ()
     };
 
 
@@ -187,6 +189,7 @@ class App extends HookConsumerWidget {
                 'assets/images/icons/common/christmas_hat.svg',
                 'assets/images/icons/common/christmas_tree_toy.svg',
                 'assets/images/icons/common/cotton_candy.svg',
+                'assets/images/icons/common/cross.svg',
                 'assets/images/icons/common/cupcake.svg',
                 'assets/images/icons/common/egg.svg',
                 'assets/images/icons/common/filter.svg',
@@ -223,6 +226,7 @@ class App extends HookConsumerWidget {
                 'assets/images/icons/common/stars.svg',
                 'assets/images/icons/common/sun.svg',
                 'assets/images/icons/common/tap.svg',
+                'assets/images/icons/common/trash.svg',
                 'assets/images/icons/common/unwrap_triangle.svg',
                 'assets/images/icons/common/user.svg',
                 'assets/images/icons/common/wallet.svg'

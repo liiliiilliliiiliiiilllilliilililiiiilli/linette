@@ -22,7 +22,9 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m0(num) => "More (${num})";
 
-  static String m1(num) => "${num} subscribers";
+  static String m1(num) => "${num} servers";
+
+  static String m2(num) => "${num} subscribers";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -293,6 +295,70 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageResultsFloatingActionButtonUp": MessageLookupByLibrary.simpleMessage(
       "Top",
     ),
+    "pageSavedAppBar": MessageLookupByLibrary.simpleMessage("Saved"),
+    "pageSavedBodyAction": MessageLookupByLibrary.simpleMessage(
+      "Routing & connection settings",
+    ),
+    "pageSavedBodyConnectionGroups_1_Connection_1_Country":
+        MessageLookupByLibrary.simpleMessage("Netherlands"),
+    "pageSavedBodyConnectionGroups_1_Connection_1_Parameters":
+        MessageLookupByLibrary.simpleMessage("14ms / ~5h"),
+    "pageSavedBodyConnectionGroups_1_Connection_1_Price":
+        MessageLookupByLibrary.simpleMessage("3 ads / 29₽"),
+    "pageSavedBodyConnectionGroups_1_Connection_2_Country":
+        MessageLookupByLibrary.simpleMessage("Finland"),
+    "pageSavedBodyConnectionGroups_1_Connection_2_Parameters":
+        MessageLookupByLibrary.simpleMessage("128ms / ~3h"),
+    "pageSavedBodyConnectionGroups_1_Connection_2_Price":
+        MessageLookupByLibrary.simpleMessage("1 ad / 15 ₽"),
+    "pageSavedBodyConnectionGroups_1_Connection_3_Country":
+        MessageLookupByLibrary.simpleMessage("Germany"),
+    "pageSavedBodyConnectionGroups_1_Connection_3_Parameters":
+        MessageLookupByLibrary.simpleMessage("209ms / 4min"),
+    "pageSavedBodyConnectionGroups_1_Connection_3_Price":
+        MessageLookupByLibrary.simpleMessage("free"),
+    "pageSavedBodyConnectionGroups_1_UserName":
+        MessageLookupByLibrary.simpleMessage("@fenix_go"),
+    "pageSavedBodyConnectionGroups_1_UserSubscribers":
+        MessageLookupByLibrary.simpleMessage("75 subscribers"),
+    "pageSavedBodyConnectionGroups_2_Connection_1_Country":
+        MessageLookupByLibrary.simpleMessage("Germany"),
+    "pageSavedBodyConnectionGroups_2_Connection_1_Parameters":
+        MessageLookupByLibrary.simpleMessage("25ms / ~2h"),
+    "pageSavedBodyConnectionGroups_2_Connection_1_Price":
+        MessageLookupByLibrary.simpleMessage("2 ads / 25₽"),
+    "pageSavedBodyConnectionGroups_2_Connection_2_Country":
+        MessageLookupByLibrary.simpleMessage("Germany"),
+    "pageSavedBodyConnectionGroups_2_Connection_2_Parameters":
+        MessageLookupByLibrary.simpleMessage("101ms / ~3h"),
+    "pageSavedBodyConnectionGroups_2_Connection_2_Price":
+        MessageLookupByLibrary.simpleMessage("1 ad / 15 ₽"),
+    "pageSavedBodyConnectionGroups_2_Connection_3_Country":
+        MessageLookupByLibrary.simpleMessage("Germany"),
+    "pageSavedBodyConnectionGroups_2_Connection_3_Parameters":
+        MessageLookupByLibrary.simpleMessage("1400ms / 8min"),
+    "pageSavedBodyConnectionGroups_2_Connection_3_Price":
+        MessageLookupByLibrary.simpleMessage("free"),
+    "pageSavedBodyConnectionGroups_2_UserName":
+        MessageLookupByLibrary.simpleMessage("@nyan_cat"),
+    "pageSavedBodyConnectionGroups_2_UserSubscribers":
+        MessageLookupByLibrary.simpleMessage("127 subscribers"),
+    "pageSavedBodyHint": MessageLookupByLibrary.simpleMessage(
+      "When using the platform, server connections are saved on the device in local storage. Storage can be exported and imported as a single file. Configurations can also be set up manually by entering target server details.",
+    ),
+    "pageSavedBodyLiner": m1,
+    "pageSavedBodyListActionLeft": MessageLookupByLibrary.simpleMessage(
+      "Select",
+    ),
+    "pageSavedBodyListActionLeftActive": MessageLookupByLibrary.simpleMessage(
+      "Cancel",
+    ),
+    "pageSavedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
+      "Delete all",
+    ),
+    "pageSavedBodyStats": MessageLookupByLibrary.simpleMessage(
+      "Working: 32 of 42 (74%)\nOnline: 21 of 42 (51%)\nLast updated: 3d ago",
+    ),
     "pageWelcomeBodyBottomChangeLanguage": MessageLookupByLibrary.simpleMessage(
       "Change language",
     ),
@@ -322,7 +388,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowAccountEnteredBodyUserName": MessageLookupByLibrary.simpleMessage(
       "@nyan_cat",
     ),
-    "windowAccountEnteredBodyUserUsersNum": m1,
+    "windowAccountEnteredBodyUserUsersNum": m2,
     "windowAccountEnteredTitle": MessageLookupByLibrary.simpleMessage(
       "Account",
     ),

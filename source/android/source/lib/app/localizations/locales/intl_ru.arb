@@ -139,6 +139,44 @@
 	"pageResultsFloatingActionButtonUp": "Наверх",
 	"pageResultsFloatingActionButtonDown": "Вернуться",
 
+	"pageSavedAppBar": "Сохраненное",
+	"pageSavedBodyHint": "При использовании платформы подключения к серверам сохраняются на устройстве в локальном хранилище. Хранилище можно экспортировать и импортировать единым файлом. Также конфигурации можно устанавливать вручную путем ввода данных целевых серверов.",
+	"pageSavedBodyStats": "Рабочие: 32 из 42 (74%)\nОнлайн: 21 из 42 (51%)\nПоследнее обновление: 3д назад",
+	"pageSavedBodyAction": "Настройки обхода и подключений",
+	"pageSavedBodyLiner": "{num} сервера",
+	"@pageSavedBodyLiner": {
+		"placeholders": {
+			"num": {
+				"type": "int"
+			}
+		}
+	},
+	"pageSavedBodyListActionLeft": "Выбрать",
+	"pageSavedBodyListActionLeftActive": "Отмена",
+	"pageSavedBodyListActionRight": "Удалить все",
+	"pageSavedBodyConnectionGroups_1_UserName": "@fenix_go",
+	"pageSavedBodyConnectionGroups_1_UserSubscribers": "75 абонентов",
+	"pageSavedBodyConnectionGroups_1_Connection_1_Country": "Нидерланды",
+	"pageSavedBodyConnectionGroups_1_Connection_1_Parameters": "14мс / ~5ч",
+	"pageSavedBodyConnectionGroups_1_Connection_1_Price": "3 рекламы / 29₽",
+	"pageSavedBodyConnectionGroups_1_Connection_2_Country": "Финляндия",
+	"pageSavedBodyConnectionGroups_1_Connection_2_Parameters": "128мс / ~3ч",
+	"pageSavedBodyConnectionGroups_1_Connection_2_Price": "1 реклама / 15 ₽",
+	"pageSavedBodyConnectionGroups_1_Connection_3_Country": "Германия",
+	"pageSavedBodyConnectionGroups_1_Connection_3_Parameters": "209мс / 4мин",
+	"pageSavedBodyConnectionGroups_1_Connection_3_Price": "бесплатно",
+	"pageSavedBodyConnectionGroups_2_UserName": "@nyan_cat",
+	"pageSavedBodyConnectionGroups_2_UserSubscribers": "127 абонентов",
+	"pageSavedBodyConnectionGroups_2_Connection_1_Country": "Германия",
+	"pageSavedBodyConnectionGroups_2_Connection_1_Parameters": "25мс / ~2ч",
+	"pageSavedBodyConnectionGroups_2_Connection_1_Price": "2 рекламы / 25₽",
+	"pageSavedBodyConnectionGroups_2_Connection_2_Country": "Германия",
+	"pageSavedBodyConnectionGroups_2_Connection_2_Parameters": "101мс / ~3ч",
+	"pageSavedBodyConnectionGroups_2_Connection_2_Price": "1 реклама / 15 ₽",
+	"pageSavedBodyConnectionGroups_2_Connection_3_Country": "Германия",
+	"pageSavedBodyConnectionGroups_2_Connection_3_Parameters": "1400мс / 8мин",
+	"pageSavedBodyConnectionGroups_2_Connection_3_Price": "бесплатно",
+
 	"windowHintTitle": "Для чего создано это приложение?",
 	"windowHintBody": "Если вы сталкиваетесь с проблемами доступа к удаленным ресурсам или хотите сохранить конфиденциальность личных данных в небезопасной сети, одним из решений может стать надежное VPN соединение.\n\nVPN (Virtual Private Network) - технология межсетевой коммуникации для создания безопасных виртуальных каналов связи. Шифруемые данные трафика защищены криптографическими методами так, что злоумышленнику при перехвате на их дешифровку потребуются миллионы и миллионы лет.\n\nПомимо VPN сущетсвует множество иных способов обезопасить себя в сети, например сетевые прокси или изменение IP адреса. Почти каждый из них разделяет принципы работы VPN, а также имеет ряд отдельных протоколов связи, разработанных для лучшей работы в определенных сценариях (корпоративные, персональные решения или иные специфические области).\n\nНесмотря на свои широкие возможности, такие технологии основаны на простых математических принципах и несложны в реализации. При желании, вы можете развернуть свой собственный VPN сервер или настроить приватный прокси - это лучший способ сохранить контроль и приватность Ваших данных.\n\nLinette - такой же сетевой провайдер, каким вы можете стать для самих себя, если внимательно изучите кибербезопасность и основы программирования.\n\nПомните: никто не может ощутить информацию физически, но кто угодно может воплотить любую идею, основанную на этой информации.",
 	"windowHintAction": "Ок",

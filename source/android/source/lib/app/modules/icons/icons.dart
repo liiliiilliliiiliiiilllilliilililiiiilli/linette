@@ -18,6 +18,7 @@ class AppIconsPalette {
   static const String christmasHat = 'assets/images/icons/common/christmas_hat.svg';
   static const String christmasTreeToy = 'assets/images/icons/common/christmas_tree_toy.svg';
   static const String cottonCandy = 'assets/images/icons/common/cotton_candy.svg';
+  static const String cross = 'assets/images/icons/common/cross.svg';
   static const String cupcake = 'assets/images/icons/common/cupcake.svg';
   static const String egg = 'assets/images/icons/common/egg.svg';
   static const String filter = 'assets/images/icons/common/filter.svg';
@@ -54,6 +55,7 @@ class AppIconsPalette {
   static const String stars = 'assets/images/icons/common/stars.svg';
   static const String sun = 'assets/images/icons/common/sun.svg';
   static const String tap = 'assets/images/icons/common/tap.svg';
+  static const String trash = 'assets/images/icons/common/trash.svg';
   static const String unwrapTriangle = 'assets/images/icons/common/unwrap_triangle.svg';
   static const String user = 'assets/images/icons/common/user.svg';
   static const String wallet = 'assets/images/icons/common/wallet.svg';
@@ -88,6 +90,9 @@ class AppIcons extends ThemeExtension <AppIcons> {
   final String drawerOptionRight;
   final String hintTap;
   final String linkEnter;
+  final String savedConnectionsListActionLeft;
+  final String savedConnectionsListActionLeftActive;
+  final String savedConnectionsListActionRight;
   final String textFileldActionFilter;
   final String textFileldActionSearch;
   final String tipBalance;
@@ -127,6 +132,9 @@ class AppIcons extends ThemeExtension <AppIcons> {
     required this.drawerOptionRight,
     required this.hintTap,
     required this.linkEnter,
+    required this.savedConnectionsListActionLeft,
+    required this.savedConnectionsListActionLeftActive,
+    required this.savedConnectionsListActionRight,
     required this.textFileldActionFilter,
     required this.textFileldActionSearch,
     required this.tipBalance,
@@ -167,6 +175,9 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionRight: AppIconsPalette.navigateArrow,
     hintTap: AppIconsPalette.tap,
     linkEnter: AppIconsPalette.goArrow,
+    savedConnectionsListActionLeft: AppIconsPalette.pencil,
+    savedConnectionsListActionLeftActive: AppIconsPalette.cross,
+    savedConnectionsListActionRight: AppIconsPalette.trash,
     textFileldActionFilter: AppIconsPalette.filter,
     textFileldActionSearch: AppIconsPalette.loop,
     tipBalance: AppIconsPalette.scales,
@@ -206,6 +217,9 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionRight: AppIconsPalette.navigateArrow,
     hintTap: AppIconsPalette.tap,
     linkEnter: AppIconsPalette.goArrow,
+    savedConnectionsListActionLeft: AppIconsPalette.pencil,
+    savedConnectionsListActionLeftActive: AppIconsPalette.cross,
+    savedConnectionsListActionRight: AppIconsPalette.trash,
     textFileldActionFilter: AppIconsPalette.filter,
     textFileldActionSearch: AppIconsPalette.loop,
     tipBalance: AppIconsPalette.scales,
@@ -245,6 +259,9 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionRight: AppIconsPalette.navigateArrow,
     hintTap: AppIconsPalette.tap,
     linkEnter: AppIconsPalette.goArrow,
+    savedConnectionsListActionLeft: AppIconsPalette.pencil,
+    savedConnectionsListActionLeftActive: AppIconsPalette.cross,
+    savedConnectionsListActionRight: AppIconsPalette.trash,
     textFileldActionFilter: AppIconsPalette.filter,
     textFileldActionSearch: AppIconsPalette.loop,
     tipBalance: AppIconsPalette.scales,
@@ -284,6 +301,9 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionRight: AppIconsPalette.navigateArrow,
     hintTap: AppIconsPalette.tap,
     linkEnter: AppIconsPalette.goArrow,
+    savedConnectionsListActionLeft: AppIconsPalette.pencil,
+    savedConnectionsListActionLeftActive: AppIconsPalette.cross,
+    savedConnectionsListActionRight: AppIconsPalette.trash,
     textFileldActionFilter: AppIconsPalette.filter,
     textFileldActionSearch: AppIconsPalette.loop,
     tipBalance: AppIconsPalette.scales,
@@ -323,6 +343,9 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionRight: AppIconsPalette.navigateArrow,
     hintTap: AppIconsPalette.tap,
     linkEnter: AppIconsPalette.goArrow,
+    savedConnectionsListActionLeft: AppIconsPalette.pencil,
+    savedConnectionsListActionLeftActive: AppIconsPalette.cross,
+    savedConnectionsListActionRight: AppIconsPalette.trash,
     textFileldActionFilter: AppIconsPalette.filter,
     textFileldActionSearch: AppIconsPalette.loop,
     tipBalance: AppIconsPalette.scales,
@@ -362,6 +385,9 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionRight: AppIconsPalette.navigateArrow,
     hintTap: AppIconsPalette.tap,
     linkEnter: AppIconsPalette.goArrow,
+    savedConnectionsListActionLeft: AppIconsPalette.pencil,
+    savedConnectionsListActionLeftActive: AppIconsPalette.cross,
+    savedConnectionsListActionRight: AppIconsPalette.trash,
     textFileldActionFilter: AppIconsPalette.filter,
     textFileldActionSearch: AppIconsPalette.loop,
     tipBalance: AppIconsPalette.scales,
@@ -401,6 +427,9 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionRight: AppIconsPalette.navigateArrow,
     hintTap: AppIconsPalette.tap,
     linkEnter: AppIconsPalette.goArrow,
+    savedConnectionsListActionLeft: AppIconsPalette.pencil,
+    savedConnectionsListActionLeftActive: AppIconsPalette.cross,
+    savedConnectionsListActionRight: AppIconsPalette.trash,
     textFileldActionFilter: AppIconsPalette.filter,
     textFileldActionSearch: AppIconsPalette.loop,
     tipBalance: AppIconsPalette.scales,
@@ -440,6 +469,9 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionRight: AppIconsPalette.navigateArrow,
     hintTap: AppIconsPalette.tap,
     linkEnter: AppIconsPalette.goArrow,
+    savedConnectionsListActionLeft: AppIconsPalette.pencil,
+    savedConnectionsListActionLeftActive: AppIconsPalette.cross,
+    savedConnectionsListActionRight: AppIconsPalette.trash,
     textFileldActionFilter: AppIconsPalette.filter,
     textFileldActionSearch: AppIconsPalette.loop,
     tipBalance: AppIconsPalette.scales,
@@ -479,6 +511,9 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionRight: AppIconsPalette.navigateArrow,
     hintTap: AppIconsPalette.tap,
     linkEnter: AppIconsPalette.goArrow,
+    savedConnectionsListActionLeft: AppIconsPalette.pencil,
+    savedConnectionsListActionLeftActive: AppIconsPalette.cross,
+    savedConnectionsListActionRight: AppIconsPalette.trash,
     textFileldActionFilter: AppIconsPalette.filter,
     textFileldActionSearch: AppIconsPalette.loop,
     tipBalance: AppIconsPalette.scales,
@@ -518,6 +553,9 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionRight: AppIconsPalette.navigateArrow,
     hintTap: AppIconsPalette.tap,
     linkEnter: AppIconsPalette.goArrow,
+    savedConnectionsListActionLeft: AppIconsPalette.pencil,
+    savedConnectionsListActionLeftActive: AppIconsPalette.cross,
+    savedConnectionsListActionRight: AppIconsPalette.trash,
     textFileldActionFilter: AppIconsPalette.filter,
     textFileldActionSearch: AppIconsPalette.loop,
     tipBalance: AppIconsPalette.scales,
@@ -558,6 +596,9 @@ class AppIcons extends ThemeExtension <AppIcons> {
     String? drawerOptionRight,
     String? hintTap,
     String? linkEnter,
+    String? savedConnectionsListActionLeft,
+    String? savedConnectionsListActionLeftActive,
+    String? savedConnectionsListActionRight,
     String? textFileldActionFilter,
     String? textFileldActionSearch,
     String? tipBalance,
@@ -599,6 +640,9 @@ class AppIcons extends ThemeExtension <AppIcons> {
         drawerOptionRight: drawerOptionRight ?? this.drawerOptionRight,
         hintTap: hintTap ?? this.hintTap,
         linkEnter: linkEnter ?? this.linkEnter,
+        savedConnectionsListActionLeft: savedConnectionsListActionLeft ?? this.savedConnectionsListActionLeft,
+        savedConnectionsListActionLeftActive: savedConnectionsListActionLeftActive ?? this.savedConnectionsListActionLeftActive,
+        savedConnectionsListActionRight: savedConnectionsListActionRight ?? this.savedConnectionsListActionRight,
         textFileldActionFilter: textFileldActionFilter ?? this.textFileldActionFilter,
         textFileldActionSearch: textFileldActionSearch ?? this.textFileldActionSearch,
         tipBalance: tipBalance ?? this.tipBalance,
@@ -626,7 +670,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
 
     }
 
-    return t < 0.5 ? this : other;
+    return (t < 0.5) ? this : other;
 
   }
 

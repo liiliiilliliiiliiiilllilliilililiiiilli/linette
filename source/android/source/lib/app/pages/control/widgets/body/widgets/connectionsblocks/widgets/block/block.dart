@@ -2,15 +2,18 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/icons/icons.dart';
+import 'package:linette/app/modules/methods/methods.dart';
+import 'package:linette/app/pages/saved/saved.dart';
 import 'package:linette/app/widgets/presser/presser.dart';
 import 'package:linette/app/widgets/presseranimator/presseranimator.dart';
 
 
 
-class Block extends HookWidget {
+class Block extends HookConsumerWidget {
 
   final String title;
   final String stata_1_Name;
@@ -31,14 +34,16 @@ class Block extends HookWidget {
   });
 
 
-  @override Widget build (BuildContext context) {
+  @override Widget build (BuildContext context, WidgetRef ref) {
 
     final ValueNotifier<bool> isPressed = useState (false);
 
 
     void onPress () {
 
-      return;
+      context.methods.freeze (ref);
+
+      context.methods.navigateTo (context, SavedPage.address);
 
     }
 

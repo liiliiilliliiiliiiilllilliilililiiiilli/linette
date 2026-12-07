@@ -22,7 +22,9 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m0(num) => "更多 (${num})";
 
-  static String m1(num) => "${num} 位订阅者";
+  static String m1(num) => "${num} 个服务器";
+
+  static String m2(num) => "${num} 位订阅者";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -265,6 +267,66 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageResultsFloatingActionButtonUp": MessageLookupByLibrary.simpleMessage(
       "顶部",
     ),
+    "pageSavedAppBar": MessageLookupByLibrary.simpleMessage("已保存"),
+    "pageSavedBodyAction": MessageLookupByLibrary.simpleMessage("分流与连接设置"),
+    "pageSavedBodyConnectionGroups_1_Connection_1_Country":
+        MessageLookupByLibrary.simpleMessage("荷兰"),
+    "pageSavedBodyConnectionGroups_1_Connection_1_Parameters":
+        MessageLookupByLibrary.simpleMessage("14毫秒 / ~5小时"),
+    "pageSavedBodyConnectionGroups_1_Connection_1_Price":
+        MessageLookupByLibrary.simpleMessage("3 次广告 / 29₽"),
+    "pageSavedBodyConnectionGroups_1_Connection_2_Country":
+        MessageLookupByLibrary.simpleMessage("芬兰"),
+    "pageSavedBodyConnectionGroups_1_Connection_2_Parameters":
+        MessageLookupByLibrary.simpleMessage("128毫秒 / ~3小时"),
+    "pageSavedBodyConnectionGroups_1_Connection_2_Price":
+        MessageLookupByLibrary.simpleMessage("1 次广告 / 15 ₽"),
+    "pageSavedBodyConnectionGroups_1_Connection_3_Country":
+        MessageLookupByLibrary.simpleMessage("德国"),
+    "pageSavedBodyConnectionGroups_1_Connection_3_Parameters":
+        MessageLookupByLibrary.simpleMessage("209毫秒 / 4分钟"),
+    "pageSavedBodyConnectionGroups_1_Connection_3_Price":
+        MessageLookupByLibrary.simpleMessage("免费"),
+    "pageSavedBodyConnectionGroups_1_UserName":
+        MessageLookupByLibrary.simpleMessage("@fenix_go"),
+    "pageSavedBodyConnectionGroups_1_UserSubscribers":
+        MessageLookupByLibrary.simpleMessage("75 位订阅者"),
+    "pageSavedBodyConnectionGroups_2_Connection_1_Country":
+        MessageLookupByLibrary.simpleMessage("德国"),
+    "pageSavedBodyConnectionGroups_2_Connection_1_Parameters":
+        MessageLookupByLibrary.simpleMessage("25毫秒 / ~2小时"),
+    "pageSavedBodyConnectionGroups_2_Connection_1_Price":
+        MessageLookupByLibrary.simpleMessage("2 次广告 / 25₽"),
+    "pageSavedBodyConnectionGroups_2_Connection_2_Country":
+        MessageLookupByLibrary.simpleMessage("德国"),
+    "pageSavedBodyConnectionGroups_2_Connection_2_Parameters":
+        MessageLookupByLibrary.simpleMessage("101毫秒 / ~3小时"),
+    "pageSavedBodyConnectionGroups_2_Connection_2_Price":
+        MessageLookupByLibrary.simpleMessage("1 次广告 / 15 ₽"),
+    "pageSavedBodyConnectionGroups_2_Connection_3_Country":
+        MessageLookupByLibrary.simpleMessage("德国"),
+    "pageSavedBodyConnectionGroups_2_Connection_3_Parameters":
+        MessageLookupByLibrary.simpleMessage("1400毫秒 / 8分钟"),
+    "pageSavedBodyConnectionGroups_2_Connection_3_Price":
+        MessageLookupByLibrary.simpleMessage("免费"),
+    "pageSavedBodyConnectionGroups_2_UserName":
+        MessageLookupByLibrary.simpleMessage("@nyan_cat"),
+    "pageSavedBodyConnectionGroups_2_UserSubscribers":
+        MessageLookupByLibrary.simpleMessage("127 位订阅者"),
+    "pageSavedBodyHint": MessageLookupByLibrary.simpleMessage(
+      "使用该平台时，服务器连接会保存在设备的本地存储中。存储内容可作为单个文件导出和导入。您也可以通过输入目标服务器信息手动配置。",
+    ),
+    "pageSavedBodyLiner": m1,
+    "pageSavedBodyListActionLeft": MessageLookupByLibrary.simpleMessage("选择"),
+    "pageSavedBodyListActionLeftActive": MessageLookupByLibrary.simpleMessage(
+      "消除",
+    ),
+    "pageSavedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
+      "全部删除",
+    ),
+    "pageSavedBodyStats": MessageLookupByLibrary.simpleMessage(
+      "可用：32 / 42 (74%)\n在线：21 / 42 (51%)\n最后更新：3天前",
+    ),
     "pageWelcomeBodyBottomChangeLanguage": MessageLookupByLibrary.simpleMessage(
       "更改语言",
     ),
@@ -292,7 +354,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowAccountEnteredBodyUserName": MessageLookupByLibrary.simpleMessage(
       "@nyan_cat",
     ),
-    "windowAccountEnteredBodyUserUsersNum": m1,
+    "windowAccountEnteredBodyUserUsersNum": m2,
     "windowAccountEnteredTitle": MessageLookupByLibrary.simpleMessage("帐户"),
     "windowAccountNotEnteredAction": MessageLookupByLibrary.simpleMessage(
       "下一个",
