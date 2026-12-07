@@ -38,16 +38,24 @@ class BodyComponent extends StatelessWidget {
         onSwipeLeft: onSwipeLeft,
         child: Container (
           padding: const EdgeInsets.only (
-            top: 30
+            top: 20
           ),
           color: context.colors.bodyBack,
           child: const Column (
-            spacing: 16,
             children: [
               Hint (),
+              SizedBox (
+                height: 16
+              ),
               Stats (),
+              SizedBox (
+                height: 16
+              ),
               ActionComponent (),
-              LinerComponent (),
+              SizedBox (
+                height: 32
+              ),
+              LinerComponent ()
               // Expanded (
               //   child: MainComponent (
               //     scrollController: scrollController

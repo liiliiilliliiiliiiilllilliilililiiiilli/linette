@@ -356,8 +356,23 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
       "Delete all",
     ),
-    "pageSavedBodyStats": MessageLookupByLibrary.simpleMessage(
-      "Working: 32 of 42 (74%)\nOnline: 21 of 42 (51%)\nLast updated: 3d ago",
+    "pageSavedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
+      "Working:  ",
+    ),
+    "pageSavedBodyStats_1_Value": MessageLookupByLibrary.simpleMessage(
+      "32 of 42 (74%)",
+    ),
+    "pageSavedBodyStats_2_Name": MessageLookupByLibrary.simpleMessage(
+      "Online:  ",
+    ),
+    "pageSavedBodyStats_2_Value": MessageLookupByLibrary.simpleMessage(
+      "21 of 42 (51%)",
+    ),
+    "pageSavedBodyStats_3_Name": MessageLookupByLibrary.simpleMessage(
+      "Last updated:  ",
+    ),
+    "pageSavedBodyStats_3_Value": MessageLookupByLibrary.simpleMessage(
+      "3d ago",
     ),
     "pageWelcomeBodyBottomChangeLanguage": MessageLookupByLibrary.simpleMessage(
       "Change language",

@@ -324,9 +324,16 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
       "全部删除",
     ),
-    "pageSavedBodyStats": MessageLookupByLibrary.simpleMessage(
-      "可用：32 / 42 (74%)\n在线：21 / 42 (51%)\n最后更新：3天前",
+    "pageSavedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage("可用： "),
+    "pageSavedBodyStats_1_Value": MessageLookupByLibrary.simpleMessage(
+      "32 / 42 (74%)",
     ),
+    "pageSavedBodyStats_2_Name": MessageLookupByLibrary.simpleMessage("在线： "),
+    "pageSavedBodyStats_2_Value": MessageLookupByLibrary.simpleMessage(
+      "21 / 42 (51%)",
+    ),
+    "pageSavedBodyStats_3_Name": MessageLookupByLibrary.simpleMessage("最后更新： "),
+    "pageSavedBodyStats_3_Value": MessageLookupByLibrary.simpleMessage("3天前"),
     "pageWelcomeBodyBottomChangeLanguage": MessageLookupByLibrary.simpleMessage(
       "更改语言",
     ),

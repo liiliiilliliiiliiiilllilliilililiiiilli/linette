@@ -141,7 +141,12 @@
 
 	"pageSavedAppBar": "已保存",
 	"pageSavedBodyHint": "使用该平台时，服务器连接会保存在设备的本地存储中。存储内容可作为单个文件导出和导入。您也可以通过输入目标服务器信息手动配置。",
-	"pageSavedBodyStats": "可用：32 / 42 (74%)\n在线：21 / 42 (51%)\n最后更新：3天前",
+	"pageSavedBodyStats_1_Name": "可用： ",
+	"pageSavedBodyStats_1_Value": "32 / 42 (74%)",
+	"pageSavedBodyStats_2_Name": "在线： ",
+	"pageSavedBodyStats_2_Value": "21 / 42 (51%)",
+	"pageSavedBodyStats_3_Name": "最后更新： ",
+	"pageSavedBodyStats_3_Value": "3天前",
 	"pageSavedBodyAction": "分流与连接设置",
 	"pageSavedBodyLiner": "{num} 个服务器",
 	"@pageSavedBodyLiner": {

@@ -2,6 +2,7 @@
 
 import 'package:flutter/material.dart';
 import 'package:linette/app/modules/colors/colors.dart';
+import 'package:linette/app/modules/fonts/fonts.dart';
 import 'package:linette/app/modules/texts/texts.dart';
 
 
@@ -15,20 +16,21 @@ class Hint extends StatelessWidget {
 
   @override Widget build (BuildContext context) {
 
-
     return (
 
       Container (
+        width: double.infinity,
         padding: const EdgeInsets.symmetric (
-          vertical: 8,
-          horizontal: 16
+          horizontal: 20,
+          vertical: 16
         ),
         color: context.colors.hintBack,
         child: Text (
           context.texts.pageSavedBodyHint,
           style: TextStyle (
+            fontFamily: context.fonts.archivo,
             fontWeight: FontWeight.w500,
-            fontSize: 12.5,
+            fontSize: 15.5,
             color: context.colors.hintText
           )
         )

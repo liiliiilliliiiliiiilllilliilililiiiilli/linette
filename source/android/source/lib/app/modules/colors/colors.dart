@@ -215,8 +215,11 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color sortingTipText;
   final Color standartGreen;
   final Color standartRed;
-  final Color stats;
+  final Color stataName;
   final Color states;
+  final Color statsValueBad;
+  final Color statsValueGood;
+  final Color statsValueMedium;
   final Color status;
   final Color switchBackActive;
   final Color switchBackNotActive;
@@ -403,8 +406,11 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.sortingTipText,
     required this.standartGreen,
     required this.standartRed,
-    required this.stats,
+    required this.stataName,
     required this.states,
+    required this.statsValueBad,
+    required this.statsValueGood,
+    required this.statsValueMedium,
     required this.status,
     required this.switchBackActive,
     required this.switchBackNotActive,
@@ -592,8 +598,11 @@ class AppColors extends ThemeExtension <AppColors> {
     sortingTipText: AppColorsPalette.cream,
     standartGreen: AppColorsPalette.green,
     standartRed: AppColorsPalette.red,
-    stats: AppColorsPalette.cream,
+    stataName: AppColorsPalette.cream,
     states: AppColorsPalette.grey,
+    statsValueBad: AppColorsPalette.red_3,
+    statsValueGood: AppColorsPalette.green_9,
+    statsValueMedium: AppColorsPalette.yellow_3,
     status: AppColorsPalette.cream,
     switchBackActive: AppColorsPalette.green_11,
     switchBackNotActive: AppColorsPalette.grey_12,
@@ -780,8 +789,11 @@ class AppColors extends ThemeExtension <AppColors> {
     sortingTipText: AppColorsPalette.black,
     standartGreen: AppColorsPalette.green,
     standartRed: AppColorsPalette.red,
-    stats: AppColorsPalette.black,
+    stataName: AppColorsPalette.black,
     states: AppColorsPalette.black,
+    statsValueBad: AppColorsPalette.red_3,
+    statsValueGood: AppColorsPalette.green_9,
+    statsValueMedium: AppColorsPalette.yellow_3,
     status: AppColorsPalette.black,
     switchBackActive: AppColorsPalette.green_11,
     switchBackNotActive: AppColorsPalette.white,
@@ -969,8 +981,11 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? sortingTipText,
     Color? standartGreen,
     Color? standartRed,
-    Color? stats,
+    Color? stataName,
     Color? states,
+    Color? statsValueBad,
+    Color? statsValueGood,
+    Color? statsValueMedium,
     Color? status,
     Color? switchBackActive,
     Color? switchBackNotActive,
@@ -1159,8 +1174,11 @@ class AppColors extends ThemeExtension <AppColors> {
         sortingTipText: sortingTipText ?? this.sortingTipText,
         standartGreen: standartGreen ?? this.standartGreen,
         standartRed: standartRed ?? this.standartRed,
-        stats: stats ?? this.stats,
+        stataName: stataName ?? this.stataName,
         states: states ?? this.states,
+        statsValueBad: statsValueBad ?? this.statsValueBad,
+        statsValueGood: statsValueGood ?? this.statsValueGood,
+        statsValueMedium: statsValueMedium ?? this.statsValueMedium,
         status: status ?? this.status,
         switchBackActive: switchBackActive ?? this.switchBackActive,
         switchBackNotActive: switchBackNotActive ?? this.switchBackNotActive,
@@ -1362,8 +1380,11 @@ class AppColors extends ThemeExtension <AppColors> {
         sortingTipText: Color.lerp (sortingTipText, other.sortingTipText, t) ?? sortingTipText,
         standartGreen: Color.lerp (standartGreen, other.standartGreen, t) ?? standartGreen,
         standartRed: Color.lerp (standartRed, other.standartRed, t) ?? standartRed,
-        stats: Color.lerp (stats, other.stats, t) ?? stats,
+        stataName: Color.lerp (stataName, other.stataName, t) ?? stataName,
         states: Color.lerp (states, other.states, t) ?? states,
+        statsValueBad: Color.lerp (statsValueBad, other.statsValueBad, t) ?? statsValueBad,
+        statsValueGood: Color.lerp (statsValueGood, other.statsValueGood, t) ?? statsValueGood,
+        statsValueMedium: Color.lerp (statsValueMedium, other.statsValueMedium, t) ?? statsValueMedium,
         status: Color.lerp (status, other.status, t) ?? status,
         switchBackActive: Color.lerp (switchBackActive, other.switchBackActive, t) ?? switchBackActive,
         switchBackNotActive: Color.lerp (switchBackNotActive, other.switchBackNotActive, t) ?? switchBackNotActive,

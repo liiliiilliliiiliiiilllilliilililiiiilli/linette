@@ -1310,11 +1310,61 @@ class Texts {
     );
   }
 
-  /// `Working: 32 of 42 (74%)\nOnline: 21 of 42 (51%)\nLast updated: 3d ago`
-  String get pageSavedBodyStats {
+  /// `Working:  `
+  String get pageSavedBodyStats_1_Name {
     return Intl.message(
-      'Working: 32 of 42 (74%)\nOnline: 21 of 42 (51%)\nLast updated: 3d ago',
-      name: 'pageSavedBodyStats',
+      'Working:  ',
+      name: 'pageSavedBodyStats_1_Name',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `32 of 42 (74%)`
+  String get pageSavedBodyStats_1_Value {
+    return Intl.message(
+      '32 of 42 (74%)',
+      name: 'pageSavedBodyStats_1_Value',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Online:  `
+  String get pageSavedBodyStats_2_Name {
+    return Intl.message(
+      'Online:  ',
+      name: 'pageSavedBodyStats_2_Name',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `21 of 42 (51%)`
+  String get pageSavedBodyStats_2_Value {
+    return Intl.message(
+      '21 of 42 (51%)',
+      name: 'pageSavedBodyStats_2_Value',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Last updated:  `
+  String get pageSavedBodyStats_3_Name {
+    return Intl.message(
+      'Last updated:  ',
+      name: 'pageSavedBodyStats_3_Name',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `3d ago`
+  String get pageSavedBodyStats_3_Value {
+    return Intl.message(
+      '3d ago',
+      name: 'pageSavedBodyStats_3_Value',
       desc: '',
       args: [],
     );

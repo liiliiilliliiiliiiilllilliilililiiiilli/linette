@@ -15,6 +15,7 @@ import 'models/icons/icons.dart';
 class TextButtonComponent extends HookWidget {
 
   final String text;
+  final bool isExpanded;
   final void Function ()? onPress;
   final TextButtonIcons? icons;
 
@@ -22,6 +23,7 @@ class TextButtonComponent extends HookWidget {
   const TextButtonComponent (
     this.text, {
     super.key,
+    this.isExpanded = false,
     required this.onPress,
     this.icons
   });
@@ -30,6 +32,29 @@ class TextButtonComponent extends HookWidget {
   @override Widget build (BuildContext context) {
 
     final ValueNotifier <bool> isPressed = useState (false);
+
+
+    final MainAxisSize mainAxisSize;
+    final double scaleRate;
+
+
+    switch (isExpanded) {
+
+      case true:
+
+        mainAxisSize = MainAxisSize.max;
+        scaleRate = 0.9825;
+
+        break;
+
+      case false:
+
+        mainAxisSize = MainAxisSize.min;
+        scaleRate = 0.97;
+
+        break;
+
+    }
 
 
     return (
@@ -41,10 +66,10 @@ class TextButtonComponent extends HookWidget {
           padding: const EdgeInsets.all (8),
           child: PresserAnimator (
             isPressed: isPressed,
-            scaleRate: 0.97,
+            scaleRate: scaleRate,
             child: Row (
               crossAxisAlignment: CrossAxisAlignment.center,
-              mainAxisSize: MainAxisSize.min,
+              mainAxisSize: mainAxisSize,
               spacing: 8,
               children: [
                 if (icons case final icons?) ... [
@@ -78,6 +103,9 @@ class TextButtonComponent extends HookWidget {
                       color: context.colors.textButton
                     )
                   )
+                ),
+                if (isExpanded) (
+                  const Spacer ()
                 ),
                 if (icons case final icons?) ... [
                   if (icons.right case final iconsRight?) ... [

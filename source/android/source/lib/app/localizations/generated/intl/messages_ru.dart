@@ -354,8 +354,23 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
       "Удалить все",
     ),
-    "pageSavedBodyStats": MessageLookupByLibrary.simpleMessage(
-      "Рабочие: 32 из 42 (74%)\nОнлайн: 21 из 42 (51%)\nПоследнее обновление: 3д назад",
+    "pageSavedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
+      "Рабочие:  ",
+    ),
+    "pageSavedBodyStats_1_Value": MessageLookupByLibrary.simpleMessage(
+      "32 из 42 (74%)",
+    ),
+    "pageSavedBodyStats_2_Name": MessageLookupByLibrary.simpleMessage(
+      "Онлайн:  ",
+    ),
+    "pageSavedBodyStats_2_Value": MessageLookupByLibrary.simpleMessage(
+      "21 из 42 (51%)",
+    ),
+    "pageSavedBodyStats_3_Name": MessageLookupByLibrary.simpleMessage(
+      "Последнее обновление:  ",
+    ),
+    "pageSavedBodyStats_3_Value": MessageLookupByLibrary.simpleMessage(
+      "3д назад",
     ),
     "pageWelcomeBodyBottomChangeLanguage": MessageLookupByLibrary.simpleMessage(
       "Изменить язык",

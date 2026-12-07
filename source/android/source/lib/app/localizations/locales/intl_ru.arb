@@ -141,7 +141,12 @@
 
 	"pageSavedAppBar": "Сохраненное",
 	"pageSavedBodyHint": "При использовании платформы подключения к серверам сохраняются на устройстве в локальном хранилище. Хранилище можно экспортировать и импортировать единым файлом. Также конфигурации можно устанавливать вручную путем ввода данных целевых серверов.",
-	"pageSavedBodyStats": "Рабочие: 32 из 42 (74%)\nОнлайн: 21 из 42 (51%)\nПоследнее обновление: 3д назад",
+	"pageSavedBodyStats_1_Name": "Рабочие:  ",
+	"pageSavedBodyStats_1_Value": "32 из 42 (74%)",
+	"pageSavedBodyStats_2_Name": "Онлайн:  ",
+	"pageSavedBodyStats_2_Value": "21 из 42 (51%)",
+	"pageSavedBodyStats_3_Name": "Последнее обновление:  ",
+	"pageSavedBodyStats_3_Value": "3д назад",
 	"pageSavedBodyAction": "Настройки обхода и подключений",
 	"pageSavedBodyLiner": "{num} сервера",
 	"@pageSavedBodyLiner": {

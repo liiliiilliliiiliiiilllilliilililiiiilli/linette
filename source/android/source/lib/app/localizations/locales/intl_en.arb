@@ -141,7 +141,12 @@
 
 	"pageSavedAppBar": "Saved",
 	"pageSavedBodyHint": "When using the platform, server connections are saved on the device in local storage. Storage can be exported and imported as a single file. Configurations can also be set up manually by entering target server details.",
-	"pageSavedBodyStats": "Working: 32 of 42 (74%)\nOnline: 21 of 42 (51%)\nLast updated: 3d ago",
+	"pageSavedBodyStats_1_Name": "Working:  ",
+	"pageSavedBodyStats_1_Value": "32 of 42 (74%)",
+	"pageSavedBodyStats_2_Name": "Online:  ",
+	"pageSavedBodyStats_2_Value": "21 of 42 (51%)",
+	"pageSavedBodyStats_3_Name": "Last updated:  ",
+	"pageSavedBodyStats_3_Value": "3d ago",
 	"pageSavedBodyAction": "Routing & connection settings",
 	"pageSavedBodyLiner": "{num} servers",
 	"@pageSavedBodyLiner": {
