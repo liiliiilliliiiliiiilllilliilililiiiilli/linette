@@ -19,6 +19,34 @@ class Entered extends StatelessWidget {
 
   @override Widget build (BuildContext context) {
 
+    void onPress_1 () {
+
+      return;
+
+    }
+
+
+    void onPress_2 () {
+
+      return;
+
+    }
+
+
+    void onPress_3 () {
+
+      return;
+
+    }
+
+
+    void onPress_4 () {
+
+      return;
+
+    }
+
+
     return (
 
       Column (
@@ -27,20 +55,20 @@ class Entered extends StatelessWidget {
           const User (),
           ActionComponent (
             context.texts.windowAccountEnteredBodyActionsSavedConnections,
-            onPress: () {},
+            onPress: onPress_1,
             character: ActionCharacter.regular,
             activity: const TransitionActivity ()
           ),
           ActionComponent (
             context.texts.windowAccountEnteredBodyActionsPublishedConnections,
-            onPress: () {},
+            onPress: onPress_2,
             character: ActionCharacter.regular,
             activity: const TransitionActivity ()
           ),
           const Separator (),
           ActionComponent (
             context.texts.windowAccountEnteredBodyActionsExit,
-            onPress: () {},
+            onPress: onPress_3,
             character: ActionCharacter.critical,
             activity: const TransitionActivity (
               character: ActionCharacter.critical
@@ -48,7 +76,7 @@ class Entered extends StatelessWidget {
           ),
           ActionComponent (
             context.texts.windowAccountEnteredBodyActionsDeleteAccount,
-            onPress: () {},
+            onPress: onPress_4,
             character: ActionCharacter.critical,
             activity: const TransitionActivity (
               character: ActionCharacter.critical

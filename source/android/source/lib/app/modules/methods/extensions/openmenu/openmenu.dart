@@ -15,7 +15,7 @@ extension OpenMenuExtension on AppMethods {
     final RenderBox? renderBox = context.findRenderObject () as RenderBox?;
 
 
-    if ((renderBox == null) || (!renderBox.hasSize)) {
+    if ((renderBox == null) || !renderBox.hasSize) {
 
       return;
 
@@ -166,7 +166,7 @@ class MenuPositionDelegate extends SingleChildLayoutDelegate {
 
       // Применение перевернутой позици только если она лучше вписывается в экран:
 
-      final bool fitsAfterFlip = flippedPosition.dy >= minY && flippedPosition.dy <= maxY;
+      final bool fitsAfterFlip = ((flippedPosition.dy >= minY) && (flippedPosition.dy <= maxY));
 
       if (fitsAfterFlip) {
 

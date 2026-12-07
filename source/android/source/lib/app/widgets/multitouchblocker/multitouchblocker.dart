@@ -35,6 +35,7 @@ class MultitouchBlocker extends HookWidget {
 
     }
 
+
     void onPointerUp (PointerUpEvent event) {
 
       activePointers.value.remove (event.pointer);
@@ -46,6 +47,7 @@ class MultitouchBlocker extends HookWidget {
       }
 
     }
+
 
     void onPointerCancel (PointerCancelEvent event) {
 

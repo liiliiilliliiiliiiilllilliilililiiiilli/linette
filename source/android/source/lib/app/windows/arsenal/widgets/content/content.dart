@@ -113,9 +113,12 @@ class Content extends HookWidget {
 
       const double shift = 0.07;
 
+
       final Animation <double> slideCurve = CurvedAnimation (
         parent: animation,
-        curve: isIncoming ? Curves.easeOutCubic : Curves.easeInCubic
+        curve: isIncoming
+          ? Curves.easeOutCubic
+          : Curves.easeInCubic
       );
 
       final Animation <double> fadeCurve = CurvedAnimation (
@@ -124,6 +127,7 @@ class Content extends HookWidget {
           ? const Interval (0.20, 1, curve: Curves.easeOut)
           : const Interval (0.45, 1, curve: Curves.easeIn)
       );
+
 
       final Offset beginOffset = isIncoming
         ? Offset (isMovingRight ? shift : -shift, 0)

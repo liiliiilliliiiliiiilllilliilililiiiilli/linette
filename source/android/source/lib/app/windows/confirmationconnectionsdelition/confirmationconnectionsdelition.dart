@@ -27,6 +27,7 @@ class ConfirmationConnectionsDelitionWindow extends ConsumerWidget {
 
     }
 
+
     void actionRightOnPress () {
 
       context.methods.freeze (ref);

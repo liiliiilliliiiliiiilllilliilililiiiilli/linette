@@ -34,11 +34,11 @@ class Dot extends StatelessWidget {
         width: 16,
         height: 16,
         decoration: BoxDecoration (
+          shape: BoxShape.circle,
           border: Border.all (
             width: 2,
             color: colorBorder
           ),
-          shape: BoxShape.circle,
           color: colorBack
         )
       )

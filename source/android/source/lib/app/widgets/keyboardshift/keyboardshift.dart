@@ -30,6 +30,7 @@ class KeyboardShift extends HookWidget {
       initialValue: 0
     );
 
+
     final ObjectRef <FocusNode?> activeNode = useRef (null);
     final ObjectRef <double?> initialFieldBottomY = useRef (null);
     final ObjectRef <Timer?> fallbackResetTimer = useRef (null);
@@ -76,7 +77,7 @@ class KeyboardShift extends HookWidget {
       final BuildContext? focusContext = node?.context;
 
 
-      if ((node == null) || (focusContext == null) || (!focusContext.mounted)) {
+      if ((node == null) || (focusContext == null) || !focusContext.mounted) {
 
         return;
 
@@ -86,7 +87,7 @@ class KeyboardShift extends HookWidget {
       final RenderObject? renderObject = focusContext.findRenderObject ();
 
 
-      if ((renderObject is! RenderBox) || (!renderObject.hasSize)) {
+      if ((renderObject is! RenderBox) || !renderObject.hasSize) {
 
         return;
 
@@ -200,7 +201,7 @@ class KeyboardShift extends HookWidget {
           final BuildContext? nodeContext = node.context;
 
 
-          if ((nodeContext == null) || (!nodeContext.mounted)) {
+          if ((nodeContext == null) || !nodeContext.mounted) {
 
             return false;
 
@@ -238,8 +239,8 @@ class KeyboardShift extends HookWidget {
 
 
         final bool isNextField = isOwnField (nextFocus);
-        final bool isPrevField = activeNode.value != null;
-        final bool isSwitchingFields = isPrevField && isNextField && (activeNode.value != nextFocus);
+        final bool isPrevField = (activeNode.value != null);
+        final bool isSwitchingFields = (isPrevField && isNextField && (activeNode.value != nextFocus));
 
 
         activeNode.value = isNextField

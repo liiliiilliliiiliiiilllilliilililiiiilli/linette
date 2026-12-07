@@ -1,7 +1,6 @@
 // Control page - Body - Sorting tips - Action
 
 import 'package:flutter/material.dart';
-import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:linette/app/modules/icons/icons.dart';
 import 'package:linette/app/modules/methods/methods.dart';
@@ -13,9 +12,9 @@ import 'package:linette/app/windows/arsenal/models/tab/tab.dart';
 
 
 
-class ActionTipComponent extends HookWidget {
+class ActionComponent extends StatelessWidget {
 
-  const ActionTipComponent ({
+  const ActionComponent ({
     super.key
   });
 

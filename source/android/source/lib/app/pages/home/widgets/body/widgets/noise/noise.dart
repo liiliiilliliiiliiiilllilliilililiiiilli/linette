@@ -41,7 +41,9 @@ class Noise extends HookWidget {
   @override Widget build (BuildContext context) {
 
     final TickerProvider vsync = useSingleTickerProvider ();
+
     final ValueNotifier <double> timeNotifier = useValueNotifier (0);
+
 
     final Offset spaceOffset = useMemoized (() {
 

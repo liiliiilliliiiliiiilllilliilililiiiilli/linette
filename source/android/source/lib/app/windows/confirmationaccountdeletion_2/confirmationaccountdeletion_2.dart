@@ -27,6 +27,7 @@ class ConfirmationAccountDeletion_2_Window extends ConsumerWidget {
 
     }
 
+
     void actionRightOnPress () {
 
       context.methods.freeze (ref);

@@ -20,7 +20,6 @@ class TitleComponent extends HookWidget {
     const double common = 7.5;
     const double speed = 1.25;
     const double periodicity = 1.5;
-
     const double glowWidth = 0.32;
 
 
@@ -28,6 +27,7 @@ class TitleComponent extends HookWidget {
       duration: Duration (seconds: (common * 4 / speed / periodicity).toInt()),
       initialValue: 0.32
     )..repeat();
+
 
     final double animationValue = useAnimation (animationController);
 

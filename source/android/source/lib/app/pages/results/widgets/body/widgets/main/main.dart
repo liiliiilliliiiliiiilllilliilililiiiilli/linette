@@ -1,17 +1,16 @@
 // Results page - Body - Main
 
 import 'package:flutter/material.dart';
-import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:linette/app/modules/icons/icons.dart';
 import 'package:linette/app/modules/texts/texts.dart';
-import 'package:linette/app/pages/results/widgets/body/widgets/main/wigets/connectionsgroups/connectionsgroups.dart';
-import 'package:linette/app/pages/results/widgets/body/widgets/main/wigets/connectionsgroups/widgets/connectionsgroup/connectionsgroup.dart';
-import 'package:linette/app/pages/results/widgets/body/widgets/main/wigets/connectionsgroups/widgets/connectionsgroup/widgets/connection/connection.dart';
-import 'wigets/connectionsgroups/widgets/connectionsgroup/widgets/connection/widgets/stats/models/quality/quality.dart';
+import 'package:linette/app/widgets/connectionsgroups/connectionsgroups.dart';
+import 'package:linette/app/widgets/connectionsgroups/widgets/connectionsgroup/connectionsgroup.dart';
+import 'package:linette/app/widgets/connectionsgroups/widgets/connectionsgroup/widgets/connection/connection.dart';
+import 'package:linette/app/widgets/connectionsgroups/widgets/connectionsgroup/widgets/connection/widgets/stats/models/quality/quality.dart';
 
 
 
-class MainComponent extends HookConsumerWidget {
+class MainComponent extends StatelessWidget {
 
   final ScrollController scrollController;
 
@@ -22,7 +21,7 @@ class MainComponent extends HookConsumerWidget {
   });
 
 
-  @override Widget build (BuildContext context, WidgetRef ref) {
+  @override Widget build (BuildContext context) {
 
     return (
 

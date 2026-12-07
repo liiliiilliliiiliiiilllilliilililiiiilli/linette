@@ -19,6 +19,15 @@ class Search extends HookConsumerWidget {
 
   @override Widget build (BuildContext context, WidgetRef ref) {
 
+    void iconSecondOnPress () {
+
+      context.methods.freeze (ref);
+
+      context.methods.navigateTo (context, ResultsPage.address);
+
+    }
+
+
     final UseFilterOptionsResult filters = useFilterOptions ([
       FilterOptionSpec (
         title: context.texts.pageControlBodySearchFilterOptions_1,
@@ -57,15 +66,6 @@ class Search extends HookConsumerWidget {
         ]
       )
     ]);
-
-
-    void iconSecondOnPress () {
-
-      context.methods.freeze (ref);
-
-      context.methods.navigateTo (context, ResultsPage.address);
-
-    }
 
 
     return (

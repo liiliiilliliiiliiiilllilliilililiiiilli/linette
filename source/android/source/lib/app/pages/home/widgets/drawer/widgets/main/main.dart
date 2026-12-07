@@ -29,9 +29,7 @@ class Main extends StatelessWidget {
             horizontal: 20 - 8,
             vertical: 12
           ),
-          decoration: BoxDecoration (
-            color: context.colors.drawerBack
-          ),
+          color: context.colors.drawerBack,
           child: const Column (
             spacing: 10,
             children: [

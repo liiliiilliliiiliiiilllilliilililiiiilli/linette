@@ -37,6 +37,7 @@ class AppBarComponent extends StatelessWidget implements PreferredSizeWidget {
 
     }
 
+
     void onSwipeRight () {
 
       if (context.methods.isCurrentPageActive (context) && !context.methods.isDrawerOpened (context)) {

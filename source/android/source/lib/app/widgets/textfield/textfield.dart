@@ -65,7 +65,7 @@ class TextFieldComponent extends HookWidget {
 
     final ModalRoute <dynamic>? route = ModalRoute.of (context);
 
-    final double bottomInset = MediaQuery.viewInsetsOf (context).bottom;
+    final double bottomInset = MediaQuery.viewInsetsOf(context).bottom;
 
 
     final ObjectRef <LocalHistoryEntry?> historyEntry = useRef (null);

@@ -3,11 +3,11 @@
 import 'package:flutter/material.dart';
 import 'package:linette/app/modules/icons/icons.dart';
 import 'package:linette/app/modules/texts/texts.dart';
-import 'wigets/listactions/listactions.dart';
-import 'wigets/connectionsgroups/connectionsgroups.dart';
-import 'wigets/connectionsgroups/widgets/connectionsgroup/connectionsgroup.dart';
-import 'wigets/connectionsgroups/widgets/connectionsgroup/widgets/connection/connection.dart';
-import 'wigets/connectionsgroups/widgets/connectionsgroup/widgets/connection/widgets/stats/models/quality/quality.dart';
+import 'package:linette/app/widgets/listactions/listactions.dart';
+import 'package:linette/app/widgets/connectionsgroups/connectionsgroups.dart';
+import 'package:linette/app/widgets/connectionsgroups/widgets/connectionsgroup/connectionsgroup.dart';
+import 'package:linette/app/widgets/connectionsgroups/widgets/connectionsgroup/widgets/connection/connection.dart';
+import 'package:linette/app/widgets/connectionsgroups/widgets/connectionsgroup/widgets/connection/widgets/stats/models/quality/quality.dart';
 
 
 
@@ -31,6 +31,7 @@ class MainComponent extends StatelessWidget {
         children: [
           const ListActions (),
           ConnectionGroups (
+            scrollController: scrollController,
             groups: [
               ConnectionsGroup (
                 userAva: context.icons.connectionsGroup_1_Ava,

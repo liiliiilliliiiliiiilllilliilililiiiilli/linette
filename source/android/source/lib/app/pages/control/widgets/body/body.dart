@@ -1,7 +1,6 @@
 // Control page - Body
 
 import 'package:flutter/material.dart';
-import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/widgets/swiper/swiper.dart';
@@ -12,7 +11,7 @@ import 'widgets/sortingtips/sortingtips.dart';
 
 
 
-class BodyComponent extends HookWidget {
+class BodyComponent extends StatelessWidget {
 
   const BodyComponent ({
     super.key

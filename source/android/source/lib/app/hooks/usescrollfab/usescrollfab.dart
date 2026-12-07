@@ -121,7 +121,7 @@ ScrollFab useScrollFab (ScrollController scrollController, {double threshold = 1
 
       // Не уезжаем за пределы, если список мог стать короче:
 
-      target = (savedOffset.value ?? 0).clamp(0.0, scrollController.position.maxScrollExtent);
+      target = (savedOffset.value ?? 0).clamp(0, scrollController.position.maxScrollExtent);
 
       savedOffset.value = null;
 

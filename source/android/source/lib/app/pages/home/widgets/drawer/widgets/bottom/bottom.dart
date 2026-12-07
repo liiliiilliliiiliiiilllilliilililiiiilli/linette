@@ -29,6 +29,7 @@ class Bottom extends HookWidget {
 
     }
 
+
     bool isInDeadZone (double localY) {
 
       const double componentHeight = 80;
@@ -42,6 +43,7 @@ class Bottom extends HookWidget {
 
     }
 
+
     void onTapDown (TapDownDetails details) {
 
       if (!isInDeadZone (details.localPosition.dy)) {
@@ -51,6 +53,7 @@ class Bottom extends HookWidget {
       }
 
     }
+
 
     void onTapUp (TapUpDetails details) {
 
@@ -63,6 +66,7 @@ class Bottom extends HookWidget {
       }
 
     }
+
 
     void onPanDown (DragDownDetails details) {
 

@@ -26,6 +26,7 @@ class BodyComponent extends StatelessWidget {
 
     }
 
+
     void onSwipeRight () {
 
       if (context.methods.isCurrentPageActive (context) && !context.methods.isDrawerOpened (context)) {

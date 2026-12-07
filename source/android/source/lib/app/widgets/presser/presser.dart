@@ -39,6 +39,7 @@ class Presser extends StatelessWidget {
 
     }
 
+
     void onTapUp (TapUpDetails details) {
 
       isPressed.value = false;
@@ -47,11 +48,13 @@ class Presser extends StatelessWidget {
 
     }
 
+
     void onTapCancel () {
 
       isPressed.value = false;
 
     }
+
 
     void onPanDown (DragDownDetails details) {
 
@@ -59,11 +62,13 @@ class Presser extends StatelessWidget {
 
     }
 
+
     void onPanCancel () {
 
       isPressed.value = false;
 
     }
+
 
     void onLongPressCancel () {
 

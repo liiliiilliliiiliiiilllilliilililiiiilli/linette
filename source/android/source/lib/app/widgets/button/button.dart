@@ -42,6 +42,7 @@ class ButtonComponent extends HookWidget {
       initialValue: 0
     );
 
+
     final CurvedAnimation curvedAnimation = CurvedAnimation (
       parent: controller,
       curve: Curves.easeInOut
@@ -89,6 +90,16 @@ class ButtonComponent extends HookWidget {
     }, const []);
 
 
+    final double paddingLeft = (iconsInner?.left != null)
+      ? 12
+      : 16.5;
+
+
+    final double paddingRight = (iconsInner?.right != null)
+      ? 12
+      : 16.5;
+
+
     return (
 
       Presser (
@@ -133,8 +144,8 @@ class ButtonComponent extends HookWidget {
                   height: 40,
                   padding: EdgeInsets.only (
                     top: 7.5,
-                    left: iconsInner?.left != null ? 12 : 16.5,
-                    right: iconsInner?.right != null ? 12 : 16.5,
+                    left: paddingLeft,
+                    right: paddingRight,
                     bottom: 7.5
                   ),
                   decoration: BoxDecoration (

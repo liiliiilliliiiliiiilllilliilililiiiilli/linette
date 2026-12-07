@@ -47,7 +47,7 @@ class LanguageWindow extends ConsumerWidget {
       final String? code = language ['code'];
 
 
-      if (code != null && code.isNotEmpty) {
+      if ((code != null) && code.isNotEmpty) {
 
         context.methods.changeLanguage (ref, code);
 
@@ -89,7 +89,7 @@ class LanguageWindow extends ConsumerWidget {
                     }
                       => RadioItem (
                         onPress: () => onPress (language),
-                        isChosen: (code == localeState),
+                        isChosen: code == localeState,
                         title: title,
                         subtitle: subtitle
                       ),

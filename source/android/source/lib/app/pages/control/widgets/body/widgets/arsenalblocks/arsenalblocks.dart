@@ -2,8 +2,8 @@
 
 import 'package:flutter/material.dart';
 import 'package:linette/app/modules/texts/texts.dart';
-import 'widgets/block/block.dart';
-import 'models/accent/accent.dart';
+import 'package:linette/app/widgets/arsenalblock/arsenalblock.dart';
+import 'package:linette/app/widgets/arsenalblock/models/accent/accent.dart';
 
 
 
@@ -25,7 +25,7 @@ class ArsenalBlocks extends StatelessWidget {
             spacing: 8,
             children: [
               Expanded (
-                child: Block (
+                child: ArsenalBlock (
                   type: ArsenalBlockAccent.exchange,
                   title: context.texts.pageControlBodyArsenalBlocksExchangeTitle,
                   stata_1_Name: context.texts.pageControlBodyArsenalBlocksExchangeStata_1_Name,
@@ -35,7 +35,7 @@ class ArsenalBlocks extends StatelessWidget {
                 )
               ),
               Expanded (
-                child: Block (
+                child: ArsenalBlock (
                   type: ArsenalBlockAccent.decentralization,
                   title: context.texts.pageControlBodyArsenalBlocksDecentralizationTitle,
                   stata_1_Name: context.texts.pageControlBodyArsenalBlocksDecentralizationStata_1_Name,
@@ -46,7 +46,7 @@ class ArsenalBlocks extends StatelessWidget {
               )
             ]
           ),
-          Block (
+          ArsenalBlock (
             type: ArsenalBlockAccent.spam,
             title: context.texts.pageControlBodyArsenalBlocksSpamTitle,
             stata_1_Name: context.texts.pageControlBodyArsenalBlocksSpamStata_1_Name,

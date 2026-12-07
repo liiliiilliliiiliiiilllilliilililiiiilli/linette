@@ -96,7 +96,7 @@ class LinerTextField extends HookWidget {
 
     final void Function () updateVisibility = useCallback (() {
 
-      final bool shouldShow = focusNode.hasFocus || isMenuOpen.value;
+      final bool shouldShow = (focusNode.hasFocus || isMenuOpen.value);
 
 
       onActiveChanged?.call (shouldShow);
@@ -118,6 +118,7 @@ class LinerTextField extends HookWidget {
             fadeController.forward ();
 
           }
+
 
           return;
 
@@ -156,6 +157,7 @@ class LinerTextField extends HookWidget {
       else {
 
         showDelayTimer.value?.cancel ();
+
         showDelayTimer.value = null;
 
 
@@ -181,7 +183,7 @@ class LinerTextField extends HookWidget {
           }
 
 
-          if ((!focusNode.hasFocus) && (!isMenuOpen.value)) {
+          if (!focusNode.hasFocus && !isMenuOpen.value) {
 
             filterOptionsController.hide ();
 
@@ -274,6 +276,9 @@ class LinerTextField extends HookWidget {
     }, [focusNode, updateVisibility]);
 
 
+    final bool ignoring = ((fadeController.status == AnimationStatus.reverse) || (fadeController.isDismissed));
+
+
     return (
 
       OverlayPortal (
@@ -293,7 +298,7 @@ class LinerTextField extends HookWidget {
                   builder: (BuildContext context, Widget? child) {
                     return (
                       IgnorePointer (
-                        ignoring: (fadeController.status == AnimationStatus.reverse) || (fadeController.isDismissed),
+                        ignoring: ignoring,
                         child: FadeTransition (
                           opacity: fadeAnimation,
                           child: child

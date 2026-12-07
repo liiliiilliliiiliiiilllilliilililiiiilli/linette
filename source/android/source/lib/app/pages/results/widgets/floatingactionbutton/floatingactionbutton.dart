@@ -48,24 +48,21 @@ class FloatingActionButtonComponent extends HookWidget {
 
 
     final bool ignoring;
-
     final double opacity;
 
 
     switch (isVisible) {
 
-      case (true) :
+      case true:
 
         ignoring = false;
-
         opacity = 1;
 
         break;
 
-      case (false) :
+      case false:
 
         ignoring = true;
-
         opacity = 0;
 
         break;
@@ -74,24 +71,21 @@ class FloatingActionButtonComponent extends HookWidget {
 
 
     final String text;
-
     final double angle;
 
 
     switch (wasToTop.value) {
 
-      case (true) :
+      case true:
 
         text = context.texts.pageResultsFloatingActionButtonUp;
-
         angle = -90;
 
         break;
 
-      case (false) :
+      case false:
 
         text = context.texts.pageResultsFloatingActionButtonDown;
-
         angle = 90;
 
         break;

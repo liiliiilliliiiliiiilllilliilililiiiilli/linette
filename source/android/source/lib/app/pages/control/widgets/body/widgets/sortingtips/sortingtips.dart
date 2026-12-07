@@ -24,7 +24,7 @@ class SortingTips extends HookWidget {
       (state.value) ? (
         const Tips ()
       ) : (
-        const ActionTipComponent ()
+        const ActionComponent ()
       )
 
     );

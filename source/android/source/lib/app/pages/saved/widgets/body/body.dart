@@ -1,19 +1,18 @@
 // Saved page - Body
 
 import 'package:flutter/material.dart';
-import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/widgets/swiper/swiper.dart';
-import 'widgets/hint/hint.dart';
-import 'widgets/stats/stats.dart';
+import 'package:linette/app/widgets/hint/hint.dart';
+import 'package:linette/app/widgets/stats/stats.dart';
 import 'widgets/action/action.dart';
 import 'widgets/liner/liner.dart';
 // import 'widgets/main/main.dart';
 
 
 
-class BodyComponent extends HookWidget {
+class BodyComponent extends StatelessWidget {
 
   final ScrollController scrollController;
 

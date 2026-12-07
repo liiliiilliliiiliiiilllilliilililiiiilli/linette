@@ -1,7 +1,7 @@
 // Results page - Body
 
 import 'package:flutter/material.dart';
-import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/hooks/usescrollreveal/usescrollreveal.dart';
@@ -12,7 +12,7 @@ import 'package:linette/app/widgets/swiper/swiper.dart';
 
 
 
-class BodyComponent extends HookConsumerWidget {
+class BodyComponent extends HookWidget {
 
   final ScrollController scrollController;
 
@@ -23,9 +23,9 @@ class BodyComponent extends HookConsumerWidget {
   });
 
 
-  @override Widget build (BuildContext context, WidgetRef ref) {
+  @override Widget build (BuildContext context) {
 
-    final AnimationController linerReveal = useScrollReveal (scrollController);
+    final AnimationController scrollReveal = useScrollReveal (scrollController);
 
 
     void onSwipeLeft () {
@@ -51,7 +51,7 @@ class BodyComponent extends HookConsumerWidget {
                 height: 16
               ),
               SizeTransition (
-                sizeFactor: linerReveal,
+                sizeFactor: scrollReveal,
                 child: const Padding (
                   padding: EdgeInsets.only (
                     bottom: 16

@@ -27,6 +27,7 @@ class ConfirmationAccountExitWindow extends ConsumerWidget {
 
     }
 
+
     void actionRightOnPress () {
 
       context.methods.freeze (ref);
