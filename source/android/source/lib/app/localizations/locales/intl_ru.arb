@@ -195,7 +195,14 @@
 	"windowHintAction": "Ок",
 
 	"windowConfirmationConnectionsDelitionTitle": "Подтвердите",
-	"windowConfirmationConnectionsDelitionBody": "Из хранилища будет удалено множество подключений (14).",
+	"windowConfirmationConnectionsDelitionBody": "Из хранилища будет удалено множество подключений ({num}).",
+	"@windowConfirmationConnectionsDelitionBody": {
+		"placeholders": {
+			"num": {
+				"type": "int"
+			}
+		}
+	},
 	"windowConfirmationConnectionsDelitionActionLeft": "Отмена",
 	"windowConfirmationConnectionsDelitionActionRight": "Удалить",
 

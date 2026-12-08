@@ -14,13 +14,15 @@ class Stats extends StatelessWidget {
   final String parameters;
   final Quality firstParameterQuality;
   final String price;
+  final bool isChoosing;
 
 
   const Stats ({
     super.key,
     required this.parameters,
     required this.firstParameterQuality,
-    required this.price
+    required this.price,
+    required this.isChoosing
   });
 
 
@@ -55,7 +57,6 @@ class Stats extends StatelessWidget {
     return (
 
       Row (
-        spacing: 16,
         children: [
           Column (
             crossAxisAlignment: CrossAxisAlignment.end,
@@ -80,13 +81,37 @@ class Stats extends StatelessWidget {
               )
             ]
           ),
-          SvgPicture.asset (
-            context.icons.buttonAppBarBack,
-            width: 12.5,
-            height: 12.5,
-            colorFilter: ColorFilter.mode (
-              context.colors.connectionIconRight,
-              BlendMode.srcIn
+          AnimatedSize (
+            duration: const Duration (
+              milliseconds: 150
+            ),
+            curve: Curves.easeOut,
+            alignment: Alignment.centerRight,
+            child: AnimatedSwitcher (
+              duration: const Duration (
+                milliseconds: 128
+              ),
+              child: (isChoosing) ? (
+                const SizedBox.shrink (
+                  key: ValueKey ('hidden')
+                )
+              ) : (
+                Padding (
+                  key: const ValueKey ('icon'),
+                  padding: const EdgeInsets.only (
+                    left: 16
+                  ),
+                  child: SvgPicture.asset (
+                    context.icons.buttonAppBarBack,
+                    width: 12.5,
+                    height: 12.5,
+                    colorFilter: ColorFilter.mode (
+                      context.colors.connectionIconRight,
+                      BlendMode.srcIn
+                    )
+                  )
+                )
+              )
             )
           )
         ]

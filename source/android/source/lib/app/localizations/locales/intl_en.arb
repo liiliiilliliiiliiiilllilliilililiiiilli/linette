@@ -195,7 +195,14 @@
 	"windowHintAction": "Ok",
 
 	"windowConfirmationConnectionsDelitionTitle": "Confirm",
-	"windowConfirmationConnectionsDelitionBody": "Multiple connections (14) will be deleted from storage.",
+	"windowConfirmationConnectionsDelitionBody": "Multiple connections ({num}) will be deleted from storage.",
+	"@windowConfirmationConnectionsDelitionBody": {
+		"placeholders": {
+			"num": {
+				"type": "int"
+			}
+		}
+	},
 	"windowConfirmationConnectionsDelitionActionLeft": "Cancel",
 	"windowConfirmationConnectionsDelitionActionRight": "Delete",
 

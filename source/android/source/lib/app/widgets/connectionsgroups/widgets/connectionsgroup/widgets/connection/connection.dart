@@ -5,9 +5,11 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/methods/methods.dart';
+import 'package:linette/app/hooks/useconnectionsgroupschoose/useconnectionsgroupschoose.dart';
 import 'package:linette/app/pages/home/home.dart';
 import 'package:linette/app/widgets/presser/presser.dart';
 import 'package:linette/app/widgets/presseranimator/presseranimator.dart';
+import 'package:linette/app/widgets/choosebox/choosebox.dart';
 import 'widgets/credentials/credentials.dart';
 import 'widgets/stats/stats.dart';
 import 'widgets/stats/models/quality/quality.dart';
@@ -38,7 +40,24 @@ class Connection extends HookConsumerWidget {
     final ValueNotifier <bool> isPressed = useState (false);
 
 
+    final ConnectionsGroupsChoose choose = ConnectionsGroupsChooseScope.of (context);
+
+    final ConnectionsGroupsChooseTarget target = ConnectionsGroupsChooseTarget.of (context);
+
+
+    useListenable (choose);
+
+
     void onPress () {
+
+      if (choose.isChoosing) {
+
+        choose.toggleConnection (target.groupIndex, target.connectionIndex);
+
+        return;
+
+      }
+
 
       context.methods.freeze (ref);
 
@@ -55,35 +74,46 @@ class Connection extends HookConsumerWidget {
         child: PresserAnimator (
           isPressed: isPressed,
           scaleRate: 0.975,
-          child: Container (
-            padding: const EdgeInsets.only (
-              left: 16 + 4 - 4,
-              top: 14 - 4,
-              right: 16 + 4 - 4,
-              bottom: 14 - 4
-            ),
-            decoration: BoxDecoration (
-              border: Border.all (
-                width: 2,
-                color: context.colors.connectionBorder
+          child: Row (
+            children: [
+              ChooseBox (
+                isVisible: choose.isChoosing,
+                isSelected: choose.isConnectionChosen (target.groupIndex, target.connectionIndex)
               ),
-              borderRadius: BorderRadius.circular (16),
-              color: context.colors.connectionBack
-            ),
-            child: Row (
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              children: [
-                Credentials (
-                  flag: flag,
-                  name: country
-                ),
-                Stats (
-                  parameters: parameters,
-                  firstParameterQuality: firstParameterQuality,
-                  price: price
+              Expanded (
+                child: Container (
+                  padding: const EdgeInsets.only (
+                    left: 16 + 4 - 4,
+                    top: 14 - 4,
+                    right: 16 + 4 - 4,
+                    bottom: 14 - 4
+                  ),
+                  decoration: BoxDecoration (
+                    border: Border.all (
+                      width: 2,
+                      color: context.colors.connectionBorder
+                    ),
+                    borderRadius: BorderRadius.circular (16),
+                    color: context.colors.connectionBack
+                  ),
+                  child: Row (
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    children: [
+                      Credentials (
+                        flag: flag,
+                        name: country
+                      ),
+                      Stats (
+                        parameters: parameters,
+                        firstParameterQuality: firstParameterQuality,
+                        price: price,
+                        isChoosing: choose.isChoosing
+                      )
+                    ]
+                  )
                 )
-              ]
-            )
+              )
+            ]
           )
         )
       )

@@ -94,48 +94,6 @@ class BodyComponent extends StatelessWidget {
                     price: context.texts.pageSavedBodyConnectionGroups_2_Connection_3_Price
                   )
                 ]
-              ),
-              ConnectionsGroup (
-                userAva: context.icons.connectionsGroup_2_Ava,
-                userName: context.texts.pageSavedBodyConnectionGroups_2_UserName,
-                userSubscribers: context.texts.pageSavedBodyConnectionGroups_2_UserSubscribers,
-                connections: [
-                  Connection (
-                    flag: context.icons.connectionFlagGermany,
-                    country: context.texts.pageSavedBodyConnectionGroups_2_Connection_1_Country,
-                    parameters: context.texts.pageSavedBodyConnectionGroups_2_Connection_1_Parameters,
-                    firstParameterQuality: Quality.good,
-                    price: context.texts.pageSavedBodyConnectionGroups_2_Connection_1_Price
-                  ),
-                  Connection (
-                    flag: context.icons.connectionFlagGermany,
-                    country: context.texts.pageSavedBodyConnectionGroups_2_Connection_3_Country,
-                    parameters: context.texts.pageSavedBodyConnectionGroups_2_Connection_3_Parameters,
-                    firstParameterQuality: Quality.bad,
-                    price: context.texts.pageSavedBodyConnectionGroups_2_Connection_3_Price
-                  )
-                ]
-              ),
-              ConnectionsGroup (
-                userAva: context.icons.connectionsGroup_2_Ava,
-                userName: context.texts.pageSavedBodyConnectionGroups_2_UserName,
-                userSubscribers: context.texts.pageSavedBodyConnectionGroups_2_UserSubscribers,
-                connections: [
-                  Connection (
-                    flag: context.icons.connectionFlagGermany,
-                    country: context.texts.pageSavedBodyConnectionGroups_2_Connection_1_Country,
-                    parameters: context.texts.pageSavedBodyConnectionGroups_2_Connection_1_Parameters,
-                    firstParameterQuality: Quality.good,
-                    price: context.texts.pageSavedBodyConnectionGroups_2_Connection_1_Price
-                  ),
-                  Connection (
-                    flag: context.icons.connectionFlagGermany,
-                    country: context.texts.pageSavedBodyConnectionGroups_2_Connection_3_Country,
-                    parameters: context.texts.pageSavedBodyConnectionGroups_2_Connection_3_Parameters,
-                    firstParameterQuality: Quality.bad,
-                    price: context.texts.pageSavedBodyConnectionGroups_2_Connection_3_Price
-                  )
-                ]
               )
             ]
           )

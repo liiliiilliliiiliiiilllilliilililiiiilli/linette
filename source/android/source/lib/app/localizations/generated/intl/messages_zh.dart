@@ -28,6 +28,8 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m3(num) => "${num} 位订阅者";
 
+  static String m4(num) => "将从存储中删除多个连接（${num}个）。";
+
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
     "appTitle": MessageLookupByLibrary.simpleMessage("Linette"),
@@ -486,8 +488,7 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("取消"),
     "windowConfirmationConnectionsDelitionActionRight":
         MessageLookupByLibrary.simpleMessage("删除"),
-    "windowConfirmationConnectionsDelitionBody":
-        MessageLookupByLibrary.simpleMessage("将从存储中删除多个连接（14个）。"),
+    "windowConfirmationConnectionsDelitionBody": m4,
     "windowConfirmationConnectionsDelitionTitle":
         MessageLookupByLibrary.simpleMessage("请确认"),
     "windowFeedbackAction": MessageLookupByLibrary.simpleMessage("确定"),

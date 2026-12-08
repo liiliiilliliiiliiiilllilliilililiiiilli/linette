@@ -341,7 +341,9 @@ class TextFieldComponent extends HookWidget {
                             IgnorePointer (
                               ignoring: !isIconFirstVisible,
                               child: AnimatedSwitcher (
-                                duration: const Duration (milliseconds: 128),
+                                duration: const Duration (
+                                  milliseconds: 128
+                                ),
                                 switchInCurve: Curves.easeOut,
                                 switchOutCurve: Curves.easeIn,
                                 child: (isIconFirstVisible) ? (
@@ -365,7 +367,9 @@ class TextFieldComponent extends HookWidget {
                                                     ? context.colors.textFieldIconActive
                                                     : context.colors.textFieldIcon
                                                 ),
-                                                duration: const Duration (milliseconds: 128),
+                                                duration: const Duration (
+                                                  milliseconds: 128
+                                                ),
                                                 curve: Curves.easeOut,
                                                 builder: (BuildContext context, Color? color, Widget? child) {
                                                   return (

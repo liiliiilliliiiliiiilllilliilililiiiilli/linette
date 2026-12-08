@@ -33,11 +33,20 @@ class BottomComponent extends HookConsumerWidget {
     final ValueNotifier <bool> isPressed_2 = useState (false);
 
 
-    void onPress () {
+    void onPressLeft () {
 
       context.methods.freeze (ref);
 
-      context.methods.navigateBack (context);
+      actionLeft?.onPress ();
+
+    }
+
+
+    void onPressRight () {
+
+      context.methods.freeze (ref);
+
+      actionRight.onPress ();
 
     }
 
@@ -75,7 +84,7 @@ class BottomComponent extends HookConsumerWidget {
               child: IgnorePointer (
                 ignoring: actionLeft!.isDisabled,
                 child: Presser (
-                  onPress: onPress,
+                  onPress: onPressLeft,
                   isPressed: isPressed_1,
                   child: PresserAnimator (
                     isPressed: isPressed_1,
@@ -105,7 +114,7 @@ class BottomComponent extends HookConsumerWidget {
               child: IgnorePointer (
                 ignoring: actionRight.isDisabled,
                 child: Presser (
-                  onPress: onPress,
+                  onPress: onPressRight,
                   isPressed: isPressed_2,
                   child: PresserAnimator (
                     isPressed: isPressed_2,
@@ -137,7 +146,7 @@ class BottomComponent extends HookConsumerWidget {
         IgnorePointer (
           ignoring: actionRight.isDisabled,
           child: Presser (
-            onPress: onPress,
+            onPress: onPressRight,
             isPressed: isPressed_2,
             child: PresserAnimator (
               isPressed: isPressed_2,

@@ -28,6 +28,9 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m3(num) => "${num} абонентов";
 
+  static String m4(num) =>
+      "Из хранилища будет удалено множество подключений (${num}).";
+
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
     "appTitle": MessageLookupByLibrary.simpleMessage("Linette"),
@@ -542,10 +545,7 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("Отмена"),
     "windowConfirmationConnectionsDelitionActionRight":
         MessageLookupByLibrary.simpleMessage("Удалить"),
-    "windowConfirmationConnectionsDelitionBody":
-        MessageLookupByLibrary.simpleMessage(
-          "Из хранилища будет удалено множество подключений (14).",
-        ),
+    "windowConfirmationConnectionsDelitionBody": m4,
     "windowConfirmationConnectionsDelitionTitle":
         MessageLookupByLibrary.simpleMessage("Подтвердите"),
     "windowFeedbackAction": MessageLookupByLibrary.simpleMessage("Ок"),

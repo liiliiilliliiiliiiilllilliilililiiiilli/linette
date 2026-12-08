@@ -11,11 +11,13 @@ import 'package:linette/app/modules/icons/icons.dart';
 class Stats extends StatelessWidget {
 
   final String subscribers;
+  final bool isChoosing;
 
 
   const Stats ({
     super.key,
-    required this.subscribers
+    required this.subscribers,
+    required this.isChoosing
   });
 
 
@@ -24,7 +26,6 @@ class Stats extends StatelessWidget {
     return (
 
       Row (
-        spacing: 16,
         children: [
           Text (
             subscribers,
@@ -35,13 +36,37 @@ class Stats extends StatelessWidget {
               color: context.colors.connectionUserStats
             )
           ),
-          SvgPicture.asset (
-            context.icons.textFileldActionSearch,
-            width: 14,
-            height: 14,
-            colorFilter: ColorFilter.mode (
-              context.colors.connectionUserIconRight,
-              BlendMode.srcIn
+          AnimatedSize (
+            duration: const Duration (
+              milliseconds: 150
+            ),
+            curve: Curves.easeOut,
+            alignment: Alignment.centerRight,
+            child: AnimatedSwitcher (
+              duration: const Duration (
+                milliseconds: 128
+              ),
+              child: (isChoosing) ? (
+                const SizedBox.shrink (
+                  key: ValueKey ('hidden')
+                )
+              ) : (
+                Padding (
+                  key: const ValueKey ('icon'),
+                  padding: const EdgeInsets.only (
+                    left: 16
+                  ),
+                  child: SvgPicture.asset (
+                    context.icons.textFileldActionSearch,
+                    width: 14,
+                    height: 14,
+                    colorFilter: ColorFilter.mode (
+                      context.colors.connectionUserIconRight,
+                      BlendMode.srcIn
+                    )
+                  )
+                )
+              )
             )
           )
         ]

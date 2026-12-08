@@ -1,12 +1,14 @@
 // Connections groups global widget
 
 import 'package:flutter/material.dart';
+import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:linette/app/modules/colors/colors.dart';
+import 'package:linette/app/hooks/useconnectionsgroupschoose/useconnectionsgroupschoose.dart';
 import 'widgets/connectionsgroup/connectionsgroup.dart';
 
 
 
-class ConnectionsGroups extends StatelessWidget {
+class ConnectionsGroups extends HookWidget {
 
   final ScrollController scrollController;
   final List <ConnectionsGroup> groups;
@@ -22,8 +24,8 @@ class ConnectionsGroups extends StatelessWidget {
     required this.groups,
     this.headerScrolling,
     this.headerPinned,
-    this.pinnedHeight = 88 + 8 * 1,  // Высота самого HeaderPinned (Liner + 8 + ListActions)
-    this.pinnedTopPadding = 12  // Отступ над Liner, когда он прилеплен
+    this.pinnedHeight = 88 + 8,
+    this.pinnedTopPadding = 12
   });
 
 
@@ -32,126 +34,151 @@ class ConnectionsGroups extends StatelessWidget {
     const double shadowHeight = 14;
 
 
+    final int totalCount = groups.fold <int> (0, (int sum, ConnectionsGroup group) {
+
+      return sum + group.connections.length;
+
+    });
+
+
+    final ConnectionsGroupsChoose choose = useConnectionsGroupsChoose (totalCount);
+
+
     return (
 
-      Stack (
-        fit: StackFit.expand,
-        children: [
-          CustomScrollView (
-            controller: scrollController,
-            slivers: [
-              const SliverToBoxAdapter (
-                child: SizedBox (
-                  height: 20
-                )
-              ),
-              if (headerScrolling != null) (
-                SliverToBoxAdapter (
-                  child: headerScrolling
-                )
-              ),
-              if (headerPinned != null) (
-                SliverPersistentHeader (
-                  pinned: true,
-                  delegate: _PinnedHeaderDelegate (
-                    height: pinnedTopPadding + pinnedHeight + shadowHeight,
-                    child: Column (
-                      children: [
-                        Container (
-                          padding: EdgeInsets.only (
-                            top: pinnedTopPadding
-                          ),
-                          color: context.colors.bodyBack,
-                          child: headerPinned
-                        ),
-                        Container (
-                          height: shadowHeight,
-                          decoration: BoxDecoration (
-                            gradient: LinearGradient (
-                              begin: Alignment.topCenter,
-                              end: Alignment.bottomCenter,
-                              colors: [
-                                context.colors.bodyBack,
-                                context.colors.bodyBack.withAlpha (0)
-                              ]
+      PopScope (
+        canPop: !choose.isChoosing,
+        onPopInvokedWithResult: (bool didPop, Object? result) {
+          if (didPop) {
+            return;
+          }
+          choose.finish ();
+        },
+        child: ConnectionsGroupsChooseScope (
+          choose: choose,
+          child: Stack (
+            fit: StackFit.expand,
+            children: [
+              CustomScrollView (
+                controller: scrollController,
+                slivers: [
+                  const SliverToBoxAdapter (
+                    child: SizedBox (
+                      height: 20
+                    )
+                  ),
+                  if (headerScrolling != null) (
+                    SliverToBoxAdapter (
+                      child: headerScrolling
+                    )
+                  ),
+                  if (headerPinned != null) (
+                    SliverPersistentHeader (
+                      pinned: true,
+                      delegate: _PinnedHeaderDelegate (
+                        height: pinnedTopPadding + pinnedHeight + shadowHeight,
+                        child: Column (
+                          children: [
+                            Container (
+                              padding: EdgeInsets.only (
+                                top: pinnedTopPadding
+                              ),
+                              color: context.colors.bodyBack,
+                              child: headerPinned
+                            ),
+                            Container (
+                              height: shadowHeight,
+                              decoration: BoxDecoration (
+                                gradient: LinearGradient (
+                                  begin: Alignment.topCenter,
+                                  end: Alignment.bottomCenter,
+                                  colors: [
+                                    context.colors.bodyBack,
+                                    context.colors.bodyBack.withAlpha (0)
+                                  ]
+                                )
+                              )
                             )
-                          )
+                          ]
                         )
-                      ]
+                      )
+                    )
+                  ),
+                  SliverPadding (
+                    padding: const EdgeInsets.symmetric (
+                      horizontal: 8
+                    ),
+                    sliver: SliverList (
+                      delegate: SliverChildBuilderDelegate (
+                        (BuildContext context, int index) {
+                          return (
+                            Padding (
+                              padding: EdgeInsets.only (
+                                bottom: (index == (groups.length - 1))
+                                  ? 0
+                                  : 16
+                              ),
+                              child: ConnectionsGroupIndex (
+                                groupIndex: index,
+                                child: groups [index]
+                              )
+                            )
+                          );
+                        },
+                        childCount: groups.length
+                      )
+                    )
+                  ),
+                  const SliverToBoxAdapter (
+                    child: SizedBox (
+                      height: 40 + 7.5 * 2 + 16 * 2
+                    )
+                  )
+                ]
+              ),
+              Positioned (
+                height: 14,
+                top: -1,
+                left: 0,
+                right: 0,
+                child: IgnorePointer (
+                  child: Container (
+                    decoration: BoxDecoration (
+                      gradient: LinearGradient (
+                        begin: Alignment.topCenter,
+                        end: Alignment.bottomCenter,
+                        colors: [
+                          context.colors.bodyBack,
+                          context.colors.bodyBack.withAlpha (0)
+                        ]
+                      )
                     )
                   )
                 )
               ),
-              SliverPadding (
-                padding: const EdgeInsets.symmetric (
-                  horizontal: 8
-                ),
-                sliver: SliverList (
-                  delegate: SliverChildBuilderDelegate (
-                    (BuildContext context, int index) {
-                      return (
-                        Padding (
-                          padding: EdgeInsets.only (
-                            bottom: (index == groups.length - 1)
-                              ? 0
-                              : 16
-                          ),
-                          child: groups [index]
-                        )
-                      );
-                    },
-                    childCount: groups.length
+              Positioned (
+                height: 14,
+                left: 0,
+                right: 0,
+                bottom: 0,
+                child: IgnorePointer (
+                  child: Container (
+                    decoration: BoxDecoration (
+                      gradient: LinearGradient (
+                        begin: Alignment.bottomCenter,
+                        end: Alignment.topCenter,
+                        colors: [
+                          context.colors.bodyBack,
+                          context.colors.bodyBack.withAlpha (0)
+                        ]
+                      )
+                    )
                   )
-                )
-              ),
-              const SliverToBoxAdapter (
-                child: SizedBox (
-                  height: 40 + 7.5 * 2 + 16 * 2
                 )
               )
             ]
-          ),
-          Positioned (
-            height: 14,
-            top: -1,
-            left: 0,
-            right: 0,
-            child: IgnorePointer (
-              child: Container (
-                decoration: BoxDecoration (
-                  gradient: LinearGradient (
-                    begin: Alignment.topCenter,
-                    end: Alignment.bottomCenter,
-                    colors: [
-                      context.colors.bodyBack,
-                      context.colors.bodyBack.withAlpha (0)
-                    ]
-                  )
-                )
-              )
-            )
-          ),
-          Positioned (
-            height: 14,
-            left: 0,
-            right: 0,
-            bottom: 0,
-            child: IgnorePointer (
-              child: Container (
-                decoration: BoxDecoration (
-                  gradient: LinearGradient (
-                    begin: Alignment.bottomCenter,
-                    end: Alignment.topCenter,
-                    colors: [
-                      context.colors.bodyBack,
-                      context.colors.bodyBack.withAlpha (0)
-                    ]
-                  )
-                )
-              )
-            )
           )
-        ]
+        )
       )
 
     );

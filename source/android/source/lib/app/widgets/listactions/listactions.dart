@@ -2,8 +2,12 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:linette/app/modules/icons/icons.dart';
+import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/modules/texts/texts.dart';
+import 'package:linette/app/hooks/useconnectionsgroupschoose/useconnectionsgroupschoose.dart';
+import 'package:linette/app/windows/confirmationconnectionsdelition/confirmationconnectionsdelition.dart';
 import 'package:linette/app/widgets/textbutton/textbutton.dart';
 import 'package:linette/app/widgets/textbutton/models/icons/icons.dart';
 import 'package:linette/app/widgets/textbutton/models/color/color.dart';
@@ -19,21 +23,49 @@ class ListActions extends HookWidget {
 
   @override Widget build (BuildContext context) {
 
-    final ValueNotifier <bool> chossing = useState (false);
-
-    final ValueNotifier <int> numChooses = useState (14);
+    final ConnectionsGroupsChoose choose = ConnectionsGroupsChooseScope.of (context);
 
 
-    onPresLeft () {
+    useListenable (choose);
 
-      chossing.value = !chossing.value;
+
+    void onPresLeft () {
+
+      choose.toggleChoosing ();
 
     }
 
 
-    onPresRight () {
+    Future <void> onPressRight () async {
 
-      return;
+      final BuildContext contextRoot = Navigator.of (context, rootNavigator: true).context;
+
+      final ProviderContainer container = ProviderScope.containerOf (contextRoot);
+
+
+      bool isConfirmed = false;
+
+
+      await context.methods.openWindow (
+        context,
+        container,
+        window: ConfirmationConnectionsDelitionWindow (
+          chooseCount: choose.deletionCount,
+          onConfirm: () {
+            isConfirmed = true;
+          }
+        )
+      );
+
+
+      if (!isConfirmed || !context.mounted) {
+
+        return;
+
+      }
+
+
+      choose.finish ();
 
     }
 
@@ -43,7 +75,7 @@ class ListActions extends HookWidget {
     final String iconLeft;
 
 
-    switch (chossing.value) {
+    switch (choose.isChoosing) {
 
       case false:
 
@@ -57,7 +89,7 @@ class ListActions extends HookWidget {
 
         textLeft = context.texts.pageSavedBodyListActionLeftActive;
         iconLeft = context.icons.savedConnectionsListActionLeftActive;
-        textRight = context.texts.pageSavedBodyListActionRightActive (numChooses.value);
+        textRight = context.texts.pageSavedBodyListActionRightActive (choose.count);
 
         break;
 
@@ -70,31 +102,36 @@ class ListActions extends HookWidget {
         padding: const EdgeInsets.symmetric (
           horizontal: 8 * 3
         ),
-        child: Row (
-          mainAxisAlignment: MainAxisAlignment.spaceBetween,
-          children: [
-            TextButtonComponent (
-              colorAccent: TextButtonColor.grey,
-              textLeft,
-              onPress: onPresLeft,
-              icons: TextButtonIcons (
-                left: TextButtonIcon (
-                  iconLeft,
-                  size: 15.5
+        child: SizedBox (
+          height: 40,
+          child: Row (
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            children: [
+              TextButtonComponent (
+                colorAccent: TextButtonColor.grey,
+                textLeft,
+                onPress: onPresLeft,
+                icons: TextButtonIcons (
+                  left: TextButtonIcon (
+                    iconLeft,
+                    size: 15.5
+                  )
+                )
+              ),
+              if (!choose.isChoosing || (choose.count > 0)) (
+                TextButtonComponent (
+                  textRight,
+                  onPress: onPressRight,
+                  icons: TextButtonIcons (
+                    left: TextButtonIcon (
+                      context.icons.savedConnectionsListActionRight,
+                      size: 15.5
+                    )
+                  )
                 )
               )
-            ),
-            TextButtonComponent (
-              textRight,
-              onPress: onPresRight,
-              icons: TextButtonIcons (
-                left: TextButtonIcon (
-                  context.icons.savedConnectionsListActionRight,
-                  size: 15.5
-                )
-              )
-            )
-          ]
+            ]
+          )
         )
       )
 

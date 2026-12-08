@@ -39,7 +39,9 @@ extension TransitToPageExtension on AppMethods {
         context,
         PageRouteBuilder (
           pageBuilder: (context, animation, secondaryAnimation) => page,
-          transitionDuration: const Duration (milliseconds: 750),
+          transitionDuration: const Duration (
+            milliseconds: 750
+          ),
           transitionsBuilder: (context, animation, secondaryAnimation, child) {
 
             return (

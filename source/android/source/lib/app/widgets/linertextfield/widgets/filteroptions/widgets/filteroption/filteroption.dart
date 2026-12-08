@@ -113,7 +113,9 @@ class FilterOption extends HookConsumerWidget {
                 spacing: 8,
                 children: [
                   AnimatedDefaultTextStyle (
-                    duration: const Duration (milliseconds: 128),
+                    duration: const Duration (
+                      milliseconds: 128
+                    ),
                     curve: Curves.easeOut,
                     style: TextStyle (
                       fontWeight: FontWeight.w500,
@@ -127,7 +129,9 @@ class FilterOption extends HookConsumerWidget {
                     tween: ColorTween (
                       end: colorIcon
                     ),
-                    duration: const Duration (milliseconds: 128),
+                    duration: const Duration (
+                      milliseconds: 128
+                    ),
                     curve: Curves.easeOut,
                     builder: (BuildContext context, Color? color, Widget? child) {
                       return (

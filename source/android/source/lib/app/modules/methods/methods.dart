@@ -12,6 +12,7 @@ export 'extensions/iscurrentpageactive/iscurrentpageactive.dart';
 export 'extensions/isdraweropened/isdraweropened.dart';
 export 'extensions/navigateback/navigateback.dart';
 export 'extensions/navigatebackuntil/navigatebackuntil.dart';
+export 'extensions/navigatemaybeback/navigatemaybeback.dart';
 export 'extensions/navigateto/navigateto.dart';
 export 'extensions/opendrawer/opendrawer.dart';
 export 'extensions/openlink/openlink.dart';

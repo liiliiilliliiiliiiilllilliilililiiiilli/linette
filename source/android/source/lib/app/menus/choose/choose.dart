@@ -52,7 +52,7 @@ class ChooseMenu extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 spacing: 14 - 10,
                 children: [
-                  for (int index = 0; index < choices.length; index ++) ... [
+                  for (int index = 0; index < choices.length; index++) ... [
                     choices [index],
                     if (index < choices.length - 1) (
                       const Separator ()

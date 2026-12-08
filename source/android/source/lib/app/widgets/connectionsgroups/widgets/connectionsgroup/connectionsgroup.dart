@@ -3,6 +3,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:linette/app/modules/texts/texts.dart';
+import 'package:linette/app/hooks/useconnectionsgroupschoose/useconnectionsgroupschoose.dart';
 import 'widgets/user/user.dart';
 import 'widgets/connection/connection.dart';
 import 'widgets/action/action.dart';
@@ -27,6 +28,12 @@ class ConnectionsGroup extends HookWidget {
 
 
 	@override Widget build (BuildContext context) {
+
+		final ConnectionsGroupsChoose choose = ConnectionsGroupsChooseScope.of (context);
+
+
+		useListenable (choose);
+
 
 		final int initialConnectionsAmount = (connections.length == 4)
       ? 4
@@ -56,46 +63,53 @@ class ConnectionsGroup extends HookWidget {
 					User (
 						ava: userAva,
 						name: userName,
-						subscribers: userSubscribers
+						subscribers: userSubscribers,
+            groupIndex: ConnectionsGroupIndex.of (context),
+            connectionCount: connections.length
 					),
-					Padding (
-						padding: const EdgeInsets.symmetric (
-							horizontal: 16
+					AnimatedPadding (
+						padding: EdgeInsets.only (
+							left: 16,
+							right: choose.isChoosing ? 0 : 16
 						),
+						duration: const Duration (milliseconds: 200),
+						curve: Curves.easeOut,
 						child: AnimatedSize (
-							duration: const Duration (
-								milliseconds: 300
-							),
+							duration: const Duration (milliseconds: 300),
 							curve: Curves.easeInOutCubic,
 							alignment: Alignment.topCenter,
 							clipBehavior: Clip.hardEdge,
-              child: Column (
-                crossAxisAlignment: CrossAxisAlignment.end,
-                spacing: 8,
-                children: [
-                  for (int index = 0; index < visibleConnections.length; index ++) (
-                    (index < initialConnectionsAmount) ? (
-                      visibleConnections [index]
-                    ) : (
-                      TweenAnimationBuilder <double> (
-                        key: ValueKey (index),
-                        tween: Tween (
-                          begin: 0,
-                          end: 1
-                        ),
-                        duration: const Duration (
-                          milliseconds: 350
-                        ),
-                        curve: Curves.easeOut,
-                        builder: (BuildContext context, double value, Widget? child) {
-                          return (
-                            Opacity (
-                              opacity: value,
-                              child: child
-                            )
-                          );
-                        },
-                        child: visibleConnections [index]
+							child: Column (
+								crossAxisAlignment: CrossAxisAlignment.end,
+								spacing: 8,
+								children: [
+                  for (int index = 0; index < visibleConnections.length; index++) (
+                    ConnectionsGroupsChooseTarget (
+                      groupIndex: ConnectionsGroupIndex.of (context),
+                      connectionIndex: index,
+                      child: (index < initialConnectionsAmount) ? (
+                        visibleConnections [index]
+                      ) : (
+                        TweenAnimationBuilder <double> (
+                          key: ValueKey (index),
+                          tween: Tween (
+                            begin: 0,
+                            end: 1
+                          ),
+                          duration: const Duration (
+                            milliseconds: 350
+                          ),
+                          curve: Curves.easeOut,
+                          builder: (BuildContext context, double value, Widget? child) {
+                            return (
+                              Opacity (
+                                opacity: value,
+                                child: child
+                              )
+                            );
+                          },
+                          child: visibleConnections [index]
+                        )
                       )
                     )
                   ),

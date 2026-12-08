@@ -28,6 +28,9 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m3(num) => "${num} subscribers";
 
+  static String m4(num) =>
+      "Multiple connections (${num}) will be deleted from storage.";
+
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
     "appTitle": MessageLookupByLibrary.simpleMessage("Linette"),
@@ -540,10 +543,7 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("Cancel"),
     "windowConfirmationConnectionsDelitionActionRight":
         MessageLookupByLibrary.simpleMessage("Delete"),
-    "windowConfirmationConnectionsDelitionBody":
-        MessageLookupByLibrary.simpleMessage(
-          "Multiple connections (14) will be deleted from storage.",
-        ),
+    "windowConfirmationConnectionsDelitionBody": m4,
     "windowConfirmationConnectionsDelitionTitle":
         MessageLookupByLibrary.simpleMessage("Confirm"),
     "windowFeedbackAction": MessageLookupByLibrary.simpleMessage("Ok"),

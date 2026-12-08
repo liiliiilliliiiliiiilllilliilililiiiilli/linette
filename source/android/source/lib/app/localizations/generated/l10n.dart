@@ -1685,13 +1685,13 @@ class Texts {
     );
   }
 
-  /// `Multiple connections (14) will be deleted from storage.`
-  String get windowConfirmationConnectionsDelitionBody {
+  /// `Multiple connections ({num}) will be deleted from storage.`
+  String windowConfirmationConnectionsDelitionBody(int num) {
     return Intl.message(
-      'Multiple connections (14) will be deleted from storage.',
+      'Multiple connections ($num) will be deleted from storage.',
       name: 'windowConfirmationConnectionsDelitionBody',
       desc: '',
-      args: [],
+      args: [num],
     );
   }
 

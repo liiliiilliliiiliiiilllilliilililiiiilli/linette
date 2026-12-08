@@ -195,7 +195,14 @@
 	"windowHintAction": "确定",
 
 	"windowConfirmationConnectionsDelitionTitle": "请确认",
-	"windowConfirmationConnectionsDelitionBody": "将从存储中删除多个连接（14个）。",
+	"windowConfirmationConnectionsDelitionBody": "将从存储中删除多个连接（{num}个）。",
+	"@windowConfirmationConnectionsDelitionBody": {
+		"placeholders": {
+			"num": {
+				"type": "int"
+			}
+		}
+	},
 	"windowConfirmationConnectionsDelitionActionLeft": "取消",
 	"windowConfirmationConnectionsDelitionActionRight": "删除",
 

@@ -29,11 +29,11 @@ class SwiperComponent extends HookWidget {
     final ObjectRef <bool> startedWithKeyboard = useRef (false);
 
 
-    const double safeZone = 38;
+    const double safeZone = 45;
 
     final double screenWidth = context.methods.getScreenWidth (context);
 
-    final bool isKeyboardOpen = MediaQuery.viewInsetsOf (context).bottom > 0;
+    final bool isKeyboardOpen = MediaQuery.viewInsetsOf(context).bottom > 0;
 
 
     void onHorizontalDragStart (DragStartDetails details) {

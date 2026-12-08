@@ -12,16 +12,20 @@ import 'package:linette/app/widgets/window/widgets/bottom/models/action/action.d
 
 class ConfirmationConnectionsDelitionWindow extends ConsumerWidget {
 
+  final int chooseCount;
+  final void Function ()? onConfirm;
+
+
   const ConfirmationConnectionsDelitionWindow ({
-    super.key
+    super.key,
+    required this.chooseCount,
+    required this.onConfirm
   });
 
 
   @override Widget build (BuildContext context, WidgetRef ref) {
 
     void actionLeftOnPress () {
-
-      context.methods.freeze (ref);
 
       context.methods.navigateBack (context);
 
@@ -30,7 +34,7 @@ class ConfirmationConnectionsDelitionWindow extends ConsumerWidget {
 
     void actionRightOnPress () {
 
-      context.methods.freeze (ref);
+      onConfirm?.call ();
 
       context.methods.navigateBack (context);
 
@@ -48,7 +52,7 @@ class ConfirmationConnectionsDelitionWindow extends ConsumerWidget {
             vertical: 14
           ),
           child: Text (
-            context.texts.windowConfirmationConnectionsDelitionBody,
+            context.texts.windowConfirmationConnectionsDelitionBody (chooseCount),
             style: TextStyle (
               fontWeight: FontWeight.w400,
               fontSize: 16,

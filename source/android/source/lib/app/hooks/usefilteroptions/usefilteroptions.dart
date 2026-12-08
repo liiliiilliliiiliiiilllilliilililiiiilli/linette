@@ -61,7 +61,7 @@ class FilterOptionsController extends ChangeNotifier {  // Контроллер 
 
     if (choiceIndex != 0) {
 
-      for (int i = 0; i < _choicesMemory.length; i ++) {
+      for (int i = 0; i < _choicesMemory.length; i++) {
 
         _choicesMemory [i] = 0;
 
@@ -79,7 +79,7 @@ class FilterOptionsController extends ChangeNotifier {  // Контроллер 
 
     if (hasActiveFilters) {
 
-      for (int i = 0; i < _choices.length; i ++) {
+      for (int i = 0; i < _choices.length; i++) {
 
         _choicesMemory [i] = _choices [i];
 
@@ -91,7 +91,7 @@ class FilterOptionsController extends ChangeNotifier {  // Контроллер 
 
     else {
 
-      for (int i = 0; i < _choices.length; i ++) {
+      for (int i = 0; i < _choices.length; i++) {
 
         _choices [i] = _choicesMemory [i];
 
@@ -186,13 +186,13 @@ UseFilterOptionsResult useFilterOptions (List <FilterOptionSpec> specs) {
 
   final FilterOptions filterOptions = FilterOptions ([
 
-    for (int i = 0; i < specs.length; i ++) (
+    for (int i = 0; i < specs.length; i++) (
 
       FilterOption (
         specs [i].title,
         isActive: controller.isActive (i),
         menu: ChooseMenu ([
-          for (int j = 0; j < specs[i].choices.length; j ++)
+          for (int j = 0; j < specs[i].choices.length; j++)
             Choice (
               specs[i].choices[j],
               onPress: () => handleChoice (i, j),

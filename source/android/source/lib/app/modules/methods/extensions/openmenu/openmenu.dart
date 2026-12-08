@@ -51,7 +51,9 @@ extension OpenMenuExtension on AppMethods {
       barrierDismissible: true,
       barrierLabel: 'Dismiss',
       barrierColor: context.colors.menuBarrier,
-      transitionDuration: const Duration (milliseconds: 125),
+      transitionDuration: const Duration (
+        milliseconds: 125
+      ),
       pageBuilder: (BuildContext dialogContext, Animation <double> animation, Animation <double> secondaryAnimation) {
         return (
           CustomSingleChildLayout (

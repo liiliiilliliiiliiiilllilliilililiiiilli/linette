@@ -93,7 +93,7 @@ class Spam extends HookConsumerWidget {
         activityContext,
         ref,
         menu: ChooseMenu ([
-          for (int index = 0; index < options.length; index ++) (
+          for (int index = 0; index < options.length; index++) (
             Choice (
               options [index],
               onPress: () => onPressChoice (selectedOption, index),
@@ -133,7 +133,7 @@ class Spam extends HookConsumerWidget {
                   action_1_Options [action_1_SelectedOption.value],
                   key: action_1_Key,
                   menu: ChooseMenu ([
-                    for (int index = 0; index < action_1_Options.length; index ++) (
+                    for (int index = 0; index < action_1_Options.length; index++) (
                       Choice (
                         action_1_Options [index],
                         onPress: () => onPressChoice (action_1_SelectedOption, index),
@@ -150,7 +150,7 @@ class Spam extends HookConsumerWidget {
                   action_2_Options [action_2_SelectedOption.value],
                   key: action_2_Key,
                   menu: ChooseMenu ([
-                    for (int index = 0; index < action_2_Options.length; index ++) (
+                    for (int index = 0; index < action_2_Options.length; index++) (
                       Choice (
                         action_2_Options [index],
                         onPress: () => onPressChoice (action_2_SelectedOption, index),
@@ -167,7 +167,7 @@ class Spam extends HookConsumerWidget {
                   action_3_Options [action_3_SelectedOption.value],
                   key: action_3_Key,
                   menu: ChooseMenu ([
-                    for (int index = 0; index < action_3_Options.length; index ++) (
+                    for (int index = 0; index < action_3_Options.length; index++) (
                       Choice (
                         action_3_Options [index],
                         onPress: () => onPressChoice (action_3_SelectedOption, index),

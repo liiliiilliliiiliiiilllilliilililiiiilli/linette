@@ -101,15 +101,21 @@ class FloatingActionButtonComponent extends HookWidget {
           ignoring: ignoring,
           child: AnimatedOpacity (
             opacity: opacity,
-            duration: const Duration (milliseconds: 250),
+            duration: const Duration (
+              milliseconds: 250
+            ),
             curve: Curves.easeInOut,
             child: ClipRect (
               child: AnimatedSize (
-                duration: const Duration (milliseconds: 125),
+                duration: const Duration (
+                  milliseconds: 125
+                ),
                 curve: Curves.easeInOut,
                 alignment: Alignment.center,
                 child: AnimatedSwitcher (
-                  duration: const Duration (milliseconds: 0),
+                  duration: const Duration (
+                    milliseconds: 0
+                  ),
                   child: ButtonComponent (
                     key: ValueKey (wasToTop.value),
                     text,
