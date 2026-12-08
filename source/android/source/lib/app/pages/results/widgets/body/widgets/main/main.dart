@@ -25,7 +25,7 @@ class MainComponent extends StatelessWidget {
 
     return (
 
-      ConnectionGroups (
+      ConnectionsGroups (
         scrollController: scrollController,
         groups: [
           ConnectionsGroup (

@@ -8,6 +8,7 @@ import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/fonts/fonts.dart';
 import 'package:linette/app/widgets/presser/presser.dart';
 import 'package:linette/app/widgets/presseranimator/presseranimator.dart';
+import 'package:linette/app/widgets/textbutton/models/color/color.dart';
 import 'models/icons/icons.dart';
 
 
@@ -18,6 +19,7 @@ class TextButtonComponent extends HookWidget {
   final bool isExpanded;
   final void Function ()? onPress;
   final TextButtonIcons? icons;
+  final TextButtonColor colorAccent;
 
 
   const TextButtonComponent (
@@ -25,7 +27,8 @@ class TextButtonComponent extends HookWidget {
     super.key,
     this.isExpanded = false,
     required this.onPress,
-    this.icons
+    this.icons,
+    this.colorAccent = TextButtonColor.green
   });
 
 
@@ -57,6 +60,14 @@ class TextButtonComponent extends HookWidget {
     }
 
 
+    final Color color = switch (colorAccent) {
+
+      TextButtonColor.green => context.colors.textButton,
+      TextButtonColor.grey => context.colors.textButtonSecondary
+
+    };
+
+
     return (
 
       Presser (
@@ -83,7 +94,7 @@ class TextButtonComponent extends HookWidget {
                           width: iconsLeft.size,
                           height: iconsLeft.size,
                           colorFilter: ColorFilter.mode (
-                            context.colors.textButton,
+                            color,
                             BlendMode.srcIn
                           )
                         )
@@ -100,7 +111,7 @@ class TextButtonComponent extends HookWidget {
                       fontFamily: context.fonts.archivo,
                       fontWeight: FontWeight.w600,
                       fontSize: 16,
-                      color: context.colors.textButton
+                      color: color
                     )
                   )
                 ),
@@ -118,7 +129,7 @@ class TextButtonComponent extends HookWidget {
                           width: iconsRight.size,
                           height: iconsRight.size,
                           colorFilter: ColorFilter.mode (
-                            context.colors.textButton,
+                            color,
                             BlendMode.srcIn
                           )
                         )

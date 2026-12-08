@@ -159,6 +159,14 @@
 	"pageSavedBodyListActionLeft": "选择",
 	"pageSavedBodyListActionLeftActive": "消除",
 	"pageSavedBodyListActionRight": "全部删除",
+	"pageSavedBodyListActionRightActive": "删除（{num}）",
+	"@pageSavedBodyListActionRightActive": {
+		"placeholders": {
+			"num": {
+				"type": "int"
+			}
+		}
+	},
 	"pageSavedBodyConnectionGroups_1_UserName": "@fenix_go",
 	"pageSavedBodyConnectionGroups_1_UserSubscribers": "75 位订阅者",
 	"pageSavedBodyConnectionGroups_1_Connection_1_Country": "荷兰",

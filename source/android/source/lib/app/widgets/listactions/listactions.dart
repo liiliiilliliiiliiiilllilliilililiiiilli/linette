@@ -1,15 +1,16 @@
 // List actions global widget
 
 import 'package:flutter/material.dart';
-// import 'package:linette/app/modules/colors/colors.dart';
+import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:linette/app/modules/icons/icons.dart';
 import 'package:linette/app/modules/texts/texts.dart';
-import 'package:linette/app/widgets/textbutton/models/icons/icons.dart';
 import 'package:linette/app/widgets/textbutton/textbutton.dart';
+import 'package:linette/app/widgets/textbutton/models/icons/icons.dart';
+import 'package:linette/app/widgets/textbutton/models/color/color.dart';
 
 
 
-class ListActions extends StatelessWidget {
+class ListActions extends HookWidget {
 
   const ListActions ({
     super.key
@@ -18,9 +19,14 @@ class ListActions extends StatelessWidget {
 
   @override Widget build (BuildContext context) {
 
+    final ValueNotifier <bool> chossing = useState (false);
+
+    final ValueNotifier <int> numChooses = useState (14);
+
+
     onPresLeft () {
 
-      return;
+      chossing.value = !chossing.value;
 
     }
 
@@ -32,34 +38,59 @@ class ListActions extends StatelessWidget {
     }
 
 
+    final String textLeft;
+    final String textRight;
+    final String iconLeft;
+
+
+    switch (chossing.value) {
+
+      case false:
+
+        textLeft = context.texts.pageSavedBodyListActionLeft;
+        iconLeft = context.icons.savedConnectionsListActionLeft;
+        textRight = context.texts.pageSavedBodyListActionRight;
+
+        break;
+
+      case true:
+
+        textLeft = context.texts.pageSavedBodyListActionLeftActive;
+        iconLeft = context.icons.savedConnectionsListActionLeftActive;
+        textRight = context.texts.pageSavedBodyListActionRightActive (numChooses.value);
+
+        break;
+
+    }
+
+
     return (
 
       Padding (
         padding: const EdgeInsets.symmetric (
-          horizontal: 8
+          horizontal: 8 * 3
         ),
         child: Row (
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
             TextButtonComponent (
-              context.texts.pageSavedBodyListActionLeft,
-              // context.texts.pageSavedBodyListActionLeftActive,
+              colorAccent: TextButtonColor.grey,
+              textLeft,
               onPress: onPresLeft,
-              // color: context.colors.listActionLeft,
               icons: TextButtonIcons (
                 left: TextButtonIcon (
-                  context.icons.savedConnectionsListActionLeft
-                  // context.icons.savedConnectionsListActionLeftActive
+                  iconLeft,
+                  size: 15.5
                 )
               )
             ),
             TextButtonComponent (
-              context.texts.pageSavedBodyListActionRight,
+              textRight,
               onPress: onPresRight,
-              // color: context.colors.listActionRight,
               icons: TextButtonIcons (
                 left: TextButtonIcon (
-                  context.icons.savedConnectionsListActionRight
+                  context.icons.savedConnectionsListActionRight,
+                  size: 15.5
                 )
               )
             )

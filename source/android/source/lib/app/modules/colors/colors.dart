@@ -197,8 +197,8 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color lineText;
   final Color linkExternal;
   final Color linkInternal;
-  final Color listActionLeft;
-  final Color listActionRight;
+  // final Color listActionLeft;
+  // final Color listActionRight;
   final Color menuBarrier;
   final Color noiseBack;
   final Color noisePrimary;
@@ -229,6 +229,7 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color switchTrackNotActive;
   final Color tapHint;
   final Color textButton;
+  final Color textButtonSecondary;
   final Color textFieldBack;
   final Color textFieldBorder;
   final Color textFieldCursor;
@@ -388,8 +389,8 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.lineText,
     required this.linkExternal,
     required this.linkInternal,
-    required this.listActionLeft,
-    required this.listActionRight,
+    // required this.listActionLeft,
+    // required this.listActionRight,
     required this.menuBarrier,
     required this.noiseBack,
     required this.noisePrimary,
@@ -420,6 +421,7 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.switchTrackNotActive,
     required this.tapHint,
     required this.textButton,
+    required this.textButtonSecondary,
     required this.textFieldBack,
     required this.textFieldBorder,
     required this.textFieldCursor,
@@ -580,8 +582,8 @@ class AppColors extends ThemeExtension <AppColors> {
     lineText: AppColorsPalette.cream,
     linkExternal: AppColorsPalette.blue_4,
     linkInternal: AppColorsPalette.green_11,
-    listActionLeft: AppColorsPalette.grey_17,
-    listActionRight: AppColorsPalette.green_11,
+    // listActionLeft: AppColorsPalette.grey_17,
+    // listActionRight: AppColorsPalette.green_11,
     menuBarrier: AppColorsPalette.transparent_1_grey_1,
     noiseBack: AppColorsPalette.black,
     noisePrimary: AppColorsPalette.green_8,
@@ -612,6 +614,7 @@ class AppColors extends ThemeExtension <AppColors> {
     switchTrackNotActive: AppColorsPalette.cream,
     tapHint: AppColorsPalette.green_10,
     textButton: AppColorsPalette.green_11,
+    textButtonSecondary: AppColorsPalette.grey_17,
     textFieldBack: AppColorsPalette.black,
     textFieldBorder: AppColorsPalette.grey_11,
     textFieldCursor: AppColorsPalette.green_11,
@@ -771,8 +774,8 @@ class AppColors extends ThemeExtension <AppColors> {
     lineText: AppColorsPalette.black,
     linkExternal: AppColorsPalette.blue,
     linkInternal: AppColorsPalette.green_11,
-    listActionLeft: AppColorsPalette.grey_17,
-    listActionRight: AppColorsPalette.green_11,
+    // listActionLeft: AppColorsPalette.grey_17,
+    // listActionRight: AppColorsPalette.green_11,
     menuBarrier: AppColorsPalette.transparent_1_grey_1,
     noiseBack: AppColorsPalette.green_14,
     noisePrimary: AppColorsPalette.green_2,
@@ -803,6 +806,7 @@ class AppColors extends ThemeExtension <AppColors> {
     switchTrackNotActive: AppColorsPalette.black,
     tapHint: AppColorsPalette.black,
     textButton: AppColorsPalette.black,
+    textButtonSecondary: AppColorsPalette.black,
     textFieldBack: AppColorsPalette.white,
     textFieldBorder: AppColorsPalette.grey_18,
     textFieldCursor: AppColorsPalette.green_11,
@@ -963,8 +967,8 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? lineText,
     Color? linkExternal,
     Color? linkInternal,
-    Color? listActionLeft,
-    Color? listActionRight,
+    // Color? listActionLeft,
+    // Color? listActionRight,
     Color? menuBarrier,
     Color? noiseBack,
     Color? noisePrimary,
@@ -995,6 +999,7 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? switchTrackNotActive,
     Color? tapHint,
     Color? textButton,
+    Color? textButtonSecondary,
     Color? textFieldBack,
     Color? textFieldBorder,
     Color? textFieldCursor,
@@ -1156,8 +1161,8 @@ class AppColors extends ThemeExtension <AppColors> {
         lineText: lineText ?? this.lineText,
         linkExternal: linkExternal ?? this.linkExternal,
         linkInternal: linkInternal ?? this.linkInternal,
-        listActionLeft: listActionLeft ?? this.listActionLeft,
-        listActionRight: listActionRight ?? this.listActionRight,
+        // listActionLeft: listActionLeft ?? this.listActionLeft,
+        // listActionRight: listActionRight ?? this.listActionRight,
         menuBarrier: menuBarrier ?? this.menuBarrier,
         noiseBack: noiseBack ?? this.noiseBack,
         noisePrimary: noisePrimary ?? this.noisePrimary,
@@ -1188,6 +1193,7 @@ class AppColors extends ThemeExtension <AppColors> {
         switchTrackNotActive: switchTrackNotActive ?? this.switchTrackNotActive,
         tapHint: tapHint ?? this.tapHint,
         textButton: textButton ?? this.textButton,
+        textButtonSecondary: textButtonSecondary ?? this.textButtonSecondary,
         textFieldBack: textFieldBack ?? this.textFieldBack,
         textFieldBorder: textFieldBorder ?? this.textFieldBorder,
         textFieldCursor: textFieldCursor ?? this.textFieldCursor,
@@ -1362,8 +1368,8 @@ class AppColors extends ThemeExtension <AppColors> {
         lineText: Color.lerp (lineText, other.lineText, t) ?? lineText,
         linkExternal: Color.lerp (linkExternal, other.linkExternal, t) ?? linkExternal,
         linkInternal: Color.lerp (linkInternal, other.linkInternal, t) ?? linkInternal,
-        listActionLeft: Color.lerp (listActionLeft, other.listActionLeft, t) ?? listActionLeft,
-        listActionRight: Color.lerp (listActionRight, other.listActionRight, t) ?? listActionRight,
+        // listActionLeft: Color.lerp (listActionLeft, other.listActionLeft, t) ?? listActionLeft,
+        // listActionRight: Color.lerp (listActionRight, other.listActionRight, t) ?? listActionRight,
         menuBarrier: Color.lerp (menuBarrier, other.menuBarrier, t) ?? menuBarrier,
         noiseBack: Color.lerp (noiseBack, other.noiseBack, t) ?? noiseBack,
         noisePrimary: Color.lerp (noisePrimary, other.noisePrimary, t) ?? noisePrimary,
@@ -1394,6 +1400,7 @@ class AppColors extends ThemeExtension <AppColors> {
         switchTrackNotActive: Color.lerp (switchTrackNotActive, other.switchTrackNotActive, t) ?? switchTrackNotActive,
         tapHint: Color.lerp (tapHint, other.tapHint, t) ?? tapHint,
         textButton: Color.lerp (textButton, other.textButton, t) ?? textButton,
+        textButtonSecondary: Color.lerp (textButtonSecondary, other.textButtonSecondary, t) ?? textButtonSecondary,
         textFieldBack: Color.lerp (textFieldBack, other.textFieldBack, t) ?? textFieldBack,
         textFieldBorder: Color.lerp (textFieldBorder, other.textFieldBorder, t) ?? textFieldBorder,
         textFieldCursor: Color.lerp (textFieldCursor, other.textFieldCursor, t) ?? textFieldCursor,

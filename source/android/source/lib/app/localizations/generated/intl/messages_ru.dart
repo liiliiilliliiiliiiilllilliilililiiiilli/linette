@@ -24,7 +24,9 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m1(num) => "${num} сервера";
 
-  static String m2(num) => "${num} абонентов";
+  static String m2(num) => "Удалить (${num})";
+
+  static String m3(num) => "${num} абонентов";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -354,6 +356,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
       "Удалить все",
     ),
+    "pageSavedBodyListActionRightActive": m2,
     "pageSavedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
       "Рабочие:  ",
     ),
@@ -401,7 +404,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowAccountEnteredBodyUserName": MessageLookupByLibrary.simpleMessage(
       "@nyan_cat",
     ),
-    "windowAccountEnteredBodyUserUsersNum": m2,
+    "windowAccountEnteredBodyUserUsersNum": m3,
     "windowAccountEnteredTitle": MessageLookupByLibrary.simpleMessage(
       "Аккаунт",
     ),

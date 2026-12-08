@@ -159,6 +159,14 @@
 	"pageSavedBodyListActionLeft": "Select",
 	"pageSavedBodyListActionLeftActive": "Cancel",
 	"pageSavedBodyListActionRight": "Delete all",
+	"pageSavedBodyListActionRightActive": "Delete ({num})",
+	"@pageSavedBodyListActionRightActive": {
+		"placeholders": {
+			"num": {
+				"type": "int"
+			}
+		}
+	},
 	"pageSavedBodyConnectionGroups_1_UserName": "@fenix_go",
 	"pageSavedBodyConnectionGroups_1_UserSubscribers": "75 subscribers",
 	"pageSavedBodyConnectionGroups_1_Connection_1_Country": "Netherlands",

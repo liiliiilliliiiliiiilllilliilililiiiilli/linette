@@ -24,7 +24,9 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m1(num) => "${num} 个服务器";
 
-  static String m2(num) => "${num} 位订阅者";
+  static String m2(num) => "删除（${num}）";
+
+  static String m3(num) => "${num} 位订阅者";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -324,6 +326,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
       "全部删除",
     ),
+    "pageSavedBodyListActionRightActive": m2,
     "pageSavedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage("可用： "),
     "pageSavedBodyStats_1_Value": MessageLookupByLibrary.simpleMessage(
       "32 / 42 (74%)",
@@ -361,7 +364,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowAccountEnteredBodyUserName": MessageLookupByLibrary.simpleMessage(
       "@nyan_cat",
     ),
-    "windowAccountEnteredBodyUserUsersNum": m2,
+    "windowAccountEnteredBodyUserUsersNum": m3,
     "windowAccountEnteredTitle": MessageLookupByLibrary.simpleMessage("帐户"),
     "windowAccountNotEnteredAction": MessageLookupByLibrary.simpleMessage(
       "下一个",

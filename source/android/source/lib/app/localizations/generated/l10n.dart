@@ -1420,6 +1420,16 @@ class Texts {
     );
   }
 
+  /// `Delete ({num})`
+  String pageSavedBodyListActionRightActive(int num) {
+    return Intl.message(
+      'Delete ($num)',
+      name: 'pageSavedBodyListActionRightActive',
+      desc: '',
+      args: [num],
+    );
+  }
+
   /// `@fenix_go`
   String get pageSavedBodyConnectionGroups_1_UserName {
     return Intl.message(
