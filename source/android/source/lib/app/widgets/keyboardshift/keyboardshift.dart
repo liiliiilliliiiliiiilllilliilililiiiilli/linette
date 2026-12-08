@@ -164,7 +164,7 @@ class KeyboardShift extends HookWidget {
       }
 
 
-      if ((nextShift - shiftController.value).abs () < 0.1) {
+      if ((nextShift - shiftController.value).abs() < 0.1) {
 
         return;
 
@@ -173,9 +173,7 @@ class KeyboardShift extends HookWidget {
 
       shiftController.animateTo (
         nextShift,
-        duration: Duration (
-          milliseconds: smooth ? 200 : 100
-        ),
+        duration: Duration (milliseconds: smooth ? 200 : 100),
         curve: Curves.easeOutCubic
       );
 
@@ -275,32 +273,27 @@ class KeyboardShift extends HookWidget {
 
           fallbackResetTimer.value?.cancel ();
 
-          fallbackResetTimer.value = Timer (
-            const Duration (
-              milliseconds: 450
-            ),
-            () {
+          fallbackResetTimer.value = Timer (const Duration (milliseconds: 450), () {
 
-              if (!context.mounted) {
+            if (!context.mounted) {
 
-                return;
-
-              }
-
-
-              final double currentInset = MediaQuery.viewInsetsOf (context).bottom;
-
-
-              if ((activeNode.value == null) && (currentInset <= 0)) {
-
-                resetToZero (
-                  smooth: true
-                );
-
-              }
+              return;
 
             }
-          );
+
+
+            final double currentInset = MediaQuery.viewInsetsOf(context).bottom;
+
+
+            if ((activeNode.value == null) && (currentInset <= 0)) {
+
+              resetToZero (
+                smooth: true
+              );
+
+            }
+
+          });
 
         }
 

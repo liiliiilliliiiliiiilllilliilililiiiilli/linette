@@ -2,17 +2,21 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:linette/app/modules/colors/colors.dart';
+import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/hooks/useconnectionsgroupschoose/useconnectionsgroupschoose.dart';
+import 'package:linette/app/pages/saved/saved.dart';
+import 'package:linette/app/pages/results/results.dart';
+import 'package:linette/app/widgets/presser/presser.dart';
+import 'package:linette/app/widgets/presseranimator/presseranimator.dart';
 import 'package:linette/app/widgets/choosebox/choosebox.dart';
 import 'widgets/credentials/credentials.dart';
 import 'widgets/stats/stats.dart';
-import 'package:linette/app/widgets/presser/presser.dart';
-import 'package:linette/app/widgets/presseranimator/presseranimator.dart';
 
 
 
-class User extends HookWidget {
+class User extends HookConsumerWidget {
 
   final String ava;
   final String name;
@@ -31,7 +35,7 @@ class User extends HookWidget {
   });
 
 
-  @override Widget build (BuildContext context) {
+  @override Widget build (BuildContext context, WidgetRef ref) {
 
     final ConnectionsGroupsChoose choose = ConnectionsGroupsChooseScope.of (context);
 
@@ -50,6 +54,27 @@ class User extends HookWidget {
 
       }
 
+      else if (ModalRoute.of(context)?.settings.name == SavedPage.address) {
+
+        context.methods.freeze (ref);
+
+        context.methods.navigateTo (context, ResultsPage.address);
+
+      }
+
+    }
+
+
+    void onLongPress () {
+
+      if (!choose.isChoosing) {
+
+        choose.toggleChoosing ();
+
+        choose.toggleUser (groupIndex, connectionCount);
+
+      }
+
     }
 
 
@@ -57,6 +82,7 @@ class User extends HookWidget {
 
       Presser (
         onPress: onPress,
+        onLongPress: onLongPress,
         isPressed: isPressed,
         child: PresserAnimator (
           isPressed: isPressed,

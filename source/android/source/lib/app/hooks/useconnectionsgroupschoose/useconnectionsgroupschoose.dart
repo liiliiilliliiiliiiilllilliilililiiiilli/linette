@@ -30,7 +30,7 @@ class ConnectionsGroupsChoose extends ChangeNotifier {
 
   int totalCount = 0;  // Всего соединений во всех группах
 
-  int get deletionCount => _isChoosing  // Сколько реально пойдёт под удаление
+  int get deletionCount => _isChoosing  // Сколько реально пойдет под удаление
     ? _chosen.length
     : totalCount;
 
@@ -45,7 +45,7 @@ class ConnectionsGroupsChoose extends ChangeNotifier {
   int get count => _chosen.length;
 
 
-  bool isConnectionChosen (int group, int connection) {
+  bool isConnectionChosen ({required int group, required int connection}) {
 
     return _chosen.contains ((group, connection));
 

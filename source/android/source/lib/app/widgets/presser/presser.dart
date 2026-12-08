@@ -13,6 +13,7 @@ class Presser extends StatelessWidget {
   final void Function ()? onTapCancel;
   final void Function (DragDownDetails details)? onPanDown;
   final void Function ()? onPanCancel;
+  final void Function ()? onLongPress;
   final void Function ()? onLongPressCancel;
   final Widget child;
 
@@ -26,6 +27,7 @@ class Presser extends StatelessWidget {
     this.onTapCancel,
     this.onPanDown,
     this.onPanCancel,
+    this.onLongPress,
     this.onLongPressCancel,
     required this.child
   });
@@ -85,6 +87,7 @@ class Presser extends StatelessWidget {
         onTapCancel: this.onTapCancel ?? onTapCancel,
         onPanDown: this.onPanDown ?? onPanDown,
         onPanCancel: this.onPanCancel ?? onPanCancel,
+        onLongPress: onLongPress,
         onLongPressCancel: this.onLongPressCancel ?? onLongPressCancel,
         behavior: HitTestBehavior.opaque,
         child: child

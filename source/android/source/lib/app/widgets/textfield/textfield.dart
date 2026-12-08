@@ -362,13 +362,13 @@ class TextFieldComponent extends HookWidget {
                                               isPressed: isPressedIconFirst,
                                               scaleRate: 0.9,
                                               child: TweenAnimationBuilder <Color?> (
+                                                duration: const Duration (
+                                                  milliseconds: 128
+                                                ),
                                                 tween: ColorTween (
                                                   end: (iconFirst.isActive)
                                                     ? context.colors.textFieldIconActive
                                                     : context.colors.textFieldIcon
-                                                ),
-                                                duration: const Duration (
-                                                  milliseconds: 128
                                                 ),
                                                 curve: Curves.easeOut,
                                                 builder: (BuildContext context, Color? color, Widget? child) {

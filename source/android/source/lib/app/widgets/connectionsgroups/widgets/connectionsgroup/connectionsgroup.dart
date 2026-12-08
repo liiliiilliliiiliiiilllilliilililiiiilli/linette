@@ -1,5 +1,6 @@
 // Connections groups global widget - Connections group
 
+import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:linette/app/modules/texts/texts.dart';
@@ -55,6 +56,25 @@ class ConnectionsGroup extends HookWidget {
 		final List <Connection> visibleConnections = connections.take(connectionsAmountToShow.value).toList();
 
 
+		final ValueNotifier <double> delayedPaddingRight = useState (16);
+
+
+		useEffect (() {
+
+			final Timer timer = Timer (const Duration (milliseconds: 150), () {
+
+				delayedPaddingRight.value = choose.isChoosing
+          ? 0
+          : 16;
+
+			});
+
+
+			return () => timer.cancel ();
+
+		}, [choose.isChoosing]);
+
+
 		return (
 
 			Column (
@@ -68,14 +88,17 @@ class ConnectionsGroup extends HookWidget {
             connectionCount: connections.length
 					),
 					AnimatedPadding (
+						duration: const Duration (
+              milliseconds: 200
+            ),
 						padding: EdgeInsets.only (
-							left: 16,
-							right: choose.isChoosing ? 0 : 16
+							right: delayedPaddingRight.value
 						),
-						duration: const Duration (milliseconds: 200),
 						curve: Curves.easeOut,
 						child: AnimatedSize (
-							duration: const Duration (milliseconds: 300),
+							duration: const Duration (
+                milliseconds: 300
+              ),
 							curve: Curves.easeInOutCubic,
 							alignment: Alignment.topCenter,
 							clipBehavior: Clip.hardEdge,
@@ -92,12 +115,12 @@ class ConnectionsGroup extends HookWidget {
                       ) : (
                         TweenAnimationBuilder <double> (
                           key: ValueKey (index),
+                          duration: const Duration (
+                            milliseconds: 350
+                          ),
                           tween: Tween (
                             begin: 0,
                             end: 1
-                          ),
-                          duration: const Duration (
-                            milliseconds: 350
                           ),
                           curve: Curves.easeOut,
                           builder: (BuildContext context, double value, Widget? child) {

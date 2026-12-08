@@ -112,10 +112,10 @@ class Bottom extends HookWidget {
             isPressed: isPressed,
             scaleRate: 0.975,
             child: AnimatedContainer (
-              transform: Matrix4.translationValues (0, translationYValue, 0),
               duration: const Duration (
                 milliseconds: 80
               ),
+              transform: Matrix4.translationValues (0, translationYValue, 0),
               child: Row (
                 mainAxisAlignment: MainAxisAlignment.center,
                 crossAxisAlignment: CrossAxisAlignment.center,

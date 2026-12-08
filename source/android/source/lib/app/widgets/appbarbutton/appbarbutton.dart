@@ -53,10 +53,10 @@ class AppBarButton extends HookWidget {
           child: PresserAnimator (
             isPressed: isPressed,
             child: AnimatedContainer (
-              transform: Matrix4.translationValues (0, translationYValue, 0),
               duration: const Duration (
                 milliseconds: 80
               ),
+              transform: Matrix4.translationValues (0, translationYValue, 0),
               child: Center (
                 child: Container (
                   width: 38,

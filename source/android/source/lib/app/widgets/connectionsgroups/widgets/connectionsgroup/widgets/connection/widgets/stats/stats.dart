@@ -5,6 +5,7 @@ import 'package:flutter_svg/flutter_svg.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/fonts/fonts.dart';
 import 'package:linette/app/modules/icons/icons.dart';
+import 'package:linette/app/widgets/revealicon/revealicon.dart';
 import 'models/quality/quality.dart';
 
 
@@ -81,35 +82,19 @@ class Stats extends StatelessWidget {
               )
             ]
           ),
-          AnimatedSize (
-            duration: const Duration (
-              milliseconds: 150
-            ),
-            curve: Curves.easeOut,
-            alignment: Alignment.centerRight,
-            child: AnimatedSwitcher (
-              duration: const Duration (
-                milliseconds: 128
+          RevealIcon (
+            isVisible: !isChoosing,
+            child: Padding (
+              padding: const EdgeInsets.only (
+                left: 16
               ),
-              child: (isChoosing) ? (
-                const SizedBox.shrink (
-                  key: ValueKey ('hidden')
-                )
-              ) : (
-                Padding (
-                  key: const ValueKey ('icon'),
-                  padding: const EdgeInsets.only (
-                    left: 16
-                  ),
-                  child: SvgPicture.asset (
-                    context.icons.buttonAppBarBack,
-                    width: 12.5,
-                    height: 12.5,
-                    colorFilter: ColorFilter.mode (
-                      context.colors.connectionIconRight,
-                      BlendMode.srcIn
-                    )
-                  )
+              child: SvgPicture.asset (
+                context.icons.buttonAppBarBack,
+                width: 12.5,
+                height: 12.5,
+                colorFilter: ColorFilter.mode (
+                  context.colors.connectionIconRight,
+                  BlendMode.srcIn
                 )
               )
             )

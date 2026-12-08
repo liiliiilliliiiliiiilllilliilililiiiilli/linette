@@ -54,6 +54,7 @@ class Connection extends HookConsumerWidget {
 
         choose.toggleConnection (target.groupIndex, target.connectionIndex);
 
+
         return;
 
       }
@@ -66,19 +67,41 @@ class Connection extends HookConsumerWidget {
     }
 
 
+    void onLongPress () {
+
+      if (!choose.isChoosing) {
+
+        choose.toggleChoosing ();
+
+        choose.toggleConnection (target.groupIndex, target.connectionIndex);
+
+      }
+
+    }
+
+
     return (
 
       Presser (
         onPress: onPress,
+        onLongPress: onLongPress,
         isPressed: isPressed,
         child: PresserAnimator (
           isPressed: isPressed,
           scaleRate: 0.975,
           child: Row (
             children: [
-              ChooseBox (
-                isVisible: choose.isChoosing,
-                isSelected: choose.isConnectionChosen (target.groupIndex, target.connectionIndex)
+              Padding (
+                padding: const EdgeInsets.symmetric (
+                  horizontal: 8
+                ),
+                child: ChooseBox (
+                  isVisible: choose.isChoosing,
+                  isSelected: choose.isConnectionChosen (
+                    group: target.groupIndex,
+                    connection: target.connectionIndex
+                  )
+                )
               ),
               Expanded (
                 child: Container (

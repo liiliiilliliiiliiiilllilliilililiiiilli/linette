@@ -51,15 +51,15 @@ class PresserAnimator extends StatelessWidget {
     return (
 
       AnimatedOpacity (
-        opacity: opacity,
         duration: Duration (
           milliseconds: duration
         ),
+        opacity: opacity,
         child: AnimatedScale (
-          scale: scale,
           duration: Duration (
             milliseconds: duration
           ),
+          scale: scale,
           child: child
         )
       )
