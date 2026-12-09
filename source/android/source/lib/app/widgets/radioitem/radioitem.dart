@@ -66,7 +66,11 @@ class RadioItem extends HookWidget {
             child: Row (
               spacing: 15,
               children: [
-                Container (
+                AnimatedContainer (
+                  duration: const Duration (
+                    milliseconds: 150
+                  ),
+                  curve: Curves.easeOut,
                   decoration: BoxDecoration (
                     shape: BoxShape.circle,
                     border: Border.all (
@@ -77,7 +81,11 @@ class RadioItem extends HookWidget {
                   ),
                   child: Padding (
                     padding: const EdgeInsets.all (2.5),
-                    child: Container (
+                    child: AnimatedContainer (
+                      duration: const Duration (
+                        milliseconds: 150
+                      ),
+                      curve: Curves.easeOut,
                       width: 11,
                       height: 11,
                       decoration: BoxDecoration (

@@ -7,6 +7,7 @@ import 'package:linette/app/hooks/usescrollfab/usescrollfab.dart';
 import 'package:linette/app/widgets/pagewrapper/pagewrapper.dart';
 import 'widgets/appbar/appbar.dart';
 import 'widgets/body/body.dart';
+import 'widgets/floatingactionbutton/floatingactionbutton.dart';
 
 
 
@@ -36,6 +37,10 @@ class SavedPage extends HookWidget {
             appBar: const AppBarComponent (),
             body: BodyComponent (
               scrollController: scrollController
+            ),
+            floatingActionButton: FloatingActionButtonComponent (
+              onPress: scrollFab.onPress,
+              scrollFabMode: scrollFab.mode
             ),
             backgroundColor: context.colors.bodyBackPrime,
             resizeToAvoidBottomInset: false

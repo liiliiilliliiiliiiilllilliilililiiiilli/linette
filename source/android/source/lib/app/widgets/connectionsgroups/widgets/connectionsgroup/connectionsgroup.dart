@@ -56,10 +56,23 @@ class ConnectionsGroup extends HookWidget {
 		final List <Connection> visibleConnections = connections.take(connectionsAmountToShow.value).toList();
 
 
-		final ValueNotifier <double> delayedPaddingRight = useState (16);
+		final ValueNotifier <double> delayedPaddingRight = useState (choose.isChoosing ? 0 : 16);
+
+
+		final ObjectRef <bool> paddingInitialized = useRef (false);
 
 
 		useEffect (() {
+
+			if (!paddingInitialized.value) {
+
+				paddingInitialized.value = true;
+
+
+				return null;
+
+			}
+
 
 			final Timer timer = Timer (const Duration (milliseconds: 150), () {
 

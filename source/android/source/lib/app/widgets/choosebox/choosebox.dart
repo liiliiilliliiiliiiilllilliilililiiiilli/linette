@@ -48,9 +48,24 @@ class ChooseBox extends HookWidget {
     }, [curved]);
 
 
-    // Задержка, чтобы дождаться анимации правых элементов:
+    final ObjectRef <bool> initialized = useRef (false);
+
 
     useEffect (() {
+
+      if (!initialized.value) {
+
+        initialized.value = true;
+
+        controller.value = isVisible
+          ? 1.0
+          : 0.0;
+
+
+        return null;
+
+      }
+
 
       final Timer timer = Timer (const Duration (milliseconds: 150), () {
 
@@ -120,7 +135,11 @@ class ChooseBox extends HookWidget {
           padding: const EdgeInsets.only (
             right: 8
           ),
-          child: Container (
+          child: AnimatedContainer (
+            duration: const Duration (
+              milliseconds: 150
+            ),
+            curve: Curves.easeOut,
             decoration: BoxDecoration (
               border: Border.all (
                 width: 1.5,
@@ -131,7 +150,11 @@ class ChooseBox extends HookWidget {
             ),
             child: Padding (
               padding: const EdgeInsets.all (2.5),
-              child: Container (
+              child: AnimatedContainer (
+                duration: const Duration (
+                  milliseconds: 150
+                ),
+                curve: Curves.easeOut,
                 width: 11,
                 height: 11,
                 decoration: BoxDecoration (
