@@ -22,7 +22,7 @@ class Hint extends StatelessWidget {
         width: double.infinity,
         padding: const EdgeInsets.symmetric (
           horizontal: 20,
-          vertical: 12,
+          vertical: 12
         ),
         color: context.colors.hintBack,
         child: Text (

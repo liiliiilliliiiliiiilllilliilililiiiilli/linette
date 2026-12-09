@@ -38,7 +38,7 @@ class ListActions extends HookWidget {
 
     Future <void> onPressRight () async {
 
-      final BuildContext contextRoot = Navigator.of (context, rootNavigator: true).context;
+      final BuildContext contextRoot = Navigator.of(context, rootNavigator: true).context;
 
       final ProviderContainer container = ProviderScope.containerOf (contextRoot);
 

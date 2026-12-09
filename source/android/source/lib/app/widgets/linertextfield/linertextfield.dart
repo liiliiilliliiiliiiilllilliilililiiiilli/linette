@@ -276,9 +276,6 @@ class LinerTextField extends HookWidget {
     }, [focusNode, updateVisibility]);
 
 
-    final bool ignoring = ((fadeController.status == AnimationStatus.reverse) || (fadeController.isDismissed));
-
-
     return (
 
       OverlayPortal (
@@ -296,6 +293,7 @@ class LinerTextField extends HookWidget {
                 child: AnimatedBuilder (
                   animation: fadeController,
                   builder: (BuildContext context, Widget? child) {
+                    final bool ignoring = ((fadeController.status == AnimationStatus.reverse) || (fadeController.isDismissed));
                     return (
                       IgnorePointer (
                         ignoring: ignoring,
