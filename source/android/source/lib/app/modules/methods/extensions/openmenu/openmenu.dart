@@ -10,21 +10,49 @@ import 'package:linette/app/modules/methods/methods.dart';
 
 extension OpenMenuExtension on AppMethods {
 
-  Future <void> openMenu (BuildContext context, WidgetRef ref, {required Widget menu, Alignment targetAnchor = Alignment.bottomRight, Alignment followerAnchor = Alignment.topRight, Alignment offsetStartPoint = Alignment.center, Offset offset = const Offset (0, 10), double screenMargin = 12, void Function ()? callbackBefore}) async {
+  Future <void> openMenu (BuildContext context, WidgetRef ref, {required Widget menu, Alignment targetAnchor = Alignment.bottomRight, Alignment followerAnchor = Alignment.topRight, Alignment offsetStartPoint = Alignment.center, Offset offset = const Offset (0, 10), double screenMargin = 12, Offset? targetPoint, bool adaptDirection = false, void Function ()? callbackBefore}) async {
 
     final RenderBox? renderBox = context.findRenderObject () as RenderBox?;
 
 
-    if ((renderBox == null) || !renderBox.hasSize) {
+    if ((targetPoint == null) && ((renderBox == null) || !renderBox.hasSize)) {
 
       return;
 
     }
 
 
-    final Offset targetOffset = renderBox.localToGlobal (Offset.zero);
-    final Size targetSize = renderBox.size;
+    final Offset targetOffset = targetPoint ?? renderBox!.localToGlobal (Offset.zero);
+
+
+    final Size targetSize = (targetPoint != null)
+      ? Size.zero
+      : renderBox!.size;
+
+
     final EdgeInsets safePadding = MediaQuery.paddingOf (context);
+
+
+    // Горизонтальное направление - по половине экрана, где палец:
+
+    Alignment effectiveFollowerAnchor = followerAnchor;
+    Alignment effectiveOffsetStartPoint = offsetStartPoint;
+
+
+    if ((targetPoint != null) && adaptDirection) {
+
+      final double screenWidth = MediaQuery.sizeOf(context).width;
+
+
+      final double x = (targetPoint.dx > (screenWidth / 2))
+        ? 1.0
+        : -1.0;
+
+
+      effectiveFollowerAnchor = Alignment (x, followerAnchor.y);
+      effectiveOffsetStartPoint = Alignment (x, offsetStartPoint.y);
+
+    }
 
 
     final ActionsFreezeNotifier actionsFreezeNotifier = ref.read (actionsFreezeProvider.notifier);
@@ -61,14 +89,14 @@ extension OpenMenuExtension on AppMethods {
               targetOffset: targetOffset,
               targetSize: targetSize,
               targetAnchor: targetAnchor,
-              followerAnchor: followerAnchor,
+              followerAnchor: effectiveFollowerAnchor,
               offset: offset,
               safePadding: safePadding,
               screenMargin: screenMargin
             ),
             child: MenuTransition (
               animation: animation,
-              offsetStartPoint: offsetStartPoint,
+              offsetStartPoint: effectiveOffsetStartPoint,
               child: menu
             )
           )

@@ -5,9 +5,12 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/methods/methods.dart';
+import 'package:linette/app/modules/texts/texts.dart';
 import 'package:linette/app/hooks/useconnectionsgroupschoose/useconnectionsgroupschoose.dart';
 import 'package:linette/app/pages/saved/saved.dart';
 import 'package:linette/app/pages/results/results.dart';
+import 'package:linette/app/menus/actions/actions.dart';
+import 'package:linette/app/menus/actions/widgets/action/action.dart';
 import 'package:linette/app/widgets/presser/presser.dart';
 import 'package:linette/app/widgets/presseranimator/presseranimator.dart';
 import 'package:linette/app/widgets/choosebox/choosebox.dart';
@@ -65,15 +68,68 @@ class User extends HookConsumerWidget {
     }
 
 
-    void onLongPress () {
+    Future <void> onPressChoice ({void Function ()? callback}) async {
 
-      if (!choose.isChoosing) {
+      await Future.delayed (const Duration (milliseconds: 80));
 
-        choose.toggleChoosing ();
 
-        choose.toggleUser (groupIndex, connectionCount);
+      if (context.mounted) {
+
+        context.methods.navigateBack (context);
 
       }
+
+
+      await Future.delayed (const Duration (milliseconds: 120));
+
+
+      callback?.call ();
+
+    }
+
+
+    Future <void> openActionMenu (Offset point) async {
+
+      await context.methods.openMenu (
+        context,
+        ref,
+        menu: ActionsMenu ([
+          ActionsMenuAction (
+            context.texts.menuActionsUser_1,
+            onPress: () => onPressChoice (
+              callback: () {
+                context.methods.freeze (ref);
+              }
+            )
+          )
+        ]),
+        offsetStartPoint: Alignment.topRight,
+        targetPoint: point,
+        adaptDirection: true
+      );
+
+    }
+
+
+    void onLongPress (Offset point) {
+
+      if (choose.isEnabled) {
+
+        if (!choose.isChoosing) {
+
+          choose.toggleChoosing ();
+
+          choose.toggleUser (groupIndex, connectionCount);
+
+        }
+
+
+        return;
+
+      }
+
+
+      openActionMenu (point);
 
     }
 
@@ -82,7 +138,7 @@ class User extends HookConsumerWidget {
 
       Presser (
         onPress: onPress,
-        onLongPress: onLongPress,
+        onLongPressStart: (LongPressStartDetails details) => onLongPress (details.globalPosition),
         isPressed: isPressed,
         child: PresserAnimator (
           isPressed: isPressed,

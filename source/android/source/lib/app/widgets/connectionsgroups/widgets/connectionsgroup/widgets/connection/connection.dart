@@ -5,8 +5,11 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/methods/methods.dart';
+import 'package:linette/app/modules/texts/texts.dart';
 import 'package:linette/app/hooks/useconnectionsgroupschoose/useconnectionsgroupschoose.dart';
 import 'package:linette/app/pages/home/home.dart';
+import 'package:linette/app/menus/actions/actions.dart';
+import 'package:linette/app/menus/actions/widgets/action/action.dart';
 import 'package:linette/app/widgets/presser/presser.dart';
 import 'package:linette/app/widgets/presseranimator/presseranimator.dart';
 import 'package:linette/app/widgets/choosebox/choosebox.dart';
@@ -54,28 +57,90 @@ class Connection extends HookConsumerWidget {
 
         choose.toggleConnection (target.groupIndex, target.connectionIndex);
 
+      }
+
+      else {
+
+        context.methods.freeze (ref);
+
+        context.methods.navigateBackUntil (context, HomePage.address);
+
+      }
+
+    }
+
+
+    Future <void> onPressChoice ({void Function ()? callback}) async {
+
+      await Future.delayed (const Duration (milliseconds: 80));
+
+
+      if (context.mounted) {
+
+        context.methods.navigateBack (context);
+
+      }
+
+
+      await Future.delayed (const Duration (milliseconds: 120));
+
+
+      callback?.call ();
+
+    }
+
+
+    Future <void> openActionMenu (Offset point) async {
+
+      await context.methods.openMenu (
+        context,
+        ref,
+        menu: ActionsMenu ([
+          ActionsMenuAction (
+            context.texts.menuActionsConnection_1,
+            onPress: () => onPressChoice (
+              callback: () {
+                context.methods.freeze (ref);
+                context.methods.navigateBackUntil (context, HomePage.address);
+              }
+            )
+          ),
+          ActionsMenuAction (
+            context.texts.menuActionsConnection_2,
+            onPress: () => onPressChoice (
+              callback: () {
+                context.methods.freeze (ref);
+              }
+            )
+          )
+        ]),
+        offsetStartPoint: Alignment.topRight,
+        targetPoint: point,
+        adaptDirection: true
+      );
+
+    }
+
+
+    void onLongPress (Offset point) {
+
+      if (choose.isEnabled) {
+
+        if (!choose.isChoosing) {
+
+          choose.toggleChoosing ();
+
+          choose.toggleConnection (target.groupIndex, target.connectionIndex);
+
+        }
+
 
         return;
 
       }
 
 
-      context.methods.freeze (ref);
-
-      context.methods.navigateBackUntil (context, HomePage.address);
-
-    }
-
-
-    void onLongPress () {
-
-      if (!choose.isChoosing) {
-
-        choose.toggleChoosing ();
-
-        choose.toggleConnection (target.groupIndex, target.connectionIndex);
-
-      }
+      openActionMenu (point);
 
     }
 
@@ -84,7 +149,7 @@ class Connection extends HookConsumerWidget {
 
       Presser (
         onPress: onPress,
-        onLongPress: onLongPress,
+        onLongPressStart: (LongPressStartDetails details) => onLongPress (details.globalPosition),
         isPressed: isPressed,
         child: PresserAnimator (
           isPressed: isPressed,

@@ -4,7 +4,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/methods/methods.dart';
-import 'package:linette/app/hooks/usescrollreveal/usescrollreveal.dart';
 import 'package:linette/app/pages/results/widgets/body/widgets/liner/liner.dart';
 import 'package:linette/app/pages/results/widgets/body/widgets/main/main.dart';
 import 'package:linette/app/pages/results/widgets/body/widgets/search/search.dart';
@@ -24,9 +23,6 @@ class BodyComponent extends HookWidget {
 
 
   @override Widget build (BuildContext context) {
-
-    final AnimationController scrollReveal = useScrollReveal (scrollController);
-
 
     void onSwipeLeft () {
 
@@ -50,14 +46,9 @@ class BodyComponent extends HookWidget {
               const SizedBox (
                 height: 16
               ),
-              SizeTransition (
-                sizeFactor: scrollReveal,
-                child: const Padding (
-                  padding: EdgeInsets.only (
-                    bottom: 16
-                  ),
-                  child: LinerComponent ()
-                )
+              const LinerComponent (),
+              const SizedBox (
+                height: 8
               ),
               Expanded (
                 child: MainComponent (

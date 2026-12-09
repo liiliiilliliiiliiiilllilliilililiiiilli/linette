@@ -34,6 +34,13 @@ class MessageLookup extends MessageLookupByLibrary {
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
     "appTitle": MessageLookupByLibrary.simpleMessage("Linette"),
+    "menuActionsConnection_1": MessageLookupByLibrary.simpleMessage(
+      "Подключиться",
+    ),
+    "menuActionsConnection_2": MessageLookupByLibrary.simpleMessage(
+      "Сохранить",
+    ),
+    "menuActionsUser_1": MessageLookupByLibrary.simpleMessage("Искать"),
     "menuControllerController_1": MessageLookupByLibrary.simpleMessage("Обход"),
     "menuControllerController_2": MessageLookupByLibrary.simpleMessage(
       "Платформа",

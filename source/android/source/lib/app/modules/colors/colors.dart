@@ -86,6 +86,10 @@ class AppColorsPalette {
 
 class AppColors extends ThemeExtension <AppColors> {
 
+  final Color actionsMenuBack;
+  final Color actionsMenuBorder;
+  final Color actionsMenuSeparator;
+  final Color actionsMenuText;
   final Color appBarBack;
   final Color appBarBorder;
   final Color appBarButtonBack;
@@ -276,6 +280,10 @@ class AppColors extends ThemeExtension <AppColors> {
 
 
   const AppColors ({
+    required this.actionsMenuBack,
+    required this.actionsMenuBorder,
+    required this.actionsMenuSeparator,
+    required this.actionsMenuText,
     required this.appBarBack,
     required this.appBarBorder,
     required this.appBarButtonBack,
@@ -467,6 +475,10 @@ class AppColors extends ThemeExtension <AppColors> {
 
 
   static const AppColors darkGreen = AppColors (
+    actionsMenuBack: AppColorsPalette.grey_11,
+    actionsMenuBorder: AppColorsPalette.black,
+    actionsMenuSeparator: AppColorsPalette.grey_13,
+    actionsMenuText: AppColorsPalette.green_11,
     appBarBack: AppColorsPalette.grey_2,
     appBarBorder: AppColorsPalette.grey_8,
     appBarButtonBack: AppColorsPalette.black,
@@ -657,6 +669,10 @@ class AppColors extends ThemeExtension <AppColors> {
   );
 
   static const AppColors lightGreen = AppColors (
+    actionsMenuBack: AppColorsPalette.white,
+    actionsMenuBorder: AppColorsPalette.black,
+    actionsMenuSeparator: AppColorsPalette.grey_18,
+    actionsMenuText: AppColorsPalette.black,
     appBarBack: AppColorsPalette.grey_19,
     appBarBorder: AppColorsPalette.grey_18,
     appBarButtonBack: AppColorsPalette.white,
@@ -848,6 +864,10 @@ class AppColors extends ThemeExtension <AppColors> {
 
 
   @override AppColors copyWith ({
+    Color? actionsMenuBack,
+    Color? actionsMenuBorder,
+    Color? actionsMenuSeparator,
+    Color? actionsMenuText,
     Color? appBarBack,
     Color? appBarBorder,
     Color? appBarButtonBack,
@@ -1040,6 +1060,10 @@ class AppColors extends ThemeExtension <AppColors> {
     return (
 
       AppColors (
+        actionsMenuBack: actionsMenuBack ?? this.actionsMenuBack,
+        actionsMenuBorder: actionsMenuBorder ?? this.actionsMenuBorder,
+        actionsMenuSeparator: actionsMenuSeparator ?? this.actionsMenuSeparator,
+        actionsMenuText: actionsMenuText ?? this.actionsMenuText,
         appBarBack: appBarBack ?? this.appBarBack,
         appBarBorder: appBarBorder ?? this.appBarBorder,
         appBarButtonBack: appBarButtonBack ?? this.appBarButtonBack,
@@ -1245,6 +1269,10 @@ class AppColors extends ThemeExtension <AppColors> {
     return (
 
       AppColors (
+        actionsMenuBack: Color.lerp (actionsMenuBack, other.actionsMenuBack, t) ?? actionsMenuBack,
+        actionsMenuBorder: Color.lerp (actionsMenuBorder, other.actionsMenuBorder, t) ?? actionsMenuBorder,
+        actionsMenuSeparator: Color.lerp (actionsMenuSeparator, other.actionsMenuSeparator, t) ?? actionsMenuSeparator,
+        actionsMenuText: Color.lerp (actionsMenuText, other.actionsMenuText, t) ?? actionsMenuText,
         appBarBack: Color.lerp (appBarBack, other.appBarBack, t) ?? appBarBack,
         appBarBorder: Color.lerp (appBarBorder, other.appBarBorder, t) ?? appBarBorder,
         appBarButtonBack: Color.lerp (appBarButtonBack, other.appBarButtonBack, t) ?? appBarButtonBack,

@@ -42,6 +42,7 @@ class BodyComponent extends StatelessWidget {
         child: Container (
           color: context.colors.bodyBack,
           child: ConnectionsGroups (
+            isChooseEnabled: true,
             scrollController: scrollController,
             headerScrolling: const HeaderScrolling (),
             headerPinned: const HeaderPinned (),

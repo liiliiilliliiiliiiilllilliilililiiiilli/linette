@@ -404,5 +404,9 @@
 	"menuControllerController_3": "Обмен",
 	"menuControllerController_4": "Децентрализация",
 	"menuControllerController_5": "Спам",
-	"menuControllerHint": "Цветные индикаторы показывают активность режимов приложения."
+	"menuControllerHint": "Цветные индикаторы показывают активность режимов приложения.",
+
+	"menuActionsUser_1": "Искать",
+	"menuActionsConnection_1": "Подключиться",
+	"menuActionsConnection_2": "Сохранить"
 }

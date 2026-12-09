@@ -404,5 +404,9 @@
 	"menuControllerController_3": "Exchange",
 	"menuControllerController_4": "Decentralization",
 	"menuControllerController_5": "Spam",
-	"menuControllerHint": "Colored indicators show the activity of app modes."
+	"menuControllerHint": "Colored indicators show the activity of app modes.",
+
+	"menuActionsUser_1": "Search",
+	"menuActionsConnection_1": "Connect",
+	"menuActionsConnection_2": "Save"
 }

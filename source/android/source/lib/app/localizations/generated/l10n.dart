@@ -3504,6 +3504,36 @@ class Texts {
       args: [],
     );
   }
+
+  /// `Search`
+  String get menuActionsUser_1 {
+    return Intl.message(
+      'Search',
+      name: 'menuActionsUser_1',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Connect`
+  String get menuActionsConnection_1 {
+    return Intl.message(
+      'Connect',
+      name: 'menuActionsConnection_1',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Save`
+  String get menuActionsConnection_2 {
+    return Intl.message(
+      'Save',
+      name: 'menuActionsConnection_2',
+      desc: '',
+      args: [],
+    );
+  }
 }
 
 class AppLocalizationDelegate extends LocalizationsDelegate<Texts> {

@@ -16,6 +16,7 @@ class ConnectionsGroups extends HookWidget {
   final Widget? headerPinned;
   final double pinnedHeight;
   final double pinnedTopPadding;
+  final bool isChooseEnabled;
 
 
   const ConnectionsGroups ({
@@ -25,7 +26,8 @@ class ConnectionsGroups extends HookWidget {
     this.headerScrolling,
     this.headerPinned,
     this.pinnedHeight = 88 + 8,
-    this.pinnedTopPadding = 12
+    this.pinnedTopPadding = 12,
+    this.isChooseEnabled = false
   });
 
 
@@ -41,7 +43,10 @@ class ConnectionsGroups extends HookWidget {
     });
 
 
-    final ConnectionsGroupsChoose choose = useConnectionsGroupsChoose (totalCount);
+    final ConnectionsGroupsChoose choose = useConnectionsGroupsChoose (
+      totalCount,
+      isEnabled: isChooseEnabled
+    );
 
 
     return (

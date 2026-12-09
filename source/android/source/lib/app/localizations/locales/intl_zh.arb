@@ -404,5 +404,9 @@
 	"menuControllerController_3": "交换",
 	"menuControllerController_4": "去中心化",
 	"menuControllerController_5": "垃圾信息",
-	"menuControllerHint": "彩色指示灯显示应用模式的运行状态。"
+	"menuControllerHint": "彩色指示灯显示应用模式的运行状态。",
+
+	"menuActionsUser_1": "搜索",
+	"menuActionsConnection_1": "连接",
+	"menuActionsConnection_2": "保存"
 }

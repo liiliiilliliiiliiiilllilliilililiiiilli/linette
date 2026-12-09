@@ -28,6 +28,14 @@ class ConnectionsGroupIndex extends InheritedWidget {
 
 class ConnectionsGroupsChoose extends ChangeNotifier {
 
+  final bool isEnabled;
+
+
+  ConnectionsGroupsChoose ({
+    this.isEnabled = true
+  });
+
+
   int totalCount = 0;  // Всего соединений во всех группах
 
   int get deletionCount => _isChoosing  // Сколько реально пойдет под удаление
@@ -78,6 +86,13 @@ class ConnectionsGroupsChoose extends ChangeNotifier {
 
   void toggleChoosing () {
 
+    if (!isEnabled) {
+
+      return;
+
+    }
+
+
     _isChoosing = !_isChoosing;
 
 
@@ -95,7 +110,7 @@ class ConnectionsGroupsChoose extends ChangeNotifier {
 
   void toggleConnection (int group, int connection) {
 
-    if (!_isChoosing) {
+    if (!isEnabled || !_isChoosing) {
 
       return;
 
@@ -125,7 +140,7 @@ class ConnectionsGroupsChoose extends ChangeNotifier {
 
   void toggleUser (int group, int connectionCount) {
 
-    if (!_isChoosing) {
+    if (!isEnabled || !_isChoosing) {
 
       return;
 
@@ -172,9 +187,19 @@ class ConnectionsGroupsChoose extends ChangeNotifier {
 
 
 
-ConnectionsGroupsChoose useConnectionsGroupsChoose (int totalCount) {
+ConnectionsGroupsChoose useConnectionsGroupsChoose (int totalCount, {bool isEnabled = true}) {
 
-  final ConnectionsGroupsChoose controller = useMemoized (ConnectionsGroupsChoose.new);
+  final ConnectionsGroupsChoose controller = useMemoized (() {
+
+    return (
+
+      ConnectionsGroupsChoose (
+        isEnabled: isEnabled
+      )
+
+    );
+
+  }, [isEnabled]);
 
 
   useEffect (() {
@@ -183,8 +208,6 @@ ConnectionsGroupsChoose useConnectionsGroupsChoose (int totalCount) {
 
   }, [controller]);
 
-
-  // Актуализируем на каждой сборке, контроллер при этом не пересоздается:
 
   controller.totalCount = totalCount;
 
