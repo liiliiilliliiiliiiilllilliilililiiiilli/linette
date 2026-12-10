@@ -383,6 +383,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyStats_3_Value": MessageLookupByLibrary.simpleMessage(
       "3d ago",
     ),
+    "pageSavedFloatingActionButtonDown": MessageLookupByLibrary.simpleMessage(
+      "Return",
+    ),
+    "pageSavedFloatingActionButtonUp": MessageLookupByLibrary.simpleMessage(
+      "Top",
+    ),
     "pageWelcomeBodyBottomChangeLanguage": MessageLookupByLibrary.simpleMessage(
       "Change language",
     ),

@@ -6,9 +6,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:linette/app/modules/colors/colors.dart';
-import 'package:linette/app/modules/fonts/fonts.dart';
 import 'package:linette/app/widgets/presser/presser.dart';
 import 'package:linette/app/widgets/presseranimator/presseranimator.dart';
+import 'widgets/innericon/innericon.dart';
+import 'widgets/text/text.dart';
 import 'models/icon/icon.dart';
 
 
@@ -19,6 +20,10 @@ class ButtonComponent extends HookWidget {
   final void Function () onPress;
   final ButtonIcons? icons;
   final ButtonIcons? iconsInner;
+  final bool animateContent;
+  final Duration contentAnimationDuration;
+  final Curve contentAnimationCurve;
+  final Object? contentResetToken;
 
 
   const ButtonComponent (
@@ -26,7 +31,11 @@ class ButtonComponent extends HookWidget {
     super.key,
     required this.onPress,
     this.icons,
-    this.iconsInner
+    this.iconsInner,
+    this.animateContent = false,
+    this.contentAnimationDuration = const Duration (milliseconds: 250),
+    this.contentAnimationCurve = Curves.easeInOutCubic,
+    this.contentResetToken
   });
 
 
@@ -43,10 +52,25 @@ class ButtonComponent extends HookWidget {
     );
 
 
-    final CurvedAnimation curvedAnimation = CurvedAnimation (
-      parent: controller,
-      curve: Curves.easeInOut
-    );
+    final CurvedAnimation curvedAnimation = useMemoized (() {
+
+      return (
+
+        CurvedAnimation (
+          parent: controller,
+          curve: Curves.easeInOut
+        )
+
+      );
+
+    }, [controller]);
+
+
+    useEffect (() {
+
+      return () => curvedAnimation.dispose ();
+
+    }, [curvedAnimation]);
 
 
     final Animation <Offset> slideAnimation = useMemoized (() {
@@ -63,6 +87,7 @@ class ButtonComponent extends HookWidget {
     useEffect (() {  // Анимация начинается с середины
 
       Timer? initialTimer;
+
       Timer? periodicTimer;
 
 
@@ -73,6 +98,7 @@ class ButtonComponent extends HookWidget {
         periodicTimer = Timer.periodic (const Duration (milliseconds: 5000), (t) async {
 
           await controller.forward ();
+
           await controller.reverse ();
 
         });
@@ -83,6 +109,7 @@ class ButtonComponent extends HookWidget {
       return () {
 
         initialTimer?.cancel ();
+
         periodicTimer?.cancel ();
 
       };
@@ -140,6 +167,7 @@ class ButtonComponent extends HookWidget {
                   ]
                 ],
                 Container (
+                  key: ValueKey <Object?> (contentResetToken),
                   alignment: Alignment.center,
                   height: 40,
                   padding: EdgeInsets.only (
@@ -153,54 +181,34 @@ class ButtonComponent extends HookWidget {
                     color: context.colors.buttonBack
                   ),
                   child: Row (
+                    mainAxisSize: MainAxisSize.min,
                     spacing: 8,
                     children: [
-                      if (iconsInner case final iconsInner?) ... [
-                        if (iconsInner.left case final iconInnerLeft?) ... [
-                          Transform.translate (
-                            offset: iconInnerLeft.offset,
-                            child: Transform.rotate (
-                              angle: iconInnerLeft.angle * math.pi / 180,
-                              child: SvgPicture.asset (
-                                iconInnerLeft.asset,
-                                width: iconInnerLeft.size,
-                                height: iconInnerLeft.size,
-                                colorFilter: ColorFilter.mode (
-                                  context.colors.buttonIconInner,
-                                  BlendMode.srcIn
-                                )
-                              )
-                            )
+                      if (iconsInner case final innerIcons?) ... [
+                        if (innerIcons.left case final leftIcon?) (
+                          InnerIconComponent (
+                            leftIcon,
+                            isAnimated: animateContent,
+                            duration: contentAnimationDuration,
+                            curve: contentAnimationCurve
                           )
-                        ]
-                      ],
-                      Text (
-                        text,
-                        style: TextStyle (
-                          fontFamily: context.fonts.archivo,
-                          fontWeight: FontWeight.w600,
-                          fontSize: 16,
-                          color: context.colors.buttonText
                         )
+                      ],
+                      TextComponent (
+                        text,
+                        isAnimated: animateContent,
+                        duration: contentAnimationDuration,
+                        curve: contentAnimationCurve
                       ),
-                      if (iconsInner case final iconsInner?) ... [
-                        if (iconsInner.right case final iconInnerRight?) ... [
-                          Transform.translate (
-                            offset: iconInnerRight.offset,
-                            child: Transform.rotate (
-                              angle: iconInnerRight.angle * math.pi / 180,
-                              child: SvgPicture.asset (
-                                iconInnerRight.asset,
-                                width: iconInnerRight.size,
-                                height: iconInnerRight.size,
-                                colorFilter: ColorFilter.mode (
-                                  context.colors.buttonIconInner,
-                                  BlendMode.srcIn
-                                )
-                              )
-                            )
+                      if (iconsInner case final innerIcons?) ... [
+                        if (innerIcons.right case final rightIcon?) (
+                          InnerIconComponent (
+                            rightIcon,
+                            isAnimated: animateContent,
+                            duration: contentAnimationDuration,
+                            curve: contentAnimationCurve
                           )
-                        ]
+                        )
                       ]
                     ]
                   )

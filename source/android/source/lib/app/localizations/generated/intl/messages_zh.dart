@@ -342,6 +342,12 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pageSavedBodyStats_3_Name": MessageLookupByLibrary.simpleMessage("最后更新： "),
     "pageSavedBodyStats_3_Value": MessageLookupByLibrary.simpleMessage("3天前"),
+    "pageSavedFloatingActionButtonDown": MessageLookupByLibrary.simpleMessage(
+      "返回",
+    ),
+    "pageSavedFloatingActionButtonUp": MessageLookupByLibrary.simpleMessage(
+      "顶部",
+    ),
     "pageWelcomeBodyBottomChangeLanguage": MessageLookupByLibrary.simpleMessage(
       "更改语言",
     ),

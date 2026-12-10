@@ -24,7 +24,15 @@ class Hint extends StatelessWidget {
           horizontal: 20,
           vertical: 12
         ),
-        color: context.colors.hintBack,
+        decoration: BoxDecoration (
+          border: Border.symmetric (
+            horizontal: BorderSide (
+              width: 2,
+              color: context.colors.hintBorder
+            )
+          ),
+          color: context.colors.hintBack
+        ),
         child: Text (
           context.texts.pageSavedBodyHint,
           style: TextStyle (

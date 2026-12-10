@@ -1650,6 +1650,26 @@ class Texts {
     );
   }
 
+  /// `Top`
+  String get pageSavedFloatingActionButtonUp {
+    return Intl.message(
+      'Top',
+      name: 'pageSavedFloatingActionButtonUp',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Return`
+  String get pageSavedFloatingActionButtonDown {
+    return Intl.message(
+      'Return',
+      name: 'pageSavedFloatingActionButtonDown',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Which purpose does this app have?`
   String get windowHintTitle {
     return Intl.message(

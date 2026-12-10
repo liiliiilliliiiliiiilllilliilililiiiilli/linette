@@ -385,6 +385,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyStats_3_Value": MessageLookupByLibrary.simpleMessage(
       "3д назад",
     ),
+    "pageSavedFloatingActionButtonDown": MessageLookupByLibrary.simpleMessage(
+      "Вернуться",
+    ),
+    "pageSavedFloatingActionButtonUp": MessageLookupByLibrary.simpleMessage(
+      "Наверх",
+    ),
     "pageWelcomeBodyBottomChangeLanguage": MessageLookupByLibrary.simpleMessage(
       "Изменить язык",
     ),
