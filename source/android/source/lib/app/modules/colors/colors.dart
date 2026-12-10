@@ -239,6 +239,7 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color textFieldIcon;
   final Color textFieldIconActive;
   final Color textFieldText;
+  final Color veil;
   final Color windowBarrier;
   final Color windowBodyActionChoiceActivityBack;
   final Color windowBodyActionChoiceActivityBorder;
@@ -433,6 +434,7 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.textFieldIcon,
     required this.textFieldIconActive,
     required this.textFieldText,
+    required this.veil,
     required this.windowBarrier,
     required this.windowBodyActionChoiceActivityBack,
     required this.windowBodyActionChoiceActivityBorder,
@@ -628,6 +630,7 @@ class AppColors extends ThemeExtension <AppColors> {
     textFieldIcon: AppColorsPalette.grey,
     textFieldIconActive: AppColorsPalette.green_11,
     textFieldText: AppColorsPalette.cream,
+    veil: AppColorsPalette.black,
     windowBarrier: AppColorsPalette.transparent_2_grey_1,
     windowBodyActionChoiceActivityBack: AppColorsPalette.grey_11,
     windowBodyActionChoiceActivityBorder: AppColorsPalette.black,
@@ -822,6 +825,7 @@ class AppColors extends ThemeExtension <AppColors> {
     textFieldIcon: AppColorsPalette.grey_14,
     textFieldIconActive: AppColorsPalette.green_7,
     textFieldText: AppColorsPalette.black,
+    veil: AppColorsPalette.grey_2,
     windowBarrier: AppColorsPalette.transparent_2_grey_1,
     windowBodyActionChoiceActivityBack: AppColorsPalette.white,
     windowBodyActionChoiceActivityBorder: AppColorsPalette.black,
@@ -1017,6 +1021,7 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? textFieldIcon,
     Color? textFieldIconActive,
     Color? textFieldText,
+    Color? veil,
     Color? windowBarrier,
     Color? windowBodyActionChoiceActivityBack,
     Color? windowBodyActionChoiceActivityBorder,
@@ -1213,6 +1218,7 @@ class AppColors extends ThemeExtension <AppColors> {
         textFieldIcon: textFieldIcon ?? this.textFieldIcon,
         textFieldIconActive: textFieldIconActive ?? this.textFieldIconActive,
         textFieldText: textFieldText ?? this.textFieldText,
+        veil: veil ?? this.veil,
         windowBarrier: windowBarrier ?? this.windowBarrier,
         windowBodyActionChoiceActivityBack: windowBodyActionChoiceActivityBack ?? this.windowBodyActionChoiceActivityBack,
         windowBodyActionChoiceActivityBorder: windowBodyActionChoiceActivityBorder ?? this.windowBodyActionChoiceActivityBorder,
@@ -1422,6 +1428,7 @@ class AppColors extends ThemeExtension <AppColors> {
         textFieldIcon: Color.lerp (textFieldIcon, other.textFieldIcon, t) ?? textFieldIcon,
         textFieldIconActive: Color.lerp (textFieldIconActive, other.textFieldIconActive, t) ?? textFieldIconActive,
         textFieldText: Color.lerp (textFieldText, other.textFieldText, t) ?? textFieldText,
+        veil: Color.lerp (veil, other.veil, t) ?? veil,
         windowBarrier: Color.lerp (windowBarrier, other.windowBarrier, t) ?? windowBarrier,
         windowBodyActionChoiceActivityBack: Color.lerp (windowBodyActionChoiceActivityBack, other.windowBodyActionChoiceActivityBack, t) ?? windowBodyActionChoiceActivityBack,
         windowBodyActionChoiceActivityBorder: Color.lerp (windowBodyActionChoiceActivityBorder, other.windowBodyActionChoiceActivityBorder, t) ?? windowBodyActionChoiceActivityBorder,

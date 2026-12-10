@@ -1,6 +1,7 @@
 // Language window
 
 import 'package:flutter/material.dart';
+import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:linette/app/providers/locale/locale.dart';
 import 'package:linette/app/modules/methods/methods.dart';
@@ -11,7 +12,7 @@ import 'package:linette/app/widgets/radioitem/radioitem.dart';
 
 
 
-class LanguageWindow extends ConsumerWidget {
+class LanguageWindow extends HookConsumerWidget {
 
   const LanguageWindow ({
     super.key
@@ -21,6 +22,12 @@ class LanguageWindow extends ConsumerWidget {
   @override Widget build (BuildContext context, WidgetRef ref) {
 
     final String? localeState = ref.watch(localeProvider).valueOrNull;
+
+
+    final ValueNotifier <String?> tapped = useState (null);
+
+
+    final String chosen = tapped.value ?? localeState ?? '';
 
 
     final List <Map <String, String>> languages = [
@@ -44,10 +51,15 @@ class LanguageWindow extends ConsumerWidget {
 
     void onPress (Map <String, String> language) {
 
+      context.methods.freeze (ref, duration: 150 + 300 * 2);
+
+
       final String? code = language ['code'];
 
 
       if ((code != null) && code.isNotEmpty) {
+
+        tapped.value = code;
 
         context.methods.changeLanguage (ref, code);
 
@@ -89,7 +101,7 @@ class LanguageWindow extends ConsumerWidget {
                     }
                       => RadioItem (
                         onPress: () => onPress (language),
-                        isChosen: code == localeState,
+                        isChosen: code == chosen,
                         title: title,
                         subtitle: subtitle
                       ),

@@ -2,7 +2,7 @@
 
 import 'package:flutter/material.dart';
 import 'package:linette/app/modules/colors/colors.dart';
-import 'package:linette/app/widgets/keyboardshift/keyboardshift.dart';
+import 'package:linette/app/widgets/windowwrapper/windowwrapper.dart';
 import 'widgets/top/top.dart';
 import 'widgets/body/body.dart';
 import 'widgets/bottom/bottom.dart';
@@ -37,8 +37,7 @@ class Window extends StatelessWidget {
 
     return (
 
-      KeyboardShift (
-        hasStatusBarDarkening: false,
+      WindowWrapper (
         child: Material (
           type: MaterialType.transparency,
           child: Center (

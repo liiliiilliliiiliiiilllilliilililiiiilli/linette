@@ -8,12 +8,12 @@ import 'package:linette/app/modules/methods/methods.dart';
 
 extension FreezeExtension on AppMethods {
 
-  void freeze (WidgetRef ref) {
+  void freeze (WidgetRef ref, {int duration = 71}) {
 
     final ActionsFreezeNotifier actionsFreezeNotifier = ref.read (actionsFreezeProvider.notifier);
 
 
-    actionsFreezeNotifier.freeze ();
+    actionsFreezeNotifier.freeze (duration: duration);
 
   }
 

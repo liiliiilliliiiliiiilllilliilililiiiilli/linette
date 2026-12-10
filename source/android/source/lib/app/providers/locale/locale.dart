@@ -17,6 +17,9 @@ final AsyncNotifierProvider <LocaleNotifier, String> localeProvider = AsyncNotif
 
 class LocaleNotifier extends AsyncNotifier <String> {
 
+  bool _isChanging = false;
+
+
   @override Future <String> build () async {
 
     final SharedPreferences sharedPreferences = await SharedPreferences.getInstance ();
@@ -57,14 +60,119 @@ class LocaleNotifier extends AsyncNotifier <String> {
 
   Future <void> changeState (String locale) async {
 
-    final SharedPreferences sharedPreferences = await SharedPreferences.getInstance ();
+    if (_isChanging || (locale == state.valueOrNull)) {
+
+      return;
+
+    }
 
 
-    await sharedPreferences.setString ('locale', locale);
+    _isChanging = true;
 
-    await Texts.load (Locale (locale));
+    ref.read(localeTransitionProvider.notifier).start();
 
-    state = AsyncValue.data (locale);
+
+    try {
+
+      await Future.delayed (localeChangeStartDelay);
+
+      ref.read(localeVeilProvider.notifier).show();
+
+      await Future.delayed (localeVeilDuration);
+
+
+      final SharedPreferences sharedPreferences = await SharedPreferences.getInstance ();
+
+      await Texts.load (Locale (locale));
+
+      await sharedPreferences.setString ('locale', locale);
+
+      state = AsyncValue.data (locale);
+
+
+      await WidgetsBinding.instance.endOfFrame;
+
+    }
+
+    finally {
+
+      ref.read(localeVeilProvider.notifier).hide();
+
+
+      await Future.delayed (localeVeilDuration);
+
+
+      ref.read(localeTransitionProvider.notifier).end();
+
+
+      _isChanging = false;
+
+    }
+
+  }
+}
+
+
+
+const Duration localeChangeStartDelay = Duration (milliseconds: 150);
+
+const Duration localeVeilDuration = Duration (milliseconds: 300);
+
+
+
+final NotifierProvider <LocaleVeilNotifier, bool> localeVeilProvider = NotifierProvider (LocaleVeilNotifier.new);
+
+
+
+class LocaleVeilNotifier extends Notifier <bool> {
+
+  @override bool build () {
+
+    return false;
+
+  }
+
+
+  void show () {
+
+    state = true;
+
+  }
+
+
+  void hide () {
+
+    state = false;
+
+  }
+
+}
+
+
+
+final NotifierProvider <LocaleTransitionNotifier, bool> localeTransitionProvider = NotifierProvider (LocaleTransitionNotifier.new);
+
+
+
+class LocaleTransitionNotifier extends Notifier <bool> {
+
+  @override bool build () {
+
+    return false;
+
+  }
+
+
+  void start () {
+
+    state = true;
+
+  }
+
+
+  void end () {
+
+    state = false;
 
   }
 

@@ -251,7 +251,33 @@ class App extends HookConsumerWidget {
             return (
 
               MultitouchBlocker (
-                child: child ?? const SizedBox ()
+                child: Stack (
+                  fit: StackFit.expand,
+                  children: [
+                    child ?? const SizedBox (),
+                    Consumer (
+                      builder: (BuildContext contextVeil, WidgetRef refVeil, Widget? _) {
+                        final bool veil = refVeil.watch (localeVeilProvider);
+                        final double opacity = veil
+                          ? 1
+                          : 0;
+                        return (
+                          IgnorePointer (
+                            ignoring: !veil,
+                            child: AnimatedOpacity (
+                              opacity: opacity,
+                              duration: localeVeilDuration,
+                              curve: Curves.easeOut,
+                              child: ColoredBox (
+                                color: appColors.veil
+                              )
+                            )
+                          )
+                        );
+                      }
+                    )
+                  ]
+                )
               )
 
             );
