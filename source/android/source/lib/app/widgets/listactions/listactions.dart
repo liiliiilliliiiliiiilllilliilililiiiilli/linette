@@ -96,6 +96,91 @@ class ListActions extends HookWidget {
     }
 
 
+    final bool targetRightVisible = (!choose.isChoosing || (choose.count > 0));
+
+
+    final AnimationController rightVisibility = useAnimationController (
+      duration: const Duration (
+        milliseconds: 150
+      ),
+      reverseDuration: const Duration (
+        milliseconds: 150
+      ),
+      initialValue: 0
+    );
+
+
+    final ValueNotifier <String> shownRightText = useState (textRight);
+
+    final ObjectRef <int> rightRequest = useRef (0);
+
+
+    useEffect (() {
+
+      rightRequest.value += 1;
+
+
+      final int myRequest = rightRequest.value;
+
+
+      () async {
+
+        if (!targetRightVisible) {
+
+          await rightVisibility.reverse ();
+
+
+          if (!context.mounted || (rightRequest.value != myRequest)) {
+
+            return;
+
+          }
+
+
+          shownRightText.value = textRight;
+
+
+          return;
+
+        }
+
+
+        if (rightVisibility.status == AnimationStatus.reverse) {
+
+          await rightVisibility.reverse ();
+
+
+          if (!context.mounted || (rightRequest.value != myRequest)) {
+
+            return;
+
+          }
+
+        }
+
+
+        if (rightVisibility.isDismissed) {
+
+          shownRightText.value = textRight;
+
+          await rightVisibility.forward ();
+
+
+          return;
+
+        }
+
+
+        shownRightText.value = textRight;
+
+      } ();
+
+
+      return null;
+
+    }, [targetRightVisible, textRight]);
+
+
     return (
 
       Padding (
@@ -118,9 +203,10 @@ class ListActions extends HookWidget {
                   )
                 )
               ),
-              if (!choose.isChoosing || (choose.count > 0)) (
-                TextButtonComponent (
-                  textRight,
+              AnimatedBuilder (
+                animation: rightVisibility,
+                child: TextButtonComponent (
+                  shownRightText.value,
                   onPress: onPressRight,
                   icons: TextButtonIcons (
                     left: TextButtonIcon (
@@ -128,7 +214,18 @@ class ListActions extends HookWidget {
                       size: 15.5
                     )
                   )
-                )
+                ),
+                builder: (BuildContext context, Widget? child) {
+                  return (
+                    IgnorePointer (
+                      ignoring: (rightVisibility.value < 1),
+                      child: FadeTransition (
+                        opacity: rightVisibility,
+                        child: child
+                      )
+                    )
+                  );
+                }
               )
             ]
           )

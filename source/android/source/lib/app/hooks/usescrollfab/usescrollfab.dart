@@ -1,5 +1,6 @@
 // Use scroll fab hook
 
+import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 
@@ -30,7 +31,7 @@ class ScrollFab {
 
 
 
-ScrollFab useScrollFab (ScrollController scrollController, {double threshold = 120, Duration duration = const Duration (milliseconds: 300)}) {
+ScrollFab useScrollFab (ScrollController scrollController, {double threshold = 120, Duration duration = const Duration (milliseconds: 300), Duration offerDuration = const Duration (milliseconds: 3000)}) {
 
   final BuildContext context = useContext ();
 
@@ -151,6 +152,37 @@ ScrollFab useScrollFab (ScrollController scrollController, {double threshold = 1
     sync ();
 
   }
+
+
+  useEffect (() {
+
+    if (mode.value != ScrollFabMode.toSaved) {
+
+      return null;
+
+    }
+
+
+    final Timer timer = Timer (offerDuration, () {
+
+      if (isProgrammatic.value) {
+
+        return;
+
+      }
+
+
+      savedOffset.value = null;
+
+
+      sync ();
+
+    });
+
+
+    return () => timer.cancel ();
+
+  }, [mode.value]);
 
 
   return (
