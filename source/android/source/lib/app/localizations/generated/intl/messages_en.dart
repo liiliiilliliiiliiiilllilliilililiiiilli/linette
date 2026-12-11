@@ -20,15 +20,19 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'en';
 
-  static String m0(num) => "More (${num})";
+  static String m0(num) => "${num} servers";
 
-  static String m1(num) => "${num} servers";
+  static String m1(num) => "Delete (${num})";
 
-  static String m2(num) => "Delete (${num})";
+  static String m2(num) => "More (${num})";
 
-  static String m3(num) => "${num} subscribers";
+  static String m3(num) => "${num} servers";
 
-  static String m4(num) =>
+  static String m4(num) => "Delete (${num})";
+
+  static String m5(num) => "${num} subscribers";
+
+  static String m6(num) =>
       "Multiple connections (${num}) will be deleted from storage.";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
@@ -210,8 +214,106 @@ class MessageLookup extends MessageLookupByLibrary {
       "Wallet",
     ),
     "pageHomeDrawerTop": MessageLookupByLibrary.simpleMessage("Options"),
+    "pagePublishedAppBar": MessageLookupByLibrary.simpleMessage("Published"),
+    "pagePublishedBodyAction": MessageLookupByLibrary.simpleMessage(
+      "Publication revenue",
+    ),
+    "pagePublishedBodyConnectionGroups_1_Connection_1_Country":
+        MessageLookupByLibrary.simpleMessage("Netherlands"),
+    "pagePublishedBodyConnectionGroups_1_Connection_1_Parameters":
+        MessageLookupByLibrary.simpleMessage("14ms / ~5h"),
+    "pagePublishedBodyConnectionGroups_1_Connection_1_Price":
+        MessageLookupByLibrary.simpleMessage("3 ads / 29₽"),
+    "pagePublishedBodyConnectionGroups_1_Connection_2_Country":
+        MessageLookupByLibrary.simpleMessage("Finland"),
+    "pagePublishedBodyConnectionGroups_1_Connection_2_Parameters":
+        MessageLookupByLibrary.simpleMessage("128ms / ~3h"),
+    "pagePublishedBodyConnectionGroups_1_Connection_2_Price":
+        MessageLookupByLibrary.simpleMessage("1 ad / 15 ₽"),
+    "pagePublishedBodyConnectionGroups_1_Connection_3_Country":
+        MessageLookupByLibrary.simpleMessage("Germany"),
+    "pagePublishedBodyConnectionGroups_1_Connection_3_Parameters":
+        MessageLookupByLibrary.simpleMessage("209ms / 4min"),
+    "pagePublishedBodyConnectionGroups_1_Connection_3_Price":
+        MessageLookupByLibrary.simpleMessage("free"),
+    "pagePublishedBodyConnectionGroups_1_UserName":
+        MessageLookupByLibrary.simpleMessage("@fenix_go"),
+    "pagePublishedBodyConnectionGroups_1_UserSubscribers":
+        MessageLookupByLibrary.simpleMessage("75 subscribers"),
+    "pagePublishedBodyConnectionGroups_2_Connection_1_Country":
+        MessageLookupByLibrary.simpleMessage("Germany"),
+    "pagePublishedBodyConnectionGroups_2_Connection_1_Parameters":
+        MessageLookupByLibrary.simpleMessage("25ms / ~2h"),
+    "pagePublishedBodyConnectionGroups_2_Connection_1_Price":
+        MessageLookupByLibrary.simpleMessage("2 ads / 25₽"),
+    "pagePublishedBodyConnectionGroups_2_Connection_2_Country":
+        MessageLookupByLibrary.simpleMessage("Germany"),
+    "pagePublishedBodyConnectionGroups_2_Connection_2_Parameters":
+        MessageLookupByLibrary.simpleMessage("101ms / ~3h"),
+    "pagePublishedBodyConnectionGroups_2_Connection_2_Price":
+        MessageLookupByLibrary.simpleMessage("1 ad / 15 ₽"),
+    "pagePublishedBodyConnectionGroups_2_Connection_3_Country":
+        MessageLookupByLibrary.simpleMessage("Germany"),
+    "pagePublishedBodyConnectionGroups_2_Connection_3_Parameters":
+        MessageLookupByLibrary.simpleMessage("1400ms / 8min"),
+    "pagePublishedBodyConnectionGroups_2_Connection_3_Price":
+        MessageLookupByLibrary.simpleMessage("free"),
+    "pagePublishedBodyConnectionGroups_2_UserName":
+        MessageLookupByLibrary.simpleMessage("@nyan_cat"),
+    "pagePublishedBodyConnectionGroups_2_UserSubscribers":
+        MessageLookupByLibrary.simpleMessage("127 subscribers"),
+    "pagePublishedBodyConnectionsGraphBlock":
+        MessageLookupByLibrary.simpleMessage("Usage activity"),
+    "pagePublishedBodyHint": MessageLookupByLibrary.simpleMessage(
+      "When using the platform, server connections are saved on the device in local storage. The storage can be exported and imported as a single file. Configurations can also be set manually by entering the target server details.",
+    ),
+    "pagePublishedBodyLiner": m0,
+    "pagePublishedBodyListActionLeft": MessageLookupByLibrary.simpleMessage(
+      "Select",
+    ),
+    "pagePublishedBodyListActionLeftActive":
+        MessageLookupByLibrary.simpleMessage("Cancel"),
+    "pagePublishedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
+      "Delete all",
+    ),
+    "pagePublishedBodyListActionRightActive": m1,
+    "pagePublishedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
+      "Working:  ",
+    ),
+    "pagePublishedBodyStats_1_Value": MessageLookupByLibrary.simpleMessage(
+      "8 of 17 (51%)",
+    ),
+    "pagePublishedBodyStats_2_Name": MessageLookupByLibrary.simpleMessage(
+      "Online:  ",
+    ),
+    "pagePublishedBodyStats_2_Value": MessageLookupByLibrary.simpleMessage(
+      "15 of 17 (95%)",
+    ),
+    "pagePublishedBodyStats_3_Name": MessageLookupByLibrary.simpleMessage(
+      "Regional availability:  ",
+    ),
+    "pagePublishedBodyStats_3_Value": MessageLookupByLibrary.simpleMessage(
+      "191 of 298 (81%)",
+    ),
+    "pagePublishedBodyStats_4_Name": MessageLookupByLibrary.simpleMessage(
+      "Users:  ",
+    ),
+    "pagePublishedBodyStats_4_Value": MessageLookupByLibrary.simpleMessage(
+      "127",
+    ),
+    "pagePublishedBodyStats_5_Name": MessageLookupByLibrary.simpleMessage(
+      "Last update:  ",
+    ),
+    "pagePublishedBodyStats_5_Value": MessageLookupByLibrary.simpleMessage(
+      "3d ago",
+    ),
+    "pagePublishedFloatingActionButtonDown":
+        MessageLookupByLibrary.simpleMessage("Return"),
+    "pagePublishedFloatingActionButtonUp": MessageLookupByLibrary.simpleMessage(
+      "Up",
+    ),
     "pageResultsAppBar": MessageLookupByLibrary.simpleMessage("Results"),
-    "pageResultsBodyConnectionGroupsAction": m0,
+    "pageResultsBodyConnectionGroupsAction": m2,
     "pageResultsBodyConnectionGroups_1_Connection_1_Country":
         MessageLookupByLibrary.simpleMessage("Netherlands"),
     "pageResultsBodyConnectionGroups_1_Connection_1_Parameters":
@@ -354,7 +456,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyHint": MessageLookupByLibrary.simpleMessage(
       "When using the platform, server connections are saved on the device in local storage. Storage can be exported and imported as a single file. Configurations can also be set up manually by entering target server details.",
     ),
-    "pageSavedBodyLiner": m1,
+    "pageSavedBodyLiner": m3,
     "pageSavedBodyListActionLeft": MessageLookupByLibrary.simpleMessage(
       "Select",
     ),
@@ -364,7 +466,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
       "Delete all",
     ),
-    "pageSavedBodyListActionRightActive": m2,
+    "pageSavedBodyListActionRightActive": m4,
     "pageSavedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
       "Working:  ",
     ),
@@ -418,7 +520,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowAccountEnteredBodyUserName": MessageLookupByLibrary.simpleMessage(
       "@nyan_cat",
     ),
-    "windowAccountEnteredBodyUserUsersNum": m3,
+    "windowAccountEnteredBodyUserUsersNum": m5,
     "windowAccountEnteredTitle": MessageLookupByLibrary.simpleMessage(
       "Account",
     ),
@@ -552,7 +654,7 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("Cancel"),
     "windowConfirmationConnectionsDelitionActionRight":
         MessageLookupByLibrary.simpleMessage("Delete"),
-    "windowConfirmationConnectionsDelitionBody": m4,
+    "windowConfirmationConnectionsDelitionBody": m6,
     "windowConfirmationConnectionsDelitionTitle":
         MessageLookupByLibrary.simpleMessage("Confirm"),
     "windowFeedbackAction": MessageLookupByLibrary.simpleMessage("Ok"),

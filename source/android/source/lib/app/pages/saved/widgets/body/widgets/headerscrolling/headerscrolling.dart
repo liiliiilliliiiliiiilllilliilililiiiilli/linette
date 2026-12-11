@@ -1,9 +1,14 @@
 // Saved page - Body - Header scrolling
 
 import 'package:flutter/material.dart';
+import 'package:linette/app/modules/methods/methods.dart';
+import 'package:linette/app/modules/texts/texts.dart';
+import 'package:linette/app/pages/home/home.dart';
 import 'package:linette/app/widgets/hint/hint.dart';
 import 'package:linette/app/widgets/stats/stats.dart';
-import 'widgets/action/action.dart';
+import 'package:linette/app/widgets/stats/widgets/stata/models/quality/quality.dart';
+import 'package:linette/app/widgets/stats/widgets/stata/stata.dart';
+import 'package:linette/app/widgets/action/action.dart';
 
 
 
@@ -16,21 +21,47 @@ class HeaderScrolling extends StatelessWidget {
 
   @override Widget build (BuildContext context) {
 
+    void onPressAction () {
+
+      context.methods.navigateBackUntil (context, HomePage.address);
+
+    }
+
+
     return (
 
-      const Column (
+      Column (
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Hint (),
-          SizedBox (
+          Hint (context.texts.pageSavedBodyHint),
+          const SizedBox (
             height: 16
           ),
-          Stats (),
-          SizedBox (
+          Stats ([
+            Stata (
+              name: context.texts.pageSavedBodyStats_1_Name,
+              value: context.texts.pageSavedBodyStats_1_Value,
+              valueQuality: StataQuality.good
+            ),
+            Stata (
+              name: context.texts.pageSavedBodyStats_2_Name,
+              value: context.texts.pageSavedBodyStats_2_Value,
+              valueQuality: StataQuality.good
+            ),
+            Stata (
+              name: context.texts.pageSavedBodyStats_3_Name,
+              value: context.texts.pageSavedBodyStats_3_Value,
+              valueQuality: StataQuality.medium
+            )
+          ]),
+          const SizedBox (
             height: 16
           ),
-          ActionComponent (),
-          SizedBox (
+          ActionComponent (
+            context.texts.pageSavedBodyAction,
+            onPress: onPressAction
+          ),
+          const SizedBox (
             height: 32
           )
         ]

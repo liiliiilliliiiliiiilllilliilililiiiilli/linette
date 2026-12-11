@@ -20,15 +20,19 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'zh';
 
-  static String m0(num) => "更多 (${num})";
+  static String m0(num) => "${num} 个服务器";
 
-  static String m1(num) => "${num} 个服务器";
+  static String m1(num) => "删除 (${num})";
 
-  static String m2(num) => "删除（${num}）";
+  static String m2(num) => "更多 (${num})";
 
-  static String m3(num) => "${num} 位订阅者";
+  static String m3(num) => "${num} 个服务器";
 
-  static String m4(num) => "将从存储中删除多个连接（${num}个）。";
+  static String m4(num) => "删除（${num}）";
+
+  static String m5(num) => "${num} 位订阅者";
+
+  static String m6(num) => "将从存储中删除多个连接（${num}个）。";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -183,8 +187,104 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageHomeDrawerCenterNet": MessageLookupByLibrary.simpleMessage("网络参数"),
     "pageHomeDrawerCenterWallet": MessageLookupByLibrary.simpleMessage("钱包"),
     "pageHomeDrawerTop": MessageLookupByLibrary.simpleMessage("选项"),
+    "pagePublishedAppBar": MessageLookupByLibrary.simpleMessage("已发布"),
+    "pagePublishedBodyAction": MessageLookupByLibrary.simpleMessage("发布收益"),
+    "pagePublishedBodyConnectionGroups_1_Connection_1_Country":
+        MessageLookupByLibrary.simpleMessage("荷兰"),
+    "pagePublishedBodyConnectionGroups_1_Connection_1_Parameters":
+        MessageLookupByLibrary.simpleMessage("14毫秒 / ~5小时"),
+    "pagePublishedBodyConnectionGroups_1_Connection_1_Price":
+        MessageLookupByLibrary.simpleMessage("3 条广告 / 29₽"),
+    "pagePublishedBodyConnectionGroups_1_Connection_2_Country":
+        MessageLookupByLibrary.simpleMessage("芬兰"),
+    "pagePublishedBodyConnectionGroups_1_Connection_2_Parameters":
+        MessageLookupByLibrary.simpleMessage("128毫秒 / ~3小时"),
+    "pagePublishedBodyConnectionGroups_1_Connection_2_Price":
+        MessageLookupByLibrary.simpleMessage("1 条广告 / 15 ₽"),
+    "pagePublishedBodyConnectionGroups_1_Connection_3_Country":
+        MessageLookupByLibrary.simpleMessage("德国"),
+    "pagePublishedBodyConnectionGroups_1_Connection_3_Parameters":
+        MessageLookupByLibrary.simpleMessage("209毫秒 / 4分钟"),
+    "pagePublishedBodyConnectionGroups_1_Connection_3_Price":
+        MessageLookupByLibrary.simpleMessage("免费"),
+    "pagePublishedBodyConnectionGroups_1_UserName":
+        MessageLookupByLibrary.simpleMessage("@fenix_go"),
+    "pagePublishedBodyConnectionGroups_1_UserSubscribers":
+        MessageLookupByLibrary.simpleMessage("75 位订阅者"),
+    "pagePublishedBodyConnectionGroups_2_Connection_1_Country":
+        MessageLookupByLibrary.simpleMessage("德国"),
+    "pagePublishedBodyConnectionGroups_2_Connection_1_Parameters":
+        MessageLookupByLibrary.simpleMessage("25毫秒 / ~2小时"),
+    "pagePublishedBodyConnectionGroups_2_Connection_1_Price":
+        MessageLookupByLibrary.simpleMessage("2 条广告 / 25₽"),
+    "pagePublishedBodyConnectionGroups_2_Connection_2_Country":
+        MessageLookupByLibrary.simpleMessage("德国"),
+    "pagePublishedBodyConnectionGroups_2_Connection_2_Parameters":
+        MessageLookupByLibrary.simpleMessage("101毫秒 / ~3小时"),
+    "pagePublishedBodyConnectionGroups_2_Connection_2_Price":
+        MessageLookupByLibrary.simpleMessage("1 条广告 / 15 ₽"),
+    "pagePublishedBodyConnectionGroups_2_Connection_3_Country":
+        MessageLookupByLibrary.simpleMessage("德国"),
+    "pagePublishedBodyConnectionGroups_2_Connection_3_Parameters":
+        MessageLookupByLibrary.simpleMessage("1400毫秒 / 8分钟"),
+    "pagePublishedBodyConnectionGroups_2_Connection_3_Price":
+        MessageLookupByLibrary.simpleMessage("免费"),
+    "pagePublishedBodyConnectionGroups_2_UserName":
+        MessageLookupByLibrary.simpleMessage("@nyan_cat"),
+    "pagePublishedBodyConnectionGroups_2_UserSubscribers":
+        MessageLookupByLibrary.simpleMessage("127 位订阅者"),
+    "pagePublishedBodyConnectionsGraphBlock":
+        MessageLookupByLibrary.simpleMessage("使用活跃度"),
+    "pagePublishedBodyHint": MessageLookupByLibrary.simpleMessage(
+      "使用该平台时，服务器连接会保存在设备的本地存储中。存储内容可作为单个文件导出和导入。也可以通过输入目标服务器数据手动配置。",
+    ),
+    "pagePublishedBodyLiner": m0,
+    "pagePublishedBodyListActionLeft": MessageLookupByLibrary.simpleMessage(
+      "选择",
+    ),
+    "pagePublishedBodyListActionLeftActive":
+        MessageLookupByLibrary.simpleMessage("取消"),
+    "pagePublishedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
+      "全部删除",
+    ),
+    "pagePublishedBodyListActionRightActive": m1,
+    "pagePublishedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
+      "可用：  ",
+    ),
+    "pagePublishedBodyStats_1_Value": MessageLookupByLibrary.simpleMessage(
+      "8 / 17 (51%)",
+    ),
+    "pagePublishedBodyStats_2_Name": MessageLookupByLibrary.simpleMessage(
+      "在线：  ",
+    ),
+    "pagePublishedBodyStats_2_Value": MessageLookupByLibrary.simpleMessage(
+      "15 / 17 (95%)",
+    ),
+    "pagePublishedBodyStats_3_Name": MessageLookupByLibrary.simpleMessage(
+      "地区可用性：  ",
+    ),
+    "pagePublishedBodyStats_3_Value": MessageLookupByLibrary.simpleMessage(
+      "191 / 298 (81%)",
+    ),
+    "pagePublishedBodyStats_4_Name": MessageLookupByLibrary.simpleMessage(
+      "用户：  ",
+    ),
+    "pagePublishedBodyStats_4_Value": MessageLookupByLibrary.simpleMessage(
+      "127",
+    ),
+    "pagePublishedBodyStats_5_Name": MessageLookupByLibrary.simpleMessage(
+      "最后更新：  ",
+    ),
+    "pagePublishedBodyStats_5_Value": MessageLookupByLibrary.simpleMessage(
+      "3天前",
+    ),
+    "pagePublishedFloatingActionButtonDown":
+        MessageLookupByLibrary.simpleMessage("返回"),
+    "pagePublishedFloatingActionButtonUp": MessageLookupByLibrary.simpleMessage(
+      "顶部",
+    ),
     "pageResultsAppBar": MessageLookupByLibrary.simpleMessage("结果"),
-    "pageResultsBodyConnectionGroupsAction": m0,
+    "pageResultsBodyConnectionGroupsAction": m2,
     "pageResultsBodyConnectionGroups_1_Connection_1_Country":
         MessageLookupByLibrary.simpleMessage("荷兰"),
     "pageResultsBodyConnectionGroups_1_Connection_1_Parameters":
@@ -323,7 +423,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyHint": MessageLookupByLibrary.simpleMessage(
       "使用该平台时，服务器连接会保存在设备的本地存储中。存储内容可作为单个文件导出和导入。您也可以通过输入目标服务器信息手动配置。",
     ),
-    "pageSavedBodyLiner": m1,
+    "pageSavedBodyLiner": m3,
     "pageSavedBodyListActionLeft": MessageLookupByLibrary.simpleMessage("选择"),
     "pageSavedBodyListActionLeftActive": MessageLookupByLibrary.simpleMessage(
       "消除",
@@ -331,7 +431,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
       "全部删除",
     ),
-    "pageSavedBodyListActionRightActive": m2,
+    "pageSavedBodyListActionRightActive": m4,
     "pageSavedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage("可用： "),
     "pageSavedBodyStats_1_Value": MessageLookupByLibrary.simpleMessage(
       "32 / 42 (74%)",
@@ -375,7 +475,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowAccountEnteredBodyUserName": MessageLookupByLibrary.simpleMessage(
       "@nyan_cat",
     ),
-    "windowAccountEnteredBodyUserUsersNum": m3,
+    "windowAccountEnteredBodyUserUsersNum": m5,
     "windowAccountEnteredTitle": MessageLookupByLibrary.simpleMessage("帐户"),
     "windowAccountNotEnteredAction": MessageLookupByLibrary.simpleMessage(
       "下一个",
@@ -497,7 +597,7 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("取消"),
     "windowConfirmationConnectionsDelitionActionRight":
         MessageLookupByLibrary.simpleMessage("删除"),
-    "windowConfirmationConnectionsDelitionBody": m4,
+    "windowConfirmationConnectionsDelitionBody": m6,
     "windowConfirmationConnectionsDelitionTitle":
         MessageLookupByLibrary.simpleMessage("请确认"),
     "windowFeedbackAction": MessageLookupByLibrary.simpleMessage("确定"),

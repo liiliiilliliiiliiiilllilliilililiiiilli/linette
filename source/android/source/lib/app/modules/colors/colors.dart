@@ -110,6 +110,16 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color arsenalBlockSpamIcon;
   final Color arsenalBlockStata;
   final Color arsenalBlockTitle;
+  final Color arsenalGraphBlockDecentralizationBack;
+  final Color arsenalGraphBlockDecentralizationBorder;
+  final Color arsenalGraphBlockDecentralizationGraph;
+  final Color arsenalGraphBlockExchangeBack;
+  final Color arsenalGraphBlockExchangeBorder;
+  final Color arsenalGraphBlockExchangeGraph;
+  final Color arsenalGraphBlockSpamBack;
+  final Color arsenalGraphBlockSpamBorder;
+  final Color arsenalGraphBlockSpamGraph;
+  final Color arsenalGraphBlockTitle;
   final Color blockBack;
   final Color blockBorder;
   final Color bodyBack;
@@ -154,6 +164,10 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color connectionsBlockStataValueMedium;
   final Color connectionsBlockTitle;
   final Color connectionsBlockValue;
+  final Color connectionsGraphBlockBack;
+  final Color connectionsGraphBlockBorder;
+  final Color connectionsGraphBlockGraph;
+  final Color connectionsGraphBlockTitle;
   final Color controllerBack;
   final Color controllerBorder;
   final Color controllerIndicatorBypassingActiveBack;
@@ -306,6 +320,16 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.arsenalBlockSpamIcon,
     required this.arsenalBlockStata,
     required this.arsenalBlockTitle,
+    required this.arsenalGraphBlockDecentralizationBack,
+    required this.arsenalGraphBlockDecentralizationBorder,
+    required this.arsenalGraphBlockDecentralizationGraph,
+    required this.arsenalGraphBlockExchangeBack,
+    required this.arsenalGraphBlockExchangeBorder,
+    required this.arsenalGraphBlockExchangeGraph,
+    required this.arsenalGraphBlockSpamBack,
+    required this.arsenalGraphBlockSpamBorder,
+    required this.arsenalGraphBlockSpamGraph,
+    required this.arsenalGraphBlockTitle,
     required this.blockBack,
     required this.blockBorder,
     required this.bodyBack,
@@ -350,6 +374,10 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.connectionsBlockStataValueMedium,
     required this.connectionsBlockTitle,
     required this.connectionsBlockValue,
+    required this.connectionsGraphBlockBack,
+    required this.connectionsGraphBlockBorder,
+    required this.connectionsGraphBlockGraph,
+    required this.connectionsGraphBlockTitle,
     required this.controllerBack,
     required this.controllerBorder,
     required this.controllerIndicatorBypassingActiveBack,
@@ -503,6 +531,16 @@ class AppColors extends ThemeExtension <AppColors> {
     arsenalBlockSpamIcon: AppColorsPalette.red_5,
     arsenalBlockStata: AppColorsPalette.grey,
     arsenalBlockTitle: AppColorsPalette.cream,
+    arsenalGraphBlockDecentralizationBack: AppColorsPalette.purple_1,
+    arsenalGraphBlockDecentralizationBorder: AppColorsPalette.purple_2,
+    arsenalGraphBlockDecentralizationGraph: AppColorsPalette.purple_3,
+    arsenalGraphBlockExchangeBack: AppColorsPalette.green_1,
+    arsenalGraphBlockExchangeBorder: AppColorsPalette.green_3,
+    arsenalGraphBlockExchangeGraph: AppColorsPalette.green_6,
+    arsenalGraphBlockSpamBack: AppColorsPalette.red_1,
+    arsenalGraphBlockSpamBorder: AppColorsPalette.red_2,
+    arsenalGraphBlockSpamGraph: AppColorsPalette.red_5,
+    arsenalGraphBlockTitle: AppColorsPalette.cream,
     blockBack: AppColorsPalette.grey_5,
     blockBorder: AppColorsPalette.green_5,
     bodyBack: AppColorsPalette.black,
@@ -547,6 +585,10 @@ class AppColors extends ThemeExtension <AppColors> {
     connectionsBlockStataValueMedium: AppColorsPalette.yellow_3,
     connectionsBlockTitle: AppColorsPalette.cream,
     connectionsBlockValue: AppColorsPalette.cream,
+    connectionsGraphBlockBack: AppColorsPalette.grey_3,
+    connectionsGraphBlockBorder: AppColorsPalette.grey_10,
+    connectionsGraphBlockGraph: AppColorsPalette.cream,
+    connectionsGraphBlockTitle: AppColorsPalette.cream,
     controllerBack: AppColorsPalette.transparent_2_grey_2,
     controllerBorder: AppColorsPalette.black,
     controllerIndicatorBypassingActiveBack: AppColorsPalette.blue_3,
@@ -699,6 +741,16 @@ class AppColors extends ThemeExtension <AppColors> {
     arsenalBlockSpamIcon: AppColorsPalette.black,
     arsenalBlockStata: AppColorsPalette.black,
     arsenalBlockTitle: AppColorsPalette.black,
+    arsenalGraphBlockDecentralizationBack: AppColorsPalette.purple_6,
+    arsenalGraphBlockDecentralizationBorder: AppColorsPalette.purple_5,
+    arsenalGraphBlockDecentralizationGraph: AppColorsPalette.black,
+    arsenalGraphBlockExchangeBack: AppColorsPalette.green_12,
+    arsenalGraphBlockExchangeBorder: AppColorsPalette.green_8,
+    arsenalGraphBlockExchangeGraph: AppColorsPalette.black,
+    arsenalGraphBlockSpamBack: AppColorsPalette.red_7,
+    arsenalGraphBlockSpamBorder: AppColorsPalette.red_6,
+    arsenalGraphBlockSpamGraph: AppColorsPalette.black,
+    arsenalGraphBlockTitle: AppColorsPalette.black,
     blockBack: AppColorsPalette.white,
     blockBorder: AppColorsPalette.grey_17,
     bodyBack: AppColorsPalette.cream,
@@ -743,6 +795,10 @@ class AppColors extends ThemeExtension <AppColors> {
     connectionsBlockStataValueMedium: AppColorsPalette.yellow_3,
     connectionsBlockTitle: AppColorsPalette.black,
     connectionsBlockValue: AppColorsPalette.black,
+    connectionsGraphBlockBack: AppColorsPalette.white,
+    connectionsGraphBlockBorder: AppColorsPalette.grey_17,
+    connectionsGraphBlockGraph: AppColorsPalette.black,
+    connectionsGraphBlockTitle: AppColorsPalette.black,
     controllerBack: AppColorsPalette.transparent_2_grey_3,
     controllerBorder: AppColorsPalette.grey_17,
     controllerIndicatorBypassingActiveBack: AppColorsPalette.blue_3,
@@ -896,6 +952,16 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? arsenalBlockSpamIcon,
     Color? arsenalBlockStata,
     Color? arsenalBlockTitle,
+    Color? arsenalGraphBlockDecentralizationBack,
+    Color? arsenalGraphBlockDecentralizationBorder,
+    Color? arsenalGraphBlockDecentralizationGraph,
+    Color? arsenalGraphBlockExchangeBack,
+    Color? arsenalGraphBlockExchangeBorder,
+    Color? arsenalGraphBlockExchangeGraph,
+    Color? arsenalGraphBlockSpamBack,
+    Color? arsenalGraphBlockSpamBorder,
+    Color? arsenalGraphBlockSpamGraph,
+    Color? arsenalGraphBlockTitle,
     Color? blockBack,
     Color? blockBorder,
     Color? bodyBack,
@@ -940,6 +1006,10 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? connectionsBlockStataValueMedium,
     Color? connectionsBlockTitle,
     Color? connectionsBlockValue,
+    Color? connectionsGraphBlockBack,
+    Color? connectionsGraphBlockBorder,
+    Color? connectionsGraphBlockGraph,
+    Color? connectionsGraphBlockTitle,
     Color? controllerBack,
     Color? controllerBorder,
     Color? controllerIndicatorBypassingActiveBack,
@@ -1094,6 +1164,16 @@ class AppColors extends ThemeExtension <AppColors> {
         arsenalBlockSpamIcon: arsenalBlockSpamIcon ?? this.arsenalBlockSpamIcon,
         arsenalBlockStata: arsenalBlockStata ?? this.arsenalBlockStata,
         arsenalBlockTitle: arsenalBlockTitle ?? this.arsenalBlockTitle,
+        arsenalGraphBlockDecentralizationBack: arsenalGraphBlockDecentralizationBack ?? this.arsenalGraphBlockDecentralizationBack,
+        arsenalGraphBlockDecentralizationBorder: arsenalGraphBlockDecentralizationBorder ?? this.arsenalGraphBlockDecentralizationBorder,
+        arsenalGraphBlockDecentralizationGraph: arsenalGraphBlockDecentralizationGraph ?? this.arsenalGraphBlockDecentralizationGraph,
+        arsenalGraphBlockExchangeBack: arsenalGraphBlockExchangeBack ?? this.arsenalGraphBlockExchangeBack,
+        arsenalGraphBlockExchangeBorder: arsenalGraphBlockExchangeBorder ?? this.arsenalGraphBlockExchangeBorder,
+        arsenalGraphBlockExchangeGraph: arsenalGraphBlockExchangeGraph ?? this.arsenalGraphBlockExchangeGraph,
+        arsenalGraphBlockSpamBack: arsenalGraphBlockSpamBack ?? this.arsenalGraphBlockSpamBack,
+        arsenalGraphBlockSpamBorder: arsenalGraphBlockSpamBorder ?? this.arsenalGraphBlockSpamBorder,
+        arsenalGraphBlockSpamGraph: arsenalGraphBlockSpamGraph ?? this.arsenalGraphBlockSpamGraph,
+        arsenalGraphBlockTitle: arsenalGraphBlockTitle ?? this.arsenalGraphBlockTitle,
         blockBack: blockBack ?? this.blockBack,
         blockBorder: blockBorder ?? this.blockBorder,
         bodyBack: bodyBack ?? this.bodyBack,
@@ -1138,6 +1218,10 @@ class AppColors extends ThemeExtension <AppColors> {
         connectionsBlockStataValueMedium: connectionsBlockStataValueMedium ?? this.connectionsBlockStataValueMedium,
         connectionsBlockTitle: connectionsBlockTitle ?? this.connectionsBlockTitle,
         connectionsBlockValue: connectionsBlockValue ?? this.connectionsBlockValue,
+        connectionsGraphBlockBack: connectionsGraphBlockBack ?? this.connectionsGraphBlockBack,
+        connectionsGraphBlockBorder: connectionsGraphBlockBorder ?? this.connectionsGraphBlockBorder,
+        connectionsGraphBlockGraph: connectionsGraphBlockGraph ?? this.connectionsGraphBlockGraph,
+        connectionsGraphBlockTitle: connectionsGraphBlockTitle ?? this.connectionsGraphBlockTitle,
         controllerBack: controllerBack ?? this.controllerBack,
         controllerBorder: controllerBorder ?? this.controllerBorder,
         controllerIndicatorBypassingActiveBack: controllerIndicatorBypassingActiveBack ?? this.controllerIndicatorBypassingActiveBack,
@@ -1305,6 +1389,16 @@ class AppColors extends ThemeExtension <AppColors> {
         arsenalBlockSpamIcon: Color.lerp (arsenalBlockSpamIcon, other.arsenalBlockSpamIcon, t) ?? arsenalBlockSpamIcon,
         arsenalBlockStata: Color.lerp (arsenalBlockStata, other.arsenalBlockStata, t) ?? arsenalBlockStata,
         arsenalBlockTitle: Color.lerp (arsenalBlockTitle, other.arsenalBlockTitle, t) ?? arsenalBlockTitle,
+        arsenalGraphBlockDecentralizationBack: Color.lerp (arsenalGraphBlockDecentralizationBack, other.arsenalGraphBlockDecentralizationBack, t) ?? arsenalGraphBlockDecentralizationBack,
+        arsenalGraphBlockDecentralizationBorder: Color.lerp (arsenalGraphBlockDecentralizationBorder, other.arsenalGraphBlockDecentralizationBorder, t) ?? arsenalGraphBlockDecentralizationBorder,
+        arsenalGraphBlockDecentralizationGraph: Color.lerp (arsenalGraphBlockDecentralizationGraph, other.arsenalGraphBlockDecentralizationGraph, t) ?? arsenalGraphBlockDecentralizationGraph,
+        arsenalGraphBlockExchangeBack: Color.lerp (arsenalGraphBlockExchangeBack, other.arsenalGraphBlockExchangeBack, t) ?? arsenalGraphBlockExchangeBack,
+        arsenalGraphBlockExchangeBorder: Color.lerp (arsenalGraphBlockExchangeBorder, other.arsenalGraphBlockExchangeBorder, t) ?? arsenalGraphBlockExchangeBorder,
+        arsenalGraphBlockExchangeGraph: Color.lerp (arsenalGraphBlockExchangeGraph, other.arsenalGraphBlockExchangeGraph, t) ?? arsenalGraphBlockExchangeGraph,
+        arsenalGraphBlockSpamBack: Color.lerp (arsenalGraphBlockSpamBack, other.arsenalGraphBlockSpamBack, t) ?? arsenalGraphBlockSpamBack,
+        arsenalGraphBlockSpamBorder: Color.lerp (arsenalGraphBlockSpamBorder, other.arsenalGraphBlockSpamBorder, t) ?? arsenalGraphBlockSpamBorder,
+        arsenalGraphBlockSpamGraph: Color.lerp (arsenalGraphBlockSpamGraph, other.arsenalGraphBlockSpamGraph, t) ?? arsenalGraphBlockSpamGraph,
+        arsenalGraphBlockTitle: Color.lerp (arsenalGraphBlockTitle, other.arsenalGraphBlockTitle, t) ?? arsenalGraphBlockTitle,
         blockBack: Color.lerp (blockBack, other.blockBack, t) ?? blockBack,
         blockBorder: Color.lerp (blockBorder, other.blockBorder, t) ?? blockBorder,
         bodyBack: Color.lerp (bodyBack, other.bodyBack, t) ?? bodyBack,
@@ -1349,6 +1443,10 @@ class AppColors extends ThemeExtension <AppColors> {
         connectionsBlockStataValueMedium: Color.lerp (connectionsBlockStataValueMedium, other.connectionsBlockStataValueMedium, t) ?? connectionsBlockStataValueMedium,
         connectionsBlockTitle: Color.lerp (connectionsBlockTitle, other.connectionsBlockTitle, t) ?? connectionsBlockTitle,
         connectionsBlockValue: Color.lerp (connectionsBlockValue, other.connectionsBlockValue, t) ?? connectionsBlockValue,
+        connectionsGraphBlockBack: Color.lerp (connectionsGraphBlockBack, other.connectionsGraphBlockBack, t) ?? connectionsGraphBlockBack,
+        connectionsGraphBlockBorder: Color.lerp (connectionsGraphBlockBorder, other.connectionsGraphBlockBorder, t) ?? connectionsGraphBlockBorder,
+        connectionsGraphBlockGraph: Color.lerp (connectionsGraphBlockGraph, other.connectionsGraphBlockGraph, t) ?? connectionsGraphBlockGraph,
+        connectionsGraphBlockTitle: Color.lerp (connectionsGraphBlockTitle, other.connectionsGraphBlockTitle, t) ?? connectionsGraphBlockTitle,
         controllerBack: Color.lerp (controllerBack, other.controllerBack, t) ?? controllerBack,
         controllerBorder: Color.lerp (controllerBorder, other.controllerBorder, t) ?? controllerBorder,
         controllerIndicatorBypassingActiveBack: Color.lerp (controllerIndicatorBypassingActiveBack, other.controllerIndicatorBypassingActiveBack, t) ?? controllerIndicatorBypassingActiveBack,

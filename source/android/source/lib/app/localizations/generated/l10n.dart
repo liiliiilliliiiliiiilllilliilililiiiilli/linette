@@ -1670,6 +1670,436 @@ class Texts {
     );
   }
 
+  /// `Published`
+  String get pagePublishedAppBar {
+    return Intl.message(
+      'Published',
+      name: 'pagePublishedAppBar',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Usage activity`
+  String get pagePublishedBodyConnectionsGraphBlock {
+    return Intl.message(
+      'Usage activity',
+      name: 'pagePublishedBodyConnectionsGraphBlock',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `When using the platform, server connections are saved on the device in local storage. The storage can be exported and imported as a single file. Configurations can also be set manually by entering the target server details.`
+  String get pagePublishedBodyHint {
+    return Intl.message(
+      'When using the platform, server connections are saved on the device in local storage. The storage can be exported and imported as a single file. Configurations can also be set manually by entering the target server details.',
+      name: 'pagePublishedBodyHint',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Working:  `
+  String get pagePublishedBodyStats_1_Name {
+    return Intl.message(
+      'Working:  ',
+      name: 'pagePublishedBodyStats_1_Name',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `8 of 17 (51%)`
+  String get pagePublishedBodyStats_1_Value {
+    return Intl.message(
+      '8 of 17 (51%)',
+      name: 'pagePublishedBodyStats_1_Value',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Online:  `
+  String get pagePublishedBodyStats_2_Name {
+    return Intl.message(
+      'Online:  ',
+      name: 'pagePublishedBodyStats_2_Name',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `15 of 17 (95%)`
+  String get pagePublishedBodyStats_2_Value {
+    return Intl.message(
+      '15 of 17 (95%)',
+      name: 'pagePublishedBodyStats_2_Value',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Regional availability:  `
+  String get pagePublishedBodyStats_3_Name {
+    return Intl.message(
+      'Regional availability:  ',
+      name: 'pagePublishedBodyStats_3_Name',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `191 of 298 (81%)`
+  String get pagePublishedBodyStats_3_Value {
+    return Intl.message(
+      '191 of 298 (81%)',
+      name: 'pagePublishedBodyStats_3_Value',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Users:  `
+  String get pagePublishedBodyStats_4_Name {
+    return Intl.message(
+      'Users:  ',
+      name: 'pagePublishedBodyStats_4_Name',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `127`
+  String get pagePublishedBodyStats_4_Value {
+    return Intl.message(
+      '127',
+      name: 'pagePublishedBodyStats_4_Value',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Last update:  `
+  String get pagePublishedBodyStats_5_Name {
+    return Intl.message(
+      'Last update:  ',
+      name: 'pagePublishedBodyStats_5_Name',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `3d ago`
+  String get pagePublishedBodyStats_5_Value {
+    return Intl.message(
+      '3d ago',
+      name: 'pagePublishedBodyStats_5_Value',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Publication revenue`
+  String get pagePublishedBodyAction {
+    return Intl.message(
+      'Publication revenue',
+      name: 'pagePublishedBodyAction',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `{num} servers`
+  String pagePublishedBodyLiner(int num) {
+    return Intl.message(
+      '$num servers',
+      name: 'pagePublishedBodyLiner',
+      desc: '',
+      args: [num],
+    );
+  }
+
+  /// `Select`
+  String get pagePublishedBodyListActionLeft {
+    return Intl.message(
+      'Select',
+      name: 'pagePublishedBodyListActionLeft',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Cancel`
+  String get pagePublishedBodyListActionLeftActive {
+    return Intl.message(
+      'Cancel',
+      name: 'pagePublishedBodyListActionLeftActive',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Delete all`
+  String get pagePublishedBodyListActionRight {
+    return Intl.message(
+      'Delete all',
+      name: 'pagePublishedBodyListActionRight',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Delete ({num})`
+  String pagePublishedBodyListActionRightActive(int num) {
+    return Intl.message(
+      'Delete ($num)',
+      name: 'pagePublishedBodyListActionRightActive',
+      desc: '',
+      args: [num],
+    );
+  }
+
+  /// `@fenix_go`
+  String get pagePublishedBodyConnectionGroups_1_UserName {
+    return Intl.message(
+      '@fenix_go',
+      name: 'pagePublishedBodyConnectionGroups_1_UserName',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `75 subscribers`
+  String get pagePublishedBodyConnectionGroups_1_UserSubscribers {
+    return Intl.message(
+      '75 subscribers',
+      name: 'pagePublishedBodyConnectionGroups_1_UserSubscribers',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Netherlands`
+  String get pagePublishedBodyConnectionGroups_1_Connection_1_Country {
+    return Intl.message(
+      'Netherlands',
+      name: 'pagePublishedBodyConnectionGroups_1_Connection_1_Country',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `14ms / ~5h`
+  String get pagePublishedBodyConnectionGroups_1_Connection_1_Parameters {
+    return Intl.message(
+      '14ms / ~5h',
+      name: 'pagePublishedBodyConnectionGroups_1_Connection_1_Parameters',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `3 ads / 29₽`
+  String get pagePublishedBodyConnectionGroups_1_Connection_1_Price {
+    return Intl.message(
+      '3 ads / 29₽',
+      name: 'pagePublishedBodyConnectionGroups_1_Connection_1_Price',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Finland`
+  String get pagePublishedBodyConnectionGroups_1_Connection_2_Country {
+    return Intl.message(
+      'Finland',
+      name: 'pagePublishedBodyConnectionGroups_1_Connection_2_Country',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `128ms / ~3h`
+  String get pagePublishedBodyConnectionGroups_1_Connection_2_Parameters {
+    return Intl.message(
+      '128ms / ~3h',
+      name: 'pagePublishedBodyConnectionGroups_1_Connection_2_Parameters',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `1 ad / 15 ₽`
+  String get pagePublishedBodyConnectionGroups_1_Connection_2_Price {
+    return Intl.message(
+      '1 ad / 15 ₽',
+      name: 'pagePublishedBodyConnectionGroups_1_Connection_2_Price',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Germany`
+  String get pagePublishedBodyConnectionGroups_1_Connection_3_Country {
+    return Intl.message(
+      'Germany',
+      name: 'pagePublishedBodyConnectionGroups_1_Connection_3_Country',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `209ms / 4min`
+  String get pagePublishedBodyConnectionGroups_1_Connection_3_Parameters {
+    return Intl.message(
+      '209ms / 4min',
+      name: 'pagePublishedBodyConnectionGroups_1_Connection_3_Parameters',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `free`
+  String get pagePublishedBodyConnectionGroups_1_Connection_3_Price {
+    return Intl.message(
+      'free',
+      name: 'pagePublishedBodyConnectionGroups_1_Connection_3_Price',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `@nyan_cat`
+  String get pagePublishedBodyConnectionGroups_2_UserName {
+    return Intl.message(
+      '@nyan_cat',
+      name: 'pagePublishedBodyConnectionGroups_2_UserName',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `127 subscribers`
+  String get pagePublishedBodyConnectionGroups_2_UserSubscribers {
+    return Intl.message(
+      '127 subscribers',
+      name: 'pagePublishedBodyConnectionGroups_2_UserSubscribers',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Germany`
+  String get pagePublishedBodyConnectionGroups_2_Connection_1_Country {
+    return Intl.message(
+      'Germany',
+      name: 'pagePublishedBodyConnectionGroups_2_Connection_1_Country',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `25ms / ~2h`
+  String get pagePublishedBodyConnectionGroups_2_Connection_1_Parameters {
+    return Intl.message(
+      '25ms / ~2h',
+      name: 'pagePublishedBodyConnectionGroups_2_Connection_1_Parameters',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `2 ads / 25₽`
+  String get pagePublishedBodyConnectionGroups_2_Connection_1_Price {
+    return Intl.message(
+      '2 ads / 25₽',
+      name: 'pagePublishedBodyConnectionGroups_2_Connection_1_Price',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Germany`
+  String get pagePublishedBodyConnectionGroups_2_Connection_2_Country {
+    return Intl.message(
+      'Germany',
+      name: 'pagePublishedBodyConnectionGroups_2_Connection_2_Country',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `101ms / ~3h`
+  String get pagePublishedBodyConnectionGroups_2_Connection_2_Parameters {
+    return Intl.message(
+      '101ms / ~3h',
+      name: 'pagePublishedBodyConnectionGroups_2_Connection_2_Parameters',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `1 ad / 15 ₽`
+  String get pagePublishedBodyConnectionGroups_2_Connection_2_Price {
+    return Intl.message(
+      '1 ad / 15 ₽',
+      name: 'pagePublishedBodyConnectionGroups_2_Connection_2_Price',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Germany`
+  String get pagePublishedBodyConnectionGroups_2_Connection_3_Country {
+    return Intl.message(
+      'Germany',
+      name: 'pagePublishedBodyConnectionGroups_2_Connection_3_Country',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `1400ms / 8min`
+  String get pagePublishedBodyConnectionGroups_2_Connection_3_Parameters {
+    return Intl.message(
+      '1400ms / 8min',
+      name: 'pagePublishedBodyConnectionGroups_2_Connection_3_Parameters',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `free`
+  String get pagePublishedBodyConnectionGroups_2_Connection_3_Price {
+    return Intl.message(
+      'free',
+      name: 'pagePublishedBodyConnectionGroups_2_Connection_3_Price',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Up`
+  String get pagePublishedFloatingActionButtonUp {
+    return Intl.message(
+      'Up',
+      name: 'pagePublishedFloatingActionButtonUp',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Return`
+  String get pagePublishedFloatingActionButtonDown {
+    return Intl.message(
+      'Return',
+      name: 'pagePublishedFloatingActionButtonDown',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Which purpose does this app have?`
   String get windowHintTitle {
     return Intl.message(

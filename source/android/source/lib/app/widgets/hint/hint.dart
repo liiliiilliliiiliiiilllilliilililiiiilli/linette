@@ -3,13 +3,16 @@
 import 'package:flutter/material.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/fonts/fonts.dart';
-import 'package:linette/app/modules/texts/texts.dart';
 
 
 
 class Hint extends StatelessWidget {
 
-  const Hint ({
+  final String text;
+
+
+  const Hint (
+    this.text, {
     super.key
   });
 
@@ -34,7 +37,7 @@ class Hint extends StatelessWidget {
           color: context.colors.hintBack
         ),
         child: Text (
-          context.texts.pageSavedBodyHint,
+          text,
           style: TextStyle (
             fontFamily: context.fonts.archivo,
             fontWeight: FontWeight.w500,

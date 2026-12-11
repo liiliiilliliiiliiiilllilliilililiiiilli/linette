@@ -1,11 +1,9 @@
-// Saved page - Body - Header scrolling - Action
+// Action global widget
 
 import 'package:flutter/material.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:linette/app/modules/icons/icons.dart';
 import 'package:linette/app/modules/methods/methods.dart';
-import 'package:linette/app/modules/texts/texts.dart';
-import 'package:linette/app/pages/home/home.dart';
 import 'package:linette/app/windows/hint/hint.dart';
 import 'package:linette/app/widgets/textbutton/textbutton.dart';
 import 'package:linette/app/widgets/textbutton/models/icons/icons.dart';
@@ -14,8 +12,14 @@ import 'package:linette/app/widgets/textbutton/models/icons/icons.dart';
 
 class ActionComponent extends ConsumerWidget {
 
-  const ActionComponent ({
-    super.key
+  final String text;
+  final void Function ()? onPress;
+
+
+  const ActionComponent (
+    this.text, {
+    super.key,
+    this.onPress
   });
 
 
@@ -31,7 +35,7 @@ class ActionComponent extends ConsumerWidget {
       context.methods.freeze (ref);
 
 
-      context.methods.navigateBackUntil (context, HomePage.address);
+      this.onPress?.call ();
 
 
       await Future.delayed (const Duration (milliseconds: 150));
@@ -64,7 +68,7 @@ class ActionComponent extends ConsumerWidget {
           spacing: 12,
           children: [
             TextButtonComponent (
-              context.texts.pageSavedBodyAction,
+              text,
               isExpanded: true,
               onPress: onPress,
               icons: TextButtonIcons (

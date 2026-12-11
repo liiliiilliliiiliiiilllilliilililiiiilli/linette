@@ -192,6 +192,64 @@
 	"pageSavedFloatingActionButtonUp": "Наверх",
 	"pageSavedFloatingActionButtonDown": "Вернуться",
 
+	"pagePublishedAppBar": "Опубликованное",
+	"pagePublishedBodyConnectionsGraphBlock": "Активность использования",
+	"pagePublishedBodyHint": "При использовании платформы подключения к серверам сохраняются на устройстве в локальном хранилище. Хранилище можно экспортировать и импортировать единым файлом. Также конфигурации можно устанавливать вручную путем ввода данных целевых серверов.",
+	"pagePublishedBodyStats_1_Name": "Рабочие:  ",
+	"pagePublishedBodyStats_1_Value": "8 из 17 (51%)",
+	"pagePublishedBodyStats_2_Name": "Онлайн:  ",
+	"pagePublishedBodyStats_2_Value": "15 из 17 (95%)",
+	"pagePublishedBodyStats_3_Name": "Доступность в регионах:  ",
+	"pagePublishedBodyStats_3_Value": "191 из 298 (81%)",
+	"pagePublishedBodyStats_4_Name": "Пользователи:  ",
+	"pagePublishedBodyStats_4_Value": "127",
+	"pagePublishedBodyStats_5_Name": "Последнее обновление:  ",
+	"pagePublishedBodyStats_5_Value": "3д назад",
+	"pagePublishedBodyAction": "Доход от публикаций",
+	"pagePublishedBodyLiner": "{num} сервера",
+	"@pagePublishedBodyLiner": {
+		"placeholders": {
+			"num": {
+				"type": "int"
+			}
+		}
+	},
+	"pagePublishedBodyListActionLeft": "Выбрать",
+	"pagePublishedBodyListActionLeftActive": "Отмена",
+	"pagePublishedBodyListActionRight": "Удалить все",
+	"pagePublishedBodyListActionRightActive": "Удалить ({num})",
+	"@pagePublishedBodyListActionRightActive": {
+		"placeholders": {
+			"num": {
+				"type": "int"
+			}
+		}
+	},
+	"pagePublishedBodyConnectionGroups_1_UserName": "@fenix_go",
+	"pagePublishedBodyConnectionGroups_1_UserSubscribers": "75 абонентов",
+	"pagePublishedBodyConnectionGroups_1_Connection_1_Country": "Нидерланды",
+	"pagePublishedBodyConnectionGroups_1_Connection_1_Parameters": "14мс / ~5ч",
+	"pagePublishedBodyConnectionGroups_1_Connection_1_Price": "3 рекламы / 29₽",
+	"pagePublishedBodyConnectionGroups_1_Connection_2_Country": "Финляндия",
+	"pagePublishedBodyConnectionGroups_1_Connection_2_Parameters": "128мс / ~3ч",
+	"pagePublishedBodyConnectionGroups_1_Connection_2_Price": "1 реклама / 15 ₽",
+	"pagePublishedBodyConnectionGroups_1_Connection_3_Country": "Германия",
+	"pagePublishedBodyConnectionGroups_1_Connection_3_Parameters": "209мс / 4мин",
+	"pagePublishedBodyConnectionGroups_1_Connection_3_Price": "бесплатно",
+	"pagePublishedBodyConnectionGroups_2_UserName": "@nyan_cat",
+	"pagePublishedBodyConnectionGroups_2_UserSubscribers": "127 абонентов",
+	"pagePublishedBodyConnectionGroups_2_Connection_1_Country": "Германия",
+	"pagePublishedBodyConnectionGroups_2_Connection_1_Parameters": "25мс / ~2ч",
+	"pagePublishedBodyConnectionGroups_2_Connection_1_Price": "2 рекламы / 25₽",
+	"pagePublishedBodyConnectionGroups_2_Connection_2_Country": "Германия",
+	"pagePublishedBodyConnectionGroups_2_Connection_2_Parameters": "101мс / ~3ч",
+	"pagePublishedBodyConnectionGroups_2_Connection_2_Price": "1 реклама / 15 ₽",
+	"pagePublishedBodyConnectionGroups_2_Connection_3_Country": "Германия",
+	"pagePublishedBodyConnectionGroups_2_Connection_3_Parameters": "1400мс / 8мин",
+	"pagePublishedBodyConnectionGroups_2_Connection_3_Price": "бесплатно",
+	"pagePublishedFloatingActionButtonUp": "Наверх",
+	"pagePublishedFloatingActionButtonDown": "Вернуться",
+
 	"windowHintTitle": "Для чего создано это приложение?",
 	"windowHintBody": "Если вы сталкиваетесь с проблемами доступа к удаленным ресурсам или хотите сохранить конфиденциальность личных данных в небезопасной сети, одним из решений может стать надежное VPN соединение.\n\nVPN (Virtual Private Network) - технология межсетевой коммуникации для создания безопасных виртуальных каналов связи. Шифруемые данные трафика защищены криптографическими методами так, что злоумышленнику при перехвате на их дешифровку потребуются миллионы и миллионы лет.\n\nПомимо VPN сущетсвует множество иных способов обезопасить себя в сети, например сетевые прокси или изменение IP адреса. Почти каждый из них разделяет принципы работы VPN, а также имеет ряд отдельных протоколов связи, разработанных для лучшей работы в определенных сценариях (корпоративные, персональные решения или иные специфические области).\n\nНесмотря на свои широкие возможности, такие технологии основаны на простых математических принципах и несложны в реализации. При желании, вы можете развернуть свой собственный VPN сервер или настроить приватный прокси - это лучший способ сохранить контроль и приватность Ваших данных.\n\nLinette - такой же сетевой провайдер, каким вы можете стать для самих себя, если внимательно изучите кибербезопасность и основы программирования.\n\nПомните: никто не может ощутить информацию физически, но кто угодно может воплотить любую идею, основанную на этой информации.",
 	"windowHintAction": "Ок",

@@ -192,6 +192,64 @@
 	"pageSavedFloatingActionButtonUp": "顶部",
 	"pageSavedFloatingActionButtonDown": "返回",
 
+	"pagePublishedAppBar": "已发布",
+	"pagePublishedBodyConnectionsGraphBlock": "使用活跃度",
+	"pagePublishedBodyHint": "使用该平台时，服务器连接会保存在设备的本地存储中。存储内容可作为单个文件导出和导入。也可以通过输入目标服务器数据手动配置。",
+	"pagePublishedBodyStats_1_Name": "可用：  ",
+	"pagePublishedBodyStats_1_Value": "8 / 17 (51%)",
+	"pagePublishedBodyStats_2_Name": "在线：  ",
+	"pagePublishedBodyStats_2_Value": "15 / 17 (95%)",
+	"pagePublishedBodyStats_3_Name": "地区可用性：  ",
+	"pagePublishedBodyStats_3_Value": "191 / 298 (81%)",
+	"pagePublishedBodyStats_4_Name": "用户：  ",
+	"pagePublishedBodyStats_4_Value": "127",
+	"pagePublishedBodyStats_5_Name": "最后更新：  ",
+	"pagePublishedBodyStats_5_Value": "3天前",
+	"pagePublishedBodyAction": "发布收益",
+	"pagePublishedBodyLiner": "{num} 个服务器",
+	"@pagePublishedBodyLiner": {
+		"placeholders": {
+			"num": {
+				"type": "int"
+			}
+		}
+	},
+	"pagePublishedBodyListActionLeft": "选择",
+	"pagePublishedBodyListActionLeftActive": "取消",
+	"pagePublishedBodyListActionRight": "全部删除",
+	"pagePublishedBodyListActionRightActive": "删除 ({num})",
+	"@pagePublishedBodyListActionRightActive": {
+		"placeholders": {
+			"num": {
+				"type": "int"
+			}
+		}
+	},
+	"pagePublishedBodyConnectionGroups_1_UserName": "@fenix_go",
+	"pagePublishedBodyConnectionGroups_1_UserSubscribers": "75 位订阅者",
+	"pagePublishedBodyConnectionGroups_1_Connection_1_Country": "荷兰",
+	"pagePublishedBodyConnectionGroups_1_Connection_1_Parameters": "14毫秒 / ~5小时",
+	"pagePublishedBodyConnectionGroups_1_Connection_1_Price": "3 条广告 / 29₽",
+	"pagePublishedBodyConnectionGroups_1_Connection_2_Country": "芬兰",
+	"pagePublishedBodyConnectionGroups_1_Connection_2_Parameters": "128毫秒 / ~3小时",
+	"pagePublishedBodyConnectionGroups_1_Connection_2_Price": "1 条广告 / 15 ₽",
+	"pagePublishedBodyConnectionGroups_1_Connection_3_Country": "德国",
+	"pagePublishedBodyConnectionGroups_1_Connection_3_Parameters": "209毫秒 / 4分钟",
+	"pagePublishedBodyConnectionGroups_1_Connection_3_Price": "免费",
+	"pagePublishedBodyConnectionGroups_2_UserName": "@nyan_cat",
+	"pagePublishedBodyConnectionGroups_2_UserSubscribers": "127 位订阅者",
+	"pagePublishedBodyConnectionGroups_2_Connection_1_Country": "德国",
+	"pagePublishedBodyConnectionGroups_2_Connection_1_Parameters": "25毫秒 / ~2小时",
+	"pagePublishedBodyConnectionGroups_2_Connection_1_Price": "2 条广告 / 25₽",
+	"pagePublishedBodyConnectionGroups_2_Connection_2_Country": "德国",
+	"pagePublishedBodyConnectionGroups_2_Connection_2_Parameters": "101毫秒 / ~3小时",
+	"pagePublishedBodyConnectionGroups_2_Connection_2_Price": "1 条广告 / 15 ₽",
+	"pagePublishedBodyConnectionGroups_2_Connection_3_Country": "德国",
+	"pagePublishedBodyConnectionGroups_2_Connection_3_Parameters": "1400毫秒 / 8分钟",
+	"pagePublishedBodyConnectionGroups_2_Connection_3_Price": "免费",
+	"pagePublishedFloatingActionButtonUp": "顶部",
+	"pagePublishedFloatingActionButtonDown": "返回",
+
 	"windowHintTitle": "此应用程序的目的是什么？",
 	"windowHintBody": "如果您在访问远程资源时遇到问题，或者想在非安全网络中保护个人数据的隐私，一个可靠的VPN连接可能是解决方案之一。\n\nVPN（虚拟专用网络）是一种用于创建安全虚拟通信信道的网络间通信技术。加密的流量数据通过加密方法得到保护，因此攻击者在拦截后解密这些数据将需要数百万年甚至数亿年。\n\n除了VPN，还有许多其他方法可以在网上保护自己，例如网络代理或更改IP地址。几乎每种方法都共享VPN的工作原理，并且还有一系列单独的通信协议，针对特定场景（企业、个人解决方案或其他特定领域）进行了优化。\n\n尽管功能广泛，但这些技术基于简单的数学原理，实现起来并不复杂。如果您愿意，您可以部署自己的VPN服务器或设置私有代理——这是保持对您数据的控制和隐私的最佳方式。\n\nLinette 就像您自己可以成为的网络提供商一样，如果您仔细研究网络安全和编程基础。\n\n请记住：没有人能够物理上感知信息，但任何人都可以根据这些信息实现任何想法。",
 	"windowHintAction": "确定",

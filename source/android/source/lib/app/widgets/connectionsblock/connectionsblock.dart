@@ -6,8 +6,6 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/icons/icons.dart';
-import 'package:linette/app/modules/methods/methods.dart';
-import 'package:linette/app/pages/saved/saved.dart';
 import 'package:linette/app/widgets/presser/presser.dart';
 import 'package:linette/app/widgets/presseranimator/presseranimator.dart';
 import 'models/stataquality/stataquality.dart';
@@ -24,6 +22,7 @@ class ConnectionsBlock extends HookConsumerWidget {
   final String stata_2_Value;
   final ConnectionsBlockStataQuality stata_2_Quality;
   final String value;
+  final void Function () onPress;
 
 
   const ConnectionsBlock ({
@@ -35,22 +34,14 @@ class ConnectionsBlock extends HookConsumerWidget {
     required this.stata_2_Name,
     required this.stata_2_Value,
     required this.stata_2_Quality,
-    required this.value
+    required this.value,
+    required this.onPress
   });
 
 
   @override Widget build (BuildContext context, WidgetRef ref) {
 
-    final ValueNotifier<bool> isPressed = useState (false);
-
-
-    void onPress () {
-
-      context.methods.freeze (ref);
-
-      context.methods.navigateTo (context, SavedPage.address);
-
-    }
+    final ValueNotifier <bool> isPressed = useState (false);
 
 
     final Color colorStata_1_Value;

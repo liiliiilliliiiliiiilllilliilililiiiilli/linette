@@ -17,6 +17,7 @@ import 'package:linette/app/pages/home/home.dart';
 import 'package:linette/app/pages/control/control.dart';
 import 'package:linette/app/pages/results/results.dart';
 import 'package:linette/app/pages/saved/saved.dart';
+import 'package:linette/app/pages/published/published.dart';
 import 'package:linette/app/widgets/multitouchblocker/multitouchblocker.dart';
 
 
@@ -51,7 +52,8 @@ class App extends HookConsumerWidget {
       HomePage.address: (context) => const HomePage (),
       ControlPage.address: (context) => const ControlPage (),
       ResultsPage.address: (context) => const ResultsPage (),
-      SavedPage.address: (context) => const SavedPage ()
+      SavedPage.address: (context) => const SavedPage (),
+      PublishedPage.address: (context) => const PublishedPage ()
     };
 
 

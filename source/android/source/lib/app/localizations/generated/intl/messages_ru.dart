@@ -20,15 +20,19 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'ru';
 
-  static String m0(num) => "Больше (${num})";
+  static String m0(num) => "${num} сервера";
 
-  static String m1(num) => "${num} сервера";
+  static String m1(num) => "Удалить (${num})";
 
-  static String m2(num) => "Удалить (${num})";
+  static String m2(num) => "Больше (${num})";
 
-  static String m3(num) => "${num} абонентов";
+  static String m3(num) => "${num} сервера";
 
-  static String m4(num) =>
+  static String m4(num) => "Удалить (${num})";
+
+  static String m5(num) => "${num} абонентов";
+
+  static String m6(num) =>
       "Из хранилища будет удалено множество подключений (${num}).";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
@@ -212,8 +216,108 @@ class MessageLookup extends MessageLookupByLibrary {
       "Кошелек",
     ),
     "pageHomeDrawerTop": MessageLookupByLibrary.simpleMessage("Опции"),
+    "pagePublishedAppBar": MessageLookupByLibrary.simpleMessage(
+      "Опубликованное",
+    ),
+    "pagePublishedBodyAction": MessageLookupByLibrary.simpleMessage(
+      "Доход от публикаций",
+    ),
+    "pagePublishedBodyConnectionGroups_1_Connection_1_Country":
+        MessageLookupByLibrary.simpleMessage("Нидерланды"),
+    "pagePublishedBodyConnectionGroups_1_Connection_1_Parameters":
+        MessageLookupByLibrary.simpleMessage("14мс / ~5ч"),
+    "pagePublishedBodyConnectionGroups_1_Connection_1_Price":
+        MessageLookupByLibrary.simpleMessage("3 рекламы / 29₽"),
+    "pagePublishedBodyConnectionGroups_1_Connection_2_Country":
+        MessageLookupByLibrary.simpleMessage("Финляндия"),
+    "pagePublishedBodyConnectionGroups_1_Connection_2_Parameters":
+        MessageLookupByLibrary.simpleMessage("128мс / ~3ч"),
+    "pagePublishedBodyConnectionGroups_1_Connection_2_Price":
+        MessageLookupByLibrary.simpleMessage("1 реклама / 15 ₽"),
+    "pagePublishedBodyConnectionGroups_1_Connection_3_Country":
+        MessageLookupByLibrary.simpleMessage("Германия"),
+    "pagePublishedBodyConnectionGroups_1_Connection_3_Parameters":
+        MessageLookupByLibrary.simpleMessage("209мс / 4мин"),
+    "pagePublishedBodyConnectionGroups_1_Connection_3_Price":
+        MessageLookupByLibrary.simpleMessage("бесплатно"),
+    "pagePublishedBodyConnectionGroups_1_UserName":
+        MessageLookupByLibrary.simpleMessage("@fenix_go"),
+    "pagePublishedBodyConnectionGroups_1_UserSubscribers":
+        MessageLookupByLibrary.simpleMessage("75 абонентов"),
+    "pagePublishedBodyConnectionGroups_2_Connection_1_Country":
+        MessageLookupByLibrary.simpleMessage("Германия"),
+    "pagePublishedBodyConnectionGroups_2_Connection_1_Parameters":
+        MessageLookupByLibrary.simpleMessage("25мс / ~2ч"),
+    "pagePublishedBodyConnectionGroups_2_Connection_1_Price":
+        MessageLookupByLibrary.simpleMessage("2 рекламы / 25₽"),
+    "pagePublishedBodyConnectionGroups_2_Connection_2_Country":
+        MessageLookupByLibrary.simpleMessage("Германия"),
+    "pagePublishedBodyConnectionGroups_2_Connection_2_Parameters":
+        MessageLookupByLibrary.simpleMessage("101мс / ~3ч"),
+    "pagePublishedBodyConnectionGroups_2_Connection_2_Price":
+        MessageLookupByLibrary.simpleMessage("1 реклама / 15 ₽"),
+    "pagePublishedBodyConnectionGroups_2_Connection_3_Country":
+        MessageLookupByLibrary.simpleMessage("Германия"),
+    "pagePublishedBodyConnectionGroups_2_Connection_3_Parameters":
+        MessageLookupByLibrary.simpleMessage("1400мс / 8мин"),
+    "pagePublishedBodyConnectionGroups_2_Connection_3_Price":
+        MessageLookupByLibrary.simpleMessage("бесплатно"),
+    "pagePublishedBodyConnectionGroups_2_UserName":
+        MessageLookupByLibrary.simpleMessage("@nyan_cat"),
+    "pagePublishedBodyConnectionGroups_2_UserSubscribers":
+        MessageLookupByLibrary.simpleMessage("127 абонентов"),
+    "pagePublishedBodyConnectionsGraphBlock":
+        MessageLookupByLibrary.simpleMessage("Активность использования"),
+    "pagePublishedBodyHint": MessageLookupByLibrary.simpleMessage(
+      "При использовании платформы подключения к серверам сохраняются на устройстве в локальном хранилище. Хранилище можно экспортировать и импортировать единым файлом. Также конфигурации можно устанавливать вручную путем ввода данных целевых серверов.",
+    ),
+    "pagePublishedBodyLiner": m0,
+    "pagePublishedBodyListActionLeft": MessageLookupByLibrary.simpleMessage(
+      "Выбрать",
+    ),
+    "pagePublishedBodyListActionLeftActive":
+        MessageLookupByLibrary.simpleMessage("Отмена"),
+    "pagePublishedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
+      "Удалить все",
+    ),
+    "pagePublishedBodyListActionRightActive": m1,
+    "pagePublishedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
+      "Рабочие:  ",
+    ),
+    "pagePublishedBodyStats_1_Value": MessageLookupByLibrary.simpleMessage(
+      "8 из 17 (51%)",
+    ),
+    "pagePublishedBodyStats_2_Name": MessageLookupByLibrary.simpleMessage(
+      "Онлайн:  ",
+    ),
+    "pagePublishedBodyStats_2_Value": MessageLookupByLibrary.simpleMessage(
+      "15 из 17 (95%)",
+    ),
+    "pagePublishedBodyStats_3_Name": MessageLookupByLibrary.simpleMessage(
+      "Доступность в регионах:  ",
+    ),
+    "pagePublishedBodyStats_3_Value": MessageLookupByLibrary.simpleMessage(
+      "191 из 298 (81%)",
+    ),
+    "pagePublishedBodyStats_4_Name": MessageLookupByLibrary.simpleMessage(
+      "Пользователи:  ",
+    ),
+    "pagePublishedBodyStats_4_Value": MessageLookupByLibrary.simpleMessage(
+      "127",
+    ),
+    "pagePublishedBodyStats_5_Name": MessageLookupByLibrary.simpleMessage(
+      "Последнее обновление:  ",
+    ),
+    "pagePublishedBodyStats_5_Value": MessageLookupByLibrary.simpleMessage(
+      "3д назад",
+    ),
+    "pagePublishedFloatingActionButtonDown":
+        MessageLookupByLibrary.simpleMessage("Вернуться"),
+    "pagePublishedFloatingActionButtonUp": MessageLookupByLibrary.simpleMessage(
+      "Наверх",
+    ),
     "pageResultsAppBar": MessageLookupByLibrary.simpleMessage("Результаты"),
-    "pageResultsBodyConnectionGroupsAction": m0,
+    "pageResultsBodyConnectionGroupsAction": m2,
     "pageResultsBodyConnectionGroups_1_Connection_1_Country":
         MessageLookupByLibrary.simpleMessage("Нидерланды"),
     "pageResultsBodyConnectionGroups_1_Connection_1_Parameters":
@@ -356,7 +460,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyHint": MessageLookupByLibrary.simpleMessage(
       "При использовании платформы подключения к серверам сохраняются на устройстве в локальном хранилище. Хранилище можно экспортировать и импортировать единым файлом. Также конфигурации можно устанавливать вручную путем ввода данных целевых серверов.",
     ),
-    "pageSavedBodyLiner": m1,
+    "pageSavedBodyLiner": m3,
     "pageSavedBodyListActionLeft": MessageLookupByLibrary.simpleMessage(
       "Выбрать",
     ),
@@ -366,7 +470,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
       "Удалить все",
     ),
-    "pageSavedBodyListActionRightActive": m2,
+    "pageSavedBodyListActionRightActive": m4,
     "pageSavedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
       "Рабочие:  ",
     ),
@@ -420,7 +524,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowAccountEnteredBodyUserName": MessageLookupByLibrary.simpleMessage(
       "@nyan_cat",
     ),
-    "windowAccountEnteredBodyUserUsersNum": m3,
+    "windowAccountEnteredBodyUserUsersNum": m5,
     "windowAccountEnteredTitle": MessageLookupByLibrary.simpleMessage(
       "Аккаунт",
     ),
@@ -558,7 +662,7 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("Отмена"),
     "windowConfirmationConnectionsDelitionActionRight":
         MessageLookupByLibrary.simpleMessage("Удалить"),
-    "windowConfirmationConnectionsDelitionBody": m4,
+    "windowConfirmationConnectionsDelitionBody": m6,
     "windowConfirmationConnectionsDelitionTitle":
         MessageLookupByLibrary.simpleMessage("Подтвердите"),
     "windowFeedbackAction": MessageLookupByLibrary.simpleMessage("Ок"),
