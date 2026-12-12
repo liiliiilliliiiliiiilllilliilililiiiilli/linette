@@ -168,6 +168,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageControlFloatingActionButton": MessageLookupByLibrary.simpleMessage(
       "Publish",
     ),
+    "pageDecentralizationAppBar": MessageLookupByLibrary.simpleMessage(
+      "Decentralization",
+    ),
+    "pageDecentralizationBody": MessageLookupByLibrary.simpleMessage(""),
+    "pageExchangeAppBar": MessageLookupByLibrary.simpleMessage("Exchange"),
+    "pageExchangeBody": MessageLookupByLibrary.simpleMessage(""),
     "pageHomeAppBar": MessageLookupByLibrary.simpleMessage("Linette"),
     "pageHomeBodyBottom": MessageLookupByLibrary.simpleMessage("No connection"),
     "pageHomeBodyBottomBar_1": MessageLookupByLibrary.simpleMessage(
@@ -456,6 +462,8 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedFloatingActionButton_2": MessageLookupByLibrary.simpleMessage(
       "Return",
     ),
+    "pageSpamAppBar": MessageLookupByLibrary.simpleMessage("Spam"),
+    "pageSpamBody": MessageLookupByLibrary.simpleMessage(""),
     "pageWelcomeBodyBottomChangeLanguage": MessageLookupByLibrary.simpleMessage(
       "Change language",
     ),

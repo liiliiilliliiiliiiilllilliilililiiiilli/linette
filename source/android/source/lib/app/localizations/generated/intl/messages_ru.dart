@@ -168,6 +168,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageControlFloatingActionButton": MessageLookupByLibrary.simpleMessage(
       "Опубликовать",
     ),
+    "pageDecentralizationAppBar": MessageLookupByLibrary.simpleMessage(
+      "Децентрализация",
+    ),
+    "pageDecentralizationBody": MessageLookupByLibrary.simpleMessage(""),
+    "pageExchangeAppBar": MessageLookupByLibrary.simpleMessage("Обмен"),
+    "pageExchangeBody": MessageLookupByLibrary.simpleMessage(""),
     "pageHomeAppBar": MessageLookupByLibrary.simpleMessage("Linette"),
     "pageHomeBodyBottom": MessageLookupByLibrary.simpleMessage(
       "Нет подключения",
@@ -460,6 +466,8 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedFloatingActionButton_2": MessageLookupByLibrary.simpleMessage(
       "Вернуться",
     ),
+    "pageSpamAppBar": MessageLookupByLibrary.simpleMessage("Спам"),
+    "pageSpamBody": MessageLookupByLibrary.simpleMessage(""),
     "pageWelcomeBodyBottomChangeLanguage": MessageLookupByLibrary.simpleMessage(
       "Изменить язык",
     ),

@@ -13,10 +13,13 @@ import 'package:linette/app/modules/icons/icons.dart';
 import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/modules/texts/texts.dart';
 import 'package:linette/app/pages/control/control.dart';
+import 'package:linette/app/pages/decentralization/decentralization.dart';
+import 'package:linette/app/pages/exchange/exchange.dart';
 import 'package:linette/app/pages/home/home.dart';
 import 'package:linette/app/pages/published/published.dart';
 import 'package:linette/app/pages/results/results.dart';
 import 'package:linette/app/pages/saved/saved.dart';
+import 'package:linette/app/pages/spam/spam.dart';
 import 'package:linette/app/pages/welcome/welcome.dart';
 import 'package:linette/app/widgets/multitouchblocker/multitouchblocker.dart';
 
@@ -49,10 +52,13 @@ class App extends HookConsumerWidget {
 
     final Map <String, Widget Function (BuildContext)> routes = {
       ControlPage.address: (context) => const ControlPage (),
+      DecentralizationPage.address: (context) => const DecentralizationPage (),
+      ExchangePage.address: (context) => const ExchangePage (),
       HomePage.address: (context) => const HomePage (),
       PublishedPage.address: (context) => const PublishedPage (),
       ResultsPage.address: (context) => const ResultsPage (),
       SavedPage.address: (context) => const SavedPage (),
+      SpamPage.address: (context) => const SpamPage (),
       WelcomePage.address: (context) => const WelcomePage ()
     };
 

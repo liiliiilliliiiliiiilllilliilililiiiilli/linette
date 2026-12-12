@@ -20,6 +20,7 @@ class ArsenalBlock extends HookWidget {
   final String stata_2_Name;
   final String stata_2_Value;
   final String? graph;
+  final void Function () onPress;
 
 
   const ArsenalBlock ({
@@ -30,20 +31,14 @@ class ArsenalBlock extends HookWidget {
     required this.stata_1_Value,
     required this.stata_2_Name,
     required this.stata_2_Value,
-    this.graph
+    this.graph,
+    required this.onPress
   });
 
 
   @override Widget build (BuildContext context) {
 
     final ValueNotifier <bool> isPressed = useState (false);
-
-
-    void onPress () {
-
-      return;
-
-    }
 
 
     final Color colorBack;

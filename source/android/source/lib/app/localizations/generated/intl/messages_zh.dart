@@ -159,6 +159,10 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageControlFloatingActionButton": MessageLookupByLibrary.simpleMessage(
       "发布",
     ),
+    "pageDecentralizationAppBar": MessageLookupByLibrary.simpleMessage("去中心化"),
+    "pageDecentralizationBody": MessageLookupByLibrary.simpleMessage(""),
+    "pageExchangeAppBar": MessageLookupByLibrary.simpleMessage("交易所"),
+    "pageExchangeBody": MessageLookupByLibrary.simpleMessage(""),
     "pageHomeAppBar": MessageLookupByLibrary.simpleMessage("Linette"),
     "pageHomeBodyBottom": MessageLookupByLibrary.simpleMessage("无连接"),
     "pageHomeBodyBottomBar_1": MessageLookupByLibrary.simpleMessage("了解更多"),
@@ -413,6 +417,8 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedFloatingActionButton_2": MessageLookupByLibrary.simpleMessage(
       "返回",
     ),
+    "pageSpamAppBar": MessageLookupByLibrary.simpleMessage("垃圾邮件"),
+    "pageSpamBody": MessageLookupByLibrary.simpleMessage(""),
     "pageWelcomeBodyBottomChangeLanguage": MessageLookupByLibrary.simpleMessage(
       "更改语言",
     ),

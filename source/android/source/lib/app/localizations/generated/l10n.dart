@@ -1910,6 +1910,51 @@ class Texts {
     );
   }
 
+  /// `Exchange`
+  String get pageExchangeAppBar {
+    return Intl.message(
+      'Exchange',
+      name: 'pageExchangeAppBar',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// ``
+  String get pageExchangeBody {
+    return Intl.message('', name: 'pageExchangeBody', desc: '', args: []);
+  }
+
+  /// `Decentralization`
+  String get pageDecentralizationAppBar {
+    return Intl.message(
+      'Decentralization',
+      name: 'pageDecentralizationAppBar',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// ``
+  String get pageDecentralizationBody {
+    return Intl.message(
+      '',
+      name: 'pageDecentralizationBody',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Spam`
+  String get pageSpamAppBar {
+    return Intl.message('Spam', name: 'pageSpamAppBar', desc: '', args: []);
+  }
+
+  /// ``
+  String get pageSpamBody {
+    return Intl.message('', name: 'pageSpamBody', desc: '', args: []);
+  }
+
   /// `Which purpose does this app have?`
   String get windowHintTitle {
     return Intl.message(
