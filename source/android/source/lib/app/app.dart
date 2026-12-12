@@ -4,20 +4,20 @@ import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
-import 'package:linette/app/localizations/generated/l10n.dart';
 import 'package:linette/app/providers/locale/locale.dart';
 import 'package:linette/app/providers/theme/theme.dart';
 import 'package:linette/app/providers/welcome/welcome.dart';
+import 'package:linette/app/localizations/generated/l10n.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/icons/icons.dart';
 import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/modules/texts/texts.dart';
-import 'package:linette/app/pages/welcome/welcome.dart';
-import 'package:linette/app/pages/home/home.dart';
 import 'package:linette/app/pages/control/control.dart';
+import 'package:linette/app/pages/home/home.dart';
+import 'package:linette/app/pages/published/published.dart';
 import 'package:linette/app/pages/results/results.dart';
 import 'package:linette/app/pages/saved/saved.dart';
-import 'package:linette/app/pages/published/published.dart';
+import 'package:linette/app/pages/welcome/welcome.dart';
 import 'package:linette/app/widgets/multitouchblocker/multitouchblocker.dart';
 
 
@@ -48,12 +48,12 @@ class App extends HookConsumerWidget {
     // Установка страниц:
 
     final Map <String, Widget Function (BuildContext)> routes = {
-      WelcomePage.address: (context) => const WelcomePage (),
-      HomePage.address: (context) => const HomePage (),
       ControlPage.address: (context) => const ControlPage (),
+      HomePage.address: (context) => const HomePage (),
+      PublishedPage.address: (context) => const PublishedPage (),
       ResultsPage.address: (context) => const ResultsPage (),
       SavedPage.address: (context) => const SavedPage (),
-      PublishedPage.address: (context) => const PublishedPage ()
+      WelcomePage.address: (context) => const WelcomePage ()
     };
 
 
@@ -306,7 +306,7 @@ class App extends HookConsumerWidget {
             }
           ),
           brightness: appBrightness,
-          appBarTheme: const AppBarTheme (  // Отключение автоматического изменения цвета AppBar при прокрутках
+          appBarTheme: const AppBarTheme (  // Отключение автоматического изменения цвета app bar при прокрутках
             elevation: 0,
             scrolledUnderElevation: 0,
             surfaceTintColor: Colors.transparent

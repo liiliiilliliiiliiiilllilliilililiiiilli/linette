@@ -46,7 +46,7 @@ class RevealIcon extends HookWidget {
     }, [curved]);
 
 
-    // Чтобы при первом появлении на странице не было анимации "входа":
+    // Чтобы при первом появлении на странице не было анимации входа:
 
     final ObjectRef <bool> initialized = useRef (false);
 
@@ -58,8 +58,8 @@ class RevealIcon extends HookWidget {
         initialized.value = true;
 
         controller.value = isVisible
-          ? 1.0
-          : 0.0;
+          ? 1
+          : 0;
 
 
         return null;

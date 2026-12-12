@@ -87,7 +87,6 @@ class ButtonComponent extends HookWidget {
     useEffect (() {  // Анимация начинается с середины
 
       Timer? initialTimer;
-
       Timer? periodicTimer;
 
 
@@ -98,7 +97,6 @@ class ButtonComponent extends HookWidget {
         periodicTimer = Timer.periodic (const Duration (milliseconds: 5000), (t) async {
 
           await controller.forward ();
-
           await controller.reverse ();
 
         });
@@ -109,7 +107,6 @@ class ButtonComponent extends HookWidget {
       return () {
 
         initialTimer?.cancel ();
-
         periodicTimer?.cancel ();
 
       };

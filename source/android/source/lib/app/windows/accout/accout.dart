@@ -7,8 +7,8 @@ import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/modules/texts/texts.dart';
 import 'package:linette/app/widgets/window/window.dart';
 import 'package:linette/app/widgets/window/widgets/bottom/models/action/action.dart';
-import 'widgets/notentered/notentered.dart';
 import 'widgets/entered/entered.dart';
+import 'widgets/notentered/notentered.dart';
 
 
 

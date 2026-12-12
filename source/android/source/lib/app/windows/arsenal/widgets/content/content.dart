@@ -5,9 +5,9 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/widgets/swiper/swiper.dart';
 import 'widgets/bypassing/bypassing.dart';
-import 'widgets/platform/platform.dart';
-import 'widgets/exchange/exchange.dart';
 import 'widgets/decentralization/decentralization.dart';
+import 'widgets/exchange/exchange.dart';
+import 'widgets/platform/platform.dart';
 import 'widgets/spam/spam.dart';
 import '../../models/tab/tab.dart';
 

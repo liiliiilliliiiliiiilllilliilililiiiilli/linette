@@ -1,9 +1,9 @@
 // Welcome page - Body
 
 import 'package:flutter/material.dart';
-import 'widgets/top/top.dart';
-import 'widgets/main/main.dart';
 import 'widgets/bottom/bottom.dart';
+import 'widgets/main/main.dart';
+import 'widgets/top/top.dart';
 
 
 

@@ -6,8 +6,8 @@ import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/pages/control/control.dart';
 import 'package:linette/app/widgets/swiper/swiper.dart';
 import 'widgets/leftbutton/leftbutton.dart';
-import 'widgets/title/title.dart';
 import 'widgets/rightbutton/rightbutton.dart';
+import 'widgets/title/title.dart';
 
 
 

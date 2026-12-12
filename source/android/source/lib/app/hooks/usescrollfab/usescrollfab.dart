@@ -7,9 +7,11 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 
 
 enum ScrollFabMode {
+
   hidden,
   toTop,
   toSaved
+
 }
 
 
@@ -39,8 +41,6 @@ ScrollFab useScrollFab (ScrollController scrollController, {double threshold = 1
 
   final ObjectRef <double?> savedOffset = useRef (null);
 
-
-  // Пока едем сами, уведомления скролла не должны менять состояние:
 
   final ObjectRef <bool> isProgrammatic = useRef (false);
 
@@ -74,8 +74,6 @@ ScrollFab useScrollFab (ScrollController scrollController, {double threshold = 1
 
     }
 
-
-    // Предложение вернуться отменяется, если пользователь взялся за список сам:
 
     if ((notification is ScrollStartNotification) && (notification.dragDetails != null)) {
 
@@ -119,8 +117,6 @@ ScrollFab useScrollFab (ScrollController scrollController, {double threshold = 1
     }
 
     else {
-
-      // Не уезжаем за пределы, если список мог стать короче:
 
       target = (savedOffset.value ?? 0).clamp(0, scrollController.position.maxScrollExtent);
 

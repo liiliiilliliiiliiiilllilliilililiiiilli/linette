@@ -1,7 +1,6 @@
 // Confirmation connections delition window
 
 import 'package:flutter/material.dart';
-import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/modules/texts/texts.dart';
@@ -10,7 +9,7 @@ import 'package:linette/app/widgets/window/widgets/bottom/models/action/action.d
 
 
 
-class ConfirmationConnectionsDelitionWindow extends ConsumerWidget {
+class ConfirmationConnectionsDelitionWindow extends StatelessWidget {
 
   final int chooseCount;
   final void Function ()? onConfirm;
@@ -23,7 +22,7 @@ class ConfirmationConnectionsDelitionWindow extends ConsumerWidget {
   });
 
 
-  @override Widget build (BuildContext context, WidgetRef ref) {
+  @override Widget build (BuildContext context) {
 
     void actionLeftOnPress () {
 

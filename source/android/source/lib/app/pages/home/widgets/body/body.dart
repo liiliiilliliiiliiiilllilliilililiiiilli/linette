@@ -5,9 +5,9 @@ import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/pages/control/control.dart';
 import 'package:linette/app/widgets/swiper/swiper.dart';
-import 'widgets/noise/noise.dart';
-import 'widgets/main/main.dart';
 import 'widgets/bottom/bottom.dart';
+import 'widgets/main/main.dart';
+import 'widgets/noise/noise.dart';
 
 
 

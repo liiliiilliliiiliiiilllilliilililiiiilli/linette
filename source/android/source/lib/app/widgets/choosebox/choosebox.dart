@@ -31,11 +31,13 @@ class ChooseBox extends HookWidget {
     final CurvedAnimation curved = useMemoized (() {
 
       return (
+
         CurvedAnimation (
           parent: controller,
           curve: Curves.easeOut,
           reverseCurve: Curves.easeIn
         )
+
       );
 
     }, [controller]);
@@ -58,8 +60,8 @@ class ChooseBox extends HookWidget {
         initialized.value = true;
 
         controller.value = isVisible
-          ? 1.0
-          : 0.0;
+          ? 1
+          : 0;
 
 
         return null;

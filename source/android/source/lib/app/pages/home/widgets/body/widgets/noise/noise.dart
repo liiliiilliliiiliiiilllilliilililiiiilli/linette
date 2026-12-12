@@ -161,7 +161,7 @@ class _NoisePainter extends CustomPainter {
     final double sharpT = math.pow(t, sharpness).toDouble();
 
 
-    return Color.lerp (secondaryColor, primaryColor, sharpT)!;
+    return Color.lerp(secondaryColor, primaryColor, sharpT)!;
 
   });
 
@@ -273,11 +273,11 @@ class _Noise {
   static double grad (int hash, double x, double y, double z) {
 
     final int h = hash & 15;
-    final double u = h < 8 ? x : y;
-    final double v = h < 4 ? y : ((h == 12) || (h == 14) ? x : z);
+    final double u = (h < 8) ? x : y;
+    final double v = (h < 4) ? y : (((h == 12) || (h == 14)) ? x : z);
 
 
-    return ((h & 1) == 0 ? u : -u) + ((h & 2) == 0 ? v : -v);
+    return (((h & 1) == 0) ? u : -u) + (((h & 2) == 0) ? v : -v);
 
   }
 

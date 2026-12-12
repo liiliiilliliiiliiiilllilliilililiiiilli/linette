@@ -5,8 +5,8 @@ import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/icons/icons.dart';
 import 'package:linette/app/modules/texts/texts.dart';
 import 'package:linette/app/widgets/link/link.dart';
-import 'package:linette/app/widgets/link/models/type/type.dart';
 import 'package:linette/app/widgets/link/models/icon/icon.dart';
+import 'package:linette/app/widgets/link/models/type/type.dart';
 
 
 

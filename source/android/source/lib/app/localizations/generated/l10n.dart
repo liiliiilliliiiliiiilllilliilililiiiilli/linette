@@ -196,20 +196,20 @@ class Texts {
   }
 
   /// `Read more`
-  String get pageHomeBottom_1 {
+  String get pageHomeBodyBottomBar_1 {
     return Intl.message(
       'Read more',
-      name: 'pageHomeBottom_1',
+      name: 'pageHomeBodyBottomBar_1',
       desc: '',
       args: [],
     );
   }
 
   /// ` about the service, created to pass the restrictions.`
-  String get pageHomeBottom_2 {
+  String get pageHomeBodyBottomBar_2 {
     return Intl.message(
       ' about the service, created to pass the restrictions.',
-      name: 'pageHomeBottom_2',
+      name: 'pageHomeBodyBottomBar_2',
       desc: '',
       args: [],
     );
@@ -1276,20 +1276,20 @@ class Texts {
   }
 
   /// `Top`
-  String get pageResultsFloatingActionButtonUp {
+  String get pageResultsFloatingActionButton_1 {
     return Intl.message(
       'Top',
-      name: 'pageResultsFloatingActionButtonUp',
+      name: 'pageResultsFloatingActionButton_1',
       desc: '',
       args: [],
     );
   }
 
   /// `Return`
-  String get pageResultsFloatingActionButtonDown {
+  String get pageResultsFloatingActionButton_2 {
     return Intl.message(
       'Return',
-      name: 'pageResultsFloatingActionButtonDown',
+      name: 'pageResultsFloatingActionButton_2',
       desc: '',
       args: [],
     );
@@ -1651,20 +1651,20 @@ class Texts {
   }
 
   /// `Top`
-  String get pageSavedFloatingActionButtonUp {
+  String get pageSavedFloatingActionButton_1 {
     return Intl.message(
       'Top',
-      name: 'pageSavedFloatingActionButtonUp',
+      name: 'pageSavedFloatingActionButton_1',
       desc: '',
       args: [],
     );
   }
 
   /// `Return`
-  String get pageSavedFloatingActionButtonDown {
+  String get pageSavedFloatingActionButton_2 {
     return Intl.message(
       'Return',
-      name: 'pageSavedFloatingActionButtonDown',
+      name: 'pageSavedFloatingActionButton_2',
       desc: '',
       args: [],
     );
@@ -2081,20 +2081,20 @@ class Texts {
   }
 
   /// `Up`
-  String get pagePublishedFloatingActionButtonUp {
+  String get pagePublishedFloatingActionButton_1 {
     return Intl.message(
       'Up',
-      name: 'pagePublishedFloatingActionButtonUp',
+      name: 'pagePublishedFloatingActionButton_1',
       desc: '',
       args: [],
     );
   }
 
   /// `Return`
-  String get pagePublishedFloatingActionButtonDown {
+  String get pagePublishedFloatingActionButton_2 {
     return Intl.message(
       'Return',
-      name: 'pagePublishedFloatingActionButtonDown',
+      name: 'pagePublishedFloatingActionButton_2',
       desc: '',
       args: [],
     );
@@ -3956,13 +3956,8 @@ class Texts {
   }
 
   /// `Search`
-  String get menuActionsUser_1 {
-    return Intl.message(
-      'Search',
-      name: 'menuActionsUser_1',
-      desc: '',
-      args: [],
-    );
+  String get menuActionsUser {
+    return Intl.message('Search', name: 'menuActionsUser', desc: '', args: []);
   }
 
   /// `Connect`

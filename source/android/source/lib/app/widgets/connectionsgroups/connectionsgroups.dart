@@ -119,7 +119,7 @@ class ConnectionsGroups extends HookWidget {
                           return (
                             Padding (
                               padding: EdgeInsets.only (
-                                bottom: (index == (groups.length - 1))
+                                bottom: index == (groups.length - 1)
                                   ? 0
                                   : 16
                               ),
@@ -196,13 +196,13 @@ class ConnectionsGroups extends HookWidget {
 
 class _PinnedHeaderDelegate extends SliverPersistentHeaderDelegate {
 
-  final Widget child;
   final double height;
+  final Widget child;
 
 
   _PinnedHeaderDelegate ({
-    required this.child,
-    required this.height
+    required this.height,
+    required this.child
   });
 
 
@@ -228,7 +228,12 @@ class _PinnedHeaderDelegate extends SliverPersistentHeaderDelegate {
 
   @override bool shouldRebuild (covariant _PinnedHeaderDelegate oldDelegate) {
 
-    return ((oldDelegate.height != height) || (oldDelegate.child != child));
+    return (
+
+      (oldDelegate.height != height) ||
+      (oldDelegate.child != child)
+
+    );
 
   }
 

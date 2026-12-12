@@ -44,7 +44,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "menuActionsConnection_2": MessageLookupByLibrary.simpleMessage(
       "Сохранить",
     ),
-    "menuActionsUser_1": MessageLookupByLibrary.simpleMessage("Искать"),
+    "menuActionsUser": MessageLookupByLibrary.simpleMessage("Искать"),
     "menuControllerController_1": MessageLookupByLibrary.simpleMessage("Обход"),
     "menuControllerController_2": MessageLookupByLibrary.simpleMessage(
       "Платформа",
@@ -172,6 +172,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageHomeBodyBottom": MessageLookupByLibrary.simpleMessage(
       "Нет подключения",
     ),
+    "pageHomeBodyBottomBar_1": MessageLookupByLibrary.simpleMessage(
+      "Подробнее",
+    ),
+    "pageHomeBodyBottomBar_2": MessageLookupByLibrary.simpleMessage(
+      " о сервисе, который создан для обхода ограничений.",
+    ),
     "pageHomeBodyCenterGoFinland": MessageLookupByLibrary.simpleMessage(
       "Финляндия  |  tropic_rain",
     ),
@@ -189,10 +195,6 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pageHomeBodyTop": MessageLookupByLibrary.simpleMessage(
       "Соединение не защищено",
-    ),
-    "pageHomeBottom_1": MessageLookupByLibrary.simpleMessage("Подробнее"),
-    "pageHomeBottom_2": MessageLookupByLibrary.simpleMessage(
-      " о сервисе, который создан для обхода ограничений.",
     ),
     "pageHomeDrawerBottom": MessageLookupByLibrary.simpleMessage(
       "Включение системы при запуске приложения",
@@ -311,10 +313,11 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyStats_5_Value": MessageLookupByLibrary.simpleMessage(
       "3д назад",
     ),
-    "pagePublishedFloatingActionButtonDown":
-        MessageLookupByLibrary.simpleMessage("Вернуться"),
-    "pagePublishedFloatingActionButtonUp": MessageLookupByLibrary.simpleMessage(
+    "pagePublishedFloatingActionButton_1": MessageLookupByLibrary.simpleMessage(
       "Наверх",
+    ),
+    "pagePublishedFloatingActionButton_2": MessageLookupByLibrary.simpleMessage(
+      "Вернуться",
     ),
     "pageResultsAppBar": MessageLookupByLibrary.simpleMessage("Результаты"),
     "pageResultsBodyConnectionGroupsAction": m2,
@@ -403,11 +406,11 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageResultsBodySearchText": MessageLookupByLibrary.simpleMessage(
       "Нидерланды tropic_rain",
     ),
-    "pageResultsFloatingActionButtonDown": MessageLookupByLibrary.simpleMessage(
-      "Вернуться",
-    ),
-    "pageResultsFloatingActionButtonUp": MessageLookupByLibrary.simpleMessage(
+    "pageResultsFloatingActionButton_1": MessageLookupByLibrary.simpleMessage(
       "Наверх",
+    ),
+    "pageResultsFloatingActionButton_2": MessageLookupByLibrary.simpleMessage(
+      "Вернуться",
     ),
     "pageSavedAppBar": MessageLookupByLibrary.simpleMessage("Сохраненное"),
     "pageSavedBodyAction": MessageLookupByLibrary.simpleMessage(
@@ -489,11 +492,11 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyStats_3_Value": MessageLookupByLibrary.simpleMessage(
       "3д назад",
     ),
-    "pageSavedFloatingActionButtonDown": MessageLookupByLibrary.simpleMessage(
-      "Вернуться",
-    ),
-    "pageSavedFloatingActionButtonUp": MessageLookupByLibrary.simpleMessage(
+    "pageSavedFloatingActionButton_1": MessageLookupByLibrary.simpleMessage(
       "Наверх",
+    ),
+    "pageSavedFloatingActionButton_2": MessageLookupByLibrary.simpleMessage(
+      "Вернуться",
     ),
     "pageWelcomeBodyBottomChangeLanguage": MessageLookupByLibrary.simpleMessage(
       "Изменить язык",

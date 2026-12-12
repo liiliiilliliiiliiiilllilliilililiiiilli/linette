@@ -38,7 +38,7 @@ class ConnectionsGroupsChoose extends ChangeNotifier {
 
   int totalCount = 0;  // Всего соединений во всех группах
 
-  int get deletionCount => _isChoosing  // Сколько реально пойдет под удаление
+  int get deletionCount => _isChoosing  // Сколько пойдет под удаление
     ? _chosen.length
     : totalCount;
 
@@ -283,7 +283,12 @@ class ConnectionsGroupsChooseTarget extends InheritedWidget {
 
   @override bool updateShouldNotify (covariant ConnectionsGroupsChooseTarget oldWidget) {
 
-    return ((oldWidget.groupIndex != groupIndex) || (oldWidget.connectionIndex != connectionIndex));
+    return (
+
+      (oldWidget.groupIndex != groupIndex) ||
+      (oldWidget.connectionIndex != connectionIndex)
+
+    );
 
   }
 

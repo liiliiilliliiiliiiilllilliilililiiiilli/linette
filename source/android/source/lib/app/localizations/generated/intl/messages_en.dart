@@ -40,7 +40,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "appTitle": MessageLookupByLibrary.simpleMessage("Linette"),
     "menuActionsConnection_1": MessageLookupByLibrary.simpleMessage("Connect"),
     "menuActionsConnection_2": MessageLookupByLibrary.simpleMessage("Save"),
-    "menuActionsUser_1": MessageLookupByLibrary.simpleMessage("Search"),
+    "menuActionsUser": MessageLookupByLibrary.simpleMessage("Search"),
     "menuControllerController_1": MessageLookupByLibrary.simpleMessage(
       "Bypassing",
     ),
@@ -170,6 +170,12 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pageHomeAppBar": MessageLookupByLibrary.simpleMessage("Linette"),
     "pageHomeBodyBottom": MessageLookupByLibrary.simpleMessage("No connection"),
+    "pageHomeBodyBottomBar_1": MessageLookupByLibrary.simpleMessage(
+      "Read more",
+    ),
+    "pageHomeBodyBottomBar_2": MessageLookupByLibrary.simpleMessage(
+      " about the service, created to pass the restrictions.",
+    ),
     "pageHomeBodyCenterGoFinland": MessageLookupByLibrary.simpleMessage(
       "Finland  |  tropic_rain",
     ),
@@ -187,10 +193,6 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pageHomeBodyTop": MessageLookupByLibrary.simpleMessage(
       "Connection is not secured",
-    ),
-    "pageHomeBottom_1": MessageLookupByLibrary.simpleMessage("Read more"),
-    "pageHomeBottom_2": MessageLookupByLibrary.simpleMessage(
-      " about the service, created to pass the restrictions.",
     ),
     "pageHomeDrawerBottom": MessageLookupByLibrary.simpleMessage(
       "Start the system on app launch",
@@ -307,10 +309,11 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyStats_5_Value": MessageLookupByLibrary.simpleMessage(
       "3d ago",
     ),
-    "pagePublishedFloatingActionButtonDown":
-        MessageLookupByLibrary.simpleMessage("Return"),
-    "pagePublishedFloatingActionButtonUp": MessageLookupByLibrary.simpleMessage(
+    "pagePublishedFloatingActionButton_1": MessageLookupByLibrary.simpleMessage(
       "Up",
+    ),
+    "pagePublishedFloatingActionButton_2": MessageLookupByLibrary.simpleMessage(
+      "Return",
     ),
     "pageResultsAppBar": MessageLookupByLibrary.simpleMessage("Results"),
     "pageResultsBodyConnectionGroupsAction": m2,
@@ -399,11 +402,11 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageResultsBodySearchText": MessageLookupByLibrary.simpleMessage(
       "Netherlands tropic_rain",
     ),
-    "pageResultsFloatingActionButtonDown": MessageLookupByLibrary.simpleMessage(
-      "Return",
-    ),
-    "pageResultsFloatingActionButtonUp": MessageLookupByLibrary.simpleMessage(
+    "pageResultsFloatingActionButton_1": MessageLookupByLibrary.simpleMessage(
       "Top",
+    ),
+    "pageResultsFloatingActionButton_2": MessageLookupByLibrary.simpleMessage(
+      "Return",
     ),
     "pageSavedAppBar": MessageLookupByLibrary.simpleMessage("Saved"),
     "pageSavedBodyAction": MessageLookupByLibrary.simpleMessage(
@@ -485,11 +488,11 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyStats_3_Value": MessageLookupByLibrary.simpleMessage(
       "3d ago",
     ),
-    "pageSavedFloatingActionButtonDown": MessageLookupByLibrary.simpleMessage(
-      "Return",
-    ),
-    "pageSavedFloatingActionButtonUp": MessageLookupByLibrary.simpleMessage(
+    "pageSavedFloatingActionButton_1": MessageLookupByLibrary.simpleMessage(
       "Top",
+    ),
+    "pageSavedFloatingActionButton_2": MessageLookupByLibrary.simpleMessage(
+      "Return",
     ),
     "pageWelcomeBodyBottomChangeLanguage": MessageLookupByLibrary.simpleMessage(
       "Change language",

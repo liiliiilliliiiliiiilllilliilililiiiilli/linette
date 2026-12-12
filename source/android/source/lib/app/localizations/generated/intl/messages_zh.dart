@@ -39,7 +39,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "appTitle": MessageLookupByLibrary.simpleMessage("Linette"),
     "menuActionsConnection_1": MessageLookupByLibrary.simpleMessage("连接"),
     "menuActionsConnection_2": MessageLookupByLibrary.simpleMessage("保存"),
-    "menuActionsUser_1": MessageLookupByLibrary.simpleMessage("搜索"),
+    "menuActionsUser": MessageLookupByLibrary.simpleMessage("搜索"),
     "menuControllerController_1": MessageLookupByLibrary.simpleMessage("绕过"),
     "menuControllerController_2": MessageLookupByLibrary.simpleMessage("平台"),
     "menuControllerController_3": MessageLookupByLibrary.simpleMessage("交换"),
@@ -161,6 +161,10 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pageHomeAppBar": MessageLookupByLibrary.simpleMessage("Linette"),
     "pageHomeBodyBottom": MessageLookupByLibrary.simpleMessage("无连接"),
+    "pageHomeBodyBottomBar_1": MessageLookupByLibrary.simpleMessage("了解更多"),
+    "pageHomeBodyBottomBar_2": MessageLookupByLibrary.simpleMessage(
+      " 关于为绕过限制而创建的服务。",
+    ),
     "pageHomeBodyCenterGoFinland": MessageLookupByLibrary.simpleMessage(
       "芬兰  |  tropic_rain",
     ),
@@ -177,8 +181,6 @@ class MessageLookup extends MessageLookupByLibrary {
       "点击关闭系统",
     ),
     "pageHomeBodyTop": MessageLookupByLibrary.simpleMessage("连接未受保护"),
-    "pageHomeBottom_1": MessageLookupByLibrary.simpleMessage("了解更多"),
-    "pageHomeBottom_2": MessageLookupByLibrary.simpleMessage(" 关于为绕过限制而创建的服务。"),
     "pageHomeDrawerBottom": MessageLookupByLibrary.simpleMessage("应用启动时启动系统"),
     "pageHomeDrawerCenterAccout": MessageLookupByLibrary.simpleMessage("帐户"),
     "pageHomeDrawerCenterArsenal": MessageLookupByLibrary.simpleMessage("兵工厂"),
@@ -278,10 +280,11 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyStats_5_Value": MessageLookupByLibrary.simpleMessage(
       "3天前",
     ),
-    "pagePublishedFloatingActionButtonDown":
-        MessageLookupByLibrary.simpleMessage("返回"),
-    "pagePublishedFloatingActionButtonUp": MessageLookupByLibrary.simpleMessage(
+    "pagePublishedFloatingActionButton_1": MessageLookupByLibrary.simpleMessage(
       "顶部",
+    ),
+    "pagePublishedFloatingActionButton_2": MessageLookupByLibrary.simpleMessage(
+      "返回",
     ),
     "pageResultsAppBar": MessageLookupByLibrary.simpleMessage("结果"),
     "pageResultsBodyConnectionGroupsAction": m2,
@@ -368,11 +371,11 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageResultsBodySearchText": MessageLookupByLibrary.simpleMessage(
       "荷兰 tropic_rain",
     ),
-    "pageResultsFloatingActionButtonDown": MessageLookupByLibrary.simpleMessage(
-      "返回",
-    ),
-    "pageResultsFloatingActionButtonUp": MessageLookupByLibrary.simpleMessage(
+    "pageResultsFloatingActionButton_1": MessageLookupByLibrary.simpleMessage(
       "顶部",
+    ),
+    "pageResultsFloatingActionButton_2": MessageLookupByLibrary.simpleMessage(
+      "返回",
     ),
     "pageSavedAppBar": MessageLookupByLibrary.simpleMessage("已保存"),
     "pageSavedBodyAction": MessageLookupByLibrary.simpleMessage("分流与连接设置"),
@@ -442,11 +445,11 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pageSavedBodyStats_3_Name": MessageLookupByLibrary.simpleMessage("最后更新： "),
     "pageSavedBodyStats_3_Value": MessageLookupByLibrary.simpleMessage("3天前"),
-    "pageSavedFloatingActionButtonDown": MessageLookupByLibrary.simpleMessage(
-      "返回",
-    ),
-    "pageSavedFloatingActionButtonUp": MessageLookupByLibrary.simpleMessage(
+    "pageSavedFloatingActionButton_1": MessageLookupByLibrary.simpleMessage(
       "顶部",
+    ),
+    "pageSavedFloatingActionButton_2": MessageLookupByLibrary.simpleMessage(
+      "返回",
     ),
     "pageWelcomeBodyBottomChangeLanguage": MessageLookupByLibrary.simpleMessage(
       "更改语言",

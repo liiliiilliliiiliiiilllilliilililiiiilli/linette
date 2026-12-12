@@ -261,17 +261,17 @@ class LinerTextField extends HookWidget {
 
     useEffect (() {
 
-      void onFocusChanged () => updateVisibility ();
+      void onFocusChanged () {
+
+        updateVisibility ();
+
+      }
 
 
       focusNode.addListener (onFocusChanged);
 
 
-      return () {
-
-        focusNode.removeListener (onFocusChanged);
-
-      };
+      return () => focusNode.removeListener (onFocusChanged);
 
     }, [focusNode, updateVisibility]);
 

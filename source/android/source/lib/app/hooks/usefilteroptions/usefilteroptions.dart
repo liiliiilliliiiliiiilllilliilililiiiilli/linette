@@ -10,7 +10,7 @@ import 'package:linette/app/widgets/linertextfield/widgets/filteroptions/widgets
 
 
 
-class FilterOptionSpec {  // Описание одного фильтра: заголовок и подписи вариантов (0-й - "по умолчанию")
+class FilterOptionSpec {  // Описание фильтра (заголовок и подписи вариантов (по умолчанию 0-й))
 
   final String title;
   final List <String> choices;
@@ -39,7 +39,7 @@ class FilterOptionsController extends ChangeNotifier {  // Контроллер 
 
   int choice (int index) => _choices [index];
 
-  bool isActive (int index) => _choices [index] != 0;
+  bool isActive (int index) => (_choices [index] != 0);
 
 
   bool get hasActiveFilters => _choices.any ((c) => (c != 0));
@@ -56,8 +56,6 @@ class FilterOptionsController extends ChangeNotifier {  // Контроллер 
 
     _choices [optionIndex] = choiceIndex;
 
-
-    // Ручной выбор варианта = новая конфигурация, сохраненная больше не актуальна:
 
     if (choiceIndex != 0) {
 
@@ -189,7 +187,7 @@ UseFilterOptionsResult useFilterOptions (List <FilterOptionSpec> specs) {
     for (int i = 0; i < specs.length; i++) (
 
       FilterOption (
-        specs [i].title,
+        specs[i].title,
         isActive: controller.isActive (i),
         menu: ChooseMenu ([
           for (int j = 0; j < specs[i].choices.length; j++)

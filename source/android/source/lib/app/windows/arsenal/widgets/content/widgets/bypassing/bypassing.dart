@@ -3,13 +3,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:linette/app/modules/texts/texts.dart';
-import 'package:linette/app/widgets/window/widgets/body/widgets/switchtitle/switchtitle.dart';
-import 'package:linette/app/widgets/window/widgets/body/widgets/instruction/instruction.dart';
-import 'package:linette/app/widgets/window/widgets/body/widgets/separator/separator.dart';
 import 'package:linette/app/widgets/window/widgets/body/widgets/action/action.dart';
-import 'package:linette/app/widgets/window/widgets/body/widgets/action/widgets/transitionactivity/transitionactivity.dart';
 import 'package:linette/app/widgets/window/widgets/body/widgets/action/widgets/linkactivity/linkactivity.dart';
 import 'package:linette/app/widgets/window/widgets/body/widgets/action/widgets/switchactivity/switchactivity.dart';
+import 'package:linette/app/widgets/window/widgets/body/widgets/action/widgets/transitionactivity/transitionactivity.dart';
+import 'package:linette/app/widgets/window/widgets/body/widgets/instruction/instruction.dart';
+import 'package:linette/app/widgets/window/widgets/body/widgets/separator/separator.dart';
+import 'package:linette/app/widgets/window/widgets/body/widgets/switchtitle/switchtitle.dart';
 
 
 

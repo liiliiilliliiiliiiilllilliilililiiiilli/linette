@@ -34,7 +34,7 @@ class FilterOption extends HookConsumerWidget {
     final ValueNotifier <bool> isPressed = useState (false);
 
 
-    Future <void> open (BuildContext context, WidgetRef ref) async {
+    Future <void> onPress () async {
 
       final Scope? scope = Scope.maybeOf (context);
 
@@ -89,7 +89,7 @@ class FilterOption extends HookConsumerWidget {
     return (
 
       Presser (
-        onPress: () => open (context, ref),
+        onPress: onPress,
         isPressed: isPressed,
         child: Padding (
           padding: const EdgeInsets.all (3),

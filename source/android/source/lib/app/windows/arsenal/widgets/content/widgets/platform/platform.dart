@@ -2,8 +2,8 @@
 
 import 'package:flutter/material.dart';
 import 'package:linette/app/modules/texts/texts.dart';
-import 'package:linette/app/widgets/window/widgets/body/widgets/switchtitle/switchtitle.dart';
 import 'package:linette/app/widgets/window/widgets/body/widgets/instruction/instruction.dart';
+import 'package:linette/app/widgets/window/widgets/body/widgets/switchtitle/switchtitle.dart';
 
 
 

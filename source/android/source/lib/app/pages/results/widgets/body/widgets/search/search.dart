@@ -1,21 +1,21 @@
 // Results page - Body - Search
 
 import 'package:flutter/material.dart';
-import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:linette/app/modules/texts/texts.dart';
 import 'package:linette/app/hooks/usefilteroptions/usefilteroptions.dart';
 import 'package:linette/app/widgets/linertextfield/linertextfield.dart';
 
 
 
-class SearchComponent extends HookConsumerWidget {
+class SearchComponent extends HookWidget {
 
   const SearchComponent ({
     super.key
   });
 
 
-  @override Widget build (BuildContext context, WidgetRef ref) {
+  @override Widget build (BuildContext context) {
 
     final UseFilterOptionsResult filters = useFilterOptions ([
       FilterOptionSpec (
@@ -59,9 +59,7 @@ class SearchComponent extends HookConsumerWidget {
 
     void iconSecondOnPress () {
 
-      // context.methods.freeze (ref);
-
-      // context.methods.navigateTo (context, ResultsPage.address);
+      return;
 
     }
 

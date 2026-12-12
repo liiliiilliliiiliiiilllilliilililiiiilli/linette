@@ -4,11 +4,11 @@ import 'package:flutter/material.dart';
 import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/modules/texts/texts.dart';
 import 'package:linette/app/pages/home/home.dart';
+import 'package:linette/app/widgets/action/action.dart';
 import 'package:linette/app/widgets/hint/hint.dart';
 import 'package:linette/app/widgets/stats/stats.dart';
-import 'package:linette/app/widgets/stats/widgets/stata/models/quality/quality.dart';
 import 'package:linette/app/widgets/stats/widgets/stata/stata.dart';
-import 'package:linette/app/widgets/action/action.dart';
+import 'package:linette/app/widgets/stats/widgets/stata/models/quality/quality.dart';
 
 
 

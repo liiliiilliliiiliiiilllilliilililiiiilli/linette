@@ -6,10 +6,10 @@ import 'package:linette/app/modules/icons/icons.dart';
 import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/modules/texts/texts.dart';
 import 'package:linette/app/hooks/usescrollfab/usescrollfab.dart';
-import 'package:linette/app/widgets/button/widgets/text/text.dart';
-import 'package:linette/app/widgets/swiper/swiper.dart';
 import 'package:linette/app/widgets/button/button.dart';
+import 'package:linette/app/widgets/button/widgets/text/text.dart';
 import 'package:linette/app/widgets/button/models/icon/icon.dart';
+import 'package:linette/app/widgets/swiper/swiper.dart';
 
 
 
@@ -109,9 +109,9 @@ class FloatingActionButtonComponent extends HookWidget {
     }, [scrollFabMode]);
 
 
-    final String textUp = context.texts.pageSavedFloatingActionButtonUp;
+    final String textUp = context.texts.pageSavedFloatingActionButton_1;
 
-    final String textDown = context.texts.pageSavedFloatingActionButtonDown;
+    final String textDown = context.texts.pageSavedFloatingActionButton_2;
 
 
     final bool isDownWider = useMemoized (() {
@@ -162,10 +162,17 @@ class FloatingActionButtonComponent extends HookWidget {
       : (isDownWider ? -270 : 90);
 
 
+    void onSwipeLeft () {
+
+      context.methods.navigateBack (context);
+
+    }
+
+
     return (
 
       SwiperComponent (
-        onSwipeLeft: () => context.methods.navigateBack (context),
+        onSwipeLeft: onSwipeLeft,
         child: AnimatedBuilder (
           animation: visibility,
           child: ButtonComponent (
@@ -183,7 +190,7 @@ class FloatingActionButtonComponent extends HookWidget {
           builder: (BuildContext context, Widget? child) {
             return (
               IgnorePointer (
-                ignoring: (visibility.value < 1),
+                ignoring: visibility.value < 1,
                 child: FadeTransition (
                   opacity: visibility,
                   child: child

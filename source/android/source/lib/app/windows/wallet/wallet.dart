@@ -5,14 +5,14 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/modules/texts/texts.dart';
 import 'package:linette/app/widgets/window/window.dart';
-import 'package:linette/app/widgets/window/widgets/body/widgets/title/title.dart';
-import 'package:linette/app/windows/wallet/widgets/table/table.dart';
-import 'package:linette/app/windows/wallet/widgets/table/widgets/stata/stata.dart';
 import 'package:linette/app/widgets/window/widgets/body/widgets/action/action.dart';
 import 'package:linette/app/widgets/window/widgets/body/widgets/action/widgets/transitionactivity/transitionactivity.dart';
 import 'package:linette/app/widgets/window/widgets/body/widgets/action/models/character/character.dart';
 import 'package:linette/app/widgets/window/widgets/body/widgets/separator/separator.dart';
+import 'package:linette/app/widgets/window/widgets/body/widgets/title/title.dart';
 import 'package:linette/app/widgets/window/widgets/bottom/models/action/action.dart';
+import 'widgets/table/table.dart';
+import 'widgets/table/widgets/stata/stata.dart';
 
 
 

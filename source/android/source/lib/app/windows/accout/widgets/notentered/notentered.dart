@@ -2,10 +2,9 @@
 
 import 'package:flutter/material.dart';
 import 'package:linette/app/modules/texts/texts.dart';
-import 'package:linette/app/widgets/window/widgets/body/widgets/title/title.dart';
 import 'package:linette/app/widgets/textfield/textfield.dart';
-import 'package:linette/app/windows/accout/widgets/notentered/widgets/hint/hint.dart';
-
+import 'package:linette/app/widgets/window/widgets/body/widgets/title/title.dart';
+import 'widgets/hint/hint.dart';
 
 
 

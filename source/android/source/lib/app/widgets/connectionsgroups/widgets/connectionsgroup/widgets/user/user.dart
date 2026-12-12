@@ -7,13 +7,13 @@ import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/modules/texts/texts.dart';
 import 'package:linette/app/hooks/useconnectionsgroupschoose/useconnectionsgroupschoose.dart';
-import 'package:linette/app/pages/saved/saved.dart';
 import 'package:linette/app/pages/results/results.dart';
+import 'package:linette/app/pages/saved/saved.dart';
 import 'package:linette/app/menus/actions/actions.dart';
 import 'package:linette/app/menus/actions/widgets/action/action.dart';
+import 'package:linette/app/widgets/choosebox/choosebox.dart';
 import 'package:linette/app/widgets/presser/presser.dart';
 import 'package:linette/app/widgets/presseranimator/presseranimator.dart';
-import 'package:linette/app/widgets/choosebox/choosebox.dart';
 import 'widgets/credentials/credentials.dart';
 import 'widgets/stats/stats.dart';
 
@@ -95,7 +95,7 @@ class User extends HookConsumerWidget {
         ref,
         menu: ActionsMenu ([
           ActionsMenuAction (
-            context.texts.menuActionsUser_1,
+            context.texts.menuActionsUser,
             onPress: () => onPressChoice (
               callback: () {
                 context.methods.freeze (ref);

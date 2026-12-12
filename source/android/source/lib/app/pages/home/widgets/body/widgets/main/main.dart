@@ -1,9 +1,9 @@
 // Home page - Body - Main
 
 import 'package:flutter/material.dart';
-import 'widgets/status/status.dart';
 import 'widgets/connect/connect.dart';
 import 'widgets/states/states.dart';
+import 'widgets/status/status.dart';
 
 
 

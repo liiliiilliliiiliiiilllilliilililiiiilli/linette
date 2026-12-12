@@ -7,8 +7,8 @@ import 'package:linette/app/modules/texts/texts.dart';
 import 'package:linette/app/widgets/window/window.dart';
 import 'package:linette/app/widgets/window/widgets/bottom/models/action/action.dart';
 import 'widgets/parametersblock/parametersblock.dart';
-import 'widgets/parametersblock/widgets/title/title.dart';
 import 'widgets/parametersblock/widgets/parameter/parameter.dart';
+import 'widgets/parametersblock/widgets/title/title.dart';
 
 
 

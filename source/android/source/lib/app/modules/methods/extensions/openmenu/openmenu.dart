@@ -33,7 +33,7 @@ extension OpenMenuExtension on AppMethods {
     final EdgeInsets safePadding = MediaQuery.paddingOf (context);
 
 
-    // Горизонтальное направление - по половине экрана, где палец:
+    // Горизонтальное направление (по половине экрана, где палец):
 
     Alignment effectiveFollowerAnchor = followerAnchor;
     Alignment effectiveOffsetStartPoint = offsetStartPoint;
@@ -45,8 +45,8 @@ extension OpenMenuExtension on AppMethods {
 
 
       final double x = (targetPoint.dx > (screenWidth / 2))
-        ? 1.0
-        : -1.0;
+        ? 1
+        : -1;
 
 
       effectiveFollowerAnchor = Alignment (x, followerAnchor.y);

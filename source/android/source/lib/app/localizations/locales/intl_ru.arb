@@ -18,9 +18,8 @@
 	"pageHomeBodyCenterGoFinland": "Финляндия  |  tropic_rain",
 	"pageHomeBodyCenterGoGermany": "Германия  |  tropic_rain",
 	"pageHomeBodyBottom": "Нет подключения",
-    "pageHomeBottom_1": "Подробнее",
-	"pageHomeBottom_2": " о сервисе, который создан для обхода ограничений.",
-
+    "pageHomeBodyBottomBar_1": "Подробнее",
+	"pageHomeBodyBottomBar_2": " о сервисе, который создан для обхода ограничений.",
 	"pageHomeDrawerTop": "Опции",
 	"pageHomeDrawerCenterLanguage": "Язык",
 	"pageHomeDrawerCenterFeedback": "Обратная связь",
@@ -136,8 +135,8 @@
 	"pageResultsBodyConnectionGroups_2_Connection_3_Country": "Германия",
 	"pageResultsBodyConnectionGroups_2_Connection_3_Parameters": "1400мс / 8мин",
 	"pageResultsBodyConnectionGroups_2_Connection_3_Price": "бесплатно",
-	"pageResultsFloatingActionButtonUp": "Наверх",
-	"pageResultsFloatingActionButtonDown": "Вернуться",
+	"pageResultsFloatingActionButton_1": "Наверх",
+	"pageResultsFloatingActionButton_2": "Вернуться",
 
 	"pageSavedAppBar": "Сохраненное",
 	"pageSavedBodyHint": "При использовании платформы подключения к серверам сохраняются на устройстве в локальном хранилище. Хранилище можно экспортировать и импортировать единым файлом. Также конфигурации можно устанавливать вручную путем ввода данных целевых серверов.",
@@ -189,8 +188,8 @@
 	"pageSavedBodyConnectionGroups_2_Connection_3_Country": "Германия",
 	"pageSavedBodyConnectionGroups_2_Connection_3_Parameters": "1400мс / 8мин",
 	"pageSavedBodyConnectionGroups_2_Connection_3_Price": "бесплатно",
-	"pageSavedFloatingActionButtonUp": "Наверх",
-	"pageSavedFloatingActionButtonDown": "Вернуться",
+	"pageSavedFloatingActionButton_1": "Наверх",
+	"pageSavedFloatingActionButton_2": "Вернуться",
 
 	"pagePublishedAppBar": "Опубликованное",
 	"pagePublishedBodyConnectionsGraphBlock": "Активность использования",
@@ -247,8 +246,8 @@
 	"pagePublishedBodyConnectionGroups_2_Connection_3_Country": "Германия",
 	"pagePublishedBodyConnectionGroups_2_Connection_3_Parameters": "1400мс / 8мин",
 	"pagePublishedBodyConnectionGroups_2_Connection_3_Price": "бесплатно",
-	"pagePublishedFloatingActionButtonUp": "Наверх",
-	"pagePublishedFloatingActionButtonDown": "Вернуться",
+	"pagePublishedFloatingActionButton_1": "Наверх",
+	"pagePublishedFloatingActionButton_2": "Вернуться",
 
 	"windowHintTitle": "Для чего создано это приложение?",
 	"windowHintBody": "Если вы сталкиваетесь с проблемами доступа к удаленным ресурсам или хотите сохранить конфиденциальность личных данных в небезопасной сети, одним из решений может стать надежное VPN соединение.\n\nVPN (Virtual Private Network) - технология межсетевой коммуникации для создания безопасных виртуальных каналов связи. Шифруемые данные трафика защищены криптографическими методами так, что злоумышленнику при перехвате на их дешифровку потребуются миллионы и миллионы лет.\n\nПомимо VPN сущетсвует множество иных способов обезопасить себя в сети, например сетевые прокси или изменение IP адреса. Почти каждый из них разделяет принципы работы VPN, а также имеет ряд отдельных протоколов связи, разработанных для лучшей работы в определенных сценариях (корпоративные, персональные решения или иные специфические области).\n\nНесмотря на свои широкие возможности, такие технологии основаны на простых математических принципах и несложны в реализации. При желании, вы можете развернуть свой собственный VPN сервер или настроить приватный прокси - это лучший способ сохранить контроль и приватность Ваших данных.\n\nLinette - такой же сетевой провайдер, каким вы можете стать для самих себя, если внимательно изучите кибербезопасность и основы программирования.\n\nПомните: никто не может ощутить информацию физически, но кто угодно может воплотить любую идею, основанную на этой информации.",
@@ -466,7 +465,8 @@
 	"menuControllerController_5": "Спам",
 	"menuControllerHint": "Цветные индикаторы показывают активность режимов приложения.",
 
-	"menuActionsUser_1": "Искать",
+	"menuActionsUser": "Искать",
+
 	"menuActionsConnection_1": "Подключиться",
 	"menuActionsConnection_2": "Сохранить"
 }

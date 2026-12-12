@@ -29,33 +29,33 @@ class ChoiceActivity extends HookConsumerWidget {
   });
 
 
-  Future <void> open (BuildContext context, WidgetRef ref) async {
-
-    onOpen?.call ();
-
-
-    await context.methods.openMenu (
-      context,
-      ref,
-      menu: menu,
-      offsetStartPoint: Alignment.topRight
-    );
-
-
-    onClose?.call ();
-
-  }
-
-
   @override Widget build (BuildContext context, WidgetRef ref) {
 
     final ValueNotifier <bool> isPressed = useState (false);
 
 
+    Future <void> onPress () async {
+
+      onOpen?.call ();
+
+
+      await context.methods.openMenu (
+        context,
+        ref,
+        menu: menu,
+        offsetStartPoint: Alignment.topRight
+      );
+
+
+      onClose?.call ();
+
+    }
+
+
     return (
 
       Presser (
-        onPress: () => open (context, ref),
+        onPress: onPress,
         isPressed: isPressed,
         child: Padding (
           padding: const EdgeInsets.all (3),

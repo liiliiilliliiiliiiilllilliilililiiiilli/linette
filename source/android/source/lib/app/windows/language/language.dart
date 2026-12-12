@@ -6,9 +6,9 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:linette/app/providers/locale/locale.dart';
 import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/modules/texts/texts.dart';
+import 'package:linette/app/widgets/radioitem/radioitem.dart';
 import 'package:linette/app/widgets/window/window.dart';
 import 'package:linette/app/widgets/window/widgets/bottom/models/action/action.dart';
-import 'package:linette/app/widgets/radioitem/radioitem.dart';
 
 
 

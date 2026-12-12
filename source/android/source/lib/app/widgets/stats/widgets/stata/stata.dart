@@ -3,7 +3,7 @@
 import 'package:flutter/material.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/fonts/fonts.dart';
-import 'package:linette/app/widgets/stats/widgets/stata/models/quality/quality.dart';
+import 'models/quality/quality.dart';
 
 
 

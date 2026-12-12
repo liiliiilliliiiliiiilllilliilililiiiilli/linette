@@ -48,7 +48,7 @@ class Bottom extends HookWidget {
       const double deadZoneHeight = 9.5;
 
 
-      final bool isInDeadZone = localY > (componentHeight - deadZoneHeight);
+      final bool isInDeadZone = (localY > (componentHeight - deadZoneHeight));
 
 
       return isInDeadZone;
@@ -145,13 +145,13 @@ class Bottom extends HookWidget {
                         ),
                         children: [
                           TextSpan (
-                            text: context.texts.pageHomeBottom_1,
+                            text: context.texts.pageHomeBodyBottomBar_1,
                             style: TextStyle (
                               color: context.colors.bottomBarTextPrime
                             )
                           ),
                           TextSpan (
-                            text: context.texts.pageHomeBottom_2,
+                            text: context.texts.pageHomeBodyBottomBar_2,
                             style: TextStyle (
                               color: context.colors.bottomBarText
                             )

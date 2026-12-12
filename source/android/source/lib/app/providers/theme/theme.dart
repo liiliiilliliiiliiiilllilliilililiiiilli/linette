@@ -171,25 +171,25 @@ class ThemeNotifier extends AsyncNotifier <AppThemeOption> {
     final DateTime date = DateTime.now ();
 
 
-    if ((date.month == 10 && date.day >= 25) || (date.month == 11 && date.day <= 2)) {  // Хэллоуин, 25.10 - 2.11
+    if (((date.month == 10) && (date.day >= 25)) || ((date.month == 11) && (date.day <= 2))) {  // Хэллоуин, 25.10 - 2.11
 
       themeSeason = AppThemeSeasonOption.halloween;
 
     }
 
-    else if ((date.month == 12 && date.day >= 20) || (date.month == 1 && date.day <= 10)) {  // Новый год, 20.12 - 10.01
+    else if (((date.month == 12) && (date.day >= 20)) || ((date.month == 1) && (date.day <= 10))) {  // Новый год, 20.12 - 10.01
 
       themeSeason = AppThemeSeasonOption.newYear;
 
     }
 
-    else if ((date.month == 2 && date.day >= 7) || (date.month == 2 && date.day <= 15)) {  // День святого Валентина, 7.02 - 15.02
+    else if (((date.month == 2) && (date.day >= 7)) || ((date.month == 2) && (date.day <= 15))) {  // День святого Валентина, 7.02 - 15.02
 
       themeSeason = AppThemeSeasonOption.valentine;
 
     }
 
-    else if (isEasterDate (date)) {  // Пасха, ? - ?
+    else if (isEasterDate (date)) {  // Пасха, определяется алгоритмически
 
       themeSeason = AppThemeSeasonOption.easter;
 

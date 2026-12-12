@@ -10,9 +10,9 @@ import 'package:linette/app/hooks/useconnectionsgroupschoose/useconnectionsgroup
 import 'package:linette/app/pages/home/home.dart';
 import 'package:linette/app/menus/actions/actions.dart';
 import 'package:linette/app/menus/actions/widgets/action/action.dart';
+import 'package:linette/app/widgets/choosebox/choosebox.dart';
 import 'package:linette/app/widgets/presser/presser.dart';
 import 'package:linette/app/widgets/presseranimator/presseranimator.dart';
-import 'package:linette/app/widgets/choosebox/choosebox.dart';
 import 'widgets/credentials/credentials.dart';
 import 'widgets/stats/stats.dart';
 import 'widgets/stats/models/quality/quality.dart';

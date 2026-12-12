@@ -1,7 +1,7 @@
 // Stats global widget
 
 import 'package:flutter/material.dart';
-import 'package:linette/app/widgets/stats/widgets/stata/stata.dart';
+import 'widgets/stata/stata.dart';
 
 
 
@@ -23,8 +23,8 @@ class Stats extends StatelessWidget {
       Container (
         width: double.infinity,
         padding: const EdgeInsets.symmetric (
-          vertical: 16,
-          horizontal: 20
+          horizontal: 20,
+          vertical: 16
         ),
         child: Column (
           spacing: 8,

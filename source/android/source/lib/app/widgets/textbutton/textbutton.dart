@@ -8,7 +8,7 @@ import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/fonts/fonts.dart';
 import 'package:linette/app/widgets/presser/presser.dart';
 import 'package:linette/app/widgets/presseranimator/presseranimator.dart';
-import 'package:linette/app/widgets/textbutton/models/color/color.dart';
+import 'models/color/color.dart';
 import 'models/icons/icons.dart';
 
 

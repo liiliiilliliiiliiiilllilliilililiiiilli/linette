@@ -27,7 +27,12 @@ class Scope extends InheritedWidget {
 
   @override bool updateShouldNotify (covariant Scope oldWidget) {
 
-    return ((onMenuOpen != oldWidget.onMenuOpen) || (onMenuClose != oldWidget.onMenuClose));
+    return (
+
+      (onMenuOpen != oldWidget.onMenuOpen) ||
+      (onMenuClose != oldWidget.onMenuClose)
+
+    );
 
   }
 

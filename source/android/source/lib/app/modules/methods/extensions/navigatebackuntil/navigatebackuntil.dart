@@ -9,11 +9,7 @@ extension NavigateBackUntilExtension on AppMethods {
 
   void navigateBackUntil (BuildContext context, String destination) {
 
-    Navigator.of(context).popUntil((route) {
-
-      return ((route.settings.name == destination) || (route.isFirst));
-
-    });
+    Navigator.of(context).popUntil((route) => ((route.settings.name == destination) || (route.isFirst)));
 
   }
 

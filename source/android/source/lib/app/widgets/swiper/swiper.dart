@@ -33,7 +33,7 @@ class SwiperComponent extends HookWidget {
 
     final double screenWidth = context.methods.getScreenWidth (context);
 
-    final bool isKeyboardOpen = MediaQuery.viewInsetsOf(context).bottom > 0;
+    final bool isKeyboardOpen = (MediaQuery.viewInsetsOf(context).bottom > 0);
 
 
     void onHorizontalDragStart (DragStartDetails details) {

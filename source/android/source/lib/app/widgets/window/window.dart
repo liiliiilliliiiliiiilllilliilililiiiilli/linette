@@ -3,10 +3,10 @@
 import 'package:flutter/material.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/widgets/windowwrapper/windowwrapper.dart';
-import 'widgets/top/top.dart';
 import 'widgets/body/body.dart';
 import 'widgets/bottom/bottom.dart';
 import 'widgets/bottom/models/action/action.dart';
+import 'widgets/top/top.dart';
 
 
 

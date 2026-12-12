@@ -2,11 +2,11 @@
 
 import 'package:flutter/material.dart';
 import 'package:linette/app/modules/texts/texts.dart';
-import 'widgets/user/user.dart';
 import 'package:linette/app/widgets/window/widgets/body/widgets/action/action.dart';
 import 'package:linette/app/widgets/window/widgets/body/widgets/action/widgets/transitionactivity/transitionactivity.dart';
 import 'package:linette/app/widgets/window/widgets/body/widgets/action/models/character/character.dart';
 import 'package:linette/app/widgets/window/widgets/body/widgets/separator/separator.dart';
+import 'widgets/user/user.dart';
 
 
 

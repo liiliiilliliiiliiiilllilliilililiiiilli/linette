@@ -94,11 +94,7 @@ AnimationController useScrollReveal (ScrollController scrollController, {double 
     scrollController.addListener (onScroll);
 
 
-    return () {
-
-      scrollController.removeListener (onScroll);
-
-    };
+    return () => scrollController.removeListener (onScroll);
 
   }, [scrollController, controller, threshold]);
 

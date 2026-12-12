@@ -5,13 +5,13 @@ import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/icons/icons.dart';
 import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/modules/texts/texts.dart';
-import 'package:linette/app/widgets/swiper/swiper.dart';
 import 'package:linette/app/widgets/connectionsgroups/connectionsgroups.dart';
 import 'package:linette/app/widgets/connectionsgroups/widgets/connectionsgroup/connectionsgroup.dart';
 import 'package:linette/app/widgets/connectionsgroups/widgets/connectionsgroup/widgets/connection/connection.dart';
 import 'package:linette/app/widgets/connectionsgroups/widgets/connectionsgroup/widgets/connection/widgets/stats/models/quality/quality.dart';
-import 'widgets/headerscrolling/headerscrolling.dart';
+import 'package:linette/app/widgets/swiper/swiper.dart';
 import 'widgets/headerpinned/headerpinned.dart';
+import 'widgets/headerscrolling/headerscrolling.dart';
 
 
 

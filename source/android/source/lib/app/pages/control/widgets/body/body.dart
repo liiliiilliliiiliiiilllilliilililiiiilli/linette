@@ -5,8 +5,8 @@ import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/widgets/swiper/swiper.dart';
 import 'widgets/arsenalblocks/arsenalblocks.dart';
-import 'widgets/search/search.dart';
 import 'widgets/connectionsblocks/connectionsblocks.dart';
+import 'widgets/search/search.dart';
 import 'widgets/sortingtips/sortingtips.dart';
 
 

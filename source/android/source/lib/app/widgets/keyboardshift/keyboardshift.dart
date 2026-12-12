@@ -9,16 +9,16 @@ import 'package:linette/app/widgets/statusbardarkening/statusbardarkening.dart';
 
 class KeyboardShift extends HookWidget {
 
-  final Widget child;
   final double bottomThreshold;
   final bool hasStatusBarDarkening;
+  final Widget child;
 
 
   const KeyboardShift ({
     super.key,
-    required this.child,
     this.bottomThreshold = 0.33,
-    this.hasStatusBarDarkening = true
+    this.hasStatusBarDarkening = true,
+    required this.child
   });
 
 
@@ -231,7 +231,12 @@ class KeyboardShift extends HookWidget {
           }
 
 
-          return ((nodeContext.widget is EditableText) || (nodeContext.findAncestorWidgetOfExactType <EditableText> () != null));
+          return (
+
+            (nodeContext.widget is EditableText) ||
+            (nodeContext.findAncestorWidgetOfExactType<EditableText>() != null)
+
+          );
 
         }
 

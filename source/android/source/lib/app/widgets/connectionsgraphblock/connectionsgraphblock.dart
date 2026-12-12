@@ -2,14 +2,13 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
-import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/widgets/presser/presser.dart';
 import 'package:linette/app/widgets/presseranimator/presseranimator.dart';
 
 
 
-class ConnectionsGraphBlock extends HookConsumerWidget {
+class ConnectionsGraphBlock extends HookWidget {
 
   final String title;
   final String value;
@@ -24,9 +23,9 @@ class ConnectionsGraphBlock extends HookConsumerWidget {
   });
 
 
-  @override Widget build (BuildContext context, WidgetRef ref) {
+  @override Widget build (BuildContext context) {
 
-    final ValueNotifier<bool> isPressed = useState (false);
+    final ValueNotifier <bool> isPressed = useState (false);
 
 
     return (

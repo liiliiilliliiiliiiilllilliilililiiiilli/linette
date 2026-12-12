@@ -9,8 +9,8 @@ import 'package:linette/app/modules/texts/texts.dart';
 import 'package:linette/app/hooks/useconnectionsgroupschoose/useconnectionsgroupschoose.dart';
 import 'package:linette/app/windows/confirmationconnectionsdelition/confirmationconnectionsdelition.dart';
 import 'package:linette/app/widgets/textbutton/textbutton.dart';
-import 'package:linette/app/widgets/textbutton/models/icons/icons.dart';
 import 'package:linette/app/widgets/textbutton/models/color/color.dart';
+import 'package:linette/app/widgets/textbutton/models/icons/icons.dart';
 
 
 

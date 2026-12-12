@@ -2,7 +2,6 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
-import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/icons/icons.dart';
@@ -12,7 +11,7 @@ import 'models/stataquality/stataquality.dart';
 
 
 
-class ConnectionsBlock extends HookConsumerWidget {
+class ConnectionsBlock extends HookWidget {
 
   final String title;
   final String stata_1_Name;
@@ -39,7 +38,7 @@ class ConnectionsBlock extends HookConsumerWidget {
   });
 
 
-  @override Widget build (BuildContext context, WidgetRef ref) {
+  @override Widget build (BuildContext context) {
 
     final ValueNotifier <bool> isPressed = useState (false);
 

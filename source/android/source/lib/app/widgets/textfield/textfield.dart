@@ -21,8 +21,8 @@ class TextFieldComponent extends HookWidget {
   final bool isPassword;
   final TextEditingController? controller;
   final ValueChanged <String>? onChanged;
-  final double? paddingHorizontal;
-  final double? paddingVertical;
+  final double paddingHorizontal;
+  final double paddingVertical;
 
 
   const TextFieldComponent (
@@ -35,8 +35,8 @@ class TextFieldComponent extends HookWidget {
     this.isPassword = false,
     this.controller,
     this.onChanged,
-    this.paddingHorizontal,
-    this.paddingVertical
+    this.paddingHorizontal = 15.5,
+    this.paddingVertical = 15.5
   });
 
 
@@ -157,11 +157,7 @@ class TextFieldComponent extends HookWidget {
 
     useEffect (() {
 
-      return () {
-
-        removeHistoryEntry ();
-
-      };
+      return () => removeHistoryEntry ();
 
     }, []);
 
@@ -294,8 +290,8 @@ class TextFieldComponent extends HookWidget {
               decoration: InputDecoration (
                 isDense: true,
                 contentPadding: EdgeInsets.symmetric (
-                  horizontal: paddingHorizontal ?? 15.5,
-                  vertical: paddingVertical ?? 15.5
+                  horizontal: paddingHorizontal,
+                  vertical: paddingVertical
                 ),
                 hintText: hint,
                 hintStyle: TextStyle (
@@ -332,7 +328,7 @@ class TextFieldComponent extends HookWidget {
                     ignoring: !focusNode.hasFocus,
                     child: Padding (
                       padding: EdgeInsets.only (
-                        right: (paddingHorizontal ?? 15.5) + 8
+                        right: paddingHorizontal + 8
                       ),
                       child: Row (
                         mainAxisSize: MainAxisSize.min,

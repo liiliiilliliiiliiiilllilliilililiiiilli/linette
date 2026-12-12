@@ -1,9 +1,9 @@
 // Home page - Body - Main - Connect
 
 import 'package:flutter/material.dart';
+import 'widgets/chooseconnectionbutton/chooseconnectionbutton.dart';
 import 'widgets/connectionbutton/connectionbutton.dart';
 import 'widgets/taphint/taphint.dart';
-import 'widgets/chooseconnectionbutton/chooseconnectionbutton.dart';
 
 
 

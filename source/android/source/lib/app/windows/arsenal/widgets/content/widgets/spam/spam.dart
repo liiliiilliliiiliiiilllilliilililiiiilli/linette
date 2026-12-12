@@ -7,11 +7,11 @@ import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/modules/texts/texts.dart';
 import 'package:linette/app/menus/choose/choose.dart';
 import 'package:linette/app/menus/choose/widgets/choice/choice.dart';
-import 'package:linette/app/widgets/window/widgets/body/widgets/switchtitle/switchtitle.dart';
-import 'package:linette/app/widgets/window/widgets/body/widgets/instruction/instruction.dart';
-import 'package:linette/app/widgets/window/widgets/body/widgets/separator/separator.dart';
 import 'package:linette/app/widgets/window/widgets/body/widgets/action/action.dart';
 import 'package:linette/app/widgets/window/widgets/body/widgets/action/widgets/choiceactivity/choiceactivity.dart';
+import 'package:linette/app/widgets/window/widgets/body/widgets/instruction/instruction.dart';
+import 'package:linette/app/widgets/window/widgets/body/widgets/separator/separator.dart';
+import 'package:linette/app/widgets/window/widgets/body/widgets/switchtitle/switchtitle.dart';
 
 
 
