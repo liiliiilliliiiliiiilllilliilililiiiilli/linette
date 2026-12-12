@@ -70,10 +70,10 @@ class MainComponent extends StatelessWidget {
               ),
               Connection (
                 flag: context.icons.connectionFlagGermany,
-                country: context.texts.pageResultsBodyConnectionGroups_2_Connection_3_Country,
-                parameters: context.texts.pageResultsBodyConnectionGroups_2_Connection_3_Parameters,
+                country: context.texts.pageResultsBodyConnectionGroups_2_Connection_2_Country,
+                parameters: context.texts.pageResultsBodyConnectionGroups_2_Connection_2_Parameters,
                 firstParameterQuality: Quality.bad,
-                price: context.texts.pageResultsBodyConnectionGroups_2_Connection_3_Price
+                price: context.texts.pageResultsBodyConnectionGroups_2_Connection_2_Price
               )
             ]
           )

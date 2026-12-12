@@ -220,52 +220,26 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyAction": MessageLookupByLibrary.simpleMessage(
       "Publication revenue",
     ),
-    "pagePublishedBodyConnectionGroups_1_Connection_1_Country":
-        MessageLookupByLibrary.simpleMessage("Netherlands"),
-    "pagePublishedBodyConnectionGroups_1_Connection_1_Parameters":
-        MessageLookupByLibrary.simpleMessage("14ms / ~5h"),
-    "pagePublishedBodyConnectionGroups_1_Connection_1_Price":
-        MessageLookupByLibrary.simpleMessage("3 ads / 29₽"),
-    "pagePublishedBodyConnectionGroups_1_Connection_2_Country":
-        MessageLookupByLibrary.simpleMessage("Finland"),
-    "pagePublishedBodyConnectionGroups_1_Connection_2_Parameters":
-        MessageLookupByLibrary.simpleMessage("128ms / ~3h"),
-    "pagePublishedBodyConnectionGroups_1_Connection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 ad / 15 ₽"),
-    "pagePublishedBodyConnectionGroups_1_Connection_3_Country":
-        MessageLookupByLibrary.simpleMessage("Germany"),
-    "pagePublishedBodyConnectionGroups_1_Connection_3_Parameters":
-        MessageLookupByLibrary.simpleMessage("209ms / 4min"),
-    "pagePublishedBodyConnectionGroups_1_Connection_3_Price":
-        MessageLookupByLibrary.simpleMessage("free"),
-    "pagePublishedBodyConnectionGroups_1_UserName":
-        MessageLookupByLibrary.simpleMessage("@fenix_go"),
-    "pagePublishedBodyConnectionGroups_1_UserSubscribers":
-        MessageLookupByLibrary.simpleMessage("75 subscribers"),
-    "pagePublishedBodyConnectionGroups_2_Connection_1_Country":
-        MessageLookupByLibrary.simpleMessage("Germany"),
-    "pagePublishedBodyConnectionGroups_2_Connection_1_Parameters":
-        MessageLookupByLibrary.simpleMessage("25ms / ~2h"),
-    "pagePublishedBodyConnectionGroups_2_Connection_1_Price":
-        MessageLookupByLibrary.simpleMessage("2 ads / 25₽"),
-    "pagePublishedBodyConnectionGroups_2_Connection_2_Country":
-        MessageLookupByLibrary.simpleMessage("Germany"),
-    "pagePublishedBodyConnectionGroups_2_Connection_2_Parameters":
-        MessageLookupByLibrary.simpleMessage("101ms / ~3h"),
-    "pagePublishedBodyConnectionGroups_2_Connection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 ad / 15 ₽"),
-    "pagePublishedBodyConnectionGroups_2_Connection_3_Country":
-        MessageLookupByLibrary.simpleMessage("Germany"),
-    "pagePublishedBodyConnectionGroups_2_Connection_3_Parameters":
-        MessageLookupByLibrary.simpleMessage("1400ms / 8min"),
-    "pagePublishedBodyConnectionGroups_2_Connection_3_Price":
-        MessageLookupByLibrary.simpleMessage("free"),
-    "pagePublishedBodyConnectionGroups_2_UserName":
-        MessageLookupByLibrary.simpleMessage("@nyan_cat"),
-    "pagePublishedBodyConnectionGroups_2_UserSubscribers":
-        MessageLookupByLibrary.simpleMessage("127 subscribers"),
     "pagePublishedBodyConnectionsGraphBlock":
         MessageLookupByLibrary.simpleMessage("Usage activity"),
+    "pagePublishedBodyConnectionsGroupOwnConnection_1_Country":
+        MessageLookupByLibrary.simpleMessage("Netherlands"),
+    "pagePublishedBodyConnectionsGroupOwnConnection_1_Parameters":
+        MessageLookupByLibrary.simpleMessage("14ms / ~5h"),
+    "pagePublishedBodyConnectionsGroupOwnConnection_1_Price":
+        MessageLookupByLibrary.simpleMessage("3 ads / 29₽"),
+    "pagePublishedBodyConnectionsGroupOwnConnection_2_Country":
+        MessageLookupByLibrary.simpleMessage("Finland"),
+    "pagePublishedBodyConnectionsGroupOwnConnection_2_Parameters":
+        MessageLookupByLibrary.simpleMessage("128ms / ~3h"),
+    "pagePublishedBodyConnectionsGroupOwnConnection_2_Price":
+        MessageLookupByLibrary.simpleMessage("1 ad / 15 ₽"),
+    "pagePublishedBodyConnectionsGroupOwnConnection_3_Country":
+        MessageLookupByLibrary.simpleMessage("Germany"),
+    "pagePublishedBodyConnectionsGroupOwnConnection_3_Parameters":
+        MessageLookupByLibrary.simpleMessage("209ms / 4min"),
+    "pagePublishedBodyConnectionsGroupOwnConnection_3_Price":
+        MessageLookupByLibrary.simpleMessage("Free"),
     "pagePublishedBodyHint": MessageLookupByLibrary.simpleMessage(
       "When using the platform, server connections are saved on the device in local storage. The storage can be exported and imported as a single file. Configurations can also be set manually by entering the target server details.",
     ),
@@ -310,10 +284,10 @@ class MessageLookup extends MessageLookupByLibrary {
       "3d ago",
     ),
     "pagePublishedFloatingActionButton_1": MessageLookupByLibrary.simpleMessage(
-      "Up",
+      "Top",
     ),
     "pagePublishedFloatingActionButton_2": MessageLookupByLibrary.simpleMessage(
-      "Return",
+      "Back",
     ),
     "pageResultsAppBar": MessageLookupByLibrary.simpleMessage("Results"),
     "pageResultsBodyConnectionGroupsAction": m2,
@@ -351,12 +325,6 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("101ms / ~3h"),
     "pageResultsBodyConnectionGroups_2_Connection_2_Price":
         MessageLookupByLibrary.simpleMessage("1 ad / 15 ₽"),
-    "pageResultsBodyConnectionGroups_2_Connection_3_Country":
-        MessageLookupByLibrary.simpleMessage("Germany"),
-    "pageResultsBodyConnectionGroups_2_Connection_3_Parameters":
-        MessageLookupByLibrary.simpleMessage("1400ms / 8m"),
-    "pageResultsBodyConnectionGroups_2_Connection_3_Price":
-        MessageLookupByLibrary.simpleMessage("free"),
     "pageResultsBodyConnectionGroups_2_UserName":
         MessageLookupByLibrary.simpleMessage("@nyan_cat"),
     "pageResultsBodyConnectionGroups_2_UserSubscribers":
@@ -446,12 +414,6 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("101ms / ~3h"),
     "pageSavedBodyConnectionGroups_2_Connection_2_Price":
         MessageLookupByLibrary.simpleMessage("1 ad / 15 ₽"),
-    "pageSavedBodyConnectionGroups_2_Connection_3_Country":
-        MessageLookupByLibrary.simpleMessage("Germany"),
-    "pageSavedBodyConnectionGroups_2_Connection_3_Parameters":
-        MessageLookupByLibrary.simpleMessage("1400ms / 8min"),
-    "pageSavedBodyConnectionGroups_2_Connection_3_Price":
-        MessageLookupByLibrary.simpleMessage("free"),
     "pageSavedBodyConnectionGroups_2_UserName":
         MessageLookupByLibrary.simpleMessage("@nyan_cat"),
     "pageSavedBodyConnectionGroups_2_UserSubscribers":

@@ -48,6 +48,9 @@ class Connection extends HookConsumerWidget {
     final ConnectionsGroupsChooseTarget target = ConnectionsGroupsChooseTarget.of (context);
 
 
+    final bool isNested = (context.dependOnInheritedWidgetOfExactType <ConnectionsGroupIndex> () != null);
+
+
     useListenable (choose);
 
 
@@ -157,9 +160,11 @@ class Connection extends HookConsumerWidget {
           child: Row (
             children: [
               Padding (
-                padding: const EdgeInsets.symmetric (
-                  horizontal: 8
-                ),
+                padding: isNested
+                  ? const EdgeInsets.symmetric (
+                      horizontal: 8
+                    )
+                  : EdgeInsets.zero,
                 child: ChooseBox (
                   isVisible: choose.isChoosing,
                   isSelected: choose.isConnectionChosen (

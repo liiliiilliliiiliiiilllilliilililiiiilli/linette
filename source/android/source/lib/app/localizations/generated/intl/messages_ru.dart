@@ -224,52 +224,26 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyAction": MessageLookupByLibrary.simpleMessage(
       "Доход от публикаций",
     ),
-    "pagePublishedBodyConnectionGroups_1_Connection_1_Country":
-        MessageLookupByLibrary.simpleMessage("Нидерланды"),
-    "pagePublishedBodyConnectionGroups_1_Connection_1_Parameters":
-        MessageLookupByLibrary.simpleMessage("14мс / ~5ч"),
-    "pagePublishedBodyConnectionGroups_1_Connection_1_Price":
-        MessageLookupByLibrary.simpleMessage("3 рекламы / 29₽"),
-    "pagePublishedBodyConnectionGroups_1_Connection_2_Country":
-        MessageLookupByLibrary.simpleMessage("Финляндия"),
-    "pagePublishedBodyConnectionGroups_1_Connection_2_Parameters":
-        MessageLookupByLibrary.simpleMessage("128мс / ~3ч"),
-    "pagePublishedBodyConnectionGroups_1_Connection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 реклама / 15 ₽"),
-    "pagePublishedBodyConnectionGroups_1_Connection_3_Country":
-        MessageLookupByLibrary.simpleMessage("Германия"),
-    "pagePublishedBodyConnectionGroups_1_Connection_3_Parameters":
-        MessageLookupByLibrary.simpleMessage("209мс / 4мин"),
-    "pagePublishedBodyConnectionGroups_1_Connection_3_Price":
-        MessageLookupByLibrary.simpleMessage("бесплатно"),
-    "pagePublishedBodyConnectionGroups_1_UserName":
-        MessageLookupByLibrary.simpleMessage("@fenix_go"),
-    "pagePublishedBodyConnectionGroups_1_UserSubscribers":
-        MessageLookupByLibrary.simpleMessage("75 абонентов"),
-    "pagePublishedBodyConnectionGroups_2_Connection_1_Country":
-        MessageLookupByLibrary.simpleMessage("Германия"),
-    "pagePublishedBodyConnectionGroups_2_Connection_1_Parameters":
-        MessageLookupByLibrary.simpleMessage("25мс / ~2ч"),
-    "pagePublishedBodyConnectionGroups_2_Connection_1_Price":
-        MessageLookupByLibrary.simpleMessage("2 рекламы / 25₽"),
-    "pagePublishedBodyConnectionGroups_2_Connection_2_Country":
-        MessageLookupByLibrary.simpleMessage("Германия"),
-    "pagePublishedBodyConnectionGroups_2_Connection_2_Parameters":
-        MessageLookupByLibrary.simpleMessage("101мс / ~3ч"),
-    "pagePublishedBodyConnectionGroups_2_Connection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 реклама / 15 ₽"),
-    "pagePublishedBodyConnectionGroups_2_Connection_3_Country":
-        MessageLookupByLibrary.simpleMessage("Германия"),
-    "pagePublishedBodyConnectionGroups_2_Connection_3_Parameters":
-        MessageLookupByLibrary.simpleMessage("1400мс / 8мин"),
-    "pagePublishedBodyConnectionGroups_2_Connection_3_Price":
-        MessageLookupByLibrary.simpleMessage("бесплатно"),
-    "pagePublishedBodyConnectionGroups_2_UserName":
-        MessageLookupByLibrary.simpleMessage("@nyan_cat"),
-    "pagePublishedBodyConnectionGroups_2_UserSubscribers":
-        MessageLookupByLibrary.simpleMessage("127 абонентов"),
     "pagePublishedBodyConnectionsGraphBlock":
         MessageLookupByLibrary.simpleMessage("Активность использования"),
+    "pagePublishedBodyConnectionsGroupOwnConnection_1_Country":
+        MessageLookupByLibrary.simpleMessage("Нидерланды"),
+    "pagePublishedBodyConnectionsGroupOwnConnection_1_Parameters":
+        MessageLookupByLibrary.simpleMessage("14мс / ~5ч"),
+    "pagePublishedBodyConnectionsGroupOwnConnection_1_Price":
+        MessageLookupByLibrary.simpleMessage("3 рекламы / 29₽"),
+    "pagePublishedBodyConnectionsGroupOwnConnection_2_Country":
+        MessageLookupByLibrary.simpleMessage("Финляндия"),
+    "pagePublishedBodyConnectionsGroupOwnConnection_2_Parameters":
+        MessageLookupByLibrary.simpleMessage("128мс / ~3ч"),
+    "pagePublishedBodyConnectionsGroupOwnConnection_2_Price":
+        MessageLookupByLibrary.simpleMessage("1 реклама / 15 ₽"),
+    "pagePublishedBodyConnectionsGroupOwnConnection_3_Country":
+        MessageLookupByLibrary.simpleMessage("Германия"),
+    "pagePublishedBodyConnectionsGroupOwnConnection_3_Parameters":
+        MessageLookupByLibrary.simpleMessage("209мс / 4мин"),
+    "pagePublishedBodyConnectionsGroupOwnConnection_3_Price":
+        MessageLookupByLibrary.simpleMessage("бесплатно"),
     "pagePublishedBodyHint": MessageLookupByLibrary.simpleMessage(
       "При использовании платформы подключения к серверам сохраняются на устройстве в локальном хранилище. Хранилище можно экспортировать и импортировать единым файлом. Также конфигурации можно устанавливать вручную путем ввода данных целевых серверов.",
     ),
@@ -355,12 +329,6 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("101мс / ~3ч"),
     "pageResultsBodyConnectionGroups_2_Connection_2_Price":
         MessageLookupByLibrary.simpleMessage("1 реклама / 15 ₽"),
-    "pageResultsBodyConnectionGroups_2_Connection_3_Country":
-        MessageLookupByLibrary.simpleMessage("Германия"),
-    "pageResultsBodyConnectionGroups_2_Connection_3_Parameters":
-        MessageLookupByLibrary.simpleMessage("1400мс / 8мин"),
-    "pageResultsBodyConnectionGroups_2_Connection_3_Price":
-        MessageLookupByLibrary.simpleMessage("бесплатно"),
     "pageResultsBodyConnectionGroups_2_UserName":
         MessageLookupByLibrary.simpleMessage("@nyan_cat"),
     "pageResultsBodyConnectionGroups_2_UserSubscribers":
@@ -450,12 +418,6 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("101мс / ~3ч"),
     "pageSavedBodyConnectionGroups_2_Connection_2_Price":
         MessageLookupByLibrary.simpleMessage("1 реклама / 15 ₽"),
-    "pageSavedBodyConnectionGroups_2_Connection_3_Country":
-        MessageLookupByLibrary.simpleMessage("Германия"),
-    "pageSavedBodyConnectionGroups_2_Connection_3_Parameters":
-        MessageLookupByLibrary.simpleMessage("1400мс / 8мин"),
-    "pageSavedBodyConnectionGroups_2_Connection_3_Price":
-        MessageLookupByLibrary.simpleMessage("бесплатно"),
     "pageSavedBodyConnectionGroups_2_UserName":
         MessageLookupByLibrary.simpleMessage("@nyan_cat"),
     "pageSavedBodyConnectionGroups_2_UserSubscribers":

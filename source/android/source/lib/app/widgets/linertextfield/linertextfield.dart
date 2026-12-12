@@ -58,14 +58,10 @@ class LinerTextField extends HookWidget {
 
     final CurvedAnimation fadeAnimation = useMemoized (() {
 
-      return (
-
-        CurvedAnimation (
-          parent: fadeController,
-          curve: Curves.easeOut,
-          reverseCurve: Curves.easeIn
-        )
-
+      return CurvedAnimation (
+        parent: fadeController,
+        curve: Curves.easeOut,
+        reverseCurve: Curves.easeIn
       );
 
     }, [fadeController]);
@@ -293,7 +289,7 @@ class LinerTextField extends HookWidget {
                 child: AnimatedBuilder (
                   animation: fadeController,
                   builder: (BuildContext context, Widget? child) {
-                    final bool ignoring = ((fadeController.status == AnimationStatus.reverse) || (fadeController.isDismissed));
+                    final bool ignoring = ((fadeController.status == AnimationStatus.reverse) || fadeController.isDismissed);
                     return (
                       IgnorePointer (
                         ignoring: ignoring,

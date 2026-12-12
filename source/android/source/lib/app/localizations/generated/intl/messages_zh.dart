@@ -191,52 +191,26 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageHomeDrawerTop": MessageLookupByLibrary.simpleMessage("选项"),
     "pagePublishedAppBar": MessageLookupByLibrary.simpleMessage("已发布"),
     "pagePublishedBodyAction": MessageLookupByLibrary.simpleMessage("发布收益"),
-    "pagePublishedBodyConnectionGroups_1_Connection_1_Country":
-        MessageLookupByLibrary.simpleMessage("荷兰"),
-    "pagePublishedBodyConnectionGroups_1_Connection_1_Parameters":
-        MessageLookupByLibrary.simpleMessage("14毫秒 / ~5小时"),
-    "pagePublishedBodyConnectionGroups_1_Connection_1_Price":
-        MessageLookupByLibrary.simpleMessage("3 条广告 / 29₽"),
-    "pagePublishedBodyConnectionGroups_1_Connection_2_Country":
-        MessageLookupByLibrary.simpleMessage("芬兰"),
-    "pagePublishedBodyConnectionGroups_1_Connection_2_Parameters":
-        MessageLookupByLibrary.simpleMessage("128毫秒 / ~3小时"),
-    "pagePublishedBodyConnectionGroups_1_Connection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 条广告 / 15 ₽"),
-    "pagePublishedBodyConnectionGroups_1_Connection_3_Country":
-        MessageLookupByLibrary.simpleMessage("德国"),
-    "pagePublishedBodyConnectionGroups_1_Connection_3_Parameters":
-        MessageLookupByLibrary.simpleMessage("209毫秒 / 4分钟"),
-    "pagePublishedBodyConnectionGroups_1_Connection_3_Price":
-        MessageLookupByLibrary.simpleMessage("免费"),
-    "pagePublishedBodyConnectionGroups_1_UserName":
-        MessageLookupByLibrary.simpleMessage("@fenix_go"),
-    "pagePublishedBodyConnectionGroups_1_UserSubscribers":
-        MessageLookupByLibrary.simpleMessage("75 位订阅者"),
-    "pagePublishedBodyConnectionGroups_2_Connection_1_Country":
-        MessageLookupByLibrary.simpleMessage("德国"),
-    "pagePublishedBodyConnectionGroups_2_Connection_1_Parameters":
-        MessageLookupByLibrary.simpleMessage("25毫秒 / ~2小时"),
-    "pagePublishedBodyConnectionGroups_2_Connection_1_Price":
-        MessageLookupByLibrary.simpleMessage("2 条广告 / 25₽"),
-    "pagePublishedBodyConnectionGroups_2_Connection_2_Country":
-        MessageLookupByLibrary.simpleMessage("德国"),
-    "pagePublishedBodyConnectionGroups_2_Connection_2_Parameters":
-        MessageLookupByLibrary.simpleMessage("101毫秒 / ~3小时"),
-    "pagePublishedBodyConnectionGroups_2_Connection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 条广告 / 15 ₽"),
-    "pagePublishedBodyConnectionGroups_2_Connection_3_Country":
-        MessageLookupByLibrary.simpleMessage("德国"),
-    "pagePublishedBodyConnectionGroups_2_Connection_3_Parameters":
-        MessageLookupByLibrary.simpleMessage("1400毫秒 / 8分钟"),
-    "pagePublishedBodyConnectionGroups_2_Connection_3_Price":
-        MessageLookupByLibrary.simpleMessage("免费"),
-    "pagePublishedBodyConnectionGroups_2_UserName":
-        MessageLookupByLibrary.simpleMessage("@nyan_cat"),
-    "pagePublishedBodyConnectionGroups_2_UserSubscribers":
-        MessageLookupByLibrary.simpleMessage("127 位订阅者"),
     "pagePublishedBodyConnectionsGraphBlock":
         MessageLookupByLibrary.simpleMessage("使用活跃度"),
+    "pagePublishedBodyConnectionsGroupOwnConnection_1_Country":
+        MessageLookupByLibrary.simpleMessage("荷兰"),
+    "pagePublishedBodyConnectionsGroupOwnConnection_1_Parameters":
+        MessageLookupByLibrary.simpleMessage("14毫秒 / ~5小时"),
+    "pagePublishedBodyConnectionsGroupOwnConnection_1_Price":
+        MessageLookupByLibrary.simpleMessage("3个广告 / 29₽"),
+    "pagePublishedBodyConnectionsGroupOwnConnection_2_Country":
+        MessageLookupByLibrary.simpleMessage("芬兰"),
+    "pagePublishedBodyConnectionsGroupOwnConnection_2_Parameters":
+        MessageLookupByLibrary.simpleMessage("128毫秒 / ~3小时"),
+    "pagePublishedBodyConnectionsGroupOwnConnection_2_Price":
+        MessageLookupByLibrary.simpleMessage("1个广告 / 15 ₽"),
+    "pagePublishedBodyConnectionsGroupOwnConnection_3_Country":
+        MessageLookupByLibrary.simpleMessage("德国"),
+    "pagePublishedBodyConnectionsGroupOwnConnection_3_Parameters":
+        MessageLookupByLibrary.simpleMessage("209毫秒 / 4分钟"),
+    "pagePublishedBodyConnectionsGroupOwnConnection_3_Price":
+        MessageLookupByLibrary.simpleMessage("免费"),
     "pagePublishedBodyHint": MessageLookupByLibrary.simpleMessage(
       "使用该平台时，服务器连接会保存在设备的本地存储中。存储内容可作为单个文件导出和导入。也可以通过输入目标服务器数据手动配置。",
     ),
@@ -281,7 +255,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "3天前",
     ),
     "pagePublishedFloatingActionButton_1": MessageLookupByLibrary.simpleMessage(
-      "顶部",
+      "置顶",
     ),
     "pagePublishedFloatingActionButton_2": MessageLookupByLibrary.simpleMessage(
       "返回",
@@ -322,12 +296,6 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("101毫秒 / ~3小时"),
     "pageResultsBodyConnectionGroups_2_Connection_2_Price":
         MessageLookupByLibrary.simpleMessage("1 条广告 / 15 ₽"),
-    "pageResultsBodyConnectionGroups_2_Connection_3_Country":
-        MessageLookupByLibrary.simpleMessage("德国"),
-    "pageResultsBodyConnectionGroups_2_Connection_3_Parameters":
-        MessageLookupByLibrary.simpleMessage("1400毫秒 / 8分钟"),
-    "pageResultsBodyConnectionGroups_2_Connection_3_Price":
-        MessageLookupByLibrary.simpleMessage("免费"),
     "pageResultsBodyConnectionGroups_2_UserName":
         MessageLookupByLibrary.simpleMessage("@nyan_cat"),
     "pageResultsBodyConnectionGroups_2_UserSubscribers":
@@ -413,12 +381,6 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("101毫秒 / ~3小时"),
     "pageSavedBodyConnectionGroups_2_Connection_2_Price":
         MessageLookupByLibrary.simpleMessage("1 次广告 / 15 ₽"),
-    "pageSavedBodyConnectionGroups_2_Connection_3_Country":
-        MessageLookupByLibrary.simpleMessage("德国"),
-    "pageSavedBodyConnectionGroups_2_Connection_3_Parameters":
-        MessageLookupByLibrary.simpleMessage("1400毫秒 / 8分钟"),
-    "pageSavedBodyConnectionGroups_2_Connection_3_Price":
-        MessageLookupByLibrary.simpleMessage("免费"),
     "pageSavedBodyConnectionGroups_2_UserName":
         MessageLookupByLibrary.simpleMessage("@nyan_cat"),
     "pageSavedBodyConnectionGroups_2_UserSubscribers":

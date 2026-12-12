@@ -38,7 +38,7 @@ class ConnectionsGroups extends HookWidget {
 
     final int totalCount = groups.fold <int> (0, (int sum, ConnectionsGroup group) {
 
-      return sum + group.connections.length;
+      return (sum + group.connections.length);
 
     });
 

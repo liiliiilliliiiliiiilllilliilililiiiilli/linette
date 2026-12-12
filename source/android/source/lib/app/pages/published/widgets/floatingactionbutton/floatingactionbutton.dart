@@ -169,9 +169,6 @@ class FloatingActionButtonComponent extends HookWidget {
     }
 
 
-    final bool ignoring = visibility.value < 1;
-
-
     return (
 
       SwiperComponent (
@@ -193,7 +190,7 @@ class FloatingActionButtonComponent extends HookWidget {
           builder: (BuildContext context, Widget? child) {
             return (
               IgnorePointer (
-                ignoring: ignoring,
+                ignoring: visibility.value < 1,
                 child: FadeTransition (
                   opacity: visibility,
                   child: child

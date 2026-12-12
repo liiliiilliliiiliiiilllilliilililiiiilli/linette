@@ -157,7 +157,7 @@ class ThemeNotifier extends AsyncNotifier <AppThemeOption> {
       final DateTime start = DateTime(easterDate.year, easterDate.month, easterDate.day).subtract(const Duration (days: 4));
       final DateTime end = DateTime(easterDate.year, easterDate.month, easterDate.day).add(const Duration (days: 2, hours: 23, minutes: 59));
 
-      isEasterDate = current.isAfter(start) && current.isBefore(end);
+      isEasterDate = (current.isAfter (start) && current.isBefore (end));
 
 
       return isEasterDate;

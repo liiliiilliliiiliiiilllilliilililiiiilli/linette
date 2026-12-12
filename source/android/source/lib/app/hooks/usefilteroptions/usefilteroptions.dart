@@ -49,7 +49,7 @@ class FilterOptionsController extends ChangeNotifier {  // Контроллер 
 
   bool get isIconFirstActive => hasActiveFilters;
 
-  bool get isIconFirstVisible => hasActiveFilters || hasMemory;
+  bool get isIconFirstVisible => (hasActiveFilters || hasMemory);
 
 
   void selectChoice (int optionIndex, int choiceIndex) {

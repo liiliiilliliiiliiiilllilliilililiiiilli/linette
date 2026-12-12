@@ -54,13 +54,9 @@ class ButtonComponent extends HookWidget {
 
     final CurvedAnimation curvedAnimation = useMemoized (() {
 
-      return (
-
-        CurvedAnimation (
-          parent: controller,
-          curve: Curves.easeInOut
-        )
-
+      return CurvedAnimation (
+        parent: controller,
+        curve: Curves.easeInOut
       );
 
     }, [controller]);

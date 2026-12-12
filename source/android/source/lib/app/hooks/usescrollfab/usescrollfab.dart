@@ -98,7 +98,7 @@ ScrollFab useScrollFab (ScrollController scrollController, {double threshold = 1
 
   Future <void> onPress () async {
 
-    if ((!scrollController.hasClients) || (mode.value == ScrollFabMode.hidden)) {
+    if (!scrollController.hasClients || (mode.value == ScrollFabMode.hidden)) {
 
       return;
 

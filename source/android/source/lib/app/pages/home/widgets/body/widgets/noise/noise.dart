@@ -50,10 +50,7 @@ class Noise extends HookWidget {
       final math.Random random = math.Random ();
 
 
-      return Offset (
-        random.nextDouble () * 10000,
-        random.nextDouble () * 10000
-      );
+      return Offset (random.nextDouble () * 10000, random.nextDouble () * 10000);
 
     });
 
@@ -260,13 +257,13 @@ class _Noise {
 
   static double fade (double t) {
 
-    return t * t * t * (t * (t * 6 - 15) + 10);
+    return (t * t * t * (t * (t * 6 - 15) + 10));
 
   }
 
   static double lerp (double a, double b, double t) {
 
-    return a + t * (b - a);
+    return (a + t * (b - a));
 
   }
 
@@ -277,7 +274,7 @@ class _Noise {
     final double v = (h < 4) ? y : (((h == 12) || (h == 14)) ? x : z);
 
 
-    return (((h & 1) == 0) ? u : -u) + (((h & 2) == 0) ? v : -v);
+    return ((((h & 1) == 0) ? u : -u) + (((h & 2) == 0) ? v : -v));
 
   }
 
@@ -325,7 +322,7 @@ class _Noise {
     final double y2 = lerp (x3, x4, v);
 
 
-    return (lerp (y1, y2, w) + 1) / 2;
+    return ((lerp (y1, y2, w) + 1) / 2);
 
   }
 
