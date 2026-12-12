@@ -1630,10 +1630,10 @@ class Texts {
     );
   }
 
-  /// `When using the platform, server connections are saved on the device in local storage. The storage can be exported and imported as a single file. Configurations can also be set manually by entering the target server details.`
+  /// `Published connections become available to all platform users. Their usage is affected by regional availability, price, and connection stability.`
   String get pagePublishedBodyHint {
     return Intl.message(
-      'When using the platform, server connections are saved on the device in local storage. The storage can be exported and imported as a single file. Configurations can also be set manually by entering the target server details.',
+      'Published connections become available to all platform users. Their usage is affected by regional availability, price, and connection stability.',
       name: 'pagePublishedBodyHint',
       desc: '',
       args: [],

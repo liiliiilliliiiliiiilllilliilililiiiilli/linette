@@ -11,14 +11,12 @@ import 'package:linette/app/widgets/presseranimator/presseranimator.dart';
 class ConnectionsGraphBlock extends HookWidget {
 
   final String title;
-  final String value;
   final void Function () onPress;
 
 
   const ConnectionsGraphBlock ({
     super.key,
     required this.title,
-    required this.value,
     required this.onPress
   });
 

@@ -5,6 +5,7 @@ import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/modules/texts/texts.dart';
 import 'package:linette/app/pages/home/home.dart';
 import 'package:linette/app/widgets/action/action.dart';
+import 'package:linette/app/widgets/connectionsgraphblock/connectionsgraphblock.dart';
 import 'package:linette/app/widgets/hint/hint.dart';
 import 'package:linette/app/widgets/stats/stats.dart';
 import 'package:linette/app/widgets/stats/widgets/stata/stata.dart';
@@ -33,6 +34,18 @@ class HeaderScrolling extends StatelessWidget {
       Column (
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
+          Padding (
+            padding: const EdgeInsets.symmetric (
+              horizontal: 12
+            ),
+            child: ConnectionsGraphBlock (
+              title: context.texts.pageControlBodyArsenalBlocksSpamTitle,
+              onPress: () {}
+            )
+          ),
+          const SizedBox (
+            height: 16
+          ),
           Hint (context.texts.pagePublishedBodyHint),
           const SizedBox (
             height: 16

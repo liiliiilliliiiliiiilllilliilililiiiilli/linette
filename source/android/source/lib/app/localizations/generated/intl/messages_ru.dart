@@ -245,7 +245,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyConnectionsGroupOwnConnection_3_Price":
         MessageLookupByLibrary.simpleMessage("бесплатно"),
     "pagePublishedBodyHint": MessageLookupByLibrary.simpleMessage(
-      "При использовании платформы подключения к серверам сохраняются на устройстве в локальном хранилище. Хранилище можно экспортировать и импортировать единым файлом. Также конфигурации можно устанавливать вручную путем ввода данных целевых серверов.",
+      "Опубликованные подключения становятся доступны всем пользователям платформы. На активность их использования влияет работоспособность в регионах, цена и стабильность подключения.",
     ),
     "pagePublishedBodyLiner": m0,
     "pagePublishedBodyListActionLeft": MessageLookupByLibrary.simpleMessage(

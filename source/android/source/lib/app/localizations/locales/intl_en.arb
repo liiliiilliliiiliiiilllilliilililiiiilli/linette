@@ -187,7 +187,7 @@
 
 	"pagePublishedAppBar": "Published",
 	"pagePublishedBodyConnectionsGraphBlock": "Usage activity",
-	"pagePublishedBodyHint": "When using the platform, server connections are saved on the device in local storage. The storage can be exported and imported as a single file. Configurations can also be set manually by entering the target server details.",
+	"pagePublishedBodyHint": "Published connections become available to all platform users. Their usage is affected by regional availability, price, and connection stability.",
 	"pagePublishedBodyStats_1_Name": "Working:  ",
 	"pagePublishedBodyStats_1_Value": "8 of 17 (51%)",
 	"pagePublishedBodyStats_2_Name": "Online:  ",

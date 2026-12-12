@@ -212,7 +212,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyConnectionsGroupOwnConnection_3_Price":
         MessageLookupByLibrary.simpleMessage("免费"),
     "pagePublishedBodyHint": MessageLookupByLibrary.simpleMessage(
-      "使用该平台时，服务器连接会保存在设备的本地存储中。存储内容可作为单个文件导出和导入。也可以通过输入目标服务器数据手动配置。",
+      "已发布的连接将对所有平台用户开放。其使用受地区可用性、价格和连接稳定性的影响。",
     ),
     "pagePublishedBodyLiner": m0,
     "pagePublishedBodyListActionLeft": MessageLookupByLibrary.simpleMessage(
