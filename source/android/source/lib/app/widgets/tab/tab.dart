@@ -64,7 +64,11 @@ class TabComponent extends HookWidget {
           scaleRate: 0.965,
           child: Padding (
             padding: const EdgeInsets.all (4),
-            child: Container (
+            child: AnimatedContainer (
+              duration: const Duration (
+                milliseconds: 150
+              ),
+              curve: Curves.easeInOutCubic,
               padding: const EdgeInsets.symmetric (
                 horizontal: 12,
                 vertical: 4
@@ -77,13 +81,26 @@ class TabComponent extends HookWidget {
                 borderRadius: BorderRadius.circular (10),
                 color: colorBack
               ),
-              child: Text (
-                text,
-                style: TextStyle (
-                  fontWeight: FontWeight.w500,
-                  fontSize: 15.5,
-                  color: colorText
-                )
+              child: TweenAnimationBuilder <Color?> (
+                tween: ColorTween (
+                  end: colorText
+                ),
+                duration: const Duration (
+                  milliseconds: 150
+                ),
+                curve: Curves.easeInOutCubic,
+                builder: (BuildContext context, Color? color, Widget? child) {
+                  return (
+                    Text (
+                      text,
+                      style: TextStyle (
+                        fontWeight: FontWeight.w500,
+                        fontSize: 15.5,
+                        color: color
+                      )
+                    )
+                  );
+                }
               )
             )
           )
