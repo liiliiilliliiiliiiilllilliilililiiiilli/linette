@@ -4,6 +4,7 @@ enum StataQuality {
 
   good,
   medium,
-  bad
+  bad,
+  neutral
 
 }

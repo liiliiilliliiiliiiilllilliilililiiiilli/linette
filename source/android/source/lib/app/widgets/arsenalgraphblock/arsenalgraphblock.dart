@@ -38,6 +38,7 @@ class ArsenalGraphBlock extends HookWidget {
 
     final Color colorBack;
     final Color colorBorder;
+    final Color colorTitle;
     final Color colorGraph;
 
 
@@ -47,6 +48,7 @@ class ArsenalGraphBlock extends HookWidget {
 
         colorBack = context.colors.arsenalGraphBlockExchangeBack;
         colorBorder = context.colors.arsenalGraphBlockExchangeBorder;
+        colorTitle = context.colors.arsenalGraphBlockExchangeTitle;
         colorGraph = context.colors.arsenalGraphBlockExchangeGraph;
 
         break;
@@ -55,6 +57,7 @@ class ArsenalGraphBlock extends HookWidget {
 
         colorBack = context.colors.arsenalGraphBlockDecentralizationBack;
         colorBorder = context.colors.arsenalGraphBlockDecentralizationBorder;
+        colorTitle = context.colors.arsenalGraphBlockDecentralizationTitle;
         colorGraph = context.colors.arsenalGraphBlockDecentralizationGraph;
 
         break;
@@ -63,6 +66,7 @@ class ArsenalGraphBlock extends HookWidget {
 
         colorBack = context.colors.arsenalGraphBlockSpamBack;
         colorBorder = context.colors.arsenalGraphBlockSpamBorder;
+        colorTitle = context.colors.arsenalGraphBlockSpamTitle;
         colorGraph = context.colors.arsenalGraphBlockSpamGraph;
 
         break;
@@ -111,7 +115,7 @@ class ArsenalGraphBlock extends HookWidget {
                         fontWeight: FontWeight.w600,
                         fontSize: 14,
                         height: 1,
-                        color: context.colors.arsenalGraphBlockTitle
+                        color: colorTitle
                       )
                     )
                   ]

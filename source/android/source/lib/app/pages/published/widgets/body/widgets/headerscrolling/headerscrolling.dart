@@ -34,17 +34,12 @@ class HeaderScrolling extends StatelessWidget {
       Column (
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Padding (
-            padding: const EdgeInsets.symmetric (
-              horizontal: 12
-            ),
-            child: ConnectionsGraphBlock (
-              title: context.texts.pageControlBodyArsenalBlocksSpamTitle,
-              onPress: () {}
-            )
+          ConnectionsGraphBlock (
+            title: context.texts.pagePublishedBodyConnectionsGraphBlockTitle,
+            graph: context.texts.pagePublishedBodyConnectionsGraphBlockTitleGraph
           ),
           const SizedBox (
-            height: 16
+            height: 32
           ),
           Hint (context.texts.pagePublishedBodyHint),
           const SizedBox (
@@ -67,14 +62,14 @@ class HeaderScrolling extends StatelessWidget {
               valueQuality: StataQuality.medium
             ),
             Stata (
-              name: context.texts.pagePublishedBodyStats_4_Name,
-              value: context.texts.pagePublishedBodyStats_4_Value,
-              valueQuality: StataQuality.medium
-            ),
-            Stata (
               name: context.texts.pagePublishedBodyStats_5_Name,
               value: context.texts.pagePublishedBodyStats_5_Value,
               valueQuality: StataQuality.medium
+            ),
+            Stata (
+              name: context.texts.pagePublishedBodyStats_4_Name,
+              value: context.texts.pagePublishedBodyStats_4_Value,
+              valueQuality: StataQuality.neutral
             )
           ]),
           const SizedBox (

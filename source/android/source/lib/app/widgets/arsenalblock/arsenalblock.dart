@@ -43,6 +43,8 @@ class ArsenalBlock extends HookWidget {
 
     final Color colorBack;
     final Color colorBorder;
+    final Color colorTitle;
+    final Color colorStata;
     final Color colorGraph;
     final Color colorIcon;
 
@@ -53,6 +55,8 @@ class ArsenalBlock extends HookWidget {
 
         colorBack = context.colors.arsenalBlockExchangeBack;
         colorBorder = context.colors.arsenalBlockExchangeBorder;
+        colorTitle = context.colors.arsenalBlockExchangeTitle;
+        colorStata = context.colors.arsenalBlockExchangeStata;
         colorGraph = context.colors.arsenalBlockExchangeGraph;
         colorIcon = context.colors.arsenalBlockExchangeIcon;
 
@@ -62,6 +66,8 @@ class ArsenalBlock extends HookWidget {
 
         colorBack = context.colors.arsenalBlockDecentralizationBack;
         colorBorder = context.colors.arsenalBlockDecentralizationBorder;
+        colorTitle = context.colors.arsenalBlockDecentralizationTitle;
+        colorStata = context.colors.arsenalBlockDecentralizationStata;
         colorGraph = context.colors.arsenalBlockDecentralizationGraph;
         colorIcon = context.colors.arsenalBlockDecentralizationIcon;
 
@@ -71,6 +77,8 @@ class ArsenalBlock extends HookWidget {
 
         colorBack = context.colors.arsenalBlockSpamBack;
         colorBorder = context.colors.arsenalBlockSpamBorder;
+        colorTitle = context.colors.arsenalBlockSpamTitle;
+        colorStata = context.colors.arsenalBlockSpamStata;
         colorGraph = context.colors.arsenalBlockSpamGraph;
         colorIcon = context.colors.arsenalBlockSpamIcon;
 
@@ -120,7 +128,7 @@ class ArsenalBlock extends HookWidget {
                         fontWeight: FontWeight.w600,
                         fontSize: 14,
                         height: 1,
-                        color: context.colors.arsenalBlockTitle
+                        color: colorTitle
                       )
                     ),
                     Row (
@@ -131,7 +139,7 @@ class ArsenalBlock extends HookWidget {
                             fontWeight: FontWeight.w400,
                             fontSize: 13,
                             height: 1,
-                            color: context.colors.arsenalBlockStata
+                            color: colorStata
                           )
                         ),
                         Text (
@@ -140,7 +148,7 @@ class ArsenalBlock extends HookWidget {
                             fontWeight: FontWeight.w500,
                             fontSize: 13,
                             height: 1,
-                            color: context.colors.arsenalBlockStata
+                            color: colorStata
                           )
                         )
                       ]
@@ -153,7 +161,7 @@ class ArsenalBlock extends HookWidget {
                             fontWeight: FontWeight.w400,
                             fontSize: 13,
                             height: 1,
-                            color: context.colors.arsenalBlockStata
+                            color: colorStata
                           )
                         ),
                         Text (
@@ -162,7 +170,7 @@ class ArsenalBlock extends HookWidget {
                             fontWeight: FontWeight.w500,
                             fontSize: 13,
                             height: 1,
-                            color: context.colors.arsenalBlockStata
+                            color: colorStata
                           )
                         )
                       ]

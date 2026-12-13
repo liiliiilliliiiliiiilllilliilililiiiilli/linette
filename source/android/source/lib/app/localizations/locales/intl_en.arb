@@ -186,7 +186,8 @@
 	"pageSavedFloatingActionButton_2": "Return",
 
 	"pagePublishedAppBar": "Published",
-	"pagePublishedBodyConnectionsGraphBlock": "Usage activity",
+	"pagePublishedBodyConnectionsGraphBlockTitle": "Usage activity",
+	"pagePublishedBodyConnectionsGraphBlockTitleGraph": "[chart]",
 	"pagePublishedBodyHint": "Published connections become available to all platform users. Their usage is affected by regional availability, price, and connection stability.",
 	"pagePublishedBodyStats_1_Name": "Working:  ",
 	"pagePublishedBodyStats_1_Value": "8 of 17 (51%)",

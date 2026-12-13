@@ -28,7 +28,8 @@ class Stata extends StatelessWidget {
 
       StataQuality.good => context.colors.statsValueGood,
       StataQuality.medium => context.colors.statsValueMedium,
-      StataQuality.bad => context.colors.statsValueBad
+      StataQuality.bad => context.colors.statsValueBad,
+      StataQuality.neutral => context.colors.statsValueNeutral
 
     };
 

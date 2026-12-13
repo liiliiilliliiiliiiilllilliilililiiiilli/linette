@@ -226,8 +226,10 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyAction": MessageLookupByLibrary.simpleMessage(
       "Publication revenue",
     ),
-    "pagePublishedBodyConnectionsGraphBlock":
+    "pagePublishedBodyConnectionsGraphBlockTitle":
         MessageLookupByLibrary.simpleMessage("Usage activity"),
+    "pagePublishedBodyConnectionsGraphBlockTitleGraph":
+        MessageLookupByLibrary.simpleMessage("[chart]"),
     "pagePublishedBodyConnectionsGroupOwnConnection_1_Country":
         MessageLookupByLibrary.simpleMessage("Netherlands"),
     "pagePublishedBodyConnectionsGroupOwnConnection_1_Parameters":

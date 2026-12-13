@@ -186,7 +186,8 @@
 	"pageSavedFloatingActionButton_2": "Вернуться",
 
 	"pagePublishedAppBar": "Опубликованное",
-	"pagePublishedBodyConnectionsGraphBlock": "Активность использования",
+	"pagePublishedBodyConnectionsGraphBlockTitle": "Активность использования",
+	"pagePublishedBodyConnectionsGraphBlockTitleGraph": "[график]",
 	"pagePublishedBodyHint": "Опубликованные подключения становятся доступны всем пользователям платформы. На активность их использования влияет работоспособность в регионах, цена и стабильность подключения.",
 	"pagePublishedBodyStats_1_Name": "Рабочие:  ",
 	"pagePublishedBodyStats_1_Value": "8 из 17 (51%)",

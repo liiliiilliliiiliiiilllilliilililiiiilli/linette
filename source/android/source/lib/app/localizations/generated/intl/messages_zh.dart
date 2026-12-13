@@ -76,11 +76,11 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageControlBodyArsenalBlocksSpamGraph":
         MessageLookupByLibrary.simpleMessage("[图表]"),
     "pageControlBodyArsenalBlocksSpamStata_1_Name":
-        MessageLookupByLibrary.simpleMessage("参与者"),
+        MessageLookupByLibrary.simpleMessage("参与者："),
     "pageControlBodyArsenalBlocksSpamStata_1_Value":
         MessageLookupByLibrary.simpleMessage("50k"),
     "pageControlBodyArsenalBlocksSpamStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("稳定性"),
+        MessageLookupByLibrary.simpleMessage("稳定性："),
     "pageControlBodyArsenalBlocksSpamStata_2_Value":
         MessageLookupByLibrary.simpleMessage("21:00"),
     "pageControlBodyArsenalBlocksSpamTitle":
@@ -195,8 +195,10 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageHomeDrawerTop": MessageLookupByLibrary.simpleMessage("选项"),
     "pagePublishedAppBar": MessageLookupByLibrary.simpleMessage("已发布"),
     "pagePublishedBodyAction": MessageLookupByLibrary.simpleMessage("发布收益"),
-    "pagePublishedBodyConnectionsGraphBlock":
+    "pagePublishedBodyConnectionsGraphBlockTitle":
         MessageLookupByLibrary.simpleMessage("使用活跃度"),
+    "pagePublishedBodyConnectionsGraphBlockTitleGraph":
+        MessageLookupByLibrary.simpleMessage("[图表]"),
     "pagePublishedBodyConnectionsGroupOwnConnection_1_Country":
         MessageLookupByLibrary.simpleMessage("荷兰"),
     "pagePublishedBodyConnectionsGroupOwnConnection_1_Parameters":
@@ -229,31 +231,31 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pagePublishedBodyListActionRightActive": m1,
     "pagePublishedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
-      "可用：  ",
+      "可用：",
     ),
     "pagePublishedBodyStats_1_Value": MessageLookupByLibrary.simpleMessage(
       "8 / 17 (51%)",
     ),
     "pagePublishedBodyStats_2_Name": MessageLookupByLibrary.simpleMessage(
-      "在线：  ",
+      "在线：",
     ),
     "pagePublishedBodyStats_2_Value": MessageLookupByLibrary.simpleMessage(
       "15 / 17 (95%)",
     ),
     "pagePublishedBodyStats_3_Name": MessageLookupByLibrary.simpleMessage(
-      "地区可用性：  ",
+      "地区可用性：",
     ),
     "pagePublishedBodyStats_3_Value": MessageLookupByLibrary.simpleMessage(
       "191 / 298 (81%)",
     ),
     "pagePublishedBodyStats_4_Name": MessageLookupByLibrary.simpleMessage(
-      "用户：  ",
+      "用户：",
     ),
     "pagePublishedBodyStats_4_Value": MessageLookupByLibrary.simpleMessage(
       "127",
     ),
     "pagePublishedBodyStats_5_Name": MessageLookupByLibrary.simpleMessage(
-      "最后更新：  ",
+      "最后更新：",
     ),
     "pagePublishedBodyStats_5_Value": MessageLookupByLibrary.simpleMessage(
       "3天前",
@@ -401,15 +403,15 @@ class MessageLookup extends MessageLookupByLibrary {
       "全部删除",
     ),
     "pageSavedBodyListActionRightActive": m4,
-    "pageSavedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage("可用： "),
+    "pageSavedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage("可用："),
     "pageSavedBodyStats_1_Value": MessageLookupByLibrary.simpleMessage(
       "32 / 42 (74%)",
     ),
-    "pageSavedBodyStats_2_Name": MessageLookupByLibrary.simpleMessage("在线： "),
+    "pageSavedBodyStats_2_Name": MessageLookupByLibrary.simpleMessage("在线："),
     "pageSavedBodyStats_2_Value": MessageLookupByLibrary.simpleMessage(
       "21 / 42 (51%)",
     ),
-    "pageSavedBodyStats_3_Name": MessageLookupByLibrary.simpleMessage("最后更新： "),
+    "pageSavedBodyStats_3_Name": MessageLookupByLibrary.simpleMessage("最后更新："),
     "pageSavedBodyStats_3_Value": MessageLookupByLibrary.simpleMessage("3天前"),
     "pageSavedFloatingActionButton_1": MessageLookupByLibrary.simpleMessage(
       "顶部",

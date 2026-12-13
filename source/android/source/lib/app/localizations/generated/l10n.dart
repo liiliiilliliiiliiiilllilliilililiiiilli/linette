@@ -1621,10 +1621,20 @@ class Texts {
   }
 
   /// `Usage activity`
-  String get pagePublishedBodyConnectionsGraphBlock {
+  String get pagePublishedBodyConnectionsGraphBlockTitle {
     return Intl.message(
       'Usage activity',
-      name: 'pagePublishedBodyConnectionsGraphBlock',
+      name: 'pagePublishedBodyConnectionsGraphBlockTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `[chart]`
+  String get pagePublishedBodyConnectionsGraphBlockTitleGraph {
+    return Intl.message(
+      '[chart]',
+      name: 'pagePublishedBodyConnectionsGraphBlockTitleGraph',
       desc: '',
       args: [],
     );

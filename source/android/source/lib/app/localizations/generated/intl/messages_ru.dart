@@ -230,8 +230,10 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyAction": MessageLookupByLibrary.simpleMessage(
       "Доход от публикаций",
     ),
-    "pagePublishedBodyConnectionsGraphBlock":
+    "pagePublishedBodyConnectionsGraphBlockTitle":
         MessageLookupByLibrary.simpleMessage("Активность использования"),
+    "pagePublishedBodyConnectionsGraphBlockTitleGraph":
+        MessageLookupByLibrary.simpleMessage("[график]"),
     "pagePublishedBodyConnectionsGroupOwnConnection_1_Country":
         MessageLookupByLibrary.simpleMessage("Нидерланды"),
     "pagePublishedBodyConnectionsGroupOwnConnection_1_Parameters":
