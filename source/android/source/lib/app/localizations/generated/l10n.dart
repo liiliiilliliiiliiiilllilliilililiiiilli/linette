@@ -1930,9 +1930,84 @@ class Texts {
     );
   }
 
-  /// ``
-  String get pageExchangeBody {
-    return Intl.message('', name: 'pageExchangeBody', desc: '', args: []);
+  /// `Peer activity`
+  String get pageExchangeBodyArsenalGraphBlockTitle {
+    return Intl.message(
+      'Peer activity',
+      name: 'pageExchangeBodyArsenalGraphBlockTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `[graph]`
+  String get pageExchangeBodyArsenalGraphBlockGraph {
+    return Intl.message(
+      '[graph]',
+      name: 'pageExchangeBodyArsenalGraphBlockGraph',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Participants: `
+  String get pageExchangeBodyArsenalGraphBlockStata_1_Name {
+    return Intl.message(
+      'Participants: ',
+      name: 'pageExchangeBodyArsenalGraphBlockStata_1_Name',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `371k`
+  String get pageExchangeBodyArsenalGraphBlockStata_1_Value {
+    return Intl.message(
+      '371k',
+      name: 'pageExchangeBodyArsenalGraphBlockStata_1_Value',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Stability: `
+  String get pageExchangeBodyArsenalGraphBlockStata_2_Name {
+    return Intl.message(
+      'Stability: ',
+      name: 'pageExchangeBodyArsenalGraphBlockStata_2_Name',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `83%`
+  String get pageExchangeBodyArsenalGraphBlockStata_2_Value {
+    return Intl.message(
+      '83%',
+      name: 'pageExchangeBodyArsenalGraphBlockStata_2_Value',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `The app can connect to a distributed network to share and receive data for circumvention, updates, and coordination. This helps during attacks on platform servers or when only an intraregional network is available.`
+  String get pageExchangeBodyHint {
+    return Intl.message(
+      'The app can connect to a distributed network to share and receive data for circumvention, updates, and coordination. This helps during attacks on platform servers or when only an intraregional network is available.',
+      name: 'pageExchangeBodyHint',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Exchange feature settings`
+  String get pageExchangeBodyAction {
+    return Intl.message(
+      'Exchange feature settings',
+      name: 'pageExchangeBodyAction',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Decentralization`
@@ -1945,11 +2020,81 @@ class Texts {
     );
   }
 
-  /// ``
-  String get pageDecentralizationBody {
+  /// `Network activity`
+  String get pageDecentralizationBodyArsenalGraphBlockTitle {
     return Intl.message(
-      '',
-      name: 'pageDecentralizationBody',
+      'Network activity',
+      name: 'pageDecentralizationBodyArsenalGraphBlockTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `[graph]`
+  String get pageDecentralizationBodyArsenalGraphBlockGraph {
+    return Intl.message(
+      '[graph]',
+      name: 'pageDecentralizationBodyArsenalGraphBlockGraph',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Participants: `
+  String get pageDecentralizationBodyArsenalGraphBlockStata_1_Name {
+    return Intl.message(
+      'Participants: ',
+      name: 'pageDecentralizationBodyArsenalGraphBlockStata_1_Name',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `371k`
+  String get pageDecentralizationBodyArsenalGraphBlockStata_1_Value {
+    return Intl.message(
+      '371k',
+      name: 'pageDecentralizationBodyArsenalGraphBlockStata_1_Value',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Stability: `
+  String get pageDecentralizationBodyArsenalGraphBlockStata_2_Name {
+    return Intl.message(
+      'Stability: ',
+      name: 'pageDecentralizationBodyArsenalGraphBlockStata_2_Name',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `71%`
+  String get pageDecentralizationBodyArsenalGraphBlockStata_2_Value {
+    return Intl.message(
+      '71%',
+      name: 'pageDecentralizationBodyArsenalGraphBlockStata_2_Value',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Creating a decentralized internet network in case there is no internet access at all. If you are connected to the decentralized network and one of its remote members has access to the open internet, you can reach it through that intermediary, including updating app data.`
+  String get pageDecentralizationBodyHint {
+    return Intl.message(
+      'Creating a decentralized internet network in case there is no internet access at all. If you are connected to the decentralized network and one of its remote members has access to the open internet, you can reach it through that intermediary, including updating app data.',
+      name: 'pageDecentralizationBodyHint',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Decentralization feature settings`
+  String get pageDecentralizationBodyAction {
+    return Intl.message(
+      'Decentralization feature settings',
+      name: 'pageDecentralizationBodyAction',
       desc: '',
       args: [],
     );
@@ -1960,9 +2105,124 @@ class Texts {
     return Intl.message('Spam', name: 'pageSpamAppBar', desc: '', args: []);
   }
 
-  /// ``
-  String get pageSpamBody {
-    return Intl.message('', name: 'pageSpamBody', desc: '', args: []);
+  /// `Attack activity`
+  String get pageSpamBodyArsenalGraphBlockTitle {
+    return Intl.message(
+      'Attack activity',
+      name: 'pageSpamBodyArsenalGraphBlockTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `[graph]`
+  String get pageSpamBodyArsenalGraphBlockGraph {
+    return Intl.message(
+      '[graph]',
+      name: 'pageSpamBodyArsenalGraphBlockGraph',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Participants: `
+  String get pageSpamBodyArsenalGraphBlockStata_1_Name {
+    return Intl.message(
+      'Participants: ',
+      name: 'pageSpamBodyArsenalGraphBlockStata_1_Name',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `50.3k`
+  String get pageSpamBodyArsenalGraphBlockStata_1_Value {
+    return Intl.message(
+      '50.3k',
+      name: 'pageSpamBodyArsenalGraphBlockStata_1_Value',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Previous wave: `
+  String get pageSpamBodyArsenalGraphBlockStata_2_Name {
+    return Intl.message(
+      'Previous wave: ',
+      name: 'pageSpamBodyArsenalGraphBlockStata_2_Name',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `12:00`
+  String get pageSpamBodyArsenalGraphBlockStata_2_Value {
+    return Intl.message(
+      '12:00',
+      name: 'pageSpamBodyArsenalGraphBlockStata_2_Value',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Next wave: `
+  String get pageSpamBodyArsenalGraphBlockStata_3_Name {
+    return Intl.message(
+      'Next wave: ',
+      name: 'pageSpamBodyArsenalGraphBlockStata_3_Name',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `21:00`
+  String get pageSpamBodyArsenalGraphBlockStata_3_Value {
+    return Intl.message(
+      '21:00',
+      name: 'pageSpamBodyArsenalGraphBlockStata_3_Value',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Spam attacks sent: `
+  String get pageSpamBodyArsenalGraphBlockStata_4_Name {
+    return Intl.message(
+      'Spam attacks sent: ',
+      name: 'pageSpamBodyArsenalGraphBlockStata_4_Name',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `448`
+  String get pageSpamBodyArsenalGraphBlockStata_4_Value {
+    return Intl.message(
+      '448',
+      name: 'pageSpamBodyArsenalGraphBlockStata_4_Value',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Every device with Linette installed can act as a spammer targeting the emails of internet censors (RKN, Yandex, etc.). This is a way to reach the authorities and push for the lifting of unfair restrictions.`
+  String get pageSpamBodyHint {
+    return Intl.message(
+      'Every device with Linette installed can act as a spammer targeting the emails of internet censors (RKN, Yandex, etc.). This is a way to reach the authorities and push for the lifting of unfair restrictions.',
+      name: 'pageSpamBodyHint',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Spam feature settings`
+  String get pageSpamBodyAction {
+    return Intl.message(
+      'Spam feature settings',
+      name: 'pageSpamBodyAction',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Which purpose does this app have?`

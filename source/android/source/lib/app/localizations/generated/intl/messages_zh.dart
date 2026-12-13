@@ -160,9 +160,41 @@ class MessageLookup extends MessageLookupByLibrary {
       "发布",
     ),
     "pageDecentralizationAppBar": MessageLookupByLibrary.simpleMessage("去中心化"),
-    "pageDecentralizationBody": MessageLookupByLibrary.simpleMessage(""),
-    "pageExchangeAppBar": MessageLookupByLibrary.simpleMessage("交易所"),
-    "pageExchangeBody": MessageLookupByLibrary.simpleMessage(""),
+    "pageDecentralizationBodyAction": MessageLookupByLibrary.simpleMessage(
+      "去中心化功能设置",
+    ),
+    "pageDecentralizationBodyArsenalGraphBlockGraph":
+        MessageLookupByLibrary.simpleMessage("[图表]"),
+    "pageDecentralizationBodyArsenalGraphBlockStata_1_Name":
+        MessageLookupByLibrary.simpleMessage("参与者："),
+    "pageDecentralizationBodyArsenalGraphBlockStata_1_Value":
+        MessageLookupByLibrary.simpleMessage("371k"),
+    "pageDecentralizationBodyArsenalGraphBlockStata_2_Name":
+        MessageLookupByLibrary.simpleMessage("稳定性："),
+    "pageDecentralizationBodyArsenalGraphBlockStata_2_Value":
+        MessageLookupByLibrary.simpleMessage("71%"),
+    "pageDecentralizationBodyArsenalGraphBlockTitle":
+        MessageLookupByLibrary.simpleMessage("网络活跃度"),
+    "pageDecentralizationBodyHint": MessageLookupByLibrary.simpleMessage(
+      "在完全没有互联网连接的情况下构建去中心化互联网网络。如果您已连接到去中心化网络，且其中某个远程成员拥有自由互联网的访问权限，您就可以通过该中间节点接入互联网，包括更新应用数据。",
+    ),
+    "pageExchangeAppBar": MessageLookupByLibrary.simpleMessage("交换"),
+    "pageExchangeBodyAction": MessageLookupByLibrary.simpleMessage("交换功能设置"),
+    "pageExchangeBodyArsenalGraphBlockGraph":
+        MessageLookupByLibrary.simpleMessage("[图表]"),
+    "pageExchangeBodyArsenalGraphBlockStata_1_Name":
+        MessageLookupByLibrary.simpleMessage("参与者："),
+    "pageExchangeBodyArsenalGraphBlockStata_1_Value":
+        MessageLookupByLibrary.simpleMessage("371k"),
+    "pageExchangeBodyArsenalGraphBlockStata_2_Name":
+        MessageLookupByLibrary.simpleMessage("稳定性："),
+    "pageExchangeBodyArsenalGraphBlockStata_2_Value":
+        MessageLookupByLibrary.simpleMessage("83%"),
+    "pageExchangeBodyArsenalGraphBlockTitle":
+        MessageLookupByLibrary.simpleMessage("节点活跃度"),
+    "pageExchangeBodyHint": MessageLookupByLibrary.simpleMessage(
+      "应用可以连接到分布式网络，以分享和接收用于绕过限制、更新和协调的数据。这在平台服务器遭受攻击或仅区域内网络可用时非常有帮助。",
+    ),
     "pageHomeAppBar": MessageLookupByLibrary.simpleMessage("Linette"),
     "pageHomeBodyBottom": MessageLookupByLibrary.simpleMessage("无连接"),
     "pageHomeBodyBottomBar_1": MessageLookupByLibrary.simpleMessage("了解更多"),
@@ -419,8 +451,33 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedFloatingActionButton_2": MessageLookupByLibrary.simpleMessage(
       "返回",
     ),
-    "pageSpamAppBar": MessageLookupByLibrary.simpleMessage("垃圾邮件"),
-    "pageSpamBody": MessageLookupByLibrary.simpleMessage(""),
+    "pageSpamAppBar": MessageLookupByLibrary.simpleMessage("群发"),
+    "pageSpamBodyAction": MessageLookupByLibrary.simpleMessage("群发功能设置"),
+    "pageSpamBodyArsenalGraphBlockGraph": MessageLookupByLibrary.simpleMessage(
+      "[图表]",
+    ),
+    "pageSpamBodyArsenalGraphBlockStata_1_Name":
+        MessageLookupByLibrary.simpleMessage("参与者："),
+    "pageSpamBodyArsenalGraphBlockStata_1_Value":
+        MessageLookupByLibrary.simpleMessage("50.3k"),
+    "pageSpamBodyArsenalGraphBlockStata_2_Name":
+        MessageLookupByLibrary.simpleMessage("上一波："),
+    "pageSpamBodyArsenalGraphBlockStata_2_Value":
+        MessageLookupByLibrary.simpleMessage("12:00"),
+    "pageSpamBodyArsenalGraphBlockStata_3_Name":
+        MessageLookupByLibrary.simpleMessage("下一波："),
+    "pageSpamBodyArsenalGraphBlockStata_3_Value":
+        MessageLookupByLibrary.simpleMessage("21:00"),
+    "pageSpamBodyArsenalGraphBlockStata_4_Name":
+        MessageLookupByLibrary.simpleMessage("已发送次数："),
+    "pageSpamBodyArsenalGraphBlockStata_4_Value":
+        MessageLookupByLibrary.simpleMessage("448"),
+    "pageSpamBodyArsenalGraphBlockTitle": MessageLookupByLibrary.simpleMessage(
+      "发送活跃度",
+    ),
+    "pageSpamBodyHint": MessageLookupByLibrary.simpleMessage(
+      "每台安装了 Linette 的设备都可以向网络审查机构（如 RKN、Yandex 等）的邮箱发送大量邮件。这是一种向当局发声并促使取消不合理限制的方式。",
+    ),
     "pageWelcomeBodyBottomChangeLanguage": MessageLookupByLibrary.simpleMessage(
       "更改语言",
     ),

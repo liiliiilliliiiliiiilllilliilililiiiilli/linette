@@ -171,9 +171,43 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageDecentralizationAppBar": MessageLookupByLibrary.simpleMessage(
       "Децентрализация",
     ),
-    "pageDecentralizationBody": MessageLookupByLibrary.simpleMessage(""),
+    "pageDecentralizationBodyAction": MessageLookupByLibrary.simpleMessage(
+      "Настройки функции децентрализации",
+    ),
+    "pageDecentralizationBodyArsenalGraphBlockGraph":
+        MessageLookupByLibrary.simpleMessage("[график]"),
+    "pageDecentralizationBodyArsenalGraphBlockStata_1_Name":
+        MessageLookupByLibrary.simpleMessage("Участники: "),
+    "pageDecentralizationBodyArsenalGraphBlockStata_1_Value":
+        MessageLookupByLibrary.simpleMessage("371k"),
+    "pageDecentralizationBodyArsenalGraphBlockStata_2_Name":
+        MessageLookupByLibrary.simpleMessage("Стабильность: "),
+    "pageDecentralizationBodyArsenalGraphBlockStata_2_Value":
+        MessageLookupByLibrary.simpleMessage("71%"),
+    "pageDecentralizationBodyArsenalGraphBlockTitle":
+        MessageLookupByLibrary.simpleMessage("Активность сети"),
+    "pageDecentralizationBodyHint": MessageLookupByLibrary.simpleMessage(
+      "Создание децентрализованной интернет-сети на случай, если интернета вообще нет. Если Вы подключены к децентрализованной сети и у кого-то из ее отдаленных членов есть выход в свободный интернет, Вы сможете выйти в него через данного посредника, в том числе обновив данные для приложения.",
+    ),
     "pageExchangeAppBar": MessageLookupByLibrary.simpleMessage("Обмен"),
-    "pageExchangeBody": MessageLookupByLibrary.simpleMessage(""),
+    "pageExchangeBodyAction": MessageLookupByLibrary.simpleMessage(
+      "Настройки функции обмена",
+    ),
+    "pageExchangeBodyArsenalGraphBlockGraph":
+        MessageLookupByLibrary.simpleMessage("[график]"),
+    "pageExchangeBodyArsenalGraphBlockStata_1_Name":
+        MessageLookupByLibrary.simpleMessage("Участники: "),
+    "pageExchangeBodyArsenalGraphBlockStata_1_Value":
+        MessageLookupByLibrary.simpleMessage("371k"),
+    "pageExchangeBodyArsenalGraphBlockStata_2_Name":
+        MessageLookupByLibrary.simpleMessage("Стабильность: "),
+    "pageExchangeBodyArsenalGraphBlockStata_2_Value":
+        MessageLookupByLibrary.simpleMessage("83%"),
+    "pageExchangeBodyArsenalGraphBlockTitle":
+        MessageLookupByLibrary.simpleMessage("Активность пиров"),
+    "pageExchangeBodyHint": MessageLookupByLibrary.simpleMessage(
+      "Приложение может подключаться к распределенной сети, чтобы делиться и получать данные для обходов, обновлений и координации. Это помогает при атаках на сервера платформы или если доступна только внутрирегиональная сеть.",
+    ),
     "pageHomeAppBar": MessageLookupByLibrary.simpleMessage("Linette"),
     "pageHomeBodyBottom": MessageLookupByLibrary.simpleMessage(
       "Нет подключения",
@@ -469,7 +503,34 @@ class MessageLookup extends MessageLookupByLibrary {
       "Вернуться",
     ),
     "pageSpamAppBar": MessageLookupByLibrary.simpleMessage("Спам"),
-    "pageSpamBody": MessageLookupByLibrary.simpleMessage(""),
+    "pageSpamBodyAction": MessageLookupByLibrary.simpleMessage(
+      "Настройки функции спама",
+    ),
+    "pageSpamBodyArsenalGraphBlockGraph": MessageLookupByLibrary.simpleMessage(
+      "[график]",
+    ),
+    "pageSpamBodyArsenalGraphBlockStata_1_Name":
+        MessageLookupByLibrary.simpleMessage("Участники: "),
+    "pageSpamBodyArsenalGraphBlockStata_1_Value":
+        MessageLookupByLibrary.simpleMessage("50.3k"),
+    "pageSpamBodyArsenalGraphBlockStata_2_Name":
+        MessageLookupByLibrary.simpleMessage("Предыдущая волна: "),
+    "pageSpamBodyArsenalGraphBlockStata_2_Value":
+        MessageLookupByLibrary.simpleMessage("12:00"),
+    "pageSpamBodyArsenalGraphBlockStata_3_Name":
+        MessageLookupByLibrary.simpleMessage("Следующая волна: "),
+    "pageSpamBodyArsenalGraphBlockStata_3_Value":
+        MessageLookupByLibrary.simpleMessage("21:00"),
+    "pageSpamBodyArsenalGraphBlockStata_4_Name":
+        MessageLookupByLibrary.simpleMessage("Спам-атак совершено: "),
+    "pageSpamBodyArsenalGraphBlockStata_4_Value":
+        MessageLookupByLibrary.simpleMessage("448"),
+    "pageSpamBodyArsenalGraphBlockTitle": MessageLookupByLibrary.simpleMessage(
+      "Активность атак",
+    ),
+    "pageSpamBodyHint": MessageLookupByLibrary.simpleMessage(
+      "Каждое устройство, на котором установлен Linette, может выступать в роли спаммера на почты блокираторов интернета (РКН, Яндекс и др.). Так можно достучаться до государства и добиться отмены несправедливых мер.",
+    ),
     "pageWelcomeBodyBottomChangeLanguage": MessageLookupByLibrary.simpleMessage(
       "Изменить язык",
     ),

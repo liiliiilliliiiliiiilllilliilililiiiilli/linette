@@ -159,6 +159,7 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color connectionStatsBad;
   final Color connectionStatsGood;
   final Color connectionStatsMedium;
+  final Color connectionStatsNeutral;
   final Color connectionUserBack;
   final Color connectionUserBorder;
   final Color connectionUserIconRight;
@@ -376,6 +377,7 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.connectionStatsBad,
     required this.connectionStatsGood,
     required this.connectionStatsMedium,
+    required this.connectionStatsNeutral,
     required this.connectionUserBack,
     required this.connectionUserBorder,
     required this.connectionUserIconRight,
@@ -594,6 +596,7 @@ class AppColors extends ThemeExtension <AppColors> {
     connectionStatsBad: AppColorsPalette.red_4,
     connectionStatsGood: AppColorsPalette.green_8,
     connectionStatsMedium: AppColorsPalette.yellow_3,
+    connectionStatsNeutral: AppColorsPalette.grey,
     connectionUserBack: AppColorsPalette.grey_3,
     connectionUserBorder: AppColorsPalette.grey_10,
     connectionUserIconRight: AppColorsPalette.grey,
@@ -811,6 +814,7 @@ class AppColors extends ThemeExtension <AppColors> {
     connectionStatsBad: AppColorsPalette.red_4,
     connectionStatsGood: AppColorsPalette.green_8,
     connectionStatsMedium: AppColorsPalette.yellow_4,
+    connectionStatsNeutral: AppColorsPalette.grey,
     connectionUserBack: AppColorsPalette.white,
     connectionUserBorder: AppColorsPalette.grey_17,
     connectionUserIconRight: AppColorsPalette.black,
@@ -1029,6 +1033,7 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? connectionStatsBad,
     Color? connectionStatsGood,
     Color? connectionStatsMedium,
+    Color? connectionStatsNeutral,
     Color? connectionUserBack,
     Color? connectionUserBorder,
     Color? connectionUserIconRight,
@@ -1248,6 +1253,7 @@ class AppColors extends ThemeExtension <AppColors> {
         connectionStatsBad: connectionStatsBad ?? this.connectionStatsBad,
         connectionStatsGood: connectionStatsGood ?? this.connectionStatsGood,
         connectionStatsMedium: connectionStatsMedium ?? this.connectionStatsMedium,
+        connectionStatsNeutral: connectionStatsNeutral ?? this.connectionStatsNeutral,
         connectionUserBack: connectionUserBack ?? this.connectionUserBack,
         connectionUserBorder: connectionUserBorder ?? this.connectionUserBorder,
         connectionUserIconRight: connectionUserIconRight ?? this.connectionUserIconRight,
@@ -1480,6 +1486,7 @@ class AppColors extends ThemeExtension <AppColors> {
         connectionStatsBad: Color.lerp (connectionStatsBad, other.connectionStatsBad, t) ?? connectionStatsBad,
         connectionStatsGood: Color.lerp (connectionStatsGood, other.connectionStatsGood, t) ?? connectionStatsGood,
         connectionStatsMedium: Color.lerp (connectionStatsMedium, other.connectionStatsMedium, t) ?? connectionStatsMedium,
+        connectionStatsNeutral: Color.lerp (connectionStatsNeutral, other.connectionStatsNeutral, t) ?? connectionStatsNeutral,
         connectionUserBack: Color.lerp (connectionUserBack, other.connectionUserBack, t) ?? connectionUserBack,
         connectionUserBorder: Color.lerp (connectionUserBorder, other.connectionUserBorder, t) ?? connectionUserBorder,
         connectionUserIconRight: Color.lerp (connectionUserIconRight, other.connectionUserIconRight, t) ?? connectionUserIconRight,

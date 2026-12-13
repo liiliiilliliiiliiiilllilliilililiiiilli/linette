@@ -66,7 +66,7 @@ class ConnectionsBlocks extends HookConsumerWidget {
               stata_1_Quality: ConnectionsBlockStataQuality.good,
               stata_2_Name: context.texts.pageControlBodyConnectionsBlocksPublishedStata_2_Name,
               stata_2_Value: context.texts.pageControlBodyConnectionsBlocksPublishedStata_2_Value,
-              stata_2_Quality: ConnectionsBlockStataQuality.good,
+              stata_2_Quality: ConnectionsBlockStataQuality.neutral,
               value: context.texts.pageControlBodyConnectionsBlocksPublishedValue,
               onPress: onPressPublished
             )

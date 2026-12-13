@@ -171,9 +171,43 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageDecentralizationAppBar": MessageLookupByLibrary.simpleMessage(
       "Decentralization",
     ),
-    "pageDecentralizationBody": MessageLookupByLibrary.simpleMessage(""),
+    "pageDecentralizationBodyAction": MessageLookupByLibrary.simpleMessage(
+      "Decentralization feature settings",
+    ),
+    "pageDecentralizationBodyArsenalGraphBlockGraph":
+        MessageLookupByLibrary.simpleMessage("[graph]"),
+    "pageDecentralizationBodyArsenalGraphBlockStata_1_Name":
+        MessageLookupByLibrary.simpleMessage("Participants: "),
+    "pageDecentralizationBodyArsenalGraphBlockStata_1_Value":
+        MessageLookupByLibrary.simpleMessage("371k"),
+    "pageDecentralizationBodyArsenalGraphBlockStata_2_Name":
+        MessageLookupByLibrary.simpleMessage("Stability: "),
+    "pageDecentralizationBodyArsenalGraphBlockStata_2_Value":
+        MessageLookupByLibrary.simpleMessage("71%"),
+    "pageDecentralizationBodyArsenalGraphBlockTitle":
+        MessageLookupByLibrary.simpleMessage("Network activity"),
+    "pageDecentralizationBodyHint": MessageLookupByLibrary.simpleMessage(
+      "Creating a decentralized internet network in case there is no internet access at all. If you are connected to the decentralized network and one of its remote members has access to the open internet, you can reach it through that intermediary, including updating app data.",
+    ),
     "pageExchangeAppBar": MessageLookupByLibrary.simpleMessage("Exchange"),
-    "pageExchangeBody": MessageLookupByLibrary.simpleMessage(""),
+    "pageExchangeBodyAction": MessageLookupByLibrary.simpleMessage(
+      "Exchange feature settings",
+    ),
+    "pageExchangeBodyArsenalGraphBlockGraph":
+        MessageLookupByLibrary.simpleMessage("[graph]"),
+    "pageExchangeBodyArsenalGraphBlockStata_1_Name":
+        MessageLookupByLibrary.simpleMessage("Participants: "),
+    "pageExchangeBodyArsenalGraphBlockStata_1_Value":
+        MessageLookupByLibrary.simpleMessage("371k"),
+    "pageExchangeBodyArsenalGraphBlockStata_2_Name":
+        MessageLookupByLibrary.simpleMessage("Stability: "),
+    "pageExchangeBodyArsenalGraphBlockStata_2_Value":
+        MessageLookupByLibrary.simpleMessage("83%"),
+    "pageExchangeBodyArsenalGraphBlockTitle":
+        MessageLookupByLibrary.simpleMessage("Peer activity"),
+    "pageExchangeBodyHint": MessageLookupByLibrary.simpleMessage(
+      "The app can connect to a distributed network to share and receive data for circumvention, updates, and coordination. This helps during attacks on platform servers or when only an intraregional network is available.",
+    ),
     "pageHomeAppBar": MessageLookupByLibrary.simpleMessage("Linette"),
     "pageHomeBodyBottom": MessageLookupByLibrary.simpleMessage("No connection"),
     "pageHomeBodyBottomBar_1": MessageLookupByLibrary.simpleMessage(
@@ -465,7 +499,34 @@ class MessageLookup extends MessageLookupByLibrary {
       "Return",
     ),
     "pageSpamAppBar": MessageLookupByLibrary.simpleMessage("Spam"),
-    "pageSpamBody": MessageLookupByLibrary.simpleMessage(""),
+    "pageSpamBodyAction": MessageLookupByLibrary.simpleMessage(
+      "Spam feature settings",
+    ),
+    "pageSpamBodyArsenalGraphBlockGraph": MessageLookupByLibrary.simpleMessage(
+      "[graph]",
+    ),
+    "pageSpamBodyArsenalGraphBlockStata_1_Name":
+        MessageLookupByLibrary.simpleMessage("Participants: "),
+    "pageSpamBodyArsenalGraphBlockStata_1_Value":
+        MessageLookupByLibrary.simpleMessage("50.3k"),
+    "pageSpamBodyArsenalGraphBlockStata_2_Name":
+        MessageLookupByLibrary.simpleMessage("Previous wave: "),
+    "pageSpamBodyArsenalGraphBlockStata_2_Value":
+        MessageLookupByLibrary.simpleMessage("12:00"),
+    "pageSpamBodyArsenalGraphBlockStata_3_Name":
+        MessageLookupByLibrary.simpleMessage("Next wave: "),
+    "pageSpamBodyArsenalGraphBlockStata_3_Value":
+        MessageLookupByLibrary.simpleMessage("21:00"),
+    "pageSpamBodyArsenalGraphBlockStata_4_Name":
+        MessageLookupByLibrary.simpleMessage("Spam attacks sent: "),
+    "pageSpamBodyArsenalGraphBlockStata_4_Value":
+        MessageLookupByLibrary.simpleMessage("448"),
+    "pageSpamBodyArsenalGraphBlockTitle": MessageLookupByLibrary.simpleMessage(
+      "Attack activity",
+    ),
+    "pageSpamBodyHint": MessageLookupByLibrary.simpleMessage(
+      "Every device with Linette installed can act as a spammer targeting the emails of internet censors (RKN, Yandex, etc.). This is a way to reach the authorities and push for the lifting of unfair restrictions.",
+    ),
     "pageWelcomeBodyBottomChangeLanguage": MessageLookupByLibrary.simpleMessage(
       "Change language",
     ),

@@ -4,6 +4,7 @@ enum ConnectionsBlockStataQuality {
 
   good,
   medium,
-  bad
+  bad,
+  neutral
 
 }

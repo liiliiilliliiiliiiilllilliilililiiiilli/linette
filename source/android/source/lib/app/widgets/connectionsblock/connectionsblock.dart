@@ -67,6 +67,12 @@ class ConnectionsBlock extends HookWidget {
 
         break;
 
+      case ConnectionsBlockStataQuality.neutral:
+
+        colorStata_1_Value = context.colors.connectionStatsNeutral;
+
+        break;
+
     }
 
 
@@ -87,6 +93,12 @@ class ConnectionsBlock extends HookWidget {
       case ConnectionsBlockStataQuality.bad:
 
         colorStata_2_Value = context.colors.connectionStatsBad;
+
+        break;
+
+      case ConnectionsBlockStataQuality.neutral:
+
+        colorStata_2_Value = context.colors.connectionStatsNeutral;
 
         break;
 
