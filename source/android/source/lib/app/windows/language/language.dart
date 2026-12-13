@@ -51,19 +51,28 @@ class LanguageWindow extends HookConsumerWidget {
 
     void onPress (Map <String, String> language) {
 
-      context.methods.freeze (ref, duration: 150 + 300 * 2);
-
-
       final String? code = language ['code'];
 
 
-      if ((code != null) && code.isNotEmpty) {
+      if ((code == null) || code.isEmpty) {
 
-        tapped.value = code;
-
-        context.methods.changeLanguage (ref, code);
+        return;
 
       }
+
+
+      if (ref.read (localeTransitionProvider) || (code == chosen)) {
+
+        return;
+
+      }
+
+
+      context.methods.freeze (ref, duration: 150 + 300 * 2);
+
+      tapped.value = code;
+
+      context.methods.changeLanguage (ref, code);
 
     }
 

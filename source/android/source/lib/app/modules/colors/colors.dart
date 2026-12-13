@@ -10,21 +10,21 @@ class AppColorsPalette {
 
 
   static const Color transparent = Color (0x00000000);
-  static const Color cream = Color (0xfff2f2f2);
   static const Color black = Color (0xff000000);
   static const Color grey = Color (0xff808080);
   static const Color white = Color (0xffffffff);
   static const Color red = Color (0xfff44336);
   static const Color green = Color (0xff4caf50);
   static const Color blue = Color (0xff0645ad);
+  static const Color cream = Color (0xfff2f2f2);
   static const Color transparent_1_grey_1 = Color (0x40000000);
   static const Color transparent_1_grey_2 = Color (0x40808080);
   static const Color transparent_2_grey_1 = Color (0x80000000);
   static const Color transparent_2_grey_2 = Color (0x80070707);
   static const Color transparent_2_grey_3 = Color (0x80ffffff);
+  static const Color transparent_2_green_1 = Color (0x808b9e80);
   static const Color transparent_3_grey_1 = Color (0x94000000);
   static const Color transparent_4_grey_1 = Color (0xc4808080);
-  static const Color transparent_4_green_1 = Color (0x808b9e80);
   static const Color grey_1 = Color (0xff010101);
   static const Color grey_2 = Color (0xff070707);
   static const Color grey_3 = Color (0xff0b0b0b);
@@ -52,8 +52,9 @@ class AppColorsPalette {
   static const Color red_7 = Color (0xfffac1c0);
   static const Color yellow_1 = Color (0xff130f01);
   static const Color yellow_2 = Color (0xff5e6618);
-  static const Color yellow_3 = Color (0xffbba766);
-  static const Color yellow_4 = Color (0xfff4c430);
+  static const Color yellow_3 = Color (0xffc4a439);
+  static const Color yellow_4 = Color (0xffd4a91c);
+  static const Color yellow_5 = Color (0xfff4c430);
   static const Color green_1 = Color (0xff060e07);
   static const Color green_2 = Color (0xff12361b);
   static const Color green_3 = Color (0xff18391d);
@@ -620,7 +621,7 @@ class AppColors extends ThemeExtension <AppColors> {
     controllerIndicatorExchangeActiveBack: AppColorsPalette.purple_5,
     controllerIndicatorExchangeBorder: AppColorsPalette.purple_1,
     controllerIndicatorExchangeNotActiveBack: AppColorsPalette.black,
-    controllerIndicatorPlatformActiveBack: AppColorsPalette.yellow_4,
+    controllerIndicatorPlatformActiveBack: AppColorsPalette.yellow_5,
     controllerIndicatorPlatformBorder: AppColorsPalette.yellow_1,
     controllerIndicatorPlatformNotActiveBack: AppColorsPalette.black,
     controllerIndicatorSpamActiveBack: AppColorsPalette.red_6,
@@ -662,7 +663,7 @@ class AppColors extends ThemeExtension <AppColors> {
     radioButtonBack: AppColorsPalette.black,
     radioButtonInsidesChosen: AppColorsPalette.green_10,
     radioButtonInsidesNotChosen: AppColorsPalette.black,
-    radioButtonOutsidesChosen: AppColorsPalette.transparent_4_green_1,
+    radioButtonOutsidesChosen: AppColorsPalette.transparent_2_green_1,
     radioButtonOutsidesNotChosen: AppColorsPalette.transparent_1_grey_2,
     sortingTipLeftBack: AppColorsPalette.grey_3,
     sortingTipLeftBorder: AppColorsPalette.grey_11,
@@ -676,7 +677,7 @@ class AppColors extends ThemeExtension <AppColors> {
     statsValueBad: AppColorsPalette.red_4,
     statsValueGood: AppColorsPalette.green_8,
     statsValueMedium: AppColorsPalette.yellow_3,
-    statsValueNeutral: AppColorsPalette.grey,
+    statsValueNeutral: AppColorsPalette.cream,
     status: AppColorsPalette.cream,
     switchBackActive: AppColorsPalette.green_10,
     switchBackNotActive: AppColorsPalette.grey_11,
@@ -809,7 +810,7 @@ class AppColors extends ThemeExtension <AppColors> {
     connectionIconRight: AppColorsPalette.black,
     connectionStatsBad: AppColorsPalette.red_4,
     connectionStatsGood: AppColorsPalette.green_8,
-    connectionStatsMedium: AppColorsPalette.yellow_3,
+    connectionStatsMedium: AppColorsPalette.yellow_4,
     connectionUserBack: AppColorsPalette.white,
     connectionUserBorder: AppColorsPalette.grey_17,
     connectionUserIconRight: AppColorsPalette.black,
@@ -819,7 +820,7 @@ class AppColors extends ThemeExtension <AppColors> {
     connectionsBlockStataName: AppColorsPalette.black,
     connectionsBlockStataValueBad: AppColorsPalette.red_4,
     connectionsBlockStataValueGood: AppColorsPalette.green_8,
-    connectionsBlockStataValueMedium: AppColorsPalette.yellow_3,
+    connectionsBlockStataValueMedium: AppColorsPalette.yellow_4,
     connectionsBlockTitle: AppColorsPalette.black,
     connectionsBlockValue: AppColorsPalette.black,
     connectionsGraphBlockBack: AppColorsPalette.white,
@@ -837,7 +838,7 @@ class AppColors extends ThemeExtension <AppColors> {
     controllerIndicatorExchangeActiveBack: AppColorsPalette.purple_5,
     controllerIndicatorExchangeBorder: AppColorsPalette.purple_4,
     controllerIndicatorExchangeNotActiveBack: AppColorsPalette.cream,
-    controllerIndicatorPlatformActiveBack: AppColorsPalette.yellow_4,
+    controllerIndicatorPlatformActiveBack: AppColorsPalette.yellow_5,
     controllerIndicatorPlatformBorder: AppColorsPalette.yellow_2,
     controllerIndicatorPlatformNotActiveBack: AppColorsPalette.cream,
     controllerIndicatorSpamActiveBack: AppColorsPalette.red_6,
@@ -879,7 +880,7 @@ class AppColors extends ThemeExtension <AppColors> {
     radioButtonBack: AppColorsPalette.white,
     radioButtonInsidesChosen: AppColorsPalette.green_10,
     radioButtonInsidesNotChosen: AppColorsPalette.white,
-    radioButtonOutsidesChosen: AppColorsPalette.transparent_4_green_1,
+    radioButtonOutsidesChosen: AppColorsPalette.transparent_2_green_1,
     radioButtonOutsidesNotChosen: AppColorsPalette.transparent_1_grey_2,
     sortingTipLeftBack: AppColorsPalette.white,
     sortingTipLeftBorder: AppColorsPalette.grey,
@@ -892,7 +893,7 @@ class AppColors extends ThemeExtension <AppColors> {
     states: AppColorsPalette.black,
     statsValueBad: AppColorsPalette.red_4,
     statsValueGood: AppColorsPalette.green_8,
-    statsValueMedium: AppColorsPalette.yellow_3,
+    statsValueMedium: AppColorsPalette.yellow_4,
     statsValueNeutral: AppColorsPalette.black,
     status: AppColorsPalette.black,
     switchBackActive: AppColorsPalette.green_10,
