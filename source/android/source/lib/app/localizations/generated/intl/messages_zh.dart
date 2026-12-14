@@ -168,7 +168,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageDecentralizationBodyArsenalGraphBlockStata_1_Name":
         MessageLookupByLibrary.simpleMessage("参与者："),
     "pageDecentralizationBodyArsenalGraphBlockStata_1_Value":
-        MessageLookupByLibrary.simpleMessage("371k"),
+        MessageLookupByLibrary.simpleMessage("14k"),
     "pageDecentralizationBodyArsenalGraphBlockStata_2_Name":
         MessageLookupByLibrary.simpleMessage("网络稳定性："),
     "pageDecentralizationBodyArsenalGraphBlockStata_2_Value":
@@ -689,7 +689,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNetBodyParametersBlock_2_Parameter_3_Stata":
         MessageLookupByLibrary.simpleMessage("频率范围："),
     "windowNetBodyParametersBlock_2_Parameter_3_Value":
-        MessageLookupByLibrary.simpleMessage("2.4 ГГц"),
+        MessageLookupByLibrary.simpleMessage("2.4 GHz"),
     "windowNetBodyParametersBlock_2_Parameter_4_Stata":
         MessageLookupByLibrary.simpleMessage("网络频道号："),
     "windowNetBodyParametersBlock_2_Parameter_4_Value":

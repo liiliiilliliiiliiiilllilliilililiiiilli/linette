@@ -2050,10 +2050,10 @@ class Texts {
     );
   }
 
-  /// `371k`
+  /// `14k`
   String get pageDecentralizationBodyArsenalGraphBlockStata_1_Value {
     return Intl.message(
-      '371k',
+      '14k',
       name: 'pageDecentralizationBodyArsenalGraphBlockStata_1_Value',
       desc: '',
       args: [],
@@ -2600,10 +2600,10 @@ class Texts {
     );
   }
 
-  /// `50₽ / день`
+  /// `50₽ / day`
   String get windowPublicationBodyAction_2_2_3 {
     return Intl.message(
-      '50₽ / день',
+      '50₽ / day',
       name: 'windowPublicationBodyAction_2_2_3',
       desc: '',
       args: [],

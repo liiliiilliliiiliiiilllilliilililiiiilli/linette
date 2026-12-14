@@ -179,7 +179,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageDecentralizationBodyArsenalGraphBlockStata_1_Name":
         MessageLookupByLibrary.simpleMessage("Participants:  "),
     "pageDecentralizationBodyArsenalGraphBlockStata_1_Value":
-        MessageLookupByLibrary.simpleMessage("371k"),
+        MessageLookupByLibrary.simpleMessage("14k"),
     "pageDecentralizationBodyArsenalGraphBlockStata_2_Name":
         MessageLookupByLibrary.simpleMessage("Network stability:  "),
     "pageDecentralizationBodyArsenalGraphBlockStata_2_Value":
@@ -908,7 +908,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "25₽ / day",
     ),
     "windowPublicationBodyAction_2_2_3": MessageLookupByLibrary.simpleMessage(
-      "50₽ / день",
+      "50₽ / day",
     ),
     "windowPublicationBodyTextFieldHint": MessageLookupByLibrary.simpleMessage(
       "Key",
