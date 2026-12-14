@@ -7,19 +7,15 @@ import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/icons/icons.dart';
 import 'package:linette/app/widgets/presser/presser.dart';
 import 'package:linette/app/widgets/presseranimator/presseranimator.dart';
-import 'models/stataquality/stataquality.dart';
+import 'models/stata/stata.dart';
 
 
 
 class ConnectionsBlock extends HookWidget {
 
   final String title;
-  final String stata_1_Name;
-  final String stata_1_Value;
-  final ConnectionsBlockStataQuality stata_1_Quality;
-  final String stata_2_Name;
-  final String stata_2_Value;
-  final ConnectionsBlockStataQuality stata_2_Quality;
+  final ConnectionsBlockStata stataFirst;
+  final ConnectionsBlockStata stataSecond;
   final String value;
   final void Function () onPress;
 
@@ -27,12 +23,8 @@ class ConnectionsBlock extends HookWidget {
   const ConnectionsBlock ({
     super.key,
     required this.title,
-    required this.stata_1_Name,
-    required this.stata_1_Value,
-    required this.stata_1_Quality,
-    required this.stata_2_Name,
-    required this.stata_2_Value,
-    required this.stata_2_Quality,
+    required this.stataFirst,
+    required this.stataSecond,
     required this.value,
     required this.onPress
   });
@@ -43,62 +35,62 @@ class ConnectionsBlock extends HookWidget {
     final ValueNotifier <bool> isPressed = useState (false);
 
 
-    final Color colorStata_1_Value;
-    final Color colorStata_2_Value;
+    final Color colorStataFirstValue;
+    final Color colorStataSecondValue;
 
 
-    switch (stata_1_Quality) {
+    switch (stataFirst.quality) {
 
       case ConnectionsBlockStataQuality.good:
 
-        colorStata_1_Value = context.colors.connectionsBlockStataValueGood;
+        colorStataFirstValue = context.colors.connectionsBlockStataValueGood;
 
         break;
 
       case ConnectionsBlockStataQuality.medium:
 
-        colorStata_1_Value = context.colors.connectionStatsMedium;
+        colorStataFirstValue = context.colors.connectionStatsMedium;
 
         break;
 
       case ConnectionsBlockStataQuality.bad:
 
-        colorStata_1_Value = context.colors.connectionStatsBad;
+        colorStataFirstValue = context.colors.connectionStatsBad;
 
         break;
 
       case ConnectionsBlockStataQuality.neutral:
 
-        colorStata_1_Value = context.colors.connectionStatsNeutral;
+        colorStataFirstValue = context.colors.connectionStatsNeutral;
 
         break;
 
     }
 
 
-    switch (stata_2_Quality) {
+    switch (stataSecond.quality) {
 
       case ConnectionsBlockStataQuality.good:
 
-        colorStata_2_Value = context.colors.connectionsBlockStataValueGood;
+        colorStataSecondValue = context.colors.connectionsBlockStataValueGood;
 
         break;
 
       case ConnectionsBlockStataQuality.medium:
 
-        colorStata_2_Value = context.colors.connectionStatsMedium;
+        colorStataSecondValue = context.colors.connectionStatsMedium;
 
         break;
 
       case ConnectionsBlockStataQuality.bad:
 
-        colorStata_2_Value = context.colors.connectionStatsBad;
+        colorStataSecondValue = context.colors.connectionStatsBad;
 
         break;
 
       case ConnectionsBlockStataQuality.neutral:
 
-        colorStata_2_Value = context.colors.connectionStatsNeutral;
+        colorStataSecondValue = context.colors.connectionStatsNeutral;
 
         break;
 
@@ -147,7 +139,7 @@ class ConnectionsBlock extends HookWidget {
                     Row (
                       children: [
                         Text (
-                          stata_1_Name,
+                          stataFirst.name,
                           style: TextStyle (
                             fontWeight: FontWeight.w400,
                             fontSize: 13,
@@ -156,12 +148,12 @@ class ConnectionsBlock extends HookWidget {
                           )
                         ),
                         Text (
-                          stata_1_Value,
+                          stataFirst.value,
                           style: TextStyle (
                             fontWeight: FontWeight.w500,
                             fontSize: 13,
                             height: 1,
-                            color: colorStata_1_Value
+                            color: colorStataFirstValue
                           )
                         )
                       ]
@@ -169,7 +161,7 @@ class ConnectionsBlock extends HookWidget {
                     Row (
                       children: [
                         Text (
-                          stata_2_Name,
+                          stataSecond.name,
                           style: TextStyle (
                             fontWeight: FontWeight.w400,
                             fontSize: 13,
@@ -178,12 +170,12 @@ class ConnectionsBlock extends HookWidget {
                           )
                         ),
                         Text (
-                          stata_2_Value,
+                          stataSecond.value,
                           style: TextStyle (
                             fontWeight: FontWeight.w500,
                             fontSize: 13,
                             height: 1,
-                            color: colorStata_2_Value
+                            color: colorStataSecondValue
                           )
                         )
                       ]

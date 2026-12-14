@@ -445,30 +445,30 @@ class Texts {
     );
   }
 
-  /// `50k`
+  /// `50.3k`
   String get pageControlBodyArsenalBlocksSpamStata_1_Value {
     return Intl.message(
-      '50k',
+      '50.3k',
       name: 'pageControlBodyArsenalBlocksSpamStata_1_Value',
       desc: '',
       args: [],
     );
   }
 
-  /// `Stability: `
+  /// `Total attacks: `
   String get pageControlBodyArsenalBlocksSpamStata_2_Name {
     return Intl.message(
-      'Stability: ',
+      'Total attacks: ',
       name: 'pageControlBodyArsenalBlocksSpamStata_2_Name',
       desc: '',
       args: [],
     );
   }
 
-  /// `21:00`
+  /// `448`
   String get pageControlBodyArsenalBlocksSpamStata_2_Value {
     return Intl.message(
-      '21:00',
+      '448',
       name: 'pageControlBodyArsenalBlocksSpamStata_2_Value',
       desc: '',
       args: [],
@@ -1970,10 +1970,10 @@ class Texts {
     );
   }
 
-  /// `Stability:  `
+  /// `Peer stability:  `
   String get pageExchangeBodyArsenalGraphBlockStata_2_Name {
     return Intl.message(
-      'Stability:  ',
+      'Peer stability:  ',
       name: 'pageExchangeBodyArsenalGraphBlockStata_2_Name',
       desc: '',
       args: [],
@@ -2060,10 +2060,10 @@ class Texts {
     );
   }
 
-  /// `Stability:  `
+  /// `Network stability:  `
   String get pageDecentralizationBodyArsenalGraphBlockStata_2_Name {
     return Intl.message(
-      'Stability:  ',
+      'Network stability:  ',
       name: 'pageDecentralizationBodyArsenalGraphBlockStata_2_Name',
       desc: '',
       args: [],
@@ -2185,10 +2185,10 @@ class Texts {
     );
   }
 
-  /// `Spam attacks sent:  `
+  /// `Commited spam attacks:  `
   String get pageSpamBodyArsenalGraphBlockStata_4_Name {
     return Intl.message(
-      'Spam attacks sent:  ',
+      'Commited spam attacks:  ',
       name: 'pageSpamBodyArsenalGraphBlockStata_4_Name',
       desc: '',
       args: [],

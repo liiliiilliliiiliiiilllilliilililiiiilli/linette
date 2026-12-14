@@ -9,6 +9,7 @@ import 'package:linette/app/pages/exchange/exchange.dart';
 import 'package:linette/app/pages/spam/spam.dart';
 import 'package:linette/app/widgets/arsenalblock/arsenalblock.dart';
 import 'package:linette/app/widgets/arsenalblock/models/accent/accent.dart';
+import 'package:linette/app/widgets/arsenalblock/models/stata/stata.dart';
 
 
 
@@ -60,10 +61,14 @@ class ArsenalBlocks extends ConsumerWidget {
                 child: ArsenalBlock (
                   type: ArsenalBlockAccent.exchange,
                   title: context.texts.pageControlBodyArsenalBlocksExchangeTitle,
-                  stata_1_Name: context.texts.pageControlBodyArsenalBlocksExchangeStata_1_Name,
-                  stata_1_Value: context.texts.pageControlBodyArsenalBlocksExchangeStata_1_Value,
-                  stata_2_Name: context.texts.pageControlBodyArsenalBlocksExchangeStata_2_Name,
-                  stata_2_Value: context.texts.pageControlBodyArsenalBlocksExchangeStata_2_Value,
+                  stataFirst: ArsenalBlockStata (
+                    name: context.texts.pageControlBodyArsenalBlocksExchangeStata_1_Name,
+                    value: context.texts.pageControlBodyArsenalBlocksExchangeStata_1_Value
+                  ),
+                  stataSecond: ArsenalBlockStata (
+                    name: context.texts.pageControlBodyArsenalBlocksExchangeStata_2_Name,
+                    value: context.texts.pageControlBodyArsenalBlocksExchangeStata_2_Value
+                  ),
                   onPress: onPressExchange
                 )
               ),
@@ -71,10 +76,14 @@ class ArsenalBlocks extends ConsumerWidget {
                 child: ArsenalBlock (
                   type: ArsenalBlockAccent.decentralization,
                   title: context.texts.pageControlBodyArsenalBlocksDecentralizationTitle,
-                  stata_1_Name: context.texts.pageControlBodyArsenalBlocksDecentralizationStata_1_Name,
-                  stata_1_Value: context.texts.pageControlBodyArsenalBlocksDecentralizationStata_1_Value,
-                  stata_2_Name: context.texts.pageControlBodyArsenalBlocksDecentralizationStata_2_Name,
-                  stata_2_Value: context.texts.pageControlBodyArsenalBlocksDecentralizationStata_2_Value,
+                  stataFirst: ArsenalBlockStata (
+                    name: context.texts.pageControlBodyArsenalBlocksDecentralizationStata_1_Name,
+                    value: context.texts.pageControlBodyArsenalBlocksDecentralizationStata_1_Value
+                  ),
+                  stataSecond: ArsenalBlockStata (
+                    name: context.texts.pageControlBodyArsenalBlocksDecentralizationStata_2_Name,
+                    value: context.texts.pageControlBodyArsenalBlocksDecentralizationStata_2_Value
+                  ),
                   onPress: onPressDecentralization
                 )
               )
@@ -83,10 +92,14 @@ class ArsenalBlocks extends ConsumerWidget {
           ArsenalBlock (
             type: ArsenalBlockAccent.spam,
             title: context.texts.pageControlBodyArsenalBlocksSpamTitle,
-            stata_1_Name: context.texts.pageControlBodyArsenalBlocksSpamStata_1_Name,
-            stata_1_Value: context.texts.pageControlBodyArsenalBlocksSpamStata_1_Value,
-            stata_2_Name: context.texts.pageControlBodyArsenalBlocksSpamStata_2_Name,
-            stata_2_Value: context.texts.pageControlBodyArsenalBlocksSpamStata_2_Value,
+            stataFirst: ArsenalBlockStata (
+              name: context.texts.pageControlBodyArsenalBlocksSpamStata_1_Name,
+              value: context.texts.pageControlBodyArsenalBlocksSpamStata_1_Value
+            ),
+            stataSecond: ArsenalBlockStata (
+              name: context.texts.pageControlBodyArsenalBlocksSpamStata_2_Name,
+              value: context.texts.pageControlBodyArsenalBlocksSpamStata_2_Value
+            ),
             graph: context.texts.pageControlBodyArsenalBlocksSpamGraph,
             onPress: onPressSpam
           )

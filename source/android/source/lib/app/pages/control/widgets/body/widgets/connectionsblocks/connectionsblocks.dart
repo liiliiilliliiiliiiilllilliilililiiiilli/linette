@@ -8,7 +8,7 @@ import 'package:linette/app/modules/texts/texts.dart';
 import 'package:linette/app/pages/published/published.dart';
 import 'package:linette/app/pages/saved/saved.dart';
 import 'package:linette/app/widgets/connectionsblock/connectionsblock.dart';
-import 'package:linette/app/widgets/connectionsblock/models/stataquality/stataquality.dart';
+import 'package:linette/app/widgets/connectionsblock/models/stata/stata.dart';
 
 
 
@@ -49,24 +49,32 @@ class ConnectionsBlocks extends HookConsumerWidget {
         children: [
           ConnectionsBlock (
             title: context.texts.pageControlBodyConnectionsBlocksSavedTitle,
-            stata_1_Name: context.texts.pageControlBodyConnectionsBlocksSavedStata_1_Name,
-            stata_1_Value: context.texts.pageControlBodyConnectionsBlocksSavedStata_1_Value,
-            stata_1_Quality: ConnectionsBlockStataQuality.good,
-            stata_2_Name: context.texts.pageControlBodyConnectionsBlocksSavedStata_2_Name,
-            stata_2_Value: context.texts.pageControlBodyConnectionsBlocksSavedStata_2_Value,
-            stata_2_Quality: ConnectionsBlockStataQuality.good,
+            stataFirst: ConnectionsBlockStata (
+              name: context.texts.pageControlBodyConnectionsBlocksSavedStata_1_Name,
+              value: context.texts.pageControlBodyConnectionsBlocksSavedStata_1_Value,
+              quality: ConnectionsBlockStataQuality.good
+            ),
+            stataSecond: ConnectionsBlockStata (
+              name: context.texts.pageControlBodyConnectionsBlocksSavedStata_2_Name,
+              value: context.texts.pageControlBodyConnectionsBlocksSavedStata_2_Value,
+              quality: ConnectionsBlockStataQuality.good
+            ),
             value: context.texts.pageControlBodyConnectionsBlocksSavedValue,
             onPress: onPressSaved
           ),
           if (state.value) (
             ConnectionsBlock (
               title: context.texts.pageControlBodyConnectionsBlocksPublishedTitle,
-              stata_1_Name: context.texts.pageControlBodyConnectionsBlocksPublishedStata_1_Name,
-              stata_1_Value: context.texts.pageControlBodyConnectionsBlocksPublishedStata_1_Value,
-              stata_1_Quality: ConnectionsBlockStataQuality.good,
-              stata_2_Name: context.texts.pageControlBodyConnectionsBlocksPublishedStata_2_Name,
-              stata_2_Value: context.texts.pageControlBodyConnectionsBlocksPublishedStata_2_Value,
-              stata_2_Quality: ConnectionsBlockStataQuality.neutral,
+              stataFirst: ConnectionsBlockStata (
+                name: context.texts.pageControlBodyConnectionsBlocksPublishedStata_1_Name,
+                value: context.texts.pageControlBodyConnectionsBlocksPublishedStata_1_Value,
+                quality: ConnectionsBlockStataQuality.medium
+              ),
+              stataSecond: ConnectionsBlockStata (
+                name: context.texts.pageControlBodyConnectionsBlocksPublishedStata_2_Name,
+                value: context.texts.pageControlBodyConnectionsBlocksPublishedStata_2_Value,
+                quality: ConnectionsBlockStataQuality.neutral
+              ),
               value: context.texts.pageControlBodyConnectionsBlocksPublishedValue,
               onPress: onPressPublished
             )

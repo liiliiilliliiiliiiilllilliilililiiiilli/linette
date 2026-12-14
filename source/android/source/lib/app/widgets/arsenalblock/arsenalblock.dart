@@ -8,6 +8,7 @@ import 'package:linette/app/modules/icons/icons.dart';
 import 'package:linette/app/widgets/presser/presser.dart';
 import 'package:linette/app/widgets/presseranimator/presseranimator.dart';
 import 'models/accent/accent.dart';
+import 'models/stata/stata.dart';
 
 
 
@@ -15,10 +16,8 @@ class ArsenalBlock extends HookWidget {
 
   final ArsenalBlockAccent type;
   final String title;
-  final String stata_1_Name;
-  final String stata_1_Value;
-  final String stata_2_Name;
-  final String stata_2_Value;
+  final ArsenalBlockStata stataFirst;
+  final ArsenalBlockStata stataSecond;
   final String? graph;
   final void Function () onPress;
 
@@ -27,10 +26,8 @@ class ArsenalBlock extends HookWidget {
     super.key,
     required this.type,
     required this.title,
-    required this.stata_1_Name,
-    required this.stata_1_Value,
-    required this.stata_2_Name,
-    required this.stata_2_Value,
+    required this.stataFirst,
+    required this.stataSecond,
     this.graph,
     required this.onPress
   });
@@ -43,8 +40,6 @@ class ArsenalBlock extends HookWidget {
 
     final Color colorBack;
     final Color colorBorder;
-    final Color colorTitle;
-    final Color colorStata;
     final Color colorGraph;
     final Color colorIcon;
 
@@ -55,8 +50,6 @@ class ArsenalBlock extends HookWidget {
 
         colorBack = context.colors.arsenalBlockExchangeBack;
         colorBorder = context.colors.arsenalBlockExchangeBorder;
-        colorTitle = context.colors.arsenalBlockExchangeTitle;
-        colorStata = context.colors.arsenalBlockExchangeStata;
         colorGraph = context.colors.arsenalBlockExchangeGraph;
         colorIcon = context.colors.arsenalBlockExchangeIcon;
 
@@ -66,8 +59,6 @@ class ArsenalBlock extends HookWidget {
 
         colorBack = context.colors.arsenalBlockDecentralizationBack;
         colorBorder = context.colors.arsenalBlockDecentralizationBorder;
-        colorTitle = context.colors.arsenalBlockDecentralizationTitle;
-        colorStata = context.colors.arsenalBlockDecentralizationStata;
         colorGraph = context.colors.arsenalBlockDecentralizationGraph;
         colorIcon = context.colors.arsenalBlockDecentralizationIcon;
 
@@ -77,8 +68,6 @@ class ArsenalBlock extends HookWidget {
 
         colorBack = context.colors.arsenalBlockSpamBack;
         colorBorder = context.colors.arsenalBlockSpamBorder;
-        colorTitle = context.colors.arsenalBlockSpamTitle;
-        colorStata = context.colors.arsenalBlockSpamStata;
         colorGraph = context.colors.arsenalBlockSpamGraph;
         colorIcon = context.colors.arsenalBlockSpamIcon;
 
@@ -128,27 +117,27 @@ class ArsenalBlock extends HookWidget {
                         fontWeight: FontWeight.w600,
                         fontSize: 14,
                         height: 1,
-                        color: colorTitle
+                        color: context.colors.arsenalBlockTitle
                       )
                     ),
                     Row (
                       children: [
                         Text (
-                          stata_1_Name,
+                          stataFirst.name,
                           style: TextStyle (
                             fontWeight: FontWeight.w400,
                             fontSize: 13,
                             height: 1,
-                            color: colorStata
+                            color: context.colors.arsenalBlockStata
                           )
                         ),
                         Text (
-                          stata_1_Value,
+                          stataFirst.value,
                           style: TextStyle (
                             fontWeight: FontWeight.w500,
                             fontSize: 13,
                             height: 1,
-                            color: colorStata
+                            color: context.colors.arsenalBlockStata
                           )
                         )
                       ]
@@ -156,21 +145,21 @@ class ArsenalBlock extends HookWidget {
                     Row (
                       children: [
                         Text (
-                          stata_2_Name,
+                          stataSecond.name,
                           style: TextStyle (
                             fontWeight: FontWeight.w400,
                             fontSize: 13,
                             height: 1,
-                            color: colorStata
+                            color: context.colors.arsenalBlockStata
                           )
                         ),
                         Text (
-                          stata_2_Value,
+                          stataSecond.value,
                           style: TextStyle (
                             fontWeight: FontWeight.w500,
                             fontSize: 13,
                             height: 1,
-                            color: colorStata
+                            color: context.colors.arsenalBlockStata
                           )
                         )
                       ]

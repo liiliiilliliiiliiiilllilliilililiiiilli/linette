@@ -78,11 +78,11 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageControlBodyArsenalBlocksSpamStata_1_Name":
         MessageLookupByLibrary.simpleMessage("参与者："),
     "pageControlBodyArsenalBlocksSpamStata_1_Value":
-        MessageLookupByLibrary.simpleMessage("50k"),
+        MessageLookupByLibrary.simpleMessage("50.3k"),
     "pageControlBodyArsenalBlocksSpamStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("稳定性："),
+        MessageLookupByLibrary.simpleMessage("总攻击次数："),
     "pageControlBodyArsenalBlocksSpamStata_2_Value":
-        MessageLookupByLibrary.simpleMessage("21:00"),
+        MessageLookupByLibrary.simpleMessage("448"),
     "pageControlBodyArsenalBlocksSpamTitle":
         MessageLookupByLibrary.simpleMessage("RKN 垃圾信息"),
     "pageControlBodyConnectionsBlocksPublishedStata_1_Name":
@@ -170,7 +170,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageDecentralizationBodyArsenalGraphBlockStata_1_Value":
         MessageLookupByLibrary.simpleMessage("371k"),
     "pageDecentralizationBodyArsenalGraphBlockStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("稳定性："),
+        MessageLookupByLibrary.simpleMessage("网络稳定性："),
     "pageDecentralizationBodyArsenalGraphBlockStata_2_Value":
         MessageLookupByLibrary.simpleMessage("71%"),
     "pageDecentralizationBodyArsenalGraphBlockTitle":
@@ -187,7 +187,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageExchangeBodyArsenalGraphBlockStata_1_Value":
         MessageLookupByLibrary.simpleMessage("371k"),
     "pageExchangeBodyArsenalGraphBlockStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("稳定性："),
+        MessageLookupByLibrary.simpleMessage("同伴稳定性："),
     "pageExchangeBodyArsenalGraphBlockStata_2_Value":
         MessageLookupByLibrary.simpleMessage("83%"),
     "pageExchangeBodyArsenalGraphBlockTitle":

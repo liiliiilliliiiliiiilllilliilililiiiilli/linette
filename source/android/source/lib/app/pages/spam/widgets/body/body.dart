@@ -104,12 +104,12 @@ class BodyComponent extends ConsumerWidget {
                 Stata (
                   name: context.texts.pageSpamBodyArsenalGraphBlockStata_1_Name,
                   value: context.texts.pageSpamBodyArsenalGraphBlockStata_1_Value,
-                  valueQuality: StataQuality.good
+                  valueQuality: StataQuality.neutral
                 ),
                 Stata (
                   name: context.texts.pageSpamBodyArsenalGraphBlockStata_2_Name,
                   value: context.texts.pageSpamBodyArsenalGraphBlockStata_2_Value,
-                  valueQuality: StataQuality.good
+                  valueQuality: StataQuality.neutral
                 ),
                 Stata (
                   name: context.texts.pageSpamBodyArsenalGraphBlockStata_3_Name,

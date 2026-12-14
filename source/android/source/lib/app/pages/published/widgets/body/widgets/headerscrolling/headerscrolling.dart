@@ -76,7 +76,7 @@ class HeaderScrolling extends ConsumerWidget {
             Stata (
               name: context.texts.pagePublishedBodyStats_1_Name,
               value: context.texts.pagePublishedBodyStats_1_Value,
-              valueQuality: StataQuality.good
+              valueQuality: StataQuality.medium
             ),
             Stata (
               name: context.texts.pagePublishedBodyStats_2_Name,
@@ -86,12 +86,12 @@ class HeaderScrolling extends ConsumerWidget {
             Stata (
               name: context.texts.pagePublishedBodyStats_3_Name,
               value: context.texts.pagePublishedBodyStats_3_Value,
-              valueQuality: StataQuality.medium
+              valueQuality: StataQuality.good
             ),
             Stata (
               name: context.texts.pagePublishedBodyStats_5_Name,
               value: context.texts.pagePublishedBodyStats_5_Value,
-              valueQuality: StataQuality.medium
+              valueQuality: StataQuality.good
             ),
             Stata (
               name: context.texts.pagePublishedBodyStats_4_Name,

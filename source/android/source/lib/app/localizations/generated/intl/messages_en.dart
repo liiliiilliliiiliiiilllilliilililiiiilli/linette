@@ -87,11 +87,11 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageControlBodyArsenalBlocksSpamStata_1_Name":
         MessageLookupByLibrary.simpleMessage("Participants: "),
     "pageControlBodyArsenalBlocksSpamStata_1_Value":
-        MessageLookupByLibrary.simpleMessage("50k"),
+        MessageLookupByLibrary.simpleMessage("50.3k"),
     "pageControlBodyArsenalBlocksSpamStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("Stability: "),
+        MessageLookupByLibrary.simpleMessage("Total attacks: "),
     "pageControlBodyArsenalBlocksSpamStata_2_Value":
-        MessageLookupByLibrary.simpleMessage("21:00"),
+        MessageLookupByLibrary.simpleMessage("448"),
     "pageControlBodyArsenalBlocksSpamTitle":
         MessageLookupByLibrary.simpleMessage("RKN Spam"),
     "pageControlBodyConnectionsBlocksPublishedStata_1_Name":
@@ -181,7 +181,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageDecentralizationBodyArsenalGraphBlockStata_1_Value":
         MessageLookupByLibrary.simpleMessage("371k"),
     "pageDecentralizationBodyArsenalGraphBlockStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("Stability:  "),
+        MessageLookupByLibrary.simpleMessage("Network stability:  "),
     "pageDecentralizationBodyArsenalGraphBlockStata_2_Value":
         MessageLookupByLibrary.simpleMessage("71%"),
     "pageDecentralizationBodyArsenalGraphBlockTitle":
@@ -200,7 +200,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageExchangeBodyArsenalGraphBlockStata_1_Value":
         MessageLookupByLibrary.simpleMessage("371k"),
     "pageExchangeBodyArsenalGraphBlockStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("Stability:  "),
+        MessageLookupByLibrary.simpleMessage("Peer stability:  "),
     "pageExchangeBodyArsenalGraphBlockStata_2_Value":
         MessageLookupByLibrary.simpleMessage("83%"),
     "pageExchangeBodyArsenalGraphBlockTitle":
@@ -518,7 +518,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSpamBodyArsenalGraphBlockStata_3_Value":
         MessageLookupByLibrary.simpleMessage("21:00"),
     "pageSpamBodyArsenalGraphBlockStata_4_Name":
-        MessageLookupByLibrary.simpleMessage("Spam attacks sent:  "),
+        MessageLookupByLibrary.simpleMessage("Commited spam attacks:  "),
     "pageSpamBodyArsenalGraphBlockStata_4_Value":
         MessageLookupByLibrary.simpleMessage("448"),
     "pageSpamBodyArsenalGraphBlockTitle": MessageLookupByLibrary.simpleMessage(

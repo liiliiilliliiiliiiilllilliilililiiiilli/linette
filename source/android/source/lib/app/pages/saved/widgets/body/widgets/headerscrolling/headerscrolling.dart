@@ -76,12 +76,12 @@ class HeaderScrolling extends ConsumerWidget {
             Stata (
               name: context.texts.pageSavedBodyStats_2_Name,
               value: context.texts.pageSavedBodyStats_2_Value,
-              valueQuality: StataQuality.good
+              valueQuality: StataQuality.medium
             ),
             Stata (
               name: context.texts.pageSavedBodyStats_3_Name,
               value: context.texts.pageSavedBodyStats_3_Value,
-              valueQuality: StataQuality.medium
+              valueQuality: StataQuality.good
             )
           ]),
           const SizedBox (
