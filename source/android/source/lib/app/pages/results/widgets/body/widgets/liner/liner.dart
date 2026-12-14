@@ -19,7 +19,7 @@ class LinerComponent extends StatelessWidget {
     return (
 
       Liner (
-        context.texts.pageResultsBodyLiner (191),
+        context.texts.pageResultsBodyLiner (5),
         colorBack: context.colors.bodyBack
       )
 
