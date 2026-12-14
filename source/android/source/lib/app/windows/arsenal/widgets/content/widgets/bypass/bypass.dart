@@ -1,4 +1,4 @@
-// Arsenal window - Content - Bypassing
+// Arsenal window - Content - Bypass
 
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
@@ -16,9 +16,9 @@ import 'package:linette/app/widgets/window/widgets/body/widgets/switchtitle/swit
 
 
 
-class Bypassing extends HookConsumerWidget {
+class Bypass extends HookConsumerWidget {
 
-  const Bypassing ({
+  const Bypass ({
     super.key
   });
 
@@ -89,10 +89,10 @@ class Bypassing extends HookConsumerWidget {
         spacing: 8 * 1.5,
         children: [
           SwitchTitle (
-            context.texts.windowArsenalBodySectionsBypassingTitle,
+            context.texts.windowArsenalBodySectionsBypassTitle,
             switchValue: false
           ),
-          Instruction (context.texts.windowArsenalBodySectionsBypassingInstruction),
+          Instruction (context.texts.windowArsenalBodySectionsBypassInstruction),
           const Padding (
             padding: EdgeInsets.symmetric (
               vertical: 8
@@ -103,27 +103,27 @@ class Bypassing extends HookConsumerWidget {
             spacing: 8 * 2.75,
             children: [
               ActionComponent (
-                context.texts.windowArsenalBodySectionsBypassingAction_1,
+                context.texts.windowArsenalBodySectionsBypassAction_1,
                 onPress: action_1_OnPress,
                 activity: const TransitionActivity ()
               ),
               ActionComponent (
-                context.texts.windowArsenalBodySectionsBypassingAction_2,
+                context.texts.windowArsenalBodySectionsBypassAction_2,
                 onPress: action_2_OnPress,
                 activity: const LinkActivity ()
               ),
               ActionComponent (
-                context.texts.windowArsenalBodySectionsBypassingAction_3,
+                context.texts.windowArsenalBodySectionsBypassAction_3,
                 onPress: action_3_OnPress,
                 activity: const LinkActivity ()
               ),
               ActionComponent (
-                context.texts.windowArsenalBodySectionsBypassingAction_4,
+                context.texts.windowArsenalBodySectionsBypassAction_4,
                 onPress: action_4_OnPress,
                 activity: SwitchActivity (action_4_SwitchValue)
               ),
               ActionComponent (
-                context.texts.windowArsenalBodySectionsBypassingAction_5,
+                context.texts.windowArsenalBodySectionsBypassAction_5,
                 onPress: action_5_OnPress,
                 activity: SwitchActivity (action_5_SwitchValue)
               )

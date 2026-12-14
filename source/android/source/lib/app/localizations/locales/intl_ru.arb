@@ -53,13 +53,27 @@
 	"pageControlBodyConnectionsBlocksSavedStata_1_Value": "74%",
 	"pageControlBodyConnectionsBlocksSavedStata_2_Name": "Обновлено: ",
 	"pageControlBodyConnectionsBlocksSavedStata_2_Value": "3д назад",
-	"pageControlBodyConnectionsBlocksSavedValue": "42",
+	"pageControlBodyConnectionsBlocksSavedValue": "{num}",
+	"@pageControlBodyConnectionsBlocksSavedValue": {
+		"placeholders": {
+			"num": {
+				"type": "int"
+			}
+		}
+	},
 	"pageControlBodyConnectionsBlocksPublishedTitle": "Опубликованные подключения",
 	"pageControlBodyConnectionsBlocksPublishedStata_1_Name": "Рабочие: ",
 	"pageControlBodyConnectionsBlocksPublishedStata_1_Value": "51%",
-	"pageControlBodyConnectionsBlocksPublishedStata_2_Name": "Пользователи: ",
+	"pageControlBodyConnectionsBlocksPublishedStata_2_Name": "Абоненты: ",
 	"pageControlBodyConnectionsBlocksPublishedStata_2_Value": "127",
-	"pageControlBodyConnectionsBlocksPublishedValue": "17",
+	"pageControlBodyConnectionsBlocksPublishedValue": "{num}",
+	"@pageControlBodyConnectionsBlocksPublishedValue": {
+		"placeholders": {
+			"num": {
+				"type": "int"
+			}
+		}
+	},
 	"pageControlBodySearchHint": "Поиск",
 	"pageControlBodySearchFilterOptionsVariantDefault": "Нет",
 	"pageControlBodySearchFilterOptions_1": "Локация",
@@ -104,7 +118,14 @@
 	"pageResultsBodySearchFilterOptions_4_Variant_1": "< 5₽",
 	"pageResultsBodySearchFilterOptions_4_Variant_2": "< 15₽",
 	"pageResultsBodySearchFilterOptions_4_Variant_3": "< 25₽",
-	"pageResultsBodyLiner": "191 серверов онлайн",
+	"pageResultsBodyLiner": "{num, plural, one{{num} сервер онлайн} few{{num} сервера онлайн} many{{num} серверов онлайн} other{{num} сервера онлайн}}",
+	"@pageResultsBodyLiner": {
+		"placeholders": {
+			"num": {
+				"type": "int"
+			}
+		}
+	},
 	"pageResultsBodyConnectionGroupsAction": "Больше ({num})",
 	"@pageResultsBodyConnectionGroupsAction": {
 		"placeholders": {
@@ -144,7 +165,7 @@
 	"pageSavedBodyStats_3_Name": "Последнее обновление:  ",
 	"pageSavedBodyStats_3_Value": "3д назад",
 	"pageSavedBodyAction": "Настройки обхода и подключений",
-	"pageSavedBodyLiner": "{num} сервера",
+	"pageSavedBodyLiner": "{num, plural, one{{num} сервер} few{{num} сервера} many{{num} серверов} other{{num} сервера}}",
 	"@pageSavedBodyLiner": {
 		"placeholders": {
 			"num": {
@@ -195,12 +216,12 @@
 	"pagePublishedBodyStats_2_Value": "15 из 17 (95%)",
 	"pagePublishedBodyStats_3_Name": "Доступность в регионах:  ",
 	"pagePublishedBodyStats_3_Value": "191 из 298 (81%)",
-	"pagePublishedBodyStats_4_Name": "Пользователи:  ",
+	"pagePublishedBodyStats_4_Name": "Абоненты:  ",
 	"pagePublishedBodyStats_4_Value": "127",
 	"pagePublishedBodyStats_5_Name": "Последнее обновление:  ",
 	"pagePublishedBodyStats_5_Value": "3д назад",
 	"pagePublishedBodyAction": "Доход от публикаций",
-	"pagePublishedBodyLiner": "{num} сервера",
+	"pagePublishedBodyLiner": "{num, plural, one{{num} сервер} few{{num} сервера} many{{num} серверов} other{{num} сервера}}",
 	"@pagePublishedBodyLiner": {
 		"placeholders": {
 			"num": {
@@ -266,7 +287,7 @@
 	"pageSpamBodyAction": "Настройки функции спама",
 
 	"windowHintTitle": "Для чего создано это приложение?",
-	"windowHintBody": "Если вы сталкиваетесь с проблемами доступа к удаленным ресурсам или хотите сохранить конфиденциальность личных данных в небезопасной сети, одним из решений может стать надежное VPN соединение.\n\nVPN (Virtual Private Network) - технология межсетевой коммуникации для создания безопасных виртуальных каналов связи. Шифруемые данные трафика защищены криптографическими методами так, что злоумышленнику при перехвате на их дешифровку потребуются миллионы и миллионы лет.\n\nПомимо VPN сущетсвует множество иных способов обезопасить себя в сети, например сетевые прокси или изменение IP адреса. Почти каждый из них разделяет принципы работы VPN, а также имеет ряд отдельных протоколов связи, разработанных для лучшей работы в определенных сценариях (корпоративные, персональные решения или иные специфические области).\n\nНесмотря на свои широкие возможности, такие технологии основаны на простых математических принципах и несложны в реализации. При желании, вы можете развернуть свой собственный VPN сервер или настроить приватный прокси - это лучший способ сохранить контроль и приватность Ваших данных.\n\nLinette - такой же сетевой провайдер, каким вы можете стать для самих себя, если внимательно изучите кибербезопасность и основы программирования.\n\nПомните: никто не может ощутить информацию физически, но кто угодно может воплотить любую идею, основанную на этой информации.",
+	"windowHintBody": "Если вы сталкиваетесь с проблемами доступа к удаленным ресурсам или хотите сохранить конфиденциальность личных данных в небезопасной сети, одним из решений может стать надежное VPN соединение.\n\nVPN (Virtual Private Network) - технология межсетевой коммуникации для создания безопасных виртуальных каналов связи. Шифруемые данные трафика защищены криптографическими методами так, что злоумышленнику при перехвате на их дешифровку потребуются миллионы и миллионы лет.\n\nПомимо VPN существует множество иных способов обезопасить себя в сети, например сетевые прокси или изменение IP адреса. Почти каждый из них разделяет принципы работы VPN, а также имеет ряд отдельных протоколов связи, разработанных для лучшей работы в определенных сценариях (корпоративные, персональные решения или иные специфические области).\n\nНесмотря на свои широкие возможности, такие технологии основаны на простых математических принципах и несложны в реализации. При желании, вы можете развернуть свой собственный VPN сервер или настроить приватный прокси - это лучший способ сохранить контроль и приватность Ваших данных.\n\nLinette - такой же сетевой провайдер, каким вы можете стать для самих себя, если внимательно изучите кибербезопасность и основы программирования.\n\nПомните: никто не может ощутить информацию физически, но кто угодно может воплотить любую идею, основанную на этой информации.",
 	"windowHintAction": "Ок",
 
 	"windowConfirmationConnectionsDelitionTitle": "Подтвердите",
@@ -336,18 +357,18 @@
 	"windowFeedbackAction": "Ок",
 
 	"windowArsenalTitle": "Арсенал приложения",
-	"windowArsenalBodyTabsBypassing": "Обход",
+	"windowArsenalBodyTabsBypass": "Обход",
 	"windowArsenalBodyTabsDecentralization": "Децентрализация",
 	"windowArsenalBodyTabsExchange": "Обмен",
 	"windowArsenalBodyTabsPlatform": "Платформа",
 	"windowArsenalBodyTabsSpam": "Спам",
-	"windowArsenalBodySectionsBypassingTitle": "Обход",
-	"windowArsenalBodySectionsBypassingInstruction": "При использовании платформы подключения к серверам сохраняются на устройстве в локальном хранилище. Хранилище можно экспортировать и импортировать единым файлом. Также конфигурации можно устанавливать вручную путем ввода данных целевых серверов.\n\nФункция обхода использует накопленные подключения, чтобы устранять сетевые блокировки. Если не остается рабочих конфигураций, их можно брать из платформы.",
-	"windowArsenalBodySectionsBypassingAction_1": "Просмотреть и редактировать сохраненные подключения",
-	"windowArsenalBodySectionsBypassingAction_2": "Импортировать подключения",
-	"windowArsenalBodySectionsBypassingAction_3": "Экспортировать подключения",
-	"windowArsenalBodySectionsBypassingAction_4": "Автоматически удалять некачественные подключения",
-	"windowArsenalBodySectionsBypassingAction_5": "Включение системы при запуске приложения",
+	"windowArsenalBodySectionsBypassTitle": "Обход",
+	"windowArsenalBodySectionsBypassInstruction": "При использовании платформы подключения к серверам сохраняются на устройстве в локальном хранилище. Хранилище можно экспортировать и импортировать единым файлом. Также конфигурации можно устанавливать вручную путем ввода данных целевых серверов.\n\nФункция обхода использует накопленные подключения, чтобы устранять сетевые блокировки. Если не остается рабочих конфигураций, их можно брать из платформы.",
+	"windowArsenalBodySectionsBypassAction_1": "Просмотреть и редактировать сохраненные подключения",
+	"windowArsenalBodySectionsBypassAction_2": "Импортировать подключения",
+	"windowArsenalBodySectionsBypassAction_3": "Экспортировать подключения",
+	"windowArsenalBodySectionsBypassAction_4": "Автоматически удалять некачественные подключения",
+	"windowArsenalBodySectionsBypassAction_5": "Включение системы при запуске приложения",
 	"windowArsenalBodySectionsDecentralizationTitle": "Децентрализация",
 	"windowArsenalBodySectionsDecentralizationInstruction": "Создание децентрализованной интернет-сети на случай, если интернета вообще нет. Если Вы подключены к децентрализованной сети и у кого-то из ее отдаленных членов есть выход в свободный интернет, Вы сможете выйти в него через данного посредника, в том числе обновив данные для приложения.",
 	"windowArsenalBodySectionsExchangeTitle": "Обмен",
@@ -415,7 +436,7 @@
 	"windowNetBodyParametersBlock_5_Parameter_1_Value": "Активно",
 	"windowNetBodyParametersBlock_5_Parameter_2_Stata": "Имя VPN-интерфейса:",
 	"windowNetBodyParametersBlock_5_Parameter_2_Value": "tun0",
-	"windowNetBodyParametersBlock_5_Parameter_3_Stata": "Cистемный прокси:",
+	"windowNetBodyParametersBlock_5_Parameter_3_Stata": "Системный прокси:",
 	"windowNetBodyParametersBlock_5_Parameter_3_Value": "-",
 	"windowNetBodyParametersBlock_5_Parameter_4_Stata": "Локация:",
 	"windowNetBodyParametersBlock_5_Parameter_4_Value": "Россия, Москва",
@@ -440,7 +461,7 @@
 
 	"windowAccountEnteredTitle": "Аккаунт",
 	"windowAccountEnteredBodyUserName": "@nyan_cat",
-	"windowAccountEnteredBodyUserUsersNum": "{num} абонентов",
+	"windowAccountEnteredBodyUserUsersNum": "{num, plural, one{{num} абонент} few{{num} абонента} many{{num} абонентов} other{{num} абонента}}",
 	"@windowAccountEnteredBodyUserUsersNum": {
 		"placeholders": {
 			"num": {

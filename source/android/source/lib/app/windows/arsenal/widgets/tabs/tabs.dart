@@ -91,10 +91,10 @@ class Tabs extends HookWidget {
             child: Row (
               children: [
                 TabComponent (
-                  context.texts.windowArsenalBodyTabsBypassing,
-                  key: tabKeys [ArsenalWindowTab.bypassing],
-                  isChosen: tab.value == ArsenalWindowTab.bypassing,
-                  onPress: () => tab.value = ArsenalWindowTab.bypassing
+                  context.texts.windowArsenalBodyTabsBypass,
+                  key: tabKeys [ArsenalWindowTab.bypass],
+                  isChosen: tab.value == ArsenalWindowTab.bypass,
+                  onPress: () => tab.value = ArsenalWindowTab.bypass
                 ),
                 TabComponent (
                   context.texts.windowArsenalBodyTabsPlatform,

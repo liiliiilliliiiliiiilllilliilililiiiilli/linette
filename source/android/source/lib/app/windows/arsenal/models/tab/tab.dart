@@ -2,7 +2,7 @@
 
 enum ArsenalWindowTab {
 
-  bypassing,
+  bypass,
   platform,
   exchange,
   decentralization,

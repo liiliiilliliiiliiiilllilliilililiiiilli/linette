@@ -18,7 +18,7 @@ class HeaderPinned extends HookWidget {
 
   @override Widget build (BuildContext context) {
 
-    final ValueNotifier <int> numServers = useState (8);
+    final ValueNotifier <int> numServers = useState (3);
 
 
     return (

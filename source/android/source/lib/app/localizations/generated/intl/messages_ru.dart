@@ -20,19 +20,29 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'ru';
 
-  static String m0(num) => "${num} сервера";
+  static String m0(num) => "${num}";
 
-  static String m1(num) => "Удалить (${num})";
+  static String m1(num) => "${num}";
 
-  static String m2(num) => "Больше (${num})";
+  static String m2(num) =>
+      "${Intl.plural(num, one: '${num} сервер', few: '${num} сервера', many: '${num} серверов', other: '${num} сервера')}";
 
-  static String m3(num) => "${num} сервера";
+  static String m3(num) => "Удалить (${num})";
 
-  static String m4(num) => "Удалить (${num})";
+  static String m4(num) => "Больше (${num})";
 
-  static String m5(num) => "${num} абонентов";
+  static String m5(num) =>
+      "${Intl.plural(num, one: '${num} сервер онлайн', few: '${num} сервера онлайн', many: '${num} серверов онлайн', other: '${num} сервера онлайн')}";
 
   static String m6(num) =>
+      "${Intl.plural(num, one: '${num} сервер', few: '${num} сервера', many: '${num} серверов', other: '${num} сервера')}";
+
+  static String m7(num) => "Удалить (${num})";
+
+  static String m8(num) =>
+      "${Intl.plural(num, one: '${num} абонент', few: '${num} абонента', many: '${num} абонентов', other: '${num} абонента')}";
+
+  static String m9(num) =>
       "Из хранилища будет удалено множество подключений (${num}).";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
@@ -99,13 +109,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageControlBodyConnectionsBlocksPublishedStata_1_Value":
         MessageLookupByLibrary.simpleMessage("51%"),
     "pageControlBodyConnectionsBlocksPublishedStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("Пользователи: "),
+        MessageLookupByLibrary.simpleMessage("Абоненты: "),
     "pageControlBodyConnectionsBlocksPublishedStata_2_Value":
         MessageLookupByLibrary.simpleMessage("127"),
     "pageControlBodyConnectionsBlocksPublishedTitle":
         MessageLookupByLibrary.simpleMessage("Опубликованные подключения"),
-    "pageControlBodyConnectionsBlocksPublishedValue":
-        MessageLookupByLibrary.simpleMessage("17"),
+    "pageControlBodyConnectionsBlocksPublishedValue": m0,
     "pageControlBodyConnectionsBlocksSavedStata_1_Name":
         MessageLookupByLibrary.simpleMessage("Рабочие: "),
     "pageControlBodyConnectionsBlocksSavedStata_1_Value":
@@ -116,8 +125,7 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("3д назад"),
     "pageControlBodyConnectionsBlocksSavedTitle":
         MessageLookupByLibrary.simpleMessage("Сохраненные подключения"),
-    "pageControlBodyConnectionsBlocksSavedValue":
-        MessageLookupByLibrary.simpleMessage("42"),
+    "pageControlBodyConnectionsBlocksSavedValue": m1,
     "pageControlBodySearchFilterOptionsVariantDefault":
         MessageLookupByLibrary.simpleMessage("Нет"),
     "pageControlBodySearchFilterOptions_1":
@@ -289,7 +297,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyHint": MessageLookupByLibrary.simpleMessage(
       "Опубликованные подключения становятся доступны всем пользователям платформы. На активность их использования влияет работоспособность в регионах, цена и стабильность подключения.",
     ),
-    "pagePublishedBodyLiner": m0,
+    "pagePublishedBodyLiner": m2,
     "pagePublishedBodyListActionLeft": MessageLookupByLibrary.simpleMessage(
       "Выбрать",
     ),
@@ -298,7 +306,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
       "Удалить все",
     ),
-    "pagePublishedBodyListActionRightActive": m1,
+    "pagePublishedBodyListActionRightActive": m3,
     "pagePublishedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
       "Рабочие:  ",
     ),
@@ -318,7 +326,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "191 из 298 (81%)",
     ),
     "pagePublishedBodyStats_4_Name": MessageLookupByLibrary.simpleMessage(
-      "Пользователи:  ",
+      "Абоненты:  ",
     ),
     "pagePublishedBodyStats_4_Value": MessageLookupByLibrary.simpleMessage(
       "127",
@@ -336,7 +344,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Вернуться",
     ),
     "pageResultsAppBar": MessageLookupByLibrary.simpleMessage("Результаты"),
-    "pageResultsBodyConnectionGroupsAction": m2,
+    "pageResultsBodyConnectionGroupsAction": m4,
     "pageResultsBodyConnectionGroups_1_Connection_1_Country":
         MessageLookupByLibrary.simpleMessage("Нидерланды"),
     "pageResultsBodyConnectionGroups_1_Connection_1_Parameters":
@@ -375,9 +383,7 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("@nyan_cat"),
     "pageResultsBodyConnectionGroups_2_UserSubscribers":
         MessageLookupByLibrary.simpleMessage("127 абонентов"),
-    "pageResultsBodyLiner": MessageLookupByLibrary.simpleMessage(
-      "191 серверов онлайн",
-    ),
+    "pageResultsBodyLiner": m5,
     "pageResultsBodySearchFilterOptionsVariantDefault":
         MessageLookupByLibrary.simpleMessage("Нет"),
     "pageResultsBodySearchFilterOptions_1":
@@ -467,7 +473,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyHint": MessageLookupByLibrary.simpleMessage(
       "При использовании платформы подключения к серверам сохраняются на устройстве в локальном хранилище. Хранилище можно экспортировать и импортировать единым файлом. Также конфигурации можно устанавливать вручную путем ввода данных целевых серверов.",
     ),
-    "pageSavedBodyLiner": m3,
+    "pageSavedBodyLiner": m6,
     "pageSavedBodyListActionLeft": MessageLookupByLibrary.simpleMessage(
       "Выбрать",
     ),
@@ -477,7 +483,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
       "Удалить все",
     ),
-    "pageSavedBodyListActionRightActive": m4,
+    "pageSavedBodyListActionRightActive": m7,
     "pageSavedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
       "Рабочие:  ",
     ),
@@ -560,7 +566,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowAccountEnteredBodyUserName": MessageLookupByLibrary.simpleMessage(
       "@nyan_cat",
     ),
-    "windowAccountEnteredBodyUserUsersNum": m5,
+    "windowAccountEnteredBodyUserUsersNum": m8,
     "windowAccountEnteredTitle": MessageLookupByLibrary.simpleMessage(
       "Аккаунт",
     ),
@@ -584,27 +590,27 @@ class MessageLookup extends MessageLookupByLibrary {
       "Аккаунт",
     ),
     "windowArsenalAction": MessageLookupByLibrary.simpleMessage("Готово"),
-    "windowArsenalBodySectionsBypassingAction_1":
+    "windowArsenalBodySectionsBypassAction_1":
         MessageLookupByLibrary.simpleMessage(
           "Просмотреть и редактировать сохраненные подключения",
         ),
-    "windowArsenalBodySectionsBypassingAction_2":
+    "windowArsenalBodySectionsBypassAction_2":
         MessageLookupByLibrary.simpleMessage("Импортировать подключения"),
-    "windowArsenalBodySectionsBypassingAction_3":
+    "windowArsenalBodySectionsBypassAction_3":
         MessageLookupByLibrary.simpleMessage("Экспортировать подключения"),
-    "windowArsenalBodySectionsBypassingAction_4":
+    "windowArsenalBodySectionsBypassAction_4":
         MessageLookupByLibrary.simpleMessage(
           "Автоматически удалять некачественные подключения",
         ),
-    "windowArsenalBodySectionsBypassingAction_5":
+    "windowArsenalBodySectionsBypassAction_5":
         MessageLookupByLibrary.simpleMessage(
           "Включение системы при запуске приложения",
         ),
-    "windowArsenalBodySectionsBypassingInstruction":
+    "windowArsenalBodySectionsBypassInstruction":
         MessageLookupByLibrary.simpleMessage(
           "При использовании платформы подключения к серверам сохраняются на устройстве в локальном хранилище. Хранилище можно экспортировать и импортировать единым файлом. Также конфигурации можно устанавливать вручную путем ввода данных целевых серверов.\n\nФункция обхода использует накопленные подключения, чтобы устранять сетевые блокировки. Если не остается рабочих конфигураций, их можно брать из платформы.",
         ),
-    "windowArsenalBodySectionsBypassingTitle":
+    "windowArsenalBodySectionsBypassTitle":
         MessageLookupByLibrary.simpleMessage("Обход"),
     "windowArsenalBodySectionsDecentralizationInstruction":
         MessageLookupByLibrary.simpleMessage(
@@ -649,7 +655,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowArsenalBodySectionsSpamTitle": MessageLookupByLibrary.simpleMessage(
       "Спам",
     ),
-    "windowArsenalBodyTabsBypassing": MessageLookupByLibrary.simpleMessage(
+    "windowArsenalBodyTabsBypass": MessageLookupByLibrary.simpleMessage(
       "Обход",
     ),
     "windowArsenalBodyTabsDecentralization":
@@ -698,7 +704,7 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("Отмена"),
     "windowConfirmationConnectionsDelitionActionRight":
         MessageLookupByLibrary.simpleMessage("Удалить"),
-    "windowConfirmationConnectionsDelitionBody": m6,
+    "windowConfirmationConnectionsDelitionBody": m9,
     "windowConfirmationConnectionsDelitionTitle":
         MessageLookupByLibrary.simpleMessage("Подтвердите"),
     "windowFeedbackAction": MessageLookupByLibrary.simpleMessage("Ок"),
@@ -717,7 +723,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "windowHintAction": MessageLookupByLibrary.simpleMessage("Ок"),
     "windowHintBody": MessageLookupByLibrary.simpleMessage(
-      "Если вы сталкиваетесь с проблемами доступа к удаленным ресурсам или хотите сохранить конфиденциальность личных данных в небезопасной сети, одним из решений может стать надежное VPN соединение.\n\nVPN (Virtual Private Network) - технология межсетевой коммуникации для создания безопасных виртуальных каналов связи. Шифруемые данные трафика защищены криптографическими методами так, что злоумышленнику при перехвате на их дешифровку потребуются миллионы и миллионы лет.\n\nПомимо VPN сущетсвует множество иных способов обезопасить себя в сети, например сетевые прокси или изменение IP адреса. Почти каждый из них разделяет принципы работы VPN, а также имеет ряд отдельных протоколов связи, разработанных для лучшей работы в определенных сценариях (корпоративные, персональные решения или иные специфические области).\n\nНесмотря на свои широкие возможности, такие технологии основаны на простых математических принципах и несложны в реализации. При желании, вы можете развернуть свой собственный VPN сервер или настроить приватный прокси - это лучший способ сохранить контроль и приватность Ваших данных.\n\nLinette - такой же сетевой провайдер, каким вы можете стать для самих себя, если внимательно изучите кибербезопасность и основы программирования.\n\nПомните: никто не может ощутить информацию физически, но кто угодно может воплотить любую идею, основанную на этой информации.",
+      "Если вы сталкиваетесь с проблемами доступа к удаленным ресурсам или хотите сохранить конфиденциальность личных данных в небезопасной сети, одним из решений может стать надежное VPN соединение.\n\nVPN (Virtual Private Network) - технология межсетевой коммуникации для создания безопасных виртуальных каналов связи. Шифруемые данные трафика защищены криптографическими методами так, что злоумышленнику при перехвате на их дешифровку потребуются миллионы и миллионы лет.\n\nПомимо VPN существует множество иных способов обезопасить себя в сети, например сетевые прокси или изменение IP адреса. Почти каждый из них разделяет принципы работы VPN, а также имеет ряд отдельных протоколов связи, разработанных для лучшей работы в определенных сценариях (корпоративные, персональные решения или иные специфические области).\n\nНесмотря на свои широкие возможности, такие технологии основаны на простых математических принципах и несложны в реализации. При желании, вы можете развернуть свой собственный VPN сервер или настроить приватный прокси - это лучший способ сохранить контроль и приватность Ваших данных.\n\nLinette - такой же сетевой провайдер, каким вы можете стать для самих себя, если внимательно изучите кибербезопасность и основы программирования.\n\nПомните: никто не может ощутить информацию физически, но кто угодно может воплотить любую идею, основанную на этой информации.",
     ),
     "windowHintTitle": MessageLookupByLibrary.simpleMessage(
       "Для чего создано это приложение?",
@@ -838,7 +844,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNetBodyParametersBlock_5_Parameter_2_Value":
         MessageLookupByLibrary.simpleMessage("tun0"),
     "windowNetBodyParametersBlock_5_Parameter_3_Stata":
-        MessageLookupByLibrary.simpleMessage("Cистемный прокси:"),
+        MessageLookupByLibrary.simpleMessage("Системный прокси:"),
     "windowNetBodyParametersBlock_5_Parameter_3_Value":
         MessageLookupByLibrary.simpleMessage("-"),
     "windowNetBodyParametersBlock_5_Parameter_4_Stata":

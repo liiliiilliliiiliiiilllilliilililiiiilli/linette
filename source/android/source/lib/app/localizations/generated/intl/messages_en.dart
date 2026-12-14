@@ -20,19 +20,29 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'en';
 
-  static String m0(num) => "${num} servers";
+  static String m0(num) => "${num}";
 
-  static String m1(num) => "Delete (${num})";
+  static String m1(num) => "${num}";
 
-  static String m2(num) => "More (${num})";
+  static String m2(num) =>
+      "${Intl.plural(num, one: '${num} server', other: '${num} servers')}";
 
-  static String m3(num) => "${num} servers";
+  static String m3(num) => "Delete (${num})";
 
-  static String m4(num) => "Delete (${num})";
+  static String m4(num) => "More (${num})";
 
-  static String m5(num) => "${num} subscribers";
+  static String m5(num) =>
+      "${Intl.plural(num, one: '${num} server online', other: '${num} servers online')}";
 
   static String m6(num) =>
+      "${Intl.plural(num, one: '${num} server', other: '${num} servers')}";
+
+  static String m7(num) => "Delete (${num})";
+
+  static String m8(num) =>
+      "${Intl.plural(num, one: '${num} subscriber', other: '${num} subscribers')}";
+
+  static String m9(num) =>
       "Multiple connections (${num}) will be deleted from storage.";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
@@ -42,7 +52,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "menuActionsConnection_2": MessageLookupByLibrary.simpleMessage("Save"),
     "menuActionsUser": MessageLookupByLibrary.simpleMessage("Search"),
     "menuControllerController_1": MessageLookupByLibrary.simpleMessage(
-      "Bypassing",
+      "Bypass",
     ),
     "menuControllerController_2": MessageLookupByLibrary.simpleMessage(
       "Platform",
@@ -99,13 +109,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageControlBodyConnectionsBlocksPublishedStata_1_Value":
         MessageLookupByLibrary.simpleMessage("51%"),
     "pageControlBodyConnectionsBlocksPublishedStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("Users: "),
+        MessageLookupByLibrary.simpleMessage("Subscribers: "),
     "pageControlBodyConnectionsBlocksPublishedStata_2_Value":
         MessageLookupByLibrary.simpleMessage("127"),
     "pageControlBodyConnectionsBlocksPublishedTitle":
         MessageLookupByLibrary.simpleMessage("Published connections"),
-    "pageControlBodyConnectionsBlocksPublishedValue":
-        MessageLookupByLibrary.simpleMessage("17"),
+    "pageControlBodyConnectionsBlocksPublishedValue": m0,
     "pageControlBodyConnectionsBlocksSavedStata_1_Name":
         MessageLookupByLibrary.simpleMessage("Working: "),
     "pageControlBodyConnectionsBlocksSavedStata_1_Value":
@@ -116,10 +125,9 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("3d ago"),
     "pageControlBodyConnectionsBlocksSavedTitle":
         MessageLookupByLibrary.simpleMessage("Saved connections"),
-    "pageControlBodyConnectionsBlocksSavedValue":
-        MessageLookupByLibrary.simpleMessage("42"),
+    "pageControlBodyConnectionsBlocksSavedValue": m1,
     "pageControlBodySearchFilterOptionsVariantDefault":
-        MessageLookupByLibrary.simpleMessage("No"),
+        MessageLookupByLibrary.simpleMessage("None"),
     "pageControlBodySearchFilterOptions_1":
         MessageLookupByLibrary.simpleMessage("Location"),
     "pageControlBodySearchFilterOptions_1_Variant_1":
@@ -175,7 +183,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Decentralization feature settings",
     ),
     "pageDecentralizationBodyArsenalGraphBlockGraph":
-        MessageLookupByLibrary.simpleMessage("[graph]"),
+        MessageLookupByLibrary.simpleMessage("[chart]"),
     "pageDecentralizationBodyArsenalGraphBlockStata_1_Name":
         MessageLookupByLibrary.simpleMessage("Participants:  "),
     "pageDecentralizationBodyArsenalGraphBlockStata_1_Value":
@@ -194,7 +202,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Exchange feature settings",
     ),
     "pageExchangeBodyArsenalGraphBlockGraph":
-        MessageLookupByLibrary.simpleMessage("[graph]"),
+        MessageLookupByLibrary.simpleMessage("[chart]"),
     "pageExchangeBodyArsenalGraphBlockStata_1_Name":
         MessageLookupByLibrary.simpleMessage("Participants:  "),
     "pageExchangeBodyArsenalGraphBlockStata_1_Value":
@@ -214,7 +222,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Read more",
     ),
     "pageHomeBodyBottomBar_2": MessageLookupByLibrary.simpleMessage(
-      " about the service, created to pass the restrictions.",
+      " about the service, built to bypass restrictions.",
     ),
     "pageHomeBodyCenterGoFinland": MessageLookupByLibrary.simpleMessage(
       "Finland  |  tropic_rain",
@@ -281,11 +289,11 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyConnectionsGroupOwnConnection_3_Parameters":
         MessageLookupByLibrary.simpleMessage("209ms / 4min"),
     "pagePublishedBodyConnectionsGroupOwnConnection_3_Price":
-        MessageLookupByLibrary.simpleMessage("Free"),
+        MessageLookupByLibrary.simpleMessage("free"),
     "pagePublishedBodyHint": MessageLookupByLibrary.simpleMessage(
       "Published connections become available to all platform users. Their usage is affected by regional availability, price, and connection stability.",
     ),
-    "pagePublishedBodyLiner": m0,
+    "pagePublishedBodyLiner": m2,
     "pagePublishedBodyListActionLeft": MessageLookupByLibrary.simpleMessage(
       "Select",
     ),
@@ -294,7 +302,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
       "Delete all",
     ),
-    "pagePublishedBodyListActionRightActive": m1,
+    "pagePublishedBodyListActionRightActive": m3,
     "pagePublishedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
       "Working:  ",
     ),
@@ -314,7 +322,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "191 of 298 (81%)",
     ),
     "pagePublishedBodyStats_4_Name": MessageLookupByLibrary.simpleMessage(
-      "Users:  ",
+      "Subscribers:  ",
     ),
     "pagePublishedBodyStats_4_Value": MessageLookupByLibrary.simpleMessage(
       "127",
@@ -329,10 +337,10 @@ class MessageLookup extends MessageLookupByLibrary {
       "Top",
     ),
     "pagePublishedFloatingActionButton_2": MessageLookupByLibrary.simpleMessage(
-      "Back",
+      "Return",
     ),
     "pageResultsAppBar": MessageLookupByLibrary.simpleMessage("Results"),
-    "pageResultsBodyConnectionGroupsAction": m2,
+    "pageResultsBodyConnectionGroupsAction": m4,
     "pageResultsBodyConnectionGroups_1_Connection_1_Country":
         MessageLookupByLibrary.simpleMessage("Netherlands"),
     "pageResultsBodyConnectionGroups_1_Connection_1_Parameters":
@@ -348,7 +356,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageResultsBodyConnectionGroups_1_Connection_3_Country":
         MessageLookupByLibrary.simpleMessage("Germany"),
     "pageResultsBodyConnectionGroups_1_Connection_3_Parameters":
-        MessageLookupByLibrary.simpleMessage("209ms / 4m"),
+        MessageLookupByLibrary.simpleMessage("209ms / 4min"),
     "pageResultsBodyConnectionGroups_1_Connection_3_Price":
         MessageLookupByLibrary.simpleMessage("free"),
     "pageResultsBodyConnectionGroups_1_UserName":
@@ -371,9 +379,7 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("@nyan_cat"),
     "pageResultsBodyConnectionGroups_2_UserSubscribers":
         MessageLookupByLibrary.simpleMessage("127 subscribers"),
-    "pageResultsBodyLiner": MessageLookupByLibrary.simpleMessage(
-      "191 servers online",
-    ),
+    "pageResultsBodyLiner": m5,
     "pageResultsBodySearchFilterOptionsVariantDefault":
         MessageLookupByLibrary.simpleMessage("None"),
     "pageResultsBodySearchFilterOptions_1":
@@ -420,7 +426,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pageSavedAppBar": MessageLookupByLibrary.simpleMessage("Saved"),
     "pageSavedBodyAction": MessageLookupByLibrary.simpleMessage(
-      "Routing & connection settings",
+      "Bypass & connection settings",
     ),
     "pageSavedBodyConnectionGroups_1_Connection_1_Country":
         MessageLookupByLibrary.simpleMessage("Netherlands"),
@@ -463,7 +469,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyHint": MessageLookupByLibrary.simpleMessage(
       "When using the platform, server connections are saved on the device in local storage. Storage can be exported and imported as a single file. Configurations can also be set up manually by entering target server details.",
     ),
-    "pageSavedBodyLiner": m3,
+    "pageSavedBodyLiner": m6,
     "pageSavedBodyListActionLeft": MessageLookupByLibrary.simpleMessage(
       "Select",
     ),
@@ -473,7 +479,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
       "Delete all",
     ),
-    "pageSavedBodyListActionRightActive": m4,
+    "pageSavedBodyListActionRightActive": m7,
     "pageSavedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
       "Working:  ",
     ),
@@ -503,7 +509,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Spam feature settings",
     ),
     "pageSpamBodyArsenalGraphBlockGraph": MessageLookupByLibrary.simpleMessage(
-      "[graph]",
+      "[chart]",
     ),
     "pageSpamBodyArsenalGraphBlockStata_1_Name":
         MessageLookupByLibrary.simpleMessage("Participants:  "),
@@ -518,7 +524,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSpamBodyArsenalGraphBlockStata_3_Value":
         MessageLookupByLibrary.simpleMessage("21:00"),
     "pageSpamBodyArsenalGraphBlockStata_4_Name":
-        MessageLookupByLibrary.simpleMessage("Commited spam attacks:  "),
+        MessageLookupByLibrary.simpleMessage("Committed spam attacks:  "),
     "pageSpamBodyArsenalGraphBlockStata_4_Value":
         MessageLookupByLibrary.simpleMessage("448"),
     "pageSpamBodyArsenalGraphBlockTitle": MessageLookupByLibrary.simpleMessage(
@@ -547,7 +553,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowAccountEnteredBodyActionsDeleteAccount":
         MessageLookupByLibrary.simpleMessage("Delete account"),
     "windowAccountEnteredBodyActionsExit": MessageLookupByLibrary.simpleMessage(
-      "Exit",
+      "Log out",
     ),
     "windowAccountEnteredBodyActionsPublishedConnections":
         MessageLookupByLibrary.simpleMessage("Published connections"),
@@ -556,7 +562,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowAccountEnteredBodyUserName": MessageLookupByLibrary.simpleMessage(
       "@nyan_cat",
     ),
-    "windowAccountEnteredBodyUserUsersNum": m5,
+    "windowAccountEnteredBodyUserUsersNum": m8,
     "windowAccountEnteredTitle": MessageLookupByLibrary.simpleMessage(
       "Account",
     ),
@@ -580,23 +586,23 @@ class MessageLookup extends MessageLookupByLibrary {
       "Account",
     ),
     "windowArsenalAction": MessageLookupByLibrary.simpleMessage("Done"),
-    "windowArsenalBodySectionsBypassingAction_1":
+    "windowArsenalBodySectionsBypassAction_1":
         MessageLookupByLibrary.simpleMessage("View and edit saved connections"),
-    "windowArsenalBodySectionsBypassingAction_2":
+    "windowArsenalBodySectionsBypassAction_2":
         MessageLookupByLibrary.simpleMessage("Import connections"),
-    "windowArsenalBodySectionsBypassingAction_3":
+    "windowArsenalBodySectionsBypassAction_3":
         MessageLookupByLibrary.simpleMessage("Export connections"),
-    "windowArsenalBodySectionsBypassingAction_4":
+    "windowArsenalBodySectionsBypassAction_4":
         MessageLookupByLibrary.simpleMessage(
           "Automatically remove low-quality connections",
         ),
-    "windowArsenalBodySectionsBypassingAction_5":
+    "windowArsenalBodySectionsBypassAction_5":
         MessageLookupByLibrary.simpleMessage("Start the system on app launch"),
-    "windowArsenalBodySectionsBypassingInstruction":
+    "windowArsenalBodySectionsBypassInstruction":
         MessageLookupByLibrary.simpleMessage(
           "When using the platform, server connections are saved locally on your device. This storage can be exported and imported as a single file. You can also set up configurations manually by entering the target server details.\n\nThe bypass feature uses saved connections to circumvent network blocks. If no working configurations remain, you can fetch new ones from the platform.",
         ),
-    "windowArsenalBodySectionsBypassingTitle":
+    "windowArsenalBodySectionsBypassTitle":
         MessageLookupByLibrary.simpleMessage("Bypass"),
     "windowArsenalBodySectionsDecentralizationInstruction":
         MessageLookupByLibrary.simpleMessage(
@@ -641,7 +647,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowArsenalBodySectionsSpamTitle": MessageLookupByLibrary.simpleMessage(
       "Spam",
     ),
-    "windowArsenalBodyTabsBypassing": MessageLookupByLibrary.simpleMessage(
+    "windowArsenalBodyTabsBypass": MessageLookupByLibrary.simpleMessage(
       "Bypass",
     ),
     "windowArsenalBodyTabsDecentralization":
@@ -690,12 +696,12 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("Cancel"),
     "windowConfirmationConnectionsDelitionActionRight":
         MessageLookupByLibrary.simpleMessage("Delete"),
-    "windowConfirmationConnectionsDelitionBody": m6,
+    "windowConfirmationConnectionsDelitionBody": m9,
     "windowConfirmationConnectionsDelitionTitle":
         MessageLookupByLibrary.simpleMessage("Confirm"),
     "windowFeedbackAction": MessageLookupByLibrary.simpleMessage("Ok"),
     "windowFeedbackBody_1": MessageLookupByLibrary.simpleMessage(
-      "Service news are being published on the ",
+      "Service news is published in the ",
     ),
     "windowFeedbackBody_2": MessageLookupByLibrary.simpleMessage(
       "official Telegram channel",
@@ -710,7 +716,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "If you are facing issues accessing remote resources or want to keep your personal data confidential on an insecure network, one solution might be a reliable VPN connection.\n\nVPN (Virtual Private Network) is an inter-network communication technology for creating secure virtual communication channels. Encrypted traffic data is protected by cryptographic methods so that if an attacker intercepts it, decrypting it would take millions and millions of years.\n\nBesides VPN, there are many other ways to protect yourself online, such as network proxies or changing your IP address. Almost all of them share the working principles of VPN and also have a range of separate communication protocols designed for better performance in specific scenarios (corporate, personal solutions, or other specialized areas).\n\nDespite their broad capabilities, such technologies are based on simple mathematical principles and are not complicated to implement. If you wish, you can deploy your own VPN server or set up a private proxy – this is the best way to maintain control and privacy over your data.\n\nLinette is the same kind of network provider that you could become for yourself if you thoroughly study cybersecurity and the basics of programming.\n\nRemember: no one can physically perceive information, but anyone can bring to life any idea based on that information.",
     ),
     "windowHintTitle": MessageLookupByLibrary.simpleMessage(
-      "Which purpose does this app have?",
+      "What is this app for?",
     ),
     "windowLanguageAction": MessageLookupByLibrary.simpleMessage("Done"),
     "windowLanguageBodyChinese": MessageLookupByLibrary.simpleMessage(

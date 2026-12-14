@@ -205,10 +205,10 @@ class Texts {
     );
   }
 
-  /// ` about the service, created to pass the restrictions.`
+  /// ` about the service, built to bypass restrictions.`
   String get pageHomeBodyBottomBar_2 {
     return Intl.message(
-      ' about the service, created to pass the restrictions.',
+      ' about the service, built to bypass restrictions.',
       name: 'pageHomeBodyBottomBar_2',
       desc: '',
       args: [],
@@ -535,13 +535,13 @@ class Texts {
     );
   }
 
-  /// `42`
-  String get pageControlBodyConnectionsBlocksSavedValue {
+  /// `{num}`
+  String pageControlBodyConnectionsBlocksSavedValue(int num) {
     return Intl.message(
-      '42',
+      '$num',
       name: 'pageControlBodyConnectionsBlocksSavedValue',
       desc: '',
-      args: [],
+      args: [num],
     );
   }
 
@@ -575,10 +575,10 @@ class Texts {
     );
   }
 
-  /// `Users: `
+  /// `Subscribers: `
   String get pageControlBodyConnectionsBlocksPublishedStata_2_Name {
     return Intl.message(
-      'Users: ',
+      'Subscribers: ',
       name: 'pageControlBodyConnectionsBlocksPublishedStata_2_Name',
       desc: '',
       args: [],
@@ -595,13 +595,13 @@ class Texts {
     );
   }
 
-  /// `17`
-  String get pageControlBodyConnectionsBlocksPublishedValue {
+  /// `{num}`
+  String pageControlBodyConnectionsBlocksPublishedValue(int num) {
     return Intl.message(
-      '17',
+      '$num',
       name: 'pageControlBodyConnectionsBlocksPublishedValue',
       desc: '',
-      args: [],
+      args: [num],
     );
   }
 
@@ -615,10 +615,10 @@ class Texts {
     );
   }
 
-  /// `No`
+  /// `None`
   String get pageControlBodySearchFilterOptionsVariantDefault {
     return Intl.message(
-      'No',
+      'None',
       name: 'pageControlBodySearchFilterOptionsVariantDefault',
       desc: '',
       args: [],
@@ -1035,13 +1035,15 @@ class Texts {
     );
   }
 
-  /// `191 servers online`
-  String get pageResultsBodyLiner {
-    return Intl.message(
-      '191 servers online',
+  /// `{num, plural, one{{num} server online} other{{num} servers online}}`
+  String pageResultsBodyLiner(int num) {
+    return Intl.plural(
+      num,
+      one: '$num server online',
+      other: '$num servers online',
       name: 'pageResultsBodyLiner',
       desc: '',
-      args: [],
+      args: [num],
     );
   }
 
@@ -1145,10 +1147,10 @@ class Texts {
     );
   }
 
-  /// `209ms / 4m`
+  /// `209ms / 4min`
   String get pageResultsBodyConnectionGroups_1_Connection_3_Parameters {
     return Intl.message(
-      '209ms / 4m',
+      '209ms / 4min',
       name: 'pageResultsBodyConnectionGroups_1_Connection_3_Parameters',
       desc: '',
       args: [],
@@ -1340,20 +1342,22 @@ class Texts {
     );
   }
 
-  /// `Routing & connection settings`
+  /// `Bypass & connection settings`
   String get pageSavedBodyAction {
     return Intl.message(
-      'Routing & connection settings',
+      'Bypass & connection settings',
       name: 'pageSavedBodyAction',
       desc: '',
       args: [],
     );
   }
 
-  /// `{num} servers`
+  /// `{num, plural, one{{num} server} other{{num} servers}}`
   String pageSavedBodyLiner(int num) {
-    return Intl.message(
-      '$num servers',
+    return Intl.plural(
+      num,
+      one: '$num server',
+      other: '$num servers',
       name: 'pageSavedBodyLiner',
       desc: '',
       args: [num],
@@ -1710,10 +1714,10 @@ class Texts {
     );
   }
 
-  /// `Users:  `
+  /// `Subscribers:  `
   String get pagePublishedBodyStats_4_Name {
     return Intl.message(
-      'Users:  ',
+      'Subscribers:  ',
       name: 'pagePublishedBodyStats_4_Name',
       desc: '',
       args: [],
@@ -1760,10 +1764,12 @@ class Texts {
     );
   }
 
-  /// `{num} servers`
+  /// `{num, plural, one{{num} server} other{{num} servers}}`
   String pagePublishedBodyLiner(int num) {
-    return Intl.message(
-      '$num servers',
+    return Intl.plural(
+      num,
+      one: '$num server',
+      other: '$num servers',
       name: 'pagePublishedBodyLiner',
       desc: '',
       args: [num],
@@ -1890,10 +1896,10 @@ class Texts {
     );
   }
 
-  /// `Free`
+  /// `free`
   String get pagePublishedBodyConnectionsGroupOwnConnection_3_Price {
     return Intl.message(
-      'Free',
+      'free',
       name: 'pagePublishedBodyConnectionsGroupOwnConnection_3_Price',
       desc: '',
       args: [],
@@ -1910,10 +1916,10 @@ class Texts {
     );
   }
 
-  /// `Back`
+  /// `Return`
   String get pagePublishedFloatingActionButton_2 {
     return Intl.message(
-      'Back',
+      'Return',
       name: 'pagePublishedFloatingActionButton_2',
       desc: '',
       args: [],
@@ -1940,10 +1946,10 @@ class Texts {
     );
   }
 
-  /// `[graph]`
+  /// `[chart]`
   String get pageExchangeBodyArsenalGraphBlockGraph {
     return Intl.message(
-      '[graph]',
+      '[chart]',
       name: 'pageExchangeBodyArsenalGraphBlockGraph',
       desc: '',
       args: [],
@@ -2030,10 +2036,10 @@ class Texts {
     );
   }
 
-  /// `[graph]`
+  /// `[chart]`
   String get pageDecentralizationBodyArsenalGraphBlockGraph {
     return Intl.message(
-      '[graph]',
+      '[chart]',
       name: 'pageDecentralizationBodyArsenalGraphBlockGraph',
       desc: '',
       args: [],
@@ -2115,10 +2121,10 @@ class Texts {
     );
   }
 
-  /// `[graph]`
+  /// `[chart]`
   String get pageSpamBodyArsenalGraphBlockGraph {
     return Intl.message(
-      '[graph]',
+      '[chart]',
       name: 'pageSpamBodyArsenalGraphBlockGraph',
       desc: '',
       args: [],
@@ -2185,10 +2191,10 @@ class Texts {
     );
   }
 
-  /// `Commited spam attacks:  `
+  /// `Committed spam attacks:  `
   String get pageSpamBodyArsenalGraphBlockStata_4_Name {
     return Intl.message(
-      'Commited spam attacks:  ',
+      'Committed spam attacks:  ',
       name: 'pageSpamBodyArsenalGraphBlockStata_4_Name',
       desc: '',
       args: [],
@@ -2225,10 +2231,10 @@ class Texts {
     );
   }
 
-  /// `Which purpose does this app have?`
+  /// `What is this app for?`
   String get windowHintTitle {
     return Intl.message(
-      'Which purpose does this app have?',
+      'What is this app for?',
       name: 'windowHintTitle',
       desc: '',
       args: [],
@@ -2720,10 +2726,10 @@ class Texts {
     );
   }
 
-  /// `Service news are being published on the `
+  /// `Service news is published in the `
   String get windowFeedbackBody_1 {
     return Intl.message(
-      'Service news are being published on the ',
+      'Service news is published in the ',
       name: 'windowFeedbackBody_1',
       desc: '',
       args: [],
@@ -2771,10 +2777,10 @@ class Texts {
   }
 
   /// `Bypass`
-  String get windowArsenalBodyTabsBypassing {
+  String get windowArsenalBodyTabsBypass {
     return Intl.message(
       'Bypass',
-      name: 'windowArsenalBodyTabsBypassing',
+      name: 'windowArsenalBodyTabsBypass',
       desc: '',
       args: [],
     );
@@ -2821,70 +2827,70 @@ class Texts {
   }
 
   /// `Bypass`
-  String get windowArsenalBodySectionsBypassingTitle {
+  String get windowArsenalBodySectionsBypassTitle {
     return Intl.message(
       'Bypass',
-      name: 'windowArsenalBodySectionsBypassingTitle',
+      name: 'windowArsenalBodySectionsBypassTitle',
       desc: '',
       args: [],
     );
   }
 
   /// `When using the platform, server connections are saved locally on your device. This storage can be exported and imported as a single file. You can also set up configurations manually by entering the target server details.\n\nThe bypass feature uses saved connections to circumvent network blocks. If no working configurations remain, you can fetch new ones from the platform.`
-  String get windowArsenalBodySectionsBypassingInstruction {
+  String get windowArsenalBodySectionsBypassInstruction {
     return Intl.message(
       'When using the platform, server connections are saved locally on your device. This storage can be exported and imported as a single file. You can also set up configurations manually by entering the target server details.\n\nThe bypass feature uses saved connections to circumvent network blocks. If no working configurations remain, you can fetch new ones from the platform.',
-      name: 'windowArsenalBodySectionsBypassingInstruction',
+      name: 'windowArsenalBodySectionsBypassInstruction',
       desc: '',
       args: [],
     );
   }
 
   /// `View and edit saved connections`
-  String get windowArsenalBodySectionsBypassingAction_1 {
+  String get windowArsenalBodySectionsBypassAction_1 {
     return Intl.message(
       'View and edit saved connections',
-      name: 'windowArsenalBodySectionsBypassingAction_1',
+      name: 'windowArsenalBodySectionsBypassAction_1',
       desc: '',
       args: [],
     );
   }
 
   /// `Import connections`
-  String get windowArsenalBodySectionsBypassingAction_2 {
+  String get windowArsenalBodySectionsBypassAction_2 {
     return Intl.message(
       'Import connections',
-      name: 'windowArsenalBodySectionsBypassingAction_2',
+      name: 'windowArsenalBodySectionsBypassAction_2',
       desc: '',
       args: [],
     );
   }
 
   /// `Export connections`
-  String get windowArsenalBodySectionsBypassingAction_3 {
+  String get windowArsenalBodySectionsBypassAction_3 {
     return Intl.message(
       'Export connections',
-      name: 'windowArsenalBodySectionsBypassingAction_3',
+      name: 'windowArsenalBodySectionsBypassAction_3',
       desc: '',
       args: [],
     );
   }
 
   /// `Automatically remove low-quality connections`
-  String get windowArsenalBodySectionsBypassingAction_4 {
+  String get windowArsenalBodySectionsBypassAction_4 {
     return Intl.message(
       'Automatically remove low-quality connections',
-      name: 'windowArsenalBodySectionsBypassingAction_4',
+      name: 'windowArsenalBodySectionsBypassAction_4',
       desc: '',
       args: [],
     );
   }
 
   /// `Start the system on app launch`
-  String get windowArsenalBodySectionsBypassingAction_5 {
+  String get windowArsenalBodySectionsBypassAction_5 {
     return Intl.message(
       'Start the system on app launch',
-      name: 'windowArsenalBodySectionsBypassingAction_5',
+      name: 'windowArsenalBodySectionsBypassAction_5',
       desc: '',
       args: [],
     );
@@ -3775,10 +3781,12 @@ class Texts {
     );
   }
 
-  /// `{num} subscribers`
+  /// `{num, plural, one{{num} subscriber} other{{num} subscribers}}`
   String windowAccountEnteredBodyUserUsersNum(int num) {
-    return Intl.message(
-      '$num subscribers',
+    return Intl.plural(
+      num,
+      one: '$num subscriber',
+      other: '$num subscribers',
       name: 'windowAccountEnteredBodyUserUsersNum',
       desc: '',
       args: [num],
@@ -3805,10 +3813,10 @@ class Texts {
     );
   }
 
-  /// `Exit`
+  /// `Log out`
   String get windowAccountEnteredBodyActionsExit {
     return Intl.message(
-      'Exit',
+      'Log out',
       name: 'windowAccountEnteredBodyActionsExit',
       desc: '',
       args: [],
@@ -4020,10 +4028,10 @@ class Texts {
     return Intl.message('Done', name: 'windowWalletAction', desc: '', args: []);
   }
 
-  /// `Bypassing`
+  /// `Bypass`
   String get menuControllerController_1 {
     return Intl.message(
-      'Bypassing',
+      'Bypass',
       name: 'menuControllerController_1',
       desc: '',
       args: [],

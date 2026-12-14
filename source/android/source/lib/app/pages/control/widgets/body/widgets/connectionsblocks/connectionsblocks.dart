@@ -59,7 +59,7 @@ class ConnectionsBlocks extends HookConsumerWidget {
               value: context.texts.pageControlBodyConnectionsBlocksSavedStata_2_Value,
               quality: ConnectionsBlockStataQuality.good
             ),
-            value: context.texts.pageControlBodyConnectionsBlocksSavedValue,
+            value: context.texts.pageControlBodyConnectionsBlocksSavedValue (5),
             onPress: onPressSaved
           ),
           if (state.value) (
@@ -75,7 +75,7 @@ class ConnectionsBlocks extends HookConsumerWidget {
                 value: context.texts.pageControlBodyConnectionsBlocksPublishedStata_2_Value,
                 quality: ConnectionsBlockStataQuality.neutral
               ),
-              value: context.texts.pageControlBodyConnectionsBlocksPublishedValue,
+              value: context.texts.pageControlBodyConnectionsBlocksPublishedValue (3),
               onPress: onPressPublished
             )
           )

@@ -19,7 +19,7 @@
 	"pageHomeBodyCenterGoGermany": "Germany  |  tropic_rain",
 	"pageHomeBodyBottom": "No connection",
     "pageHomeBodyBottomBar_1": "Read more",
-	"pageHomeBodyBottomBar_2": " about the service, created to pass the restrictions.",
+	"pageHomeBodyBottomBar_2": " about the service, built to bypass restrictions.",
 	"pageHomeDrawerTop": "Options",
 	"pageHomeDrawerCenterLanguage": "Language",
 	"pageHomeDrawerCenterFeedback": "Feedback",
@@ -53,15 +53,29 @@
 	"pageControlBodyConnectionsBlocksSavedStata_1_Value": "74%",
 	"pageControlBodyConnectionsBlocksSavedStata_2_Name": "Updated: ",
 	"pageControlBodyConnectionsBlocksSavedStata_2_Value": "3d ago",
-	"pageControlBodyConnectionsBlocksSavedValue": "42",
+	"pageControlBodyConnectionsBlocksSavedValue": "{num}",
+	"@pageControlBodyConnectionsBlocksSavedValue": {
+		"placeholders": {
+			"num": {
+				"type": "int"
+			}
+		}
+	},
 	"pageControlBodyConnectionsBlocksPublishedTitle": "Published connections",
 	"pageControlBodyConnectionsBlocksPublishedStata_1_Name": "Working: ",
 	"pageControlBodyConnectionsBlocksPublishedStata_1_Value": "51%",
-	"pageControlBodyConnectionsBlocksPublishedStata_2_Name": "Users: ",
+	"pageControlBodyConnectionsBlocksPublishedStata_2_Name": "Subscribers: ",
 	"pageControlBodyConnectionsBlocksPublishedStata_2_Value": "127",
-	"pageControlBodyConnectionsBlocksPublishedValue": "17",
+	"pageControlBodyConnectionsBlocksPublishedValue": "{num}",
+	"@pageControlBodyConnectionsBlocksPublishedValue": {
+		"placeholders": {
+			"num": {
+				"type": "int"
+			}
+		}
+	},
 	"pageControlBodySearchHint": "Search",
-	"pageControlBodySearchFilterOptionsVariantDefault": "No",
+	"pageControlBodySearchFilterOptionsVariantDefault": "None",
 	"pageControlBodySearchFilterOptions_1": "Location",
 	"pageControlBodySearchFilterOptions_1_Variant_1": "Netherlands",
 	"pageControlBodySearchFilterOptions_1_Variant_2": "Finland",
@@ -104,7 +118,14 @@
 	"pageResultsBodySearchFilterOptions_4_Variant_1": "< 5₽",
 	"pageResultsBodySearchFilterOptions_4_Variant_2": "< 15₽",
 	"pageResultsBodySearchFilterOptions_4_Variant_3": "< 25₽",
-	"pageResultsBodyLiner": "191 servers online",
+	"pageResultsBodyLiner": "{num, plural, one{{num} server online} other{{num} servers online}}",
+	"@pageResultsBodyLiner": {
+		"placeholders": {
+			"num": {
+				"type": "int"
+			}
+		}
+	},
 	"pageResultsBodyConnectionGroupsAction": "More ({num})",
 	"@pageResultsBodyConnectionGroupsAction": {
 		"placeholders": {
@@ -122,7 +143,7 @@
 	"pageResultsBodyConnectionGroups_1_Connection_2_Parameters": "128ms / ~3h",
 	"pageResultsBodyConnectionGroups_1_Connection_2_Price": "1 ad / 15 ₽",
 	"pageResultsBodyConnectionGroups_1_Connection_3_Country": "Germany",
-	"pageResultsBodyConnectionGroups_1_Connection_3_Parameters": "209ms / 4m",
+	"pageResultsBodyConnectionGroups_1_Connection_3_Parameters": "209ms / 4min",
 	"pageResultsBodyConnectionGroups_1_Connection_3_Price": "free",
 	"pageResultsBodyConnectionGroups_2_UserName": "@nyan_cat",
 	"pageResultsBodyConnectionGroups_2_UserSubscribers": "127 subscribers",
@@ -143,8 +164,8 @@
 	"pageSavedBodyStats_2_Value": "21 of 42 (51%)",
 	"pageSavedBodyStats_3_Name": "Last updated:  ",
 	"pageSavedBodyStats_3_Value": "3d ago",
-	"pageSavedBodyAction": "Routing & connection settings",
-	"pageSavedBodyLiner": "{num} servers",
+	"pageSavedBodyAction": "Bypass & connection settings",
+	"pageSavedBodyLiner": "{num, plural, one{{num} server} other{{num} servers}}",
 	"@pageSavedBodyLiner": {
 		"placeholders": {
 			"num": {
@@ -195,12 +216,12 @@
 	"pagePublishedBodyStats_2_Value": "15 of 17 (95%)",
 	"pagePublishedBodyStats_3_Name": "Regional availability:  ",
 	"pagePublishedBodyStats_3_Value": "191 of 298 (81%)",
-	"pagePublishedBodyStats_4_Name": "Users:  ",
+	"pagePublishedBodyStats_4_Name": "Subscribers:  ",
 	"pagePublishedBodyStats_4_Value": "127",
 	"pagePublishedBodyStats_5_Name": "Last update:  ",
 	"pagePublishedBodyStats_5_Value": "3d ago",
 	"pagePublishedBodyAction": "Publication revenue",
-	"pagePublishedBodyLiner": "{num} servers",
+	"pagePublishedBodyLiner": "{num, plural, one{{num} server} other{{num} servers}}",
 	"@pagePublishedBodyLiner": {
 		"placeholders": {
 			"num": {
@@ -227,13 +248,13 @@
 	"pagePublishedBodyConnectionsGroupOwnConnection_2_Price": "1 ad / 15 ₽",
 	"pagePublishedBodyConnectionsGroupOwnConnection_3_Country": "Germany",
 	"pagePublishedBodyConnectionsGroupOwnConnection_3_Parameters": "209ms / 4min",
-	"pagePublishedBodyConnectionsGroupOwnConnection_3_Price": "Free",
+	"pagePublishedBodyConnectionsGroupOwnConnection_3_Price": "free",
 	"pagePublishedFloatingActionButton_1": "Top",
-	"pagePublishedFloatingActionButton_2": "Back",
+	"pagePublishedFloatingActionButton_2": "Return",
 
 	"pageExchangeAppBar": "Exchange",
 	"pageExchangeBodyArsenalGraphBlockTitle": "Peer activity",
-	"pageExchangeBodyArsenalGraphBlockGraph": "[graph]",
+	"pageExchangeBodyArsenalGraphBlockGraph": "[chart]",
 	"pageExchangeBodyArsenalGraphBlockStata_1_Name": "Participants:  ",
 	"pageExchangeBodyArsenalGraphBlockStata_1_Value": "371k",
 	"pageExchangeBodyArsenalGraphBlockStata_2_Name": "Peer stability:  ",
@@ -243,7 +264,7 @@
 
 	"pageDecentralizationAppBar": "Decentralization",
 	"pageDecentralizationBodyArsenalGraphBlockTitle": "Network activity",
-	"pageDecentralizationBodyArsenalGraphBlockGraph": "[graph]",
+	"pageDecentralizationBodyArsenalGraphBlockGraph": "[chart]",
 	"pageDecentralizationBodyArsenalGraphBlockStata_1_Name": "Participants:  ",
 	"pageDecentralizationBodyArsenalGraphBlockStata_1_Value": "14k",
 	"pageDecentralizationBodyArsenalGraphBlockStata_2_Name": "Network stability:  ",
@@ -253,19 +274,19 @@
 
 	"pageSpamAppBar": "Spam",
 	"pageSpamBodyArsenalGraphBlockTitle": "Attack activity",
-	"pageSpamBodyArsenalGraphBlockGraph": "[graph]",
+	"pageSpamBodyArsenalGraphBlockGraph": "[chart]",
 	"pageSpamBodyArsenalGraphBlockStata_1_Name": "Participants:  ",
 	"pageSpamBodyArsenalGraphBlockStata_1_Value": "50.3k",
 	"pageSpamBodyArsenalGraphBlockStata_2_Name": "Previous wave:  ",
 	"pageSpamBodyArsenalGraphBlockStata_2_Value": "12:00",
 	"pageSpamBodyArsenalGraphBlockStata_3_Name": "Next wave:  ",
 	"pageSpamBodyArsenalGraphBlockStata_3_Value": "21:00",
-	"pageSpamBodyArsenalGraphBlockStata_4_Name": "Commited spam attacks:  ",
+	"pageSpamBodyArsenalGraphBlockStata_4_Name": "Committed spam attacks:  ",
 	"pageSpamBodyArsenalGraphBlockStata_4_Value": "448",
 	"pageSpamBodyHint": "Every device with Linette installed can act as a spammer targeting the emails of internet censors (RKN, Yandex, etc.). This is a way to reach the authorities and push for the lifting of unfair restrictions.",
 	"pageSpamBodyAction": "Spam feature settings",
 
-	"windowHintTitle": "Which purpose does this app have?",
+	"windowHintTitle": "What is this app for?",
 	"windowHintBody": "If you are facing issues accessing remote resources or want to keep your personal data confidential on an insecure network, one solution might be a reliable VPN connection.\n\nVPN (Virtual Private Network) is an inter-network communication technology for creating secure virtual communication channels. Encrypted traffic data is protected by cryptographic methods so that if an attacker intercepts it, decrypting it would take millions and millions of years.\n\nBesides VPN, there are many other ways to protect yourself online, such as network proxies or changing your IP address. Almost all of them share the working principles of VPN and also have a range of separate communication protocols designed for better performance in specific scenarios (corporate, personal solutions, or other specialized areas).\n\nDespite their broad capabilities, such technologies are based on simple mathematical principles and are not complicated to implement. If you wish, you can deploy your own VPN server or set up a private proxy – this is the best way to maintain control and privacy over your data.\n\nLinette is the same kind of network provider that you could become for yourself if you thoroughly study cybersecurity and the basics of programming.\n\nRemember: no one can physically perceive information, but anyone can bring to life any idea based on that information.",
 	"windowHintAction": "Ok",
 
@@ -329,25 +350,25 @@
 	"windowLanguageAction": "Done",
 
 	"windowFeedbackTitle": "Feedback",
-    "windowFeedbackBody_1": "Service news are being published on the ",
+    "windowFeedbackBody_1": "Service news is published in the ",
     "windowFeedbackBody_2": "official Telegram channel",
 	"windowFeedbackBody_2_Link": "https://t.me/LinetteTelegramChannel",
     "windowFeedbackBody_3": ".",
 	"windowFeedbackAction": "Ok",
 
 	"windowArsenalTitle": "App's arsenal",
-	"windowArsenalBodyTabsBypassing": "Bypass",
+	"windowArsenalBodyTabsBypass": "Bypass",
 	"windowArsenalBodyTabsDecentralization": "Decentralization",
 	"windowArsenalBodyTabsExchange": "Exchange",
 	"windowArsenalBodyTabsPlatform": "Platform",
 	"windowArsenalBodyTabsSpam": "Spam",
-	"windowArsenalBodySectionsBypassingTitle": "Bypass",
-	"windowArsenalBodySectionsBypassingInstruction": "When using the platform, server connections are saved locally on your device. This storage can be exported and imported as a single file. You can also set up configurations manually by entering the target server details.\n\nThe bypass feature uses saved connections to circumvent network blocks. If no working configurations remain, you can fetch new ones from the platform.",
-	"windowArsenalBodySectionsBypassingAction_1": "View and edit saved connections",
-	"windowArsenalBodySectionsBypassingAction_2": "Import connections",
-	"windowArsenalBodySectionsBypassingAction_3": "Export connections",
-	"windowArsenalBodySectionsBypassingAction_4": "Automatically remove low-quality connections",
-	"windowArsenalBodySectionsBypassingAction_5": "Start the system on app launch",
+	"windowArsenalBodySectionsBypassTitle": "Bypass",
+	"windowArsenalBodySectionsBypassInstruction": "When using the platform, server connections are saved locally on your device. This storage can be exported and imported as a single file. You can also set up configurations manually by entering the target server details.\n\nThe bypass feature uses saved connections to circumvent network blocks. If no working configurations remain, you can fetch new ones from the platform.",
+	"windowArsenalBodySectionsBypassAction_1": "View and edit saved connections",
+	"windowArsenalBodySectionsBypassAction_2": "Import connections",
+	"windowArsenalBodySectionsBypassAction_3": "Export connections",
+	"windowArsenalBodySectionsBypassAction_4": "Automatically remove low-quality connections",
+	"windowArsenalBodySectionsBypassAction_5": "Start the system on app launch",
 	"windowArsenalBodySectionsDecentralizationTitle": "Decentralization",
 	"windowArsenalBodySectionsDecentralizationInstruction": "Creates a decentralized mesh network in case there is no internet access at all. If you are connected to this network and a remote peer has access to the open internet, you can route your traffic through them, including downloading updates for the app.",
 	"windowArsenalBodySectionsExchangeTitle": "Exchange",
@@ -440,7 +461,7 @@
 
 	"windowAccountEnteredTitle": "Account",
 	"windowAccountEnteredBodyUserName": "@nyan_cat",
-	"windowAccountEnteredBodyUserUsersNum": "{num} subscribers",
+	"windowAccountEnteredBodyUserUsersNum": "{num, plural, one{{num} subscriber} other{{num} subscribers}}",
 	"@windowAccountEnteredBodyUserUsersNum": {
 		"placeholders": {
 			"num": {
@@ -450,7 +471,7 @@
 	},
 	"windowAccountEnteredBodyActionsSavedConnections": "Saved connections",
 	"windowAccountEnteredBodyActionsPublishedConnections": "Published connections",
-	"windowAccountEnteredBodyActionsExit": "Exit",
+	"windowAccountEnteredBodyActionsExit": "Log out",
 	"windowAccountEnteredBodyActionsDeleteAccount": "Delete account",
 	"windowAccountEnteredAction": "Done",
 
@@ -474,7 +495,7 @@
 	"windowWalletIncomeActionWithdraw": "Withdraw",
 	"windowWalletAction": "Done",
 
-	"menuControllerController_1": "Bypassing",
+	"menuControllerController_1": "Bypass",
 	"menuControllerController_2": "Platform",
 	"menuControllerController_3": "Exchange",
 	"menuControllerController_4": "Decentralization",

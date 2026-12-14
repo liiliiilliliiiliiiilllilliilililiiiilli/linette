@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/widgets/swiper/swiper.dart';
-import 'widgets/bypassing/bypassing.dart';
+import 'widgets/bypass/bypass.dart';
 import 'widgets/decentralization/decentralization.dart';
 import 'widgets/exchange/exchange.dart';
 import 'widgets/platform/platform.dart';
@@ -38,8 +38,8 @@ class Content extends HookWidget {
 
     final Widget section = switch (currentTab) {
 
-      ArsenalWindowTab.bypassing => const Bypassing (
-        key: ValueKey (ArsenalWindowTab.bypassing)
+      ArsenalWindowTab.bypass => const Bypass (
+        key: ValueKey (ArsenalWindowTab.bypass)
       ),
       ArsenalWindowTab.platform => const Platform (
         key: ValueKey (ArsenalWindowTab.platform)

@@ -19,7 +19,7 @@ class ArsenalWindow extends HookConsumerWidget {
 
 
   const ArsenalWindow ({
-    this.tab = ArsenalWindowTab.bypassing,
+    this.tab = ArsenalWindowTab.bypass,
     super.key
   });
 

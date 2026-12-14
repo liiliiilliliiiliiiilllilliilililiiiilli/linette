@@ -76,9 +76,9 @@ class Controller extends HookConsumerWidget {
                       children: [
                         Dot (
                           isActive: true,
-                          colorBorder: context.colors.controllerIndicatorBypassingBorder,
-                          colorBackActive: context.colors.controllerIndicatorBypassingActiveBack,
-                          colorBackNotActive: context.colors.controllerIndicatorBypassingNotActiveBack
+                          colorBorder: context.colors.controllerIndicatorBypassBorder,
+                          colorBackActive: context.colors.controllerIndicatorBypassActiveBack,
+                          colorBackNotActive: context.colors.controllerIndicatorBypassNotActiveBack
                         ),
                         Dot (
                           isActive: true,

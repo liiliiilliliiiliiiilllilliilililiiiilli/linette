@@ -47,7 +47,7 @@ class Controllers extends StatelessWidget {
         children: [
           Controller (
             context.texts.menuControllerController_1,
-            onPress: () => switchToArsenalWindow (ArsenalWindowTab.bypassing),
+            onPress: () => switchToArsenalWindow (ArsenalWindowTab.bypass),
             switchValue: true
           ),
           Controller (

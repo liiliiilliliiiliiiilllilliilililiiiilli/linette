@@ -174,9 +174,9 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color connectionsGraphBlockTitle;
   final Color controllerBack;
   final Color controllerBorder;
-  final Color controllerIndicatorBypassingActiveBack;
-  final Color controllerIndicatorBypassingBorder;
-  final Color controllerIndicatorBypassingNotActiveBack;
+  final Color controllerIndicatorBypassActiveBack;
+  final Color controllerIndicatorBypassBorder;
+  final Color controllerIndicatorBypassNotActiveBack;
   final Color controllerIndicatorDecentralizationActiveBack;
   final Color controllerIndicatorDecentralizationBorder;
   final Color controllerIndicatorDecentralizationNotActiveBack;
@@ -388,9 +388,9 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.connectionsGraphBlockTitle,
     required this.controllerBack,
     required this.controllerBorder,
-    required this.controllerIndicatorBypassingActiveBack,
-    required this.controllerIndicatorBypassingBorder,
-    required this.controllerIndicatorBypassingNotActiveBack,
+    required this.controllerIndicatorBypassActiveBack,
+    required this.controllerIndicatorBypassBorder,
+    required this.controllerIndicatorBypassNotActiveBack,
     required this.controllerIndicatorDecentralizationActiveBack,
     required this.controllerIndicatorDecentralizationBorder,
     required this.controllerIndicatorDecentralizationNotActiveBack,
@@ -603,9 +603,9 @@ class AppColors extends ThemeExtension <AppColors> {
     connectionsGraphBlockTitle: AppColorsPalette.cream,
     controllerBack: AppColorsPalette.transparent_2_grey_2,
     controllerBorder: AppColorsPalette.black,
-    controllerIndicatorBypassingActiveBack: AppColorsPalette.blue_3,
-    controllerIndicatorBypassingBorder: AppColorsPalette.blue_1,
-    controllerIndicatorBypassingNotActiveBack: AppColorsPalette.black,
+    controllerIndicatorBypassActiveBack: AppColorsPalette.blue_3,
+    controllerIndicatorBypassBorder: AppColorsPalette.blue_1,
+    controllerIndicatorBypassNotActiveBack: AppColorsPalette.black,
     controllerIndicatorDecentralizationActiveBack: AppColorsPalette.green_8,
     controllerIndicatorDecentralizationBorder: AppColorsPalette.green_1,
     controllerIndicatorDecentralizationNotActiveBack: AppColorsPalette.black,
@@ -817,9 +817,9 @@ class AppColors extends ThemeExtension <AppColors> {
     connectionsGraphBlockTitle: AppColorsPalette.black,
     controllerBack: AppColorsPalette.transparent_2_grey_3,
     controllerBorder: AppColorsPalette.grey_17,
-    controllerIndicatorBypassingActiveBack: AppColorsPalette.blue_3,
-    controllerIndicatorBypassingBorder: AppColorsPalette.blue_2,
-    controllerIndicatorBypassingNotActiveBack: AppColorsPalette.cream,
+    controllerIndicatorBypassActiveBack: AppColorsPalette.blue_3,
+    controllerIndicatorBypassBorder: AppColorsPalette.blue_2,
+    controllerIndicatorBypassNotActiveBack: AppColorsPalette.cream,
     controllerIndicatorDecentralizationActiveBack: AppColorsPalette.green_8,
     controllerIndicatorDecentralizationBorder: AppColorsPalette.green_4,
     controllerIndicatorDecentralizationNotActiveBack: AppColorsPalette.cream,
@@ -1032,9 +1032,9 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? connectionsGraphBlockTitle,
     Color? controllerBack,
     Color? controllerBorder,
-    Color? controllerIndicatorBypassingActiveBack,
-    Color? controllerIndicatorBypassingBorder,
-    Color? controllerIndicatorBypassingNotActiveBack,
+    Color? controllerIndicatorBypassActiveBack,
+    Color? controllerIndicatorBypassBorder,
+    Color? controllerIndicatorBypassNotActiveBack,
     Color? controllerIndicatorDecentralizationActiveBack,
     Color? controllerIndicatorDecentralizationBorder,
     Color? controllerIndicatorDecentralizationNotActiveBack,
@@ -1248,9 +1248,9 @@ class AppColors extends ThemeExtension <AppColors> {
         connectionsGraphBlockTitle: connectionsGraphBlockTitle ?? this.connectionsGraphBlockTitle,
         controllerBack: controllerBack ?? this.controllerBack,
         controllerBorder: controllerBorder ?? this.controllerBorder,
-        controllerIndicatorBypassingActiveBack: controllerIndicatorBypassingActiveBack ?? this.controllerIndicatorBypassingActiveBack,
-        controllerIndicatorBypassingBorder: controllerIndicatorBypassingBorder ?? this.controllerIndicatorBypassingBorder,
-        controllerIndicatorBypassingNotActiveBack: controllerIndicatorBypassingNotActiveBack ?? this.controllerIndicatorBypassingNotActiveBack,
+        controllerIndicatorBypassActiveBack: controllerIndicatorBypassActiveBack ?? this.controllerIndicatorBypassActiveBack,
+        controllerIndicatorBypassBorder: controllerIndicatorBypassBorder ?? this.controllerIndicatorBypassBorder,
+        controllerIndicatorBypassNotActiveBack: controllerIndicatorBypassNotActiveBack ?? this.controllerIndicatorBypassNotActiveBack,
         controllerIndicatorDecentralizationActiveBack: controllerIndicatorDecentralizationActiveBack ?? this.controllerIndicatorDecentralizationActiveBack,
         controllerIndicatorDecentralizationBorder: controllerIndicatorDecentralizationBorder ?? this.controllerIndicatorDecentralizationBorder,
         controllerIndicatorDecentralizationNotActiveBack: controllerIndicatorDecentralizationNotActiveBack ?? this.controllerIndicatorDecentralizationNotActiveBack,
@@ -1477,9 +1477,9 @@ class AppColors extends ThemeExtension <AppColors> {
         connectionsGraphBlockTitle: Color.lerp (connectionsGraphBlockTitle, other.connectionsGraphBlockTitle, t) ?? connectionsGraphBlockTitle,
         controllerBack: Color.lerp (controllerBack, other.controllerBack, t) ?? controllerBack,
         controllerBorder: Color.lerp (controllerBorder, other.controllerBorder, t) ?? controllerBorder,
-        controllerIndicatorBypassingActiveBack: Color.lerp (controllerIndicatorBypassingActiveBack, other.controllerIndicatorBypassingActiveBack, t) ?? controllerIndicatorBypassingActiveBack,
-        controllerIndicatorBypassingBorder: Color.lerp (controllerIndicatorBypassingBorder, other.controllerIndicatorBypassingBorder, t) ?? controllerIndicatorBypassingBorder,
-        controllerIndicatorBypassingNotActiveBack: Color.lerp (controllerIndicatorBypassingNotActiveBack, other.controllerIndicatorBypassingNotActiveBack, t) ?? controllerIndicatorBypassingNotActiveBack,
+        controllerIndicatorBypassActiveBack: Color.lerp (controllerIndicatorBypassActiveBack, other.controllerIndicatorBypassActiveBack, t) ?? controllerIndicatorBypassActiveBack,
+        controllerIndicatorBypassBorder: Color.lerp (controllerIndicatorBypassBorder, other.controllerIndicatorBypassBorder, t) ?? controllerIndicatorBypassBorder,
+        controllerIndicatorBypassNotActiveBack: Color.lerp (controllerIndicatorBypassNotActiveBack, other.controllerIndicatorBypassNotActiveBack, t) ?? controllerIndicatorBypassNotActiveBack,
         controllerIndicatorDecentralizationActiveBack: Color.lerp (controllerIndicatorDecentralizationActiveBack, other.controllerIndicatorDecentralizationActiveBack, t) ?? controllerIndicatorDecentralizationActiveBack,
         controllerIndicatorDecentralizationBorder: Color.lerp (controllerIndicatorDecentralizationBorder, other.controllerIndicatorDecentralizationBorder, t) ?? controllerIndicatorDecentralizationBorder,
         controllerIndicatorDecentralizationNotActiveBack: Color.lerp (controllerIndicatorDecentralizationNotActiveBack, other.controllerIndicatorDecentralizationNotActiveBack, t) ?? controllerIndicatorDecentralizationNotActiveBack,

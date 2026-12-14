@@ -51,7 +51,7 @@ class HeaderScrolling extends ConsumerWidget {
         contextRoot,
         container,
         window: const ArsenalWindow (
-          tab: ArsenalWindowTab.bypassing
+          tab: ArsenalWindowTab.bypass
         )
       );
 

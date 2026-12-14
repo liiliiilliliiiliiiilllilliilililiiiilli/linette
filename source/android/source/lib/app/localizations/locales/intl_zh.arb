@@ -7,7 +7,7 @@
 	"pageWelcomeBodyTopTitleDot": "•",
 	"pageWelcomeBodyTopSubtitle": "拯救世界的计划",
 	"pageWelcomeBodyCenter": "1）绕过限制\n\n2）帮助他人\n\n3）获得金钱",
-	"pageWelcomeBodyBottomGo": "我们走吧！",
+	"pageWelcomeBodyBottomGo": "开始吧！",
 	"pageWelcomeBodyBottomChangeLanguage": "更改语言",
 
 	"pageHomeAppBar": "Linette",
@@ -23,9 +23,9 @@
 	"pageHomeDrawerTop": "选项",
 	"pageHomeDrawerCenterLanguage": "语言",
 	"pageHomeDrawerCenterFeedback": "反馈",
-	"pageHomeDrawerCenterArsenal": "兵工厂",
+	"pageHomeDrawerCenterArsenal": "武器库",
 	"pageHomeDrawerCenterNet": "网络参数",
-	"pageHomeDrawerCenterAccout": "帐户",
+	"pageHomeDrawerCenterAccout": "账户",
 	"pageHomeDrawerCenterWallet": "钱包",
 	"pageHomeDrawerBottom": "应用启动时启动系统",
 
@@ -42,7 +42,7 @@
 	"pageControlBodyArsenalBlocksDecentralizationStata_2_Name": "稳定性：",
 	"pageControlBodyArsenalBlocksDecentralizationStata_2_Value": "71%",
 	"pageControlBodyArsenalBlocksDecentralizationGraph": "[图表]",
-	"pageControlBodyArsenalBlocksSpamTitle": "RKN 垃圾信息",
+	"pageControlBodyArsenalBlocksSpamTitle": "RKN 邮件群发",
 	"pageControlBodyArsenalBlocksSpamStata_1_Name": "参与者：",
 	"pageControlBodyArsenalBlocksSpamStata_1_Value": "50.3k",
 	"pageControlBodyArsenalBlocksSpamStata_2_Name": "总攻击次数：",
@@ -53,15 +53,29 @@
 	"pageControlBodyConnectionsBlocksSavedStata_1_Value": "74%",
 	"pageControlBodyConnectionsBlocksSavedStata_2_Name": "已更新：",
 	"pageControlBodyConnectionsBlocksSavedStata_2_Value": "3天前",
-	"pageControlBodyConnectionsBlocksSavedValue": "42",
+	"pageControlBodyConnectionsBlocksSavedValue": "{num}",
+	"@pageControlBodyConnectionsBlocksSavedValue": {
+		"placeholders": {
+			"num": {
+				"type": "int"
+			}
+		}
+	},
 	"pageControlBodyConnectionsBlocksPublishedTitle": "已发布的连接",
 	"pageControlBodyConnectionsBlocksPublishedStata_1_Name": "可用：",
 	"pageControlBodyConnectionsBlocksPublishedStata_1_Value": "51%",
-	"pageControlBodyConnectionsBlocksPublishedStata_2_Name": "用户：",
+	"pageControlBodyConnectionsBlocksPublishedStata_2_Name": "订阅者：",
 	"pageControlBodyConnectionsBlocksPublishedStata_2_Value": "127",
-	"pageControlBodyConnectionsBlocksPublishedValue": "17",
+	"pageControlBodyConnectionsBlocksPublishedValue": "{num}",
+	"@pageControlBodyConnectionsBlocksPublishedValue": {
+		"placeholders": {
+			"num": {
+				"type": "int"
+			}
+		}
+	},
 	"pageControlBodySearchHint": "搜索",
-	"pageControlBodySearchFilterOptionsVariantDefault": "不",
+	"pageControlBodySearchFilterOptionsVariantDefault": "无",
 	"pageControlBodySearchFilterOptions_1": "地区",
 	"pageControlBodySearchFilterOptions_1_Variant_1": "荷兰",
 	"pageControlBodySearchFilterOptions_1_Variant_2": "芬兰",
@@ -104,7 +118,14 @@
 	"pageResultsBodySearchFilterOptions_4_Variant_1": "< 5₽",
 	"pageResultsBodySearchFilterOptions_4_Variant_2": "< 15₽",
 	"pageResultsBodySearchFilterOptions_4_Variant_3": "< 25₽",
-	"pageResultsBodyLiner": "191 台服务器在线",
+	"pageResultsBodyLiner": "{num} 台服务器在线",
+	"@pageResultsBodyLiner": {
+		"placeholders": {
+			"num": {
+				"type": "int"
+			}
+		}
+	},
 	"pageResultsBodyConnectionGroupsAction": "更多 ({num})",
 	"@pageResultsBodyConnectionGroupsAction": {
 		"placeholders": {
@@ -132,7 +153,7 @@
 	"pageResultsBodyConnectionGroups_2_Connection_2_Country": "德国",
 	"pageResultsBodyConnectionGroups_2_Connection_2_Parameters": "101毫秒 / ~3小时",
 	"pageResultsBodyConnectionGroups_2_Connection_2_Price": "1 条广告 / 15 ₽",
-	"pageResultsFloatingActionButton_1": "顶部",
+	"pageResultsFloatingActionButton_1": "回到顶部",
 	"pageResultsFloatingActionButton_2": "返回",
 
 	"pageSavedAppBar": "已保存",
@@ -143,7 +164,7 @@
 	"pageSavedBodyStats_2_Value": "21 / 42 (51%)",
 	"pageSavedBodyStats_3_Name": "最后更新：",
 	"pageSavedBodyStats_3_Value": "3天前",
-	"pageSavedBodyAction": "分流与连接设置",
+	"pageSavedBodyAction": "绕过与连接设置",
 	"pageSavedBodyLiner": "{num} 个服务器",
 	"@pageSavedBodyLiner": {
 		"placeholders": {
@@ -153,9 +174,9 @@
 		}
 	},
 	"pageSavedBodyListActionLeft": "选择",
-	"pageSavedBodyListActionLeftActive": "消除",
+	"pageSavedBodyListActionLeftActive": "取消",
 	"pageSavedBodyListActionRight": "全部删除",
-	"pageSavedBodyListActionRightActive": "删除（{num}）",
+	"pageSavedBodyListActionRightActive": "删除 ({num})",
 	"@pageSavedBodyListActionRightActive": {
 		"placeholders": {
 			"num": {
@@ -167,10 +188,10 @@
 	"pageSavedBodyConnectionGroups_1_UserSubscribers": "75 位订阅者",
 	"pageSavedBodyConnectionGroups_1_Connection_1_Country": "荷兰",
 	"pageSavedBodyConnectionGroups_1_Connection_1_Parameters": "14毫秒 / ~5小时",
-	"pageSavedBodyConnectionGroups_1_Connection_1_Price": "3 次广告 / 29₽",
+	"pageSavedBodyConnectionGroups_1_Connection_1_Price": "3 条广告 / 29₽",
 	"pageSavedBodyConnectionGroups_1_Connection_2_Country": "芬兰",
 	"pageSavedBodyConnectionGroups_1_Connection_2_Parameters": "128毫秒 / ~3小时",
-	"pageSavedBodyConnectionGroups_1_Connection_2_Price": "1 次广告 / 15 ₽",
+	"pageSavedBodyConnectionGroups_1_Connection_2_Price": "1 条广告 / 15 ₽",
 	"pageSavedBodyConnectionGroups_1_Connection_3_Country": "德国",
 	"pageSavedBodyConnectionGroups_1_Connection_3_Parameters": "209毫秒 / 4分钟",
 	"pageSavedBodyConnectionGroups_1_Connection_3_Price": "免费",
@@ -178,11 +199,11 @@
 	"pageSavedBodyConnectionGroups_2_UserSubscribers": "127 位订阅者",
 	"pageSavedBodyConnectionGroups_2_Connection_1_Country": "德国",
 	"pageSavedBodyConnectionGroups_2_Connection_1_Parameters": "25毫秒 / ~2小时",
-	"pageSavedBodyConnectionGroups_2_Connection_1_Price": "2 次广告 / 25₽",
+	"pageSavedBodyConnectionGroups_2_Connection_1_Price": "2 条广告 / 25₽",
 	"pageSavedBodyConnectionGroups_2_Connection_2_Country": "德国",
 	"pageSavedBodyConnectionGroups_2_Connection_2_Parameters": "101毫秒 / ~3小时",
-	"pageSavedBodyConnectionGroups_2_Connection_2_Price": "1 次广告 / 15 ₽",
-	"pageSavedFloatingActionButton_1": "顶部",
+	"pageSavedBodyConnectionGroups_2_Connection_2_Price": "1 条广告 / 15 ₽",
+	"pageSavedFloatingActionButton_1": "回到顶部",
 	"pageSavedFloatingActionButton_2": "返回",
 
 	"pagePublishedAppBar": "已发布",
@@ -195,7 +216,7 @@
 	"pagePublishedBodyStats_2_Value": "15 / 17 (95%)",
 	"pagePublishedBodyStats_3_Name": "地区可用性：",
 	"pagePublishedBodyStats_3_Value": "191 / 298 (81%)",
-	"pagePublishedBodyStats_4_Name": "用户：",
+	"pagePublishedBodyStats_4_Name": "订阅者：",
 	"pagePublishedBodyStats_4_Value": "127",
 	"pagePublishedBodyStats_5_Name": "最后更新：",
 	"pagePublishedBodyStats_5_Value": "3天前",
@@ -221,14 +242,14 @@
 	},
 	"pagePublishedBodyConnectionsGroupOwnConnection_1_Country": "荷兰",
 	"pagePublishedBodyConnectionsGroupOwnConnection_1_Parameters": "14毫秒 / ~5小时",
-	"pagePublishedBodyConnectionsGroupOwnConnection_1_Price": "3个广告 / 29₽",
+	"pagePublishedBodyConnectionsGroupOwnConnection_1_Price": "3 条广告 / 29₽",
 	"pagePublishedBodyConnectionsGroupOwnConnection_2_Country": "芬兰",
 	"pagePublishedBodyConnectionsGroupOwnConnection_2_Parameters": "128毫秒 / ~3小时",
-	"pagePublishedBodyConnectionsGroupOwnConnection_2_Price": "1个广告 / 15 ₽",
+	"pagePublishedBodyConnectionsGroupOwnConnection_2_Price": "1 条广告 / 15 ₽",
 	"pagePublishedBodyConnectionsGroupOwnConnection_3_Country": "德国",
 	"pagePublishedBodyConnectionsGroupOwnConnection_3_Parameters": "209毫秒 / 4分钟",
 	"pagePublishedBodyConnectionsGroupOwnConnection_3_Price": "免费",
-	"pagePublishedFloatingActionButton_1": "置顶",
+	"pagePublishedFloatingActionButton_1": "回到顶部",
 	"pagePublishedFloatingActionButton_2": "返回",
 
 	"pageExchangeAppBar": "交换",
@@ -236,7 +257,7 @@
 	"pageExchangeBodyArsenalGraphBlockGraph": "[图表]",
 	"pageExchangeBodyArsenalGraphBlockStata_1_Name": "参与者：",
 	"pageExchangeBodyArsenalGraphBlockStata_1_Value": "371k",
-	"pageExchangeBodyArsenalGraphBlockStata_2_Name": "同伴稳定性：",
+	"pageExchangeBodyArsenalGraphBlockStata_2_Name": "节点稳定性：",
 	"pageExchangeBodyArsenalGraphBlockStata_2_Value": "83%",
 	"pageExchangeBodyHint": "应用可以连接到分布式网络，以分享和接收用于绕过限制、更新和协调的数据。这在平台服务器遭受攻击或仅区域内网络可用时非常有帮助。",
 	"pageExchangeBodyAction": "交换功能设置",
@@ -251,7 +272,7 @@
 	"pageDecentralizationBodyHint": "在完全没有互联网连接的情况下构建去中心化互联网网络。如果您已连接到去中心化网络，且其中某个远程成员拥有自由互联网的访问权限，您就可以通过该中间节点接入互联网，包括更新应用数据。",
 	"pageDecentralizationBodyAction": "去中心化功能设置",
 
-	"pageSpamAppBar": "群发",
+	"pageSpamAppBar": "邮件群发",
 	"pageSpamBodyArsenalGraphBlockTitle": "发送活跃度",
 	"pageSpamBodyArsenalGraphBlockGraph": "[图表]",
 	"pageSpamBodyArsenalGraphBlockStata_1_Name": "参与者：",
@@ -312,7 +333,7 @@
 	"windowPublicationBodyAction_2_1_1": "1 次 / 天",
 	"windowPublicationBodyAction_2_1_2": "2 次 / 天",
 	"windowPublicationBodyAction_2_1_3": "3 次 / 天",
-	"windowPublicationBodyAction_2_2": "费用",
+	"windowPublicationBodyAction_2_2": "资金",
 	"windowPublicationBodyAction_2_2_1": "10₽ / 天",
 	"windowPublicationBodyAction_2_2_2": "25₽ / 天",
 	"windowPublicationBodyAction_2_2_3": "50₽ / 天",
@@ -332,22 +353,22 @@
 	"windowFeedbackBody_1": "服务新闻发布在 ",
 	"windowFeedbackBody_2": "官方Telegram频道",
 	"windowFeedbackBody_2_Link": "https://t.me/LinetteTelegramChannel",
-	"windowFeedbackBody_3": ".",
+	"windowFeedbackBody_3": "。",
 	"windowFeedbackAction": "确定",
 
 	"windowArsenalTitle": "应用程序的武器库",
-	"windowArsenalBodyTabsBypassing": "绕过",
+	"windowArsenalBodyTabsBypass": "绕过",
 	"windowArsenalBodyTabsDecentralization": "去中心化",
 	"windowArsenalBodyTabsExchange": "数据交换",
 	"windowArsenalBodyTabsPlatform": "平台",
 	"windowArsenalBodyTabsSpam": "邮件群发",
-	"windowArsenalBodySectionsBypassingTitle": "绕过",
-	"windowArsenalBodySectionsBypassingInstruction": "使用平台时，服务器连接信息会保存在设备的本地存储中。该存储可以导出或导入为单个文件。您也可以通过输入目标服务器信息手动添加配置。\n\n绕过功能会利用已保存的连接来突破网络封锁。如果没有可用的配置，您可以从平台获取新的连接。",
-	"windowArsenalBodySectionsBypassingAction_1": "查看和编辑已保存的连接",
-	"windowArsenalBodySectionsBypassingAction_2": "导入连接",
-	"windowArsenalBodySectionsBypassingAction_3": "导出连接",
-	"windowArsenalBodySectionsBypassingAction_4": "自动删除低质量连接",
-	"windowArsenalBodySectionsBypassingAction_5": "应用启动时启动系统",
+	"windowArsenalBodySectionsBypassTitle": "绕过",
+	"windowArsenalBodySectionsBypassInstruction": "使用平台时，服务器连接信息会保存在设备的本地存储中。该存储可以导出或导入为单个文件。您也可以通过输入目标服务器信息手动添加配置。\n\n绕过功能会利用已保存的连接来突破网络封锁。如果没有可用的配置，您可以从平台获取新的连接。",
+	"windowArsenalBodySectionsBypassAction_1": "查看和编辑已保存的连接",
+	"windowArsenalBodySectionsBypassAction_2": "导入连接",
+	"windowArsenalBodySectionsBypassAction_3": "导出连接",
+	"windowArsenalBodySectionsBypassAction_4": "自动删除低质量连接",
+	"windowArsenalBodySectionsBypassAction_5": "应用启动时启动系统",
 	"windowArsenalBodySectionsDecentralizationTitle": "去中心化",
 	"windowArsenalBodySectionsDecentralizationInstruction": "在完全断网的情况下创建去中心化网络。如果您已接入此网络，且网络中的某个远程节点可以访问自由互联网，您就可以通过该节点中转流量，包括更新应用数据。",
 	"windowArsenalBodySectionsExchangeTitle": "数据交换",
@@ -376,7 +397,7 @@
 	"windowNetBodyParametersBlock_1_Parameter_3_Stata": "电信运营商：",
 	"windowNetBodyParametersBlock_1_Parameter_3_Value": "Megafon",
 	"windowNetBodyParametersBlock_1_Parameter_4_Stata": "互联网接入：",
-	"windowNetBodyParametersBlock_1_Parameter_4_Value": "有通道",
+	"windowNetBodyParametersBlock_1_Parameter_4_Value": "可访问",
 	"windowNetBodyParametersBlock_2_Title": "Wi-Fi 网络设置",
 	"windowNetBodyParametersBlock_2_Parameter_1_Stata": "SSID：",
 	"windowNetBodyParametersBlock_2_Parameter_1_Value": "TP-Link_S25",
@@ -384,7 +405,7 @@
 	"windowNetBodyParametersBlock_2_Parameter_2_Value": "98:BD:80:84:D5:D2",
 	"windowNetBodyParametersBlock_2_Parameter_3_Stata": "频率范围：",
 	"windowNetBodyParametersBlock_2_Parameter_3_Value": "2.4 GHz",
-	"windowNetBodyParametersBlock_2_Parameter_4_Stata": "网络频道号：",
+	"windowNetBodyParametersBlock_2_Parameter_4_Stata": "信道编号：",
 	"windowNetBodyParametersBlock_2_Parameter_4_Value": "21",
 	"windowNetBodyParametersBlock_2_Parameter_5_Stata": "RSSI：",
 	"windowNetBodyParametersBlock_2_Parameter_5_Value": "95%",
@@ -410,9 +431,9 @@
 	"windowNetBodyParametersBlock_4_Parameter_2_Value": "DoH 已启用",
 	"windowNetBodyParametersBlock_4_Parameter_3_Stata": "DNS提供商：",
 	"windowNetBodyParametersBlock_4_Parameter_3_Value": "Google DNS",
-	"windowNetBodyParametersBlock_5_Title": "旁路和限制控制",
+	"windowNetBodyParametersBlock_5_Title": "绕过与限制控制",
 	"windowNetBodyParametersBlock_5_Parameter_1_Stata": "VPN连接状态：",
-	"windowNetBodyParametersBlock_5_Parameter_1_Value": "积极地",
+	"windowNetBodyParametersBlock_5_Parameter_1_Value": "已启用",
 	"windowNetBodyParametersBlock_5_Parameter_2_Stata": "VPN接口名称：",
 	"windowNetBodyParametersBlock_5_Parameter_2_Value": "tun0",
 	"windowNetBodyParametersBlock_5_Parameter_3_Stata": "系统代理：",
@@ -430,15 +451,15 @@
 	"windowNetBodyParametersBlock_6_Parameter_3_Value": "1500",
 	"windowNetAction": "确定",
 
-	"windowAccountNotEnteredTitle": "帐户",
+	"windowAccountNotEnteredTitle": "账户",
 	"windowAccountNotEnteredBodyTitle": "登录/注册",
 	"windowAccountNotEnteredBodyTextFieldLogin": "登录",
 	"windowAccountNotEnteredBodyTextFieldPassword": "密码",
 	"windowAccountNotEnteredBodyHint_1": "或者",
 	"windowAccountNotEnteredBodyHint_2": "使用 Google 登录",
-	"windowAccountNotEnteredAction": "下一个",
+	"windowAccountNotEnteredAction": "下一步",
 
-	"windowAccountEnteredTitle": "帐户",
+	"windowAccountEnteredTitle": "账户",
 	"windowAccountEnteredBodyUserName": "@nyan_cat",
 	"windowAccountEnteredBodyUserUsersNum": "{num} 位订阅者",
 	"@windowAccountEnteredBodyUserUsersNum": {
@@ -450,9 +471,9 @@
 	},
 	"windowAccountEnteredBodyActionsSavedConnections": "已保存的连接",
 	"windowAccountEnteredBodyActionsPublishedConnections": "已发布的连接",
-	"windowAccountEnteredBodyActionsExit": "出口",
-	"windowAccountEnteredBodyActionsDeleteAccount": "删除帐户",
-	"windowAccountEnteredAction": "准备好",
+	"windowAccountEnteredBodyActionsExit": "退出登录",
+	"windowAccountEnteredBodyActionsDeleteAccount": "删除账户",
+	"windowAccountEnteredAction": "完成",
 
 	"windowWalletTitle": "钱包",
 	"windowWalletBalanceTitle": "余额",
@@ -478,7 +499,7 @@
 	"menuControllerController_2": "平台",
 	"menuControllerController_3": "交换",
 	"menuControllerController_4": "去中心化",
-	"menuControllerController_5": "垃圾信息",
+	"menuControllerController_5": "邮件群发",
 	"menuControllerHint": "彩色指示灯显示应用模式的运行状态。",
 
 	"menuActionsUser": "搜索",

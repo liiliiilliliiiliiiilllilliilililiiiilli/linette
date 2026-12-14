@@ -20,19 +20,25 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'zh';
 
-  static String m0(num) => "${num} 个服务器";
+  static String m0(num) => "${num}";
 
-  static String m1(num) => "删除 (${num})";
+  static String m1(num) => "${num}";
 
-  static String m2(num) => "更多 (${num})";
+  static String m2(num) => "${num} 个服务器";
 
-  static String m3(num) => "${num} 个服务器";
+  static String m3(num) => "删除 (${num})";
 
-  static String m4(num) => "删除（${num}）";
+  static String m4(num) => "更多 (${num})";
 
-  static String m5(num) => "${num} 位订阅者";
+  static String m5(num) => "${num} 台服务器在线";
 
-  static String m6(num) => "将从存储中删除多个连接（${num}个）。";
+  static String m6(num) => "${num} 个服务器";
+
+  static String m7(num) => "删除 (${num})";
+
+  static String m8(num) => "${num} 位订阅者";
+
+  static String m9(num) => "将从存储中删除多个连接（${num}个）。";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -44,7 +50,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "menuControllerController_2": MessageLookupByLibrary.simpleMessage("平台"),
     "menuControllerController_3": MessageLookupByLibrary.simpleMessage("交换"),
     "menuControllerController_4": MessageLookupByLibrary.simpleMessage("去中心化"),
-    "menuControllerController_5": MessageLookupByLibrary.simpleMessage("垃圾信息"),
+    "menuControllerController_5": MessageLookupByLibrary.simpleMessage("邮件群发"),
     "menuControllerHint": MessageLookupByLibrary.simpleMessage(
       "彩色指示灯显示应用模式的运行状态。",
     ),
@@ -84,19 +90,18 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageControlBodyArsenalBlocksSpamStata_2_Value":
         MessageLookupByLibrary.simpleMessage("448"),
     "pageControlBodyArsenalBlocksSpamTitle":
-        MessageLookupByLibrary.simpleMessage("RKN 垃圾信息"),
+        MessageLookupByLibrary.simpleMessage("RKN 邮件群发"),
     "pageControlBodyConnectionsBlocksPublishedStata_1_Name":
         MessageLookupByLibrary.simpleMessage("可用："),
     "pageControlBodyConnectionsBlocksPublishedStata_1_Value":
         MessageLookupByLibrary.simpleMessage("51%"),
     "pageControlBodyConnectionsBlocksPublishedStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("用户："),
+        MessageLookupByLibrary.simpleMessage("订阅者："),
     "pageControlBodyConnectionsBlocksPublishedStata_2_Value":
         MessageLookupByLibrary.simpleMessage("127"),
     "pageControlBodyConnectionsBlocksPublishedTitle":
         MessageLookupByLibrary.simpleMessage("已发布的连接"),
-    "pageControlBodyConnectionsBlocksPublishedValue":
-        MessageLookupByLibrary.simpleMessage("17"),
+    "pageControlBodyConnectionsBlocksPublishedValue": m0,
     "pageControlBodyConnectionsBlocksSavedStata_1_Name":
         MessageLookupByLibrary.simpleMessage("可用："),
     "pageControlBodyConnectionsBlocksSavedStata_1_Value":
@@ -107,10 +112,9 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("3天前"),
     "pageControlBodyConnectionsBlocksSavedTitle":
         MessageLookupByLibrary.simpleMessage("已保存的连接"),
-    "pageControlBodyConnectionsBlocksSavedValue":
-        MessageLookupByLibrary.simpleMessage("42"),
+    "pageControlBodyConnectionsBlocksSavedValue": m1,
     "pageControlBodySearchFilterOptionsVariantDefault":
-        MessageLookupByLibrary.simpleMessage("不"),
+        MessageLookupByLibrary.simpleMessage("无"),
     "pageControlBodySearchFilterOptions_1":
         MessageLookupByLibrary.simpleMessage("地区"),
     "pageControlBodySearchFilterOptions_1_Variant_1":
@@ -187,7 +191,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageExchangeBodyArsenalGraphBlockStata_1_Value":
         MessageLookupByLibrary.simpleMessage("371k"),
     "pageExchangeBodyArsenalGraphBlockStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("同伴稳定性："),
+        MessageLookupByLibrary.simpleMessage("节点稳定性："),
     "pageExchangeBodyArsenalGraphBlockStata_2_Value":
         MessageLookupByLibrary.simpleMessage("83%"),
     "pageExchangeBodyArsenalGraphBlockTitle":
@@ -218,8 +222,8 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pageHomeBodyTop": MessageLookupByLibrary.simpleMessage("连接未受保护"),
     "pageHomeDrawerBottom": MessageLookupByLibrary.simpleMessage("应用启动时启动系统"),
-    "pageHomeDrawerCenterAccout": MessageLookupByLibrary.simpleMessage("帐户"),
-    "pageHomeDrawerCenterArsenal": MessageLookupByLibrary.simpleMessage("兵工厂"),
+    "pageHomeDrawerCenterAccout": MessageLookupByLibrary.simpleMessage("账户"),
+    "pageHomeDrawerCenterArsenal": MessageLookupByLibrary.simpleMessage("武器库"),
     "pageHomeDrawerCenterFeedback": MessageLookupByLibrary.simpleMessage("反馈"),
     "pageHomeDrawerCenterLanguage": MessageLookupByLibrary.simpleMessage("语言"),
     "pageHomeDrawerCenterNet": MessageLookupByLibrary.simpleMessage("网络参数"),
@@ -236,13 +240,13 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyConnectionsGroupOwnConnection_1_Parameters":
         MessageLookupByLibrary.simpleMessage("14毫秒 / ~5小时"),
     "pagePublishedBodyConnectionsGroupOwnConnection_1_Price":
-        MessageLookupByLibrary.simpleMessage("3个广告 / 29₽"),
+        MessageLookupByLibrary.simpleMessage("3 条广告 / 29₽"),
     "pagePublishedBodyConnectionsGroupOwnConnection_2_Country":
         MessageLookupByLibrary.simpleMessage("芬兰"),
     "pagePublishedBodyConnectionsGroupOwnConnection_2_Parameters":
         MessageLookupByLibrary.simpleMessage("128毫秒 / ~3小时"),
     "pagePublishedBodyConnectionsGroupOwnConnection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1个广告 / 15 ₽"),
+        MessageLookupByLibrary.simpleMessage("1 条广告 / 15 ₽"),
     "pagePublishedBodyConnectionsGroupOwnConnection_3_Country":
         MessageLookupByLibrary.simpleMessage("德国"),
     "pagePublishedBodyConnectionsGroupOwnConnection_3_Parameters":
@@ -252,7 +256,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyHint": MessageLookupByLibrary.simpleMessage(
       "已发布的连接将对所有平台用户开放。其使用受地区可用性、价格和连接稳定性的影响。",
     ),
-    "pagePublishedBodyLiner": m0,
+    "pagePublishedBodyLiner": m2,
     "pagePublishedBodyListActionLeft": MessageLookupByLibrary.simpleMessage(
       "选择",
     ),
@@ -261,7 +265,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
       "全部删除",
     ),
-    "pagePublishedBodyListActionRightActive": m1,
+    "pagePublishedBodyListActionRightActive": m3,
     "pagePublishedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
       "可用：",
     ),
@@ -281,7 +285,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "191 / 298 (81%)",
     ),
     "pagePublishedBodyStats_4_Name": MessageLookupByLibrary.simpleMessage(
-      "用户：",
+      "订阅者：",
     ),
     "pagePublishedBodyStats_4_Value": MessageLookupByLibrary.simpleMessage(
       "127",
@@ -293,13 +297,13 @@ class MessageLookup extends MessageLookupByLibrary {
       "3天前",
     ),
     "pagePublishedFloatingActionButton_1": MessageLookupByLibrary.simpleMessage(
-      "置顶",
+      "回到顶部",
     ),
     "pagePublishedFloatingActionButton_2": MessageLookupByLibrary.simpleMessage(
       "返回",
     ),
     "pageResultsAppBar": MessageLookupByLibrary.simpleMessage("结果"),
-    "pageResultsBodyConnectionGroupsAction": m2,
+    "pageResultsBodyConnectionGroupsAction": m4,
     "pageResultsBodyConnectionGroups_1_Connection_1_Country":
         MessageLookupByLibrary.simpleMessage("荷兰"),
     "pageResultsBodyConnectionGroups_1_Connection_1_Parameters":
@@ -338,7 +342,7 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("@nyan_cat"),
     "pageResultsBodyConnectionGroups_2_UserSubscribers":
         MessageLookupByLibrary.simpleMessage("127 位订阅者"),
-    "pageResultsBodyLiner": MessageLookupByLibrary.simpleMessage("191 台服务器在线"),
+    "pageResultsBodyLiner": m5,
     "pageResultsBodySearchFilterOptionsVariantDefault":
         MessageLookupByLibrary.simpleMessage("无"),
     "pageResultsBodySearchFilterOptions_1":
@@ -378,25 +382,25 @@ class MessageLookup extends MessageLookupByLibrary {
       "荷兰 tropic_rain",
     ),
     "pageResultsFloatingActionButton_1": MessageLookupByLibrary.simpleMessage(
-      "顶部",
+      "回到顶部",
     ),
     "pageResultsFloatingActionButton_2": MessageLookupByLibrary.simpleMessage(
       "返回",
     ),
     "pageSavedAppBar": MessageLookupByLibrary.simpleMessage("已保存"),
-    "pageSavedBodyAction": MessageLookupByLibrary.simpleMessage("分流与连接设置"),
+    "pageSavedBodyAction": MessageLookupByLibrary.simpleMessage("绕过与连接设置"),
     "pageSavedBodyConnectionGroups_1_Connection_1_Country":
         MessageLookupByLibrary.simpleMessage("荷兰"),
     "pageSavedBodyConnectionGroups_1_Connection_1_Parameters":
         MessageLookupByLibrary.simpleMessage("14毫秒 / ~5小时"),
     "pageSavedBodyConnectionGroups_1_Connection_1_Price":
-        MessageLookupByLibrary.simpleMessage("3 次广告 / 29₽"),
+        MessageLookupByLibrary.simpleMessage("3 条广告 / 29₽"),
     "pageSavedBodyConnectionGroups_1_Connection_2_Country":
         MessageLookupByLibrary.simpleMessage("芬兰"),
     "pageSavedBodyConnectionGroups_1_Connection_2_Parameters":
         MessageLookupByLibrary.simpleMessage("128毫秒 / ~3小时"),
     "pageSavedBodyConnectionGroups_1_Connection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 次广告 / 15 ₽"),
+        MessageLookupByLibrary.simpleMessage("1 条广告 / 15 ₽"),
     "pageSavedBodyConnectionGroups_1_Connection_3_Country":
         MessageLookupByLibrary.simpleMessage("德国"),
     "pageSavedBodyConnectionGroups_1_Connection_3_Parameters":
@@ -412,13 +416,13 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyConnectionGroups_2_Connection_1_Parameters":
         MessageLookupByLibrary.simpleMessage("25毫秒 / ~2小时"),
     "pageSavedBodyConnectionGroups_2_Connection_1_Price":
-        MessageLookupByLibrary.simpleMessage("2 次广告 / 25₽"),
+        MessageLookupByLibrary.simpleMessage("2 条广告 / 25₽"),
     "pageSavedBodyConnectionGroups_2_Connection_2_Country":
         MessageLookupByLibrary.simpleMessage("德国"),
     "pageSavedBodyConnectionGroups_2_Connection_2_Parameters":
         MessageLookupByLibrary.simpleMessage("101毫秒 / ~3小时"),
     "pageSavedBodyConnectionGroups_2_Connection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 次广告 / 15 ₽"),
+        MessageLookupByLibrary.simpleMessage("1 条广告 / 15 ₽"),
     "pageSavedBodyConnectionGroups_2_UserName":
         MessageLookupByLibrary.simpleMessage("@nyan_cat"),
     "pageSavedBodyConnectionGroups_2_UserSubscribers":
@@ -426,15 +430,15 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyHint": MessageLookupByLibrary.simpleMessage(
       "使用该平台时，服务器连接会保存在设备的本地存储中。存储内容可作为单个文件导出和导入。您也可以通过输入目标服务器信息手动配置。",
     ),
-    "pageSavedBodyLiner": m3,
+    "pageSavedBodyLiner": m6,
     "pageSavedBodyListActionLeft": MessageLookupByLibrary.simpleMessage("选择"),
     "pageSavedBodyListActionLeftActive": MessageLookupByLibrary.simpleMessage(
-      "消除",
+      "取消",
     ),
     "pageSavedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
       "全部删除",
     ),
-    "pageSavedBodyListActionRightActive": m4,
+    "pageSavedBodyListActionRightActive": m7,
     "pageSavedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage("可用："),
     "pageSavedBodyStats_1_Value": MessageLookupByLibrary.simpleMessage(
       "32 / 42 (74%)",
@@ -446,12 +450,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyStats_3_Name": MessageLookupByLibrary.simpleMessage("最后更新："),
     "pageSavedBodyStats_3_Value": MessageLookupByLibrary.simpleMessage("3天前"),
     "pageSavedFloatingActionButton_1": MessageLookupByLibrary.simpleMessage(
-      "顶部",
+      "回到顶部",
     ),
     "pageSavedFloatingActionButton_2": MessageLookupByLibrary.simpleMessage(
       "返回",
     ),
-    "pageSpamAppBar": MessageLookupByLibrary.simpleMessage("群发"),
+    "pageSpamAppBar": MessageLookupByLibrary.simpleMessage("邮件群发"),
     "pageSpamBodyAction": MessageLookupByLibrary.simpleMessage("群发功能设置"),
     "pageSpamBodyArsenalGraphBlockGraph": MessageLookupByLibrary.simpleMessage(
       "[图表]",
@@ -481,7 +485,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageWelcomeBodyBottomChangeLanguage": MessageLookupByLibrary.simpleMessage(
       "更改语言",
     ),
-    "pageWelcomeBodyBottomGo": MessageLookupByLibrary.simpleMessage("我们走吧！"),
+    "pageWelcomeBodyBottomGo": MessageLookupByLibrary.simpleMessage("开始吧！"),
     "pageWelcomeBodyCenter": MessageLookupByLibrary.simpleMessage(
       "1）绕过限制\n\n2）帮助他人\n\n3）获得金钱",
     ),
@@ -492,11 +496,11 @@ class MessageLookup extends MessageLookupByLibrary {
       " Linette ",
     ),
     "pageWelcomeBodyTopTitleDot": MessageLookupByLibrary.simpleMessage("•"),
-    "windowAccountEnteredAction": MessageLookupByLibrary.simpleMessage("准备好"),
+    "windowAccountEnteredAction": MessageLookupByLibrary.simpleMessage("完成"),
     "windowAccountEnteredBodyActionsDeleteAccount":
-        MessageLookupByLibrary.simpleMessage("删除帐户"),
+        MessageLookupByLibrary.simpleMessage("删除账户"),
     "windowAccountEnteredBodyActionsExit": MessageLookupByLibrary.simpleMessage(
-      "出口",
+      "退出登录",
     ),
     "windowAccountEnteredBodyActionsPublishedConnections":
         MessageLookupByLibrary.simpleMessage("已发布的连接"),
@@ -505,10 +509,10 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowAccountEnteredBodyUserName": MessageLookupByLibrary.simpleMessage(
       "@nyan_cat",
     ),
-    "windowAccountEnteredBodyUserUsersNum": m5,
-    "windowAccountEnteredTitle": MessageLookupByLibrary.simpleMessage("帐户"),
+    "windowAccountEnteredBodyUserUsersNum": m8,
+    "windowAccountEnteredTitle": MessageLookupByLibrary.simpleMessage("账户"),
     "windowAccountNotEnteredAction": MessageLookupByLibrary.simpleMessage(
-      "下一个",
+      "下一步",
     ),
     "windowAccountNotEnteredBodyHint_1": MessageLookupByLibrary.simpleMessage(
       "或者",
@@ -523,23 +527,23 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowAccountNotEnteredBodyTitle": MessageLookupByLibrary.simpleMessage(
       "登录/注册",
     ),
-    "windowAccountNotEnteredTitle": MessageLookupByLibrary.simpleMessage("帐户"),
+    "windowAccountNotEnteredTitle": MessageLookupByLibrary.simpleMessage("账户"),
     "windowArsenalAction": MessageLookupByLibrary.simpleMessage("完成"),
-    "windowArsenalBodySectionsBypassingAction_1":
+    "windowArsenalBodySectionsBypassAction_1":
         MessageLookupByLibrary.simpleMessage("查看和编辑已保存的连接"),
-    "windowArsenalBodySectionsBypassingAction_2":
+    "windowArsenalBodySectionsBypassAction_2":
         MessageLookupByLibrary.simpleMessage("导入连接"),
-    "windowArsenalBodySectionsBypassingAction_3":
+    "windowArsenalBodySectionsBypassAction_3":
         MessageLookupByLibrary.simpleMessage("导出连接"),
-    "windowArsenalBodySectionsBypassingAction_4":
+    "windowArsenalBodySectionsBypassAction_4":
         MessageLookupByLibrary.simpleMessage("自动删除低质量连接"),
-    "windowArsenalBodySectionsBypassingAction_5":
+    "windowArsenalBodySectionsBypassAction_5":
         MessageLookupByLibrary.simpleMessage("应用启动时启动系统"),
-    "windowArsenalBodySectionsBypassingInstruction":
+    "windowArsenalBodySectionsBypassInstruction":
         MessageLookupByLibrary.simpleMessage(
           "使用平台时，服务器连接信息会保存在设备的本地存储中。该存储可以导出或导入为单个文件。您也可以通过输入目标服务器信息手动添加配置。\n\n绕过功能会利用已保存的连接来突破网络封锁。如果没有可用的配置，您可以从平台获取新的连接。",
         ),
-    "windowArsenalBodySectionsBypassingTitle":
+    "windowArsenalBodySectionsBypassTitle":
         MessageLookupByLibrary.simpleMessage("绕过"),
     "windowArsenalBodySectionsDecentralizationInstruction":
         MessageLookupByLibrary.simpleMessage(
@@ -584,9 +588,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowArsenalBodySectionsSpamTitle": MessageLookupByLibrary.simpleMessage(
       "邮件群发",
     ),
-    "windowArsenalBodyTabsBypassing": MessageLookupByLibrary.simpleMessage(
-      "绕过",
-    ),
+    "windowArsenalBodyTabsBypass": MessageLookupByLibrary.simpleMessage("绕过"),
     "windowArsenalBodyTabsDecentralization":
         MessageLookupByLibrary.simpleMessage("去中心化"),
     "windowArsenalBodyTabsExchange": MessageLookupByLibrary.simpleMessage(
@@ -627,7 +629,7 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("取消"),
     "windowConfirmationConnectionsDelitionActionRight":
         MessageLookupByLibrary.simpleMessage("删除"),
-    "windowConfirmationConnectionsDelitionBody": m6,
+    "windowConfirmationConnectionsDelitionBody": m9,
     "windowConfirmationConnectionsDelitionTitle":
         MessageLookupByLibrary.simpleMessage("请确认"),
     "windowFeedbackAction": MessageLookupByLibrary.simpleMessage("确定"),
@@ -638,7 +640,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowFeedbackBody_2_Link": MessageLookupByLibrary.simpleMessage(
       "https://t.me/LinetteTelegramChannel",
     ),
-    "windowFeedbackBody_3": MessageLookupByLibrary.simpleMessage("."),
+    "windowFeedbackBody_3": MessageLookupByLibrary.simpleMessage("。"),
     "windowFeedbackTitle": MessageLookupByLibrary.simpleMessage("反馈"),
     "windowHintAction": MessageLookupByLibrary.simpleMessage("确定"),
     "windowHintBody": MessageLookupByLibrary.simpleMessage(
@@ -675,7 +677,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNetBodyParametersBlock_1_Parameter_4_Stata":
         MessageLookupByLibrary.simpleMessage("互联网接入："),
     "windowNetBodyParametersBlock_1_Parameter_4_Value":
-        MessageLookupByLibrary.simpleMessage("有通道"),
+        MessageLookupByLibrary.simpleMessage("可访问"),
     "windowNetBodyParametersBlock_1_Title":
         MessageLookupByLibrary.simpleMessage("连接状态"),
     "windowNetBodyParametersBlock_2_Parameter_1_Stata":
@@ -691,7 +693,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNetBodyParametersBlock_2_Parameter_3_Value":
         MessageLookupByLibrary.simpleMessage("2.4 GHz"),
     "windowNetBodyParametersBlock_2_Parameter_4_Stata":
-        MessageLookupByLibrary.simpleMessage("网络频道号："),
+        MessageLookupByLibrary.simpleMessage("信道编号："),
     "windowNetBodyParametersBlock_2_Parameter_4_Value":
         MessageLookupByLibrary.simpleMessage("21"),
     "windowNetBodyParametersBlock_2_Parameter_5_Stata":
@@ -747,7 +749,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNetBodyParametersBlock_5_Parameter_1_Stata":
         MessageLookupByLibrary.simpleMessage("VPN连接状态："),
     "windowNetBodyParametersBlock_5_Parameter_1_Value":
-        MessageLookupByLibrary.simpleMessage("积极地"),
+        MessageLookupByLibrary.simpleMessage("已启用"),
     "windowNetBodyParametersBlock_5_Parameter_2_Stata":
         MessageLookupByLibrary.simpleMessage("VPN接口名称："),
     "windowNetBodyParametersBlock_5_Parameter_2_Value":
@@ -765,7 +767,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNetBodyParametersBlock_5_Parameter_5_Value":
         MessageLookupByLibrary.simpleMessage("VPN"),
     "windowNetBodyParametersBlock_5_Title":
-        MessageLookupByLibrary.simpleMessage("旁路和限制控制"),
+        MessageLookupByLibrary.simpleMessage("绕过与限制控制"),
     "windowNetBodyParametersBlock_6_Parameter_1_Stata":
         MessageLookupByLibrary.simpleMessage("Ping："),
     "windowNetBodyParametersBlock_6_Parameter_1_Value":
@@ -820,7 +822,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "3 次 / 天",
     ),
     "windowPublicationBodyAction_2_2": MessageLookupByLibrary.simpleMessage(
-      "费用",
+      "资金",
     ),
     "windowPublicationBodyAction_2_2_1": MessageLookupByLibrary.simpleMessage(
       "10₽ / 天",
