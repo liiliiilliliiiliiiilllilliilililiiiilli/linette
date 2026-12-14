@@ -177,11 +177,11 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageDecentralizationBodyArsenalGraphBlockGraph":
         MessageLookupByLibrary.simpleMessage("[graph]"),
     "pageDecentralizationBodyArsenalGraphBlockStata_1_Name":
-        MessageLookupByLibrary.simpleMessage("Participants: "),
+        MessageLookupByLibrary.simpleMessage("Participants:  "),
     "pageDecentralizationBodyArsenalGraphBlockStata_1_Value":
         MessageLookupByLibrary.simpleMessage("371k"),
     "pageDecentralizationBodyArsenalGraphBlockStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("Stability: "),
+        MessageLookupByLibrary.simpleMessage("Stability:  "),
     "pageDecentralizationBodyArsenalGraphBlockStata_2_Value":
         MessageLookupByLibrary.simpleMessage("71%"),
     "pageDecentralizationBodyArsenalGraphBlockTitle":
@@ -196,11 +196,11 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageExchangeBodyArsenalGraphBlockGraph":
         MessageLookupByLibrary.simpleMessage("[graph]"),
     "pageExchangeBodyArsenalGraphBlockStata_1_Name":
-        MessageLookupByLibrary.simpleMessage("Participants: "),
+        MessageLookupByLibrary.simpleMessage("Participants:  "),
     "pageExchangeBodyArsenalGraphBlockStata_1_Value":
         MessageLookupByLibrary.simpleMessage("371k"),
     "pageExchangeBodyArsenalGraphBlockStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("Stability: "),
+        MessageLookupByLibrary.simpleMessage("Stability:  "),
     "pageExchangeBodyArsenalGraphBlockStata_2_Value":
         MessageLookupByLibrary.simpleMessage("83%"),
     "pageExchangeBodyArsenalGraphBlockTitle":
@@ -506,19 +506,19 @@ class MessageLookup extends MessageLookupByLibrary {
       "[graph]",
     ),
     "pageSpamBodyArsenalGraphBlockStata_1_Name":
-        MessageLookupByLibrary.simpleMessage("Participants: "),
+        MessageLookupByLibrary.simpleMessage("Participants:  "),
     "pageSpamBodyArsenalGraphBlockStata_1_Value":
         MessageLookupByLibrary.simpleMessage("50.3k"),
     "pageSpamBodyArsenalGraphBlockStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("Previous wave: "),
+        MessageLookupByLibrary.simpleMessage("Previous wave:  "),
     "pageSpamBodyArsenalGraphBlockStata_2_Value":
         MessageLookupByLibrary.simpleMessage("12:00"),
     "pageSpamBodyArsenalGraphBlockStata_3_Name":
-        MessageLookupByLibrary.simpleMessage("Next wave: "),
+        MessageLookupByLibrary.simpleMessage("Next wave:  "),
     "pageSpamBodyArsenalGraphBlockStata_3_Value":
         MessageLookupByLibrary.simpleMessage("21:00"),
     "pageSpamBodyArsenalGraphBlockStata_4_Name":
-        MessageLookupByLibrary.simpleMessage("Spam attacks sent: "),
+        MessageLookupByLibrary.simpleMessage("Spam attacks sent:  "),
     "pageSpamBodyArsenalGraphBlockStata_4_Value":
         MessageLookupByLibrary.simpleMessage("448"),
     "pageSpamBodyArsenalGraphBlockTitle": MessageLookupByLibrary.simpleMessage(
@@ -863,7 +863,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Publish",
     ),
     "windowPublicationBodyAction_1_1": MessageLookupByLibrary.simpleMessage(
-      "Import connections",
+      "Import connection",
     ),
     "windowPublicationBodyAction_1_2": MessageLookupByLibrary.simpleMessage(
       "Connection type",

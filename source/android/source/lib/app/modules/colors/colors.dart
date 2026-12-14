@@ -814,7 +814,7 @@ class AppColors extends ThemeExtension <AppColors> {
     connectionStatsBad: AppColorsPalette.red_4,
     connectionStatsGood: AppColorsPalette.green_8,
     connectionStatsMedium: AppColorsPalette.yellow_4,
-    connectionStatsNeutral: AppColorsPalette.grey,
+    connectionStatsNeutral: AppColorsPalette.black,
     connectionUserBack: AppColorsPalette.white,
     connectionUserBorder: AppColorsPalette.grey_17,
     connectionUserIconRight: AppColorsPalette.black,

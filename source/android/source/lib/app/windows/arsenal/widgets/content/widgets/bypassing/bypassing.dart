@@ -94,7 +94,7 @@ class Bypassing extends HookConsumerWidget {
           ),
           Instruction (context.texts.windowArsenalBodySectionsBypassingInstruction),
           const Padding (
-            padding: const EdgeInsets.symmetric (
+            padding: EdgeInsets.symmetric (
               vertical: 8
             ),
             child: Separator ()

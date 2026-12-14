@@ -679,11 +679,11 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNetBodyParametersBlock_1_Title":
         MessageLookupByLibrary.simpleMessage("连接状态"),
     "windowNetBodyParametersBlock_2_Parameter_1_Stata":
-        MessageLookupByLibrary.simpleMessage("SSID:"),
+        MessageLookupByLibrary.simpleMessage("SSID："),
     "windowNetBodyParametersBlock_2_Parameter_1_Value":
         MessageLookupByLibrary.simpleMessage("TP-Link_S25"),
     "windowNetBodyParametersBlock_2_Parameter_2_Stata":
-        MessageLookupByLibrary.simpleMessage("BSSID:"),
+        MessageLookupByLibrary.simpleMessage("BSSID："),
     "windowNetBodyParametersBlock_2_Parameter_2_Value":
         MessageLookupByLibrary.simpleMessage("98:BD:80:84:D5:D2"),
     "windowNetBodyParametersBlock_2_Parameter_3_Stata":
@@ -695,7 +695,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNetBodyParametersBlock_2_Parameter_4_Value":
         MessageLookupByLibrary.simpleMessage("21"),
     "windowNetBodyParametersBlock_2_Parameter_5_Stata":
-        MessageLookupByLibrary.simpleMessage("RSSI:"),
+        MessageLookupByLibrary.simpleMessage("RSSI："),
     "windowNetBodyParametersBlock_2_Parameter_5_Value":
         MessageLookupByLibrary.simpleMessage("95%"),
     "windowNetBodyParametersBlock_2_Parameter_6_Stata":
@@ -775,7 +775,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNetBodyParametersBlock_6_Parameter_2_Value":
         MessageLookupByLibrary.simpleMessage("5%"),
     "windowNetBodyParametersBlock_6_Parameter_3_Stata":
-        MessageLookupByLibrary.simpleMessage("MTU:"),
+        MessageLookupByLibrary.simpleMessage("MTU："),
     "windowNetBodyParametersBlock_6_Parameter_3_Value":
         MessageLookupByLibrary.simpleMessage("1500"),
     "windowNetBodyParametersBlock_6_Title":

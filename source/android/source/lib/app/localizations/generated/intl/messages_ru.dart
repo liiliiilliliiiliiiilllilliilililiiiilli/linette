@@ -177,11 +177,11 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageDecentralizationBodyArsenalGraphBlockGraph":
         MessageLookupByLibrary.simpleMessage("[график]"),
     "pageDecentralizationBodyArsenalGraphBlockStata_1_Name":
-        MessageLookupByLibrary.simpleMessage("Участники: "),
+        MessageLookupByLibrary.simpleMessage("Участники:  "),
     "pageDecentralizationBodyArsenalGraphBlockStata_1_Value":
         MessageLookupByLibrary.simpleMessage("371k"),
     "pageDecentralizationBodyArsenalGraphBlockStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("Стабильность: "),
+        MessageLookupByLibrary.simpleMessage("Стабильность:  "),
     "pageDecentralizationBodyArsenalGraphBlockStata_2_Value":
         MessageLookupByLibrary.simpleMessage("71%"),
     "pageDecentralizationBodyArsenalGraphBlockTitle":
@@ -196,11 +196,11 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageExchangeBodyArsenalGraphBlockGraph":
         MessageLookupByLibrary.simpleMessage("[график]"),
     "pageExchangeBodyArsenalGraphBlockStata_1_Name":
-        MessageLookupByLibrary.simpleMessage("Участники: "),
+        MessageLookupByLibrary.simpleMessage("Участники:  "),
     "pageExchangeBodyArsenalGraphBlockStata_1_Value":
         MessageLookupByLibrary.simpleMessage("371k"),
     "pageExchangeBodyArsenalGraphBlockStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("Стабильность: "),
+        MessageLookupByLibrary.simpleMessage("Стабильность:  "),
     "pageExchangeBodyArsenalGraphBlockStata_2_Value":
         MessageLookupByLibrary.simpleMessage("83%"),
     "pageExchangeBodyArsenalGraphBlockTitle":
@@ -510,19 +510,19 @@ class MessageLookup extends MessageLookupByLibrary {
       "[график]",
     ),
     "pageSpamBodyArsenalGraphBlockStata_1_Name":
-        MessageLookupByLibrary.simpleMessage("Участники: "),
+        MessageLookupByLibrary.simpleMessage("Участники:  "),
     "pageSpamBodyArsenalGraphBlockStata_1_Value":
         MessageLookupByLibrary.simpleMessage("50.3k"),
     "pageSpamBodyArsenalGraphBlockStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("Предыдущая волна: "),
+        MessageLookupByLibrary.simpleMessage("Предыдущая волна:  "),
     "pageSpamBodyArsenalGraphBlockStata_2_Value":
         MessageLookupByLibrary.simpleMessage("12:00"),
     "pageSpamBodyArsenalGraphBlockStata_3_Name":
-        MessageLookupByLibrary.simpleMessage("Следующая волна: "),
+        MessageLookupByLibrary.simpleMessage("Следующая волна:  "),
     "pageSpamBodyArsenalGraphBlockStata_3_Value":
         MessageLookupByLibrary.simpleMessage("21:00"),
     "pageSpamBodyArsenalGraphBlockStata_4_Name":
-        MessageLookupByLibrary.simpleMessage("Спам-атак совершено: "),
+        MessageLookupByLibrary.simpleMessage("Спам-атак совершено:  "),
     "pageSpamBodyArsenalGraphBlockStata_4_Value":
         MessageLookupByLibrary.simpleMessage("448"),
     "pageSpamBodyArsenalGraphBlockTitle": MessageLookupByLibrary.simpleMessage(
@@ -873,7 +873,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Опубликовать",
     ),
     "windowPublicationBodyAction_1_1": MessageLookupByLibrary.simpleMessage(
-      "Импортировать подключения",
+      "Импортировать подключение",
     ),
     "windowPublicationBodyAction_1_2": MessageLookupByLibrary.simpleMessage(
       "Тип подключения",
