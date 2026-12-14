@@ -3,8 +3,6 @@
 import 'package:flutter/material.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:linette/app/modules/icons/icons.dart';
-import 'package:linette/app/modules/methods/methods.dart';
-import 'package:linette/app/windows/hint/hint.dart';
 import 'package:linette/app/widgets/textbutton/textbutton.dart';
 import 'package:linette/app/widgets/textbutton/models/icons/icons.dart';
 
@@ -24,38 +22,6 @@ class ActionComponent extends ConsumerWidget {
 
 
   @override Widget build (BuildContext context, WidgetRef ref) {
-
-    Future <void> onPress () async {
-
-      final BuildContext contextRoot = Navigator.of(context, rootNavigator: true).context;
-
-      final ProviderContainer container = ProviderScope.containerOf (contextRoot);
-
-
-      context.methods.freeze (ref);
-
-
-      this.onPress?.call ();
-
-
-      await Future.delayed (const Duration (milliseconds: 150));
-
-
-      if (!contextRoot.mounted) {
-
-        return;
-
-      }
-
-
-      await contextRoot.methods.openWindow (
-        contextRoot,
-        container,
-        window: const HintWindow ()
-      );
-
-    }
-
 
     return (
 

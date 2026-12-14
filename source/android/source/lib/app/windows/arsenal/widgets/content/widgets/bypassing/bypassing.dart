@@ -2,7 +2,10 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/modules/texts/texts.dart';
+import 'package:linette/app/pages/saved/saved.dart';
 import 'package:linette/app/widgets/window/widgets/body/widgets/action/action.dart';
 import 'package:linette/app/widgets/window/widgets/body/widgets/action/widgets/linkactivity/linkactivity.dart';
 import 'package:linette/app/widgets/window/widgets/body/widgets/action/widgets/switchactivity/switchactivity.dart';
@@ -13,23 +16,41 @@ import 'package:linette/app/widgets/window/widgets/body/widgets/switchtitle/swit
 
 
 
-class Bypassing extends HookWidget {
+class Bypassing extends HookConsumerWidget {
 
   const Bypassing ({
     super.key
   });
 
 
-  @override Widget build (BuildContext context) {
+  @override Widget build (BuildContext context, WidgetRef ref) {
 
     final ValueNotifier <bool> action_4_SwitchValue = useState (false);
 
     final ValueNotifier <bool> action_5_SwitchValue = useState (false);
 
 
-    void action_1_OnPress () {
+    void action_1_OnPress () async {
+
+      final BuildContext contextRoot = Navigator.of(context, rootNavigator: true).context;
 
 
+      context.methods.freeze (ref);
+
+      context.methods.navigateBack (context);
+
+
+      await Future.delayed (const Duration (milliseconds: 300));
+
+
+      if (!contextRoot.mounted) {
+
+        return;
+
+      }
+
+
+      contextRoot.methods.navigateTo (contextRoot, SavedPage.address);
 
     }
 
@@ -73,7 +94,7 @@ class Bypassing extends HookWidget {
           ),
           Instruction (context.texts.windowArsenalBodySectionsBypassingInstruction),
           const Padding (
-            padding: EdgeInsets.symmetric (
+            padding: const EdgeInsets.symmetric (
               vertical: 8
             ),
             child: Separator ()

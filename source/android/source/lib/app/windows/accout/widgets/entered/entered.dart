@@ -1,7 +1,13 @@
 // Accout window - Entered
 
 import 'package:flutter/material.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/modules/texts/texts.dart';
+import 'package:linette/app/pages/published/published.dart';
+import 'package:linette/app/pages/saved/saved.dart';
+import 'package:linette/app/windows/confirmationaccountdeletion_1/confirmationaccountdeletion_1.dart';
+import 'package:linette/app/windows/confirmationaccountexit/confirmationaccountexit.dart';
 import 'package:linette/app/widgets/window/widgets/body/widgets/action/action.dart';
 import 'package:linette/app/widgets/window/widgets/body/widgets/action/widgets/transitionactivity/transitionactivity.dart';
 import 'package:linette/app/widgets/window/widgets/body/widgets/action/models/character/character.dart';
@@ -10,39 +16,119 @@ import 'widgets/user/user.dart';
 
 
 
-class Entered extends StatelessWidget {
+class Entered extends ConsumerWidget {
 
   const Entered ({
     super.key
   });
 
 
-  @override Widget build (BuildContext context) {
+  @override Widget build (BuildContext context, WidgetRef ref) {
 
-    void onPress_1 () {
+    void onPress_1 () async {
 
-      return;
+      final BuildContext contextRoot = Navigator.of(context, rootNavigator: true).context;
+
+
+      context.methods.freeze (ref);
+
+      context.methods.navigateBack (context);
+
+
+      await Future.delayed (const Duration (milliseconds: 300));
+
+
+      if (!contextRoot.mounted) {
+
+        return;
+
+      }
+
+
+      contextRoot.methods.navigateTo (contextRoot, SavedPage.address);
 
     }
 
 
-    void onPress_2 () {
+    void onPress_2 () async {
 
-      return;
+      final BuildContext contextRoot = Navigator.of(context, rootNavigator: true).context;
+
+
+      context.methods.freeze (ref);
+
+      context.methods.navigateBack (context);
+
+
+      await Future.delayed (const Duration (milliseconds: 300));
+
+
+      if (!contextRoot.mounted) {
+
+        return;
+
+      }
+
+
+      contextRoot.methods.navigateTo (contextRoot, PublishedPage.address);
 
     }
 
 
-    void onPress_3 () {
+    void onPress_3 () async {
 
-      return;
+      final BuildContext contextRoot = Navigator.of(context, rootNavigator: true).context;
+
+      final ProviderContainer container = ProviderScope.containerOf (contextRoot);
+
+
+      context.methods.navigateBack (context);
+
+
+      await Future.delayed (const Duration (milliseconds: 150));
+
+
+      if (!contextRoot.mounted) {
+
+        return;
+
+      }
+
+
+      await contextRoot.methods.openWindow (
+        contextRoot,
+        container,
+        window: const ConfirmationAccountExitWindow ()
+      );
 
     }
 
 
-    void onPress_4 () {
+    void onPress_4 () async {
 
-      return;
+      final BuildContext contextRoot = Navigator.of(context, rootNavigator: true).context;
+
+      final ProviderContainer container = ProviderScope.containerOf (contextRoot);
+
+
+      context.methods.navigateBack (context);
+
+
+      await Future.delayed (const Duration (milliseconds: 150));
+
+
+      if (!contextRoot.mounted) {
+
+        return;
+
+      }
+
+
+      await contextRoot.methods.openWindow (
+        contextRoot,
+        container,
+        window: const ConfirmationAccountDeletion_1_Window ()
+      );
 
     }
 

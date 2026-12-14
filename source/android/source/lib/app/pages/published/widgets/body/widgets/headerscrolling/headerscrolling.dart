@@ -1,9 +1,11 @@
 // Published page - Body - Header scrolling
 
 import 'package:flutter/material.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/modules/texts/texts.dart';
 import 'package:linette/app/pages/home/home.dart';
+import 'package:linette/app/windows/wallet/wallet.dart';
 import 'package:linette/app/widgets/action/action.dart';
 import 'package:linette/app/widgets/connectionsgraphblock/connectionsgraphblock.dart';
 import 'package:linette/app/widgets/hint/hint.dart';
@@ -13,18 +15,43 @@ import 'package:linette/app/widgets/stats/widgets/stata/models/quality/quality.d
 
 
 
-class HeaderScrolling extends StatelessWidget {
+class HeaderScrolling extends ConsumerWidget {
 
   const HeaderScrolling ({
     super.key
   });
 
 
-  @override Widget build (BuildContext context) {
+  @override Widget build (BuildContext context, WidgetRef ref) {
 
-    void onPressAction () {
+    void onPressAction () async {
 
-      context.methods.navigateBackUntil (context, HomePage.address);
+      final BuildContext contextRoot = Navigator.of(context, rootNavigator: true).context;
+
+      final ProviderContainer container = ProviderScope.containerOf (contextRoot);
+
+
+      context.methods.freeze (ref);
+
+
+      contextRoot.methods.navigateBackUntil (contextRoot, HomePage.address);
+
+
+      await Future.delayed (const Duration (milliseconds: 300));
+
+
+      if (!contextRoot.mounted) {
+
+        return;
+
+      }
+
+
+      await contextRoot.methods.openWindow (
+        contextRoot,
+        container,
+        window: const WalletWindow ()
+      );
 
     }
 

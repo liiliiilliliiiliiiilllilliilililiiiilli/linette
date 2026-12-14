@@ -1,10 +1,13 @@
 // Spam page - Body
 
 import 'package:flutter/material.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/modules/texts/texts.dart';
 import 'package:linette/app/pages/home/home.dart';
+import 'package:linette/app/windows/arsenal/arsenal.dart';
+import 'package:linette/app/windows/arsenal/models/tab/tab.dart';
 import 'package:linette/app/widgets/action/action.dart';
 import 'package:linette/app/widgets/arsenalgraphblock/arsenalgraphblock.dart';
 import 'package:linette/app/widgets/arsenalgraphblock/models/accent/accent.dart';
@@ -16,14 +19,14 @@ import 'package:linette/app/widgets/swiper/swiper.dart';
 
 
 
-class BodyComponent extends StatelessWidget {
+class BodyComponent extends ConsumerWidget {
 
   const BodyComponent ({
     super.key
   });
 
 
-  @override Widget build (BuildContext context) {
+  @override Widget build (BuildContext context, WidgetRef ref) {
 
     void onSwipeLeft () {
 
@@ -32,9 +35,36 @@ class BodyComponent extends StatelessWidget {
     }
 
 
-    void onPressAction () {
+    void onPressAction () async {
 
-      context.methods.navigateBackUntil (context, HomePage.address);
+      final BuildContext contextRoot = Navigator.of(context, rootNavigator: true).context;
+
+      final ProviderContainer container = ProviderScope.containerOf (contextRoot);
+
+
+      context.methods.freeze (ref);
+
+
+      contextRoot.methods.navigateBackUntil (contextRoot, HomePage.address);
+
+
+      await Future.delayed (const Duration (milliseconds: 300));
+
+
+      if (!contextRoot.mounted) {
+
+        return;
+
+      }
+
+
+      await contextRoot.methods.openWindow (
+        contextRoot,
+        container,
+        window: const ArsenalWindow (
+          tab: ArsenalWindowTab.spam
+        )
+      );
 
     }
 
@@ -84,12 +114,12 @@ class BodyComponent extends StatelessWidget {
                 Stata (
                   name: context.texts.pageSpamBodyArsenalGraphBlockStata_3_Name,
                   value: context.texts.pageSpamBodyArsenalGraphBlockStata_3_Value,
-                  valueQuality: StataQuality.medium
+                  valueQuality: StataQuality.neutral
                 ),
                 Stata (
                   name: context.texts.pageSpamBodyArsenalGraphBlockStata_4_Name,
                   value: context.texts.pageSpamBodyArsenalGraphBlockStata_4_Value,
-                  valueQuality: StataQuality.medium
+                  valueQuality: StataQuality.neutral
                 )
               ])
             ]

@@ -5,6 +5,7 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:linette/app/modules/icons/icons.dart';
 import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/modules/texts/texts.dart';
+import 'package:linette/app/pages/home/home.dart';
 import 'package:linette/app/windows/arsenal/arsenal.dart';
 import 'package:linette/app/windows/arsenal/models/tab/tab.dart';
 import 'package:linette/app/widgets/textbutton/textbutton.dart';
@@ -12,14 +13,14 @@ import 'package:linette/app/widgets/textbutton/models/icons/icons.dart';
 
 
 
-class ActionComponent extends StatelessWidget {
+class ActionComponent extends ConsumerWidget {
 
   const ActionComponent ({
     super.key
   });
 
 
-  @override Widget build (BuildContext context) {
+  @override Widget build (BuildContext context, WidgetRef ref) {
 
     void onPress () async {
 
@@ -28,10 +29,13 @@ class ActionComponent extends StatelessWidget {
       final ProviderContainer container = ProviderScope.containerOf (contextRoot);
 
 
-      context.methods.navigateBack (context);
+      context.methods.freeze (ref);
 
 
-      await Future.delayed (const Duration (milliseconds: 150));
+      contextRoot.methods.navigateBackUntil (contextRoot, HomePage.address);
+
+
+      await Future.delayed (const Duration (milliseconds: 300));
 
 
       if (!contextRoot.mounted) {
