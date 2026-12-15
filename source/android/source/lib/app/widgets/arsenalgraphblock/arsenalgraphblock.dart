@@ -2,6 +2,7 @@
 
 import 'package:flutter/material.dart';
 import 'package:linette/app/modules/colors/colors.dart';
+import 'package:linette/app/widgets/graph/graph.dart';
 import 'models/accent/accent.dart';
 
 
@@ -9,7 +10,7 @@ import 'models/accent/accent.dart';
 class ArsenalGraphBlock extends StatelessWidget {
 
   final String title;
-  final String graph;
+  final List <double>? graph;
   final ArsenalGraphBlockAccent accent;
 
 
@@ -26,7 +27,11 @@ class ArsenalGraphBlock extends StatelessWidget {
     final Color colorBack;
     final Color colorBorder;
     final Color colorTitle;
-    final Color colorGraph;
+    final Color colorGraphLine;
+    final Color colorGraphLineDrop;
+    final Color colorGraphDotBack;
+    final Color colorGraphDotBorderInside;
+    final Color colorGraphDotBorderOutside;
 
 
     switch (accent) {
@@ -36,7 +41,11 @@ class ArsenalGraphBlock extends StatelessWidget {
         colorBack = context.colors.arsenalGraphBlockExchangeBack;
         colorBorder = context.colors.arsenalGraphBlockExchangeBorder;
         colorTitle = context.colors.arsenalGraphBlockExchangeTitle;
-        colorGraph = context.colors.arsenalGraphBlockExchangeGraph;
+        colorGraphLine = context.colors.arsenalGraphBlockExchangeGraphLine;
+        colorGraphLineDrop = context.colors.arsenalGraphBlockExchangeGraphLineDrop;
+        colorGraphDotBack = context.colors.arsenalGraphBlockExchangeGraphDotBack;
+        colorGraphDotBorderInside = context.colors.arsenalGraphBlockExchangeGraphDotBorderInside;
+        colorGraphDotBorderOutside = context.colors.arsenalGraphBlockExchangeGraphDotBorderOutside;
 
         break;
 
@@ -45,7 +54,11 @@ class ArsenalGraphBlock extends StatelessWidget {
         colorBack = context.colors.arsenalGraphBlockDecentralizationBack;
         colorBorder = context.colors.arsenalGraphBlockDecentralizationBorder;
         colorTitle = context.colors.arsenalGraphBlockDecentralizationTitle;
-        colorGraph = context.colors.arsenalGraphBlockDecentralizationGraph;
+        colorGraphLine = context.colors.arsenalGraphBlockDecentralizationGraphLine;
+        colorGraphLineDrop = context.colors.arsenalGraphBlockDecentralizationGraphLineDrop;
+        colorGraphDotBack = context.colors.arsenalGraphBlockDecentralizationGraphDotBack;
+        colorGraphDotBorderInside = context.colors.arsenalGraphBlockDecentralizationGraphDotBorderInside;
+        colorGraphDotBorderOutside = context.colors.arsenalGraphBlockDecentralizationGraphDotBorderOutside;
 
         break;
 
@@ -54,11 +67,16 @@ class ArsenalGraphBlock extends StatelessWidget {
         colorBack = context.colors.arsenalGraphBlockSpamBack;
         colorBorder = context.colors.arsenalGraphBlockSpamBorder;
         colorTitle = context.colors.arsenalGraphBlockSpamTitle;
-        colorGraph = context.colors.arsenalGraphBlockSpamGraph;
+        colorGraphLine = context.colors.arsenalGraphBlockSpamGraphLine;
+        colorGraphLineDrop = context.colors.arsenalGraphBlockSpamGraphLineDrop;
+        colorGraphDotBack = context.colors.arsenalGraphBlockSpamGraphDotBack;
+        colorGraphDotBorderInside = context.colors.arsenalGraphBlockSpamGraphDotBorderInside;
+        colorGraphDotBorderOutside = context.colors.arsenalGraphBlockSpamGraphDotBorderOutside;
 
         break;
 
     }
+
 
     return (
 
@@ -96,19 +114,27 @@ class ArsenalGraphBlock extends StatelessWidget {
                 )
               ),
               Expanded (
-                child: SizedBox (
-                  width: double.infinity,
-                  child: Center (
-                    child: Text (
-                      graph,
-                      style: TextStyle (
-                        fontWeight: FontWeight.w600,
-                        fontSize: 14,
-                        height: 1,
-                        color: colorGraph
-                      )
-                    )
+                child: (graph != null) ? (
+                  LayoutBuilder (
+                    builder: (BuildContext context, BoxConstraints constraints) {
+                      return (
+                        Graph (
+                          graph!,
+                          width: constraints.maxWidth,
+                          height: constraints.maxHeight,
+                          colorLine: colorGraphLine,
+                          colorLineDrop: colorGraphLineDrop,
+                          colorDotBack: colorGraphDotBack,
+                          colorDotBorderInside: colorGraphDotBorderInside,
+                          colorDotBorderOutside: colorGraphDotBorderOutside,
+                          strokeWidth: 2.5,
+                          dotRadius: 3.5
+                        )
+                      );
+                    }
                   )
+                ) : (
+                  const SizedBox ()
                 )
               )
             ]

@@ -12,7 +12,7 @@ class TableComponent extends StatelessWidget {
 
   final TableStata topLeft;
   final TableStata topRight;
-  final TableStata bottom;
+  final Widget bottom;
 
 
   const TableComponent ({

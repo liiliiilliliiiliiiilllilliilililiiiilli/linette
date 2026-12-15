@@ -2,13 +2,14 @@
 
 import 'package:flutter/material.dart';
 import 'package:linette/app/modules/colors/colors.dart';
+import 'package:linette/app/widgets/graph/graph.dart';
 
 
 
 class ConnectionsGraphBlock extends StatelessWidget {
 
   final String title;
-  final String graph;
+  final List <double>? graph;
 
 
   const ConnectionsGraphBlock ({
@@ -56,19 +57,27 @@ class ConnectionsGraphBlock extends StatelessWidget {
                 )
               ),
               Expanded (
-                child: SizedBox (
-                  width: double.infinity,
-                  child: Center (
-                    child: Text (
-                      graph,
-                      style: TextStyle (
-                        fontWeight: FontWeight.w600,
-                        fontSize: 14,
-                        height: 1,
-                        color: context.colors.connectionsGraphBlockGraph
-                      )
-                    )
+                child: (graph != null) ? (
+                  LayoutBuilder (
+                    builder: (BuildContext context, BoxConstraints constraints) {
+                      return (
+                        Graph (
+                          graph!,
+                          width: constraints.maxWidth,
+                          height: constraints.maxHeight,
+                          colorLine: context.colors.connectionsGraphBlockGraphLine,
+                          colorLineDrop: context.colors.connectionsGraphBlockGraphLineDrop,
+                          colorDotBack: context.colors.connectionsGraphBlockGraphDotBack,
+                          colorDotBorderInside: context.colors.connectionsGraphBlockGraphDotBorderInside,
+                          colorDotBorderOutside: context.colors.connectionsGraphBlockGraphDotBorderOutside,
+                          strokeWidth: 2.5,
+                          dotRadius: 3.5
+                        )
+                      );
+                    }
                   )
+                ) : (
+                  const SizedBox ()
                 )
               )
             ]

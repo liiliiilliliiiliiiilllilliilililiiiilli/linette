@@ -84,7 +84,7 @@ class BodyComponent extends ConsumerWidget {
               ArsenalGraphBlock (
                 accent: ArsenalGraphBlockAccent.decentralization,
                 title: context.texts.pageDecentralizationBodyArsenalGraphBlockTitle,
-                graph: context.texts.pageDecentralizationBodyArsenalGraphBlockGraph
+                graph: const [2.7, 2.9, 2.6, 2.8, 3.0, 2.7, 2.9, 2.8, 2.6, 2.9]
               ),
               const SizedBox (
                 height: 32

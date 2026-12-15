@@ -5,6 +5,7 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/icons/icons.dart';
+import 'package:linette/app/widgets/graph/graph.dart';
 import 'package:linette/app/widgets/presser/presser.dart';
 import 'package:linette/app/widgets/presseranimator/presseranimator.dart';
 import 'models/accent/accent.dart';
@@ -18,7 +19,7 @@ class ArsenalBlock extends HookWidget {
   final String title;
   final ArsenalBlockStata stataFirst;
   final ArsenalBlockStata stataSecond;
-  final String? graph;
+  final List <double>? graph;
   final void Function () onPress;
 
 
@@ -40,7 +41,11 @@ class ArsenalBlock extends HookWidget {
 
     final Color colorBack;
     final Color colorBorder;
-    final Color colorGraph;
+    final Color colorGraphLine;
+    final Color colorGraphLineDrop;
+    final Color colorGraphDotBack;
+    final Color colorGraphDotBorderInside;
+    final Color colorGraphDotBorderOutside;
     final Color colorIcon;
 
 
@@ -50,7 +55,11 @@ class ArsenalBlock extends HookWidget {
 
         colorBack = context.colors.arsenalBlockExchangeBack;
         colorBorder = context.colors.arsenalBlockExchangeBorder;
-        colorGraph = context.colors.arsenalBlockExchangeGraph;
+        colorGraphLine = context.colors.arsenalBlockExchangeGraphLine;
+        colorGraphLineDrop = context.colors.arsenalBlockExchangeGraphLineDrop;
+        colorGraphDotBack = context.colors.arsenalBlockExchangeGraphDotBack;
+        colorGraphDotBorderInside = context.colors.arsenalBlockExchangeGraphDotBorderInside;
+        colorGraphDotBorderOutside = context.colors.arsenalBlockExchangeGraphDotBorderOutside;
         colorIcon = context.colors.arsenalBlockExchangeIcon;
 
         break;
@@ -59,7 +68,11 @@ class ArsenalBlock extends HookWidget {
 
         colorBack = context.colors.arsenalBlockDecentralizationBack;
         colorBorder = context.colors.arsenalBlockDecentralizationBorder;
-        colorGraph = context.colors.arsenalBlockDecentralizationGraph;
+        colorGraphLine = context.colors.arsenalBlockDecentralizationGraphLine;
+        colorGraphLineDrop = context.colors.arsenalBlockDecentralizationGraphLineDrop;
+        colorGraphDotBack = context.colors.arsenalBlockDecentralizationGraphDotBack;
+        colorGraphDotBorderInside = context.colors.arsenalBlockDecentralizationGraphDotBorderInside;
+        colorGraphDotBorderOutside = context.colors.arsenalBlockDecentralizationGraphDotBorderOutside;
         colorIcon = context.colors.arsenalBlockDecentralizationIcon;
 
         break;
@@ -68,7 +81,11 @@ class ArsenalBlock extends HookWidget {
 
         colorBack = context.colors.arsenalBlockSpamBack;
         colorBorder = context.colors.arsenalBlockSpamBorder;
-        colorGraph = context.colors.arsenalBlockSpamGraph;
+        colorGraphLine = context.colors.arsenalBlockSpamGraphLine;
+        colorGraphLineDrop = context.colors.arsenalBlockSpamGraphLineDrop;
+        colorGraphDotBack = context.colors.arsenalBlockSpamGraphDotBack;
+        colorGraphDotBorderInside = context.colors.arsenalBlockSpamGraphDotBorderInside;
+        colorGraphDotBorderOutside = context.colors.arsenalBlockSpamGraphDotBorderOutside;
         colorIcon = context.colors.arsenalBlockSpamIcon;
 
         break;
@@ -76,9 +93,14 @@ class ArsenalBlock extends HookWidget {
     }
 
 
-    final double paddingRight = (graph == null)
-      ? 16
-      : 32;
+    const int graphPointLimit = 12;
+
+
+    final List <double>? visibleGraph = (graph == null)
+      ? null
+      : (graph!.length > graphPointLimit)
+        ? graph!.sublist (graph!.length - graphPointLimit)
+        : graph;
 
 
     return (
@@ -98,95 +120,105 @@ class ArsenalBlock extends HookWidget {
               borderRadius: BorderRadius.circular (16),
               color: colorBack
             ),
-            padding: EdgeInsets.only (
-              top: 12,
-              left: 16,
-              right: paddingRight,
-              bottom: 12
+            padding: const EdgeInsets.symmetric (
+              horizontal: 16,
+              vertical: 12
             ),
-            child: Row (
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              children: [
-                Column (
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  spacing: 8,
-                  children: [
-                    Text (
-                      title,
-                      style: TextStyle (
-                        fontWeight: FontWeight.w600,
-                        fontSize: 14,
-                        height: 1,
-                        color: context.colors.arsenalBlockTitle
+            child: IntrinsicHeight (
+              child: Row (
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                spacing: 16,
+                children: [
+                  Column (
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    spacing: 8,
+                    children: [
+                      Text (
+                        title,
+                        style: TextStyle (
+                          fontWeight: FontWeight.w600,
+                          fontSize: 14,
+                          height: 1,
+                          color: context.colors.arsenalBlockTitle
+                        )
+                      ),
+                      Row (
+                        children: [
+                          Text (
+                            stataFirst.name,
+                            style: TextStyle (
+                              fontWeight: FontWeight.w400,
+                              fontSize: 13,
+                              height: 1,
+                              color: context.colors.arsenalBlockStata
+                            )
+                          ),
+                          Text (
+                            stataFirst.value,
+                            style: TextStyle (
+                              fontWeight: FontWeight.w500,
+                              fontSize: 13,
+                              height: 1,
+                              color: context.colors.arsenalBlockStata
+                            )
+                          )
+                        ]
+                      ),
+                      Row (
+                        children: [
+                          Text (
+                            stataSecond.name,
+                            style: TextStyle (
+                              fontWeight: FontWeight.w400,
+                              fontSize: 13,
+                              height: 1,
+                              color: context.colors.arsenalBlockStata
+                            )
+                          ),
+                          Text (
+                            stataSecond.value,
+                            style: TextStyle (
+                              fontWeight: FontWeight.w500,
+                              fontSize: 13,
+                              height: 1,
+                              color: context.colors.arsenalBlockStata
+                            )
+                          )
+                        ]
                       )
-                    ),
-                    Row (
-                      children: [
-                        Text (
-                          stataFirst.name,
-                          style: TextStyle (
-                            fontWeight: FontWeight.w400,
-                            fontSize: 13,
-                            height: 1,
-                            color: context.colors.arsenalBlockStata
-                          )
+                    ]
+                  ),
+                  if (visibleGraph case final visibleGraph?) (
+                    Expanded (
+                      child: Padding (
+                        padding: const EdgeInsets.symmetric (
+                          vertical: 5
                         ),
-                        Text (
-                          stataFirst.value,
-                          style: TextStyle (
-                            fontWeight: FontWeight.w500,
-                            fontSize: 13,
-                            height: 1,
-                            color: context.colors.arsenalBlockStata
-                          )
+                        child: Graph (
+                          visibleGraph,
+                          colorLine: colorGraphLine,
+                          colorLineDrop: colorGraphLineDrop,
+                          colorDotBack: colorGraphDotBack,
+                          colorDotBorderInside: colorGraphDotBorderInside,
+                          colorDotBorderOutside: colorGraphDotBorderOutside
                         )
-                      ]
-                    ),
-                    Row (
-                      children: [
-                        Text (
-                          stataSecond.name,
-                          style: TextStyle (
-                            fontWeight: FontWeight.w400,
-                            fontSize: 13,
-                            height: 1,
-                            color: context.colors.arsenalBlockStata
-                          )
-                        ),
-                        Text (
-                          stataSecond.value,
-                          style: TextStyle (
-                            fontWeight: FontWeight.w500,
-                            fontSize: 13,
-                            height: 1,
-                            color: context.colors.arsenalBlockStata
-                          )
-                        )
-                      ]
+                      )
                     )
-                  ]
-                ),
-                if (graph case final graph?) (
-                  Text (
-                    graph,
-                    style: TextStyle (
-                      fontWeight: FontWeight.w500,
-                      fontSize: 13,
-                      height: 1,
-                      color: colorGraph
+                  ),
+                  Center (
+                    child: SvgPicture.asset (
+                      context.icons.buttonGo,
+                      width: 12.5,
+                      height: 12.5,
+                      colorFilter: ColorFilter.mode (
+                        colorIcon,
+                        BlendMode.srcIn
+                      )
                     )
                   )
-                ),
-                SvgPicture.asset (
-                  context.icons.buttonGo,
-                  width: 12.5,
-                  height: 12.5,
-                  colorFilter: ColorFilter.mode (
-                    colorIcon,
-                    BlendMode.srcIn
-                  )
-                )
-              ]
+                ]
+              )
             )
           )
         )

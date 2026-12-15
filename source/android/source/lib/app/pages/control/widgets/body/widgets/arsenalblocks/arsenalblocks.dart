@@ -100,7 +100,7 @@ class ArsenalBlocks extends ConsumerWidget {
               name: context.texts.pageControlBodyArsenalBlocksSpamStata_2_Name,
               value: context.texts.pageControlBodyArsenalBlocksSpamStata_2_Value
             ),
-            graph: context.texts.pageControlBodyArsenalBlocksSpamGraph,
+            graph: const [1.8, 2.4, 3.2, 4.1, 3.7, 4.5, 3.9, 3.2, 3.6, 2.9],
             onPress: onPressSpam
           )
         ]

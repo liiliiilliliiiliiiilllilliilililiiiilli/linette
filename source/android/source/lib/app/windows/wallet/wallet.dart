@@ -12,6 +12,7 @@ import 'package:linette/app/widgets/window/widgets/body/widgets/separator/separa
 import 'package:linette/app/widgets/window/widgets/body/widgets/title/title.dart';
 import 'package:linette/app/widgets/window/widgets/bottom/models/action/action.dart';
 import 'widgets/table/table.dart';
+import 'widgets/table/widgets/graph/graph.dart';
 import 'widgets/table/widgets/stata/stata.dart';
 
 
@@ -108,9 +109,8 @@ class WalletWindow extends ConsumerWidget {
                   amount: context.texts.windowWalletIncomeTableTopRightAmount,
                   description: context.texts.windowWalletIncomeTableTopRightDescription
                 ),
-                bottom: TableStata (
-                  amount: context.texts.windowWalletIncomeTableBottomAmount,
-                  description: context.texts.windowWalletIncomeTableBottomDescription
+                bottom: const GraphComponent (
+                  values: [1.2, 1.6, 1.4, 2.1, 1.9, 2.6, 2.4, 3.1, 2.9, 3.6]
                 )
               ),
               ActionComponent (
