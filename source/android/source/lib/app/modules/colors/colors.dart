@@ -143,6 +143,10 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color buttonIconInner;
   final Color buttonIconOuter;
   final Color buttonText;
+  final Color caruselCardIcon;
+  final Color caruselCardText;
+  final Color caruselDotChosen;
+  final Color caruselDotNotChosen;
   final Color checkFill;
   final Color checkVote;
   final Color circleBack;
@@ -354,6 +358,10 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.buttonIconInner,
     required this.buttonIconOuter,
     required this.buttonText,
+    required this.caruselCardIcon,
+    required this.caruselCardText,
+    required this.caruselDotChosen,
+    required this.caruselDotNotChosen,
     required this.checkFill,
     required this.checkVote,
     required this.circleBack,
@@ -566,6 +574,10 @@ class AppColors extends ThemeExtension <AppColors> {
     buttonIconInner: AppColorsPalette.black,
     buttonIconOuter: AppColorsPalette.green_10,
     buttonText: AppColorsPalette.black,
+    caruselCardIcon: AppColorsPalette.green_10,
+    caruselCardText: AppColorsPalette.cream,
+    caruselDotChosen: AppColorsPalette.cream,
+    caruselDotNotChosen: AppColorsPalette.grey,
     checkFill: AppColorsPalette.green_10,
     checkVote: AppColorsPalette.grey_3,
     circleBack: AppColorsPalette.black,
@@ -777,6 +789,10 @@ class AppColors extends ThemeExtension <AppColors> {
     buttonIconInner: AppColorsPalette.cream,
     buttonIconOuter: AppColorsPalette.black,
     buttonText: AppColorsPalette.cream,
+    caruselCardIcon: AppColorsPalette.black,
+    caruselCardText: AppColorsPalette.black,
+    caruselDotChosen: AppColorsPalette.black,
+    caruselDotNotChosen: AppColorsPalette.grey,
     checkFill: AppColorsPalette.green_10,
     checkVote: AppColorsPalette.cream,
     circleBack: AppColorsPalette.cream,
@@ -989,6 +1005,10 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? buttonIconInner,
     Color? buttonIconOuter,
     Color? buttonText,
+    Color? caruselCardIcon,
+    Color? caruselCardText,
+    Color? caruselDotChosen,
+    Color? caruselDotNotChosen,
     Color? checkFill,
     Color? checkVote,
     Color? circleBack,
@@ -1202,6 +1222,10 @@ class AppColors extends ThemeExtension <AppColors> {
         buttonIconInner: buttonIconInner ?? this.buttonIconInner,
         buttonIconOuter: buttonIconOuter ?? this.buttonIconOuter,
         buttonText: buttonText ?? this.buttonText,
+        caruselCardIcon: caruselCardIcon ?? this.caruselCardIcon,
+        caruselCardText: caruselCardText ?? this.caruselCardText,
+        caruselDotChosen: caruselDotChosen ?? this.caruselDotChosen,
+        caruselDotNotChosen: caruselDotNotChosen ?? this.caruselDotNotChosen,
         checkFill: checkFill ?? this.checkFill,
         checkVote: checkVote ?? this.checkVote,
         circleBack: circleBack ?? this.circleBack,
@@ -1428,6 +1452,10 @@ class AppColors extends ThemeExtension <AppColors> {
         buttonIconInner: Color.lerp (buttonIconInner, other.buttonIconInner, t) ?? buttonIconInner,
         buttonIconOuter: Color.lerp (buttonIconOuter, other.buttonIconOuter, t) ?? buttonIconOuter,
         buttonText: Color.lerp (buttonText, other.buttonText, t) ?? buttonText,
+        caruselCardIcon: Color.lerp (caruselCardIcon, other.caruselCardIcon, t) ?? caruselCardIcon,
+        caruselCardText: Color.lerp (caruselCardText, other.caruselCardText, t) ?? caruselCardText,
+        caruselDotChosen: Color.lerp (caruselDotChosen, other.caruselDotChosen, t) ?? caruselDotChosen,
+        caruselDotNotChosen: Color.lerp (caruselDotNotChosen, other.caruselDotNotChosen, t) ?? caruselDotNotChosen,
         checkFill: Color.lerp (checkFill, other.checkFill, t) ?? checkFill,
         checkVote: Color.lerp (checkVote, other.checkVote, t) ?? checkVote,
         circleBack: Color.lerp (circleBack, other.circleBack, t) ?? circleBack,

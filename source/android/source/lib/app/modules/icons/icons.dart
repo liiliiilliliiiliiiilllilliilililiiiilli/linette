@@ -21,9 +21,15 @@ class AppIconsPalette {
   static const String cross = 'assets/images/icons/common/cross.svg';
   static const String cupcake = 'assets/images/icons/common/cupcake.svg';
   static const String egg = 'assets/images/icons/common/egg.svg';
+  static const String file_1 = 'assets/images/icons/common/file_1.svg';
+  static const String file_2 = 'assets/images/icons/common/file_2.svg';
+  static const String file_3 = 'assets/images/icons/common/file_3.svg';
   static const String filter = 'assets/images/icons/common/filter.svg';
   static const String finlandFlag = 'assets/images/icons/common/finland_flag.svg';
   static const String flower = 'assets/images/icons/common/flower.svg';
+  static const String gear_1 = 'assets/images/icons/common/gear_1.svg';
+  static const String gear_2 = 'assets/images/icons/common/gear_2.svg';
+  static const String gear_3 = 'assets/images/icons/common/gear_3.svg';
   static const String germanyFlag = 'assets/images/icons/common/germany_flag.svg';
   static const String ghost = 'assets/images/icons/common/ghost.svg';
   static const String gift = 'assets/images/icons/common/gift.svg';
@@ -32,6 +38,9 @@ class AppIconsPalette {
   static const String heartKey = 'assets/images/icons/common/heart_key.svg';
   static const String hotAirBaloon = 'assets/images/icons/common/hot_air_baloon.svg';
   static const String info = 'assets/images/icons/common/info.svg';
+  static const String kungfu_1 = 'assets/images/icons/common/kungfu_1.svg';
+  static const String kungfu_2 = 'assets/images/icons/common/kungfu_2.svg';
+  static const String kungfu_3 = 'assets/images/icons/common/kungfu_3.svg';
   static const String language = 'assets/images/icons/common/language.svg';
   static const String lava = 'assets/images/icons/common/lava.png';
   static const String letter = 'assets/images/icons/common/letter.svg';
@@ -98,6 +107,15 @@ class AppIcons extends ThemeExtension <AppIcons> {
   final String tipBalance;
   final String tipPrise;
   final String tipQuality;
+  final String welcomeCarouselFunctionality_1;
+  final String welcomeCarouselFunctionality_2;
+  final String welcomeCarouselFunctionality_3;
+  final String welcomeCarouselMindfulness_1;
+  final String welcomeCarouselMindfulness_2;
+  final String welcomeCarouselMindfulness_3;
+  final String welcomeCarouselOpenness_1;
+  final String welcomeCarouselOpenness_2;
+  final String welcomeCarouselOpenness_3;
   final String windowBodyAccountNameAva;
   final String windowBodyAccountNameEdit;
   final String windowBodyActionChoice;
@@ -140,6 +158,15 @@ class AppIcons extends ThemeExtension <AppIcons> {
     required this.tipBalance,
     required this.tipPrise,
     required this.tipQuality,
+    required this.welcomeCarouselFunctionality_1,
+    required this.welcomeCarouselFunctionality_2,
+    required this.welcomeCarouselFunctionality_3,
+    required this.welcomeCarouselMindfulness_1,
+    required this.welcomeCarouselMindfulness_2,
+    required this.welcomeCarouselMindfulness_3,
+    required this.welcomeCarouselOpenness_1,
+    required this.welcomeCarouselOpenness_2,
+    required this.welcomeCarouselOpenness_3,
     required this.windowBodyAccountNameAva,
     required this.windowBodyAccountNameEdit,
     required this.windowBodyActionChoice,
@@ -183,6 +210,15 @@ class AppIcons extends ThemeExtension <AppIcons> {
     tipBalance: AppIconsPalette.scales,
     tipPrise: AppIconsPalette.priceTag,
     tipQuality: AppIconsPalette.medal,
+    welcomeCarouselFunctionality_1: AppIconsPalette.gear_1,
+    welcomeCarouselFunctionality_2: AppIconsPalette.gear_2,
+    welcomeCarouselFunctionality_3: AppIconsPalette.gear_3,
+    welcomeCarouselMindfulness_1: AppIconsPalette.kungfu_1,
+    welcomeCarouselMindfulness_2: AppIconsPalette.kungfu_2,
+    welcomeCarouselMindfulness_3: AppIconsPalette.kungfu_3,
+    welcomeCarouselOpenness_1: AppIconsPalette.file_1,
+    welcomeCarouselOpenness_2: AppIconsPalette.file_2,
+    welcomeCarouselOpenness_3: AppIconsPalette.file_3,
     windowBodyAccountNameAva: AppIconsPalette.cat,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -225,6 +261,15 @@ class AppIcons extends ThemeExtension <AppIcons> {
     tipBalance: AppIconsPalette.scales,
     tipPrise: AppIconsPalette.priceTag,
     tipQuality: AppIconsPalette.medal,
+    welcomeCarouselFunctionality_1: AppIconsPalette.gear_1,
+    welcomeCarouselFunctionality_2: AppIconsPalette.gear_2,
+    welcomeCarouselFunctionality_3: AppIconsPalette.gear_3,
+    welcomeCarouselMindfulness_1: AppIconsPalette.kungfu_1,
+    welcomeCarouselMindfulness_2: AppIconsPalette.kungfu_2,
+    welcomeCarouselMindfulness_3: AppIconsPalette.kungfu_3,
+    welcomeCarouselOpenness_1: AppIconsPalette.file_1,
+    welcomeCarouselOpenness_2: AppIconsPalette.file_2,
+    welcomeCarouselOpenness_3: AppIconsPalette.file_3,
     windowBodyAccountNameAva: AppIconsPalette.cat,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -267,6 +312,15 @@ class AppIcons extends ThemeExtension <AppIcons> {
     tipBalance: AppIconsPalette.scales,
     tipPrise: AppIconsPalette.priceTag,
     tipQuality: AppIconsPalette.medal,
+    welcomeCarouselFunctionality_1: AppIconsPalette.gear_1,
+    welcomeCarouselFunctionality_2: AppIconsPalette.gear_2,
+    welcomeCarouselFunctionality_3: AppIconsPalette.gear_3,
+    welcomeCarouselMindfulness_1: AppIconsPalette.kungfu_1,
+    welcomeCarouselMindfulness_2: AppIconsPalette.kungfu_2,
+    welcomeCarouselMindfulness_3: AppIconsPalette.kungfu_3,
+    welcomeCarouselOpenness_1: AppIconsPalette.file_1,
+    welcomeCarouselOpenness_2: AppIconsPalette.file_2,
+    welcomeCarouselOpenness_3: AppIconsPalette.file_3,
     windowBodyAccountNameAva: AppIconsPalette.cat,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -309,6 +363,15 @@ class AppIcons extends ThemeExtension <AppIcons> {
     tipBalance: AppIconsPalette.scales,
     tipPrise: AppIconsPalette.priceTag,
     tipQuality: AppIconsPalette.medal,
+    welcomeCarouselFunctionality_1: AppIconsPalette.gear_1,
+    welcomeCarouselFunctionality_2: AppIconsPalette.gear_2,
+    welcomeCarouselFunctionality_3: AppIconsPalette.gear_3,
+    welcomeCarouselMindfulness_1: AppIconsPalette.kungfu_1,
+    welcomeCarouselMindfulness_2: AppIconsPalette.kungfu_2,
+    welcomeCarouselMindfulness_3: AppIconsPalette.kungfu_3,
+    welcomeCarouselOpenness_1: AppIconsPalette.file_1,
+    welcomeCarouselOpenness_2: AppIconsPalette.file_2,
+    welcomeCarouselOpenness_3: AppIconsPalette.file_3,
     windowBodyAccountNameAva: AppIconsPalette.cat,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -351,6 +414,15 @@ class AppIcons extends ThemeExtension <AppIcons> {
     tipBalance: AppIconsPalette.scales,
     tipPrise: AppIconsPalette.priceTag,
     tipQuality: AppIconsPalette.medal,
+    welcomeCarouselFunctionality_1: AppIconsPalette.gear_1,
+    welcomeCarouselFunctionality_2: AppIconsPalette.gear_2,
+    welcomeCarouselFunctionality_3: AppIconsPalette.gear_3,
+    welcomeCarouselMindfulness_1: AppIconsPalette.kungfu_1,
+    welcomeCarouselMindfulness_2: AppIconsPalette.kungfu_2,
+    welcomeCarouselMindfulness_3: AppIconsPalette.kungfu_3,
+    welcomeCarouselOpenness_1: AppIconsPalette.file_1,
+    welcomeCarouselOpenness_2: AppIconsPalette.file_2,
+    welcomeCarouselOpenness_3: AppIconsPalette.file_3,
     windowBodyAccountNameAva: AppIconsPalette.cat,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -393,6 +465,15 @@ class AppIcons extends ThemeExtension <AppIcons> {
     tipBalance: AppIconsPalette.scales,
     tipPrise: AppIconsPalette.priceTag,
     tipQuality: AppIconsPalette.medal,
+    welcomeCarouselFunctionality_1: AppIconsPalette.gear_1,
+    welcomeCarouselFunctionality_2: AppIconsPalette.gear_2,
+    welcomeCarouselFunctionality_3: AppIconsPalette.gear_3,
+    welcomeCarouselMindfulness_1: AppIconsPalette.kungfu_1,
+    welcomeCarouselMindfulness_2: AppIconsPalette.kungfu_2,
+    welcomeCarouselMindfulness_3: AppIconsPalette.kungfu_3,
+    welcomeCarouselOpenness_1: AppIconsPalette.file_1,
+    welcomeCarouselOpenness_2: AppIconsPalette.file_2,
+    welcomeCarouselOpenness_3: AppIconsPalette.file_3,
     windowBodyAccountNameAva: AppIconsPalette.cat,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -435,6 +516,15 @@ class AppIcons extends ThemeExtension <AppIcons> {
     tipBalance: AppIconsPalette.scales,
     tipPrise: AppIconsPalette.priceTag,
     tipQuality: AppIconsPalette.medal,
+    welcomeCarouselFunctionality_1: AppIconsPalette.gear_1,
+    welcomeCarouselFunctionality_2: AppIconsPalette.gear_2,
+    welcomeCarouselFunctionality_3: AppIconsPalette.gear_3,
+    welcomeCarouselMindfulness_1: AppIconsPalette.kungfu_1,
+    welcomeCarouselMindfulness_2: AppIconsPalette.kungfu_2,
+    welcomeCarouselMindfulness_3: AppIconsPalette.kungfu_3,
+    welcomeCarouselOpenness_1: AppIconsPalette.file_1,
+    welcomeCarouselOpenness_2: AppIconsPalette.file_2,
+    welcomeCarouselOpenness_3: AppIconsPalette.file_3,
     windowBodyAccountNameAva: AppIconsPalette.cat,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -477,6 +567,15 @@ class AppIcons extends ThemeExtension <AppIcons> {
     tipBalance: AppIconsPalette.scales,
     tipPrise: AppIconsPalette.priceTag,
     tipQuality: AppIconsPalette.medal,
+    welcomeCarouselFunctionality_1: AppIconsPalette.gear_1,
+    welcomeCarouselFunctionality_2: AppIconsPalette.gear_2,
+    welcomeCarouselFunctionality_3: AppIconsPalette.gear_3,
+    welcomeCarouselMindfulness_1: AppIconsPalette.kungfu_1,
+    welcomeCarouselMindfulness_2: AppIconsPalette.kungfu_2,
+    welcomeCarouselMindfulness_3: AppIconsPalette.kungfu_3,
+    welcomeCarouselOpenness_1: AppIconsPalette.file_1,
+    welcomeCarouselOpenness_2: AppIconsPalette.file_2,
+    welcomeCarouselOpenness_3: AppIconsPalette.file_3,
     windowBodyAccountNameAva: AppIconsPalette.cat,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -519,6 +618,15 @@ class AppIcons extends ThemeExtension <AppIcons> {
     tipBalance: AppIconsPalette.scales,
     tipPrise: AppIconsPalette.priceTag,
     tipQuality: AppIconsPalette.medal,
+    welcomeCarouselFunctionality_1: AppIconsPalette.gear_1,
+    welcomeCarouselFunctionality_2: AppIconsPalette.gear_2,
+    welcomeCarouselFunctionality_3: AppIconsPalette.gear_3,
+    welcomeCarouselMindfulness_1: AppIconsPalette.kungfu_1,
+    welcomeCarouselMindfulness_2: AppIconsPalette.kungfu_2,
+    welcomeCarouselMindfulness_3: AppIconsPalette.kungfu_3,
+    welcomeCarouselOpenness_1: AppIconsPalette.file_1,
+    welcomeCarouselOpenness_2: AppIconsPalette.file_2,
+    welcomeCarouselOpenness_3: AppIconsPalette.file_3,
     windowBodyAccountNameAva: AppIconsPalette.cat,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -561,6 +669,15 @@ class AppIcons extends ThemeExtension <AppIcons> {
     tipBalance: AppIconsPalette.scales,
     tipPrise: AppIconsPalette.priceTag,
     tipQuality: AppIconsPalette.medal,
+    welcomeCarouselFunctionality_1: AppIconsPalette.gear_1,
+    welcomeCarouselFunctionality_2: AppIconsPalette.gear_2,
+    welcomeCarouselFunctionality_3: AppIconsPalette.gear_3,
+    welcomeCarouselMindfulness_1: AppIconsPalette.kungfu_1,
+    welcomeCarouselMindfulness_2: AppIconsPalette.kungfu_2,
+    welcomeCarouselMindfulness_3: AppIconsPalette.kungfu_3,
+    welcomeCarouselOpenness_1: AppIconsPalette.file_1,
+    welcomeCarouselOpenness_2: AppIconsPalette.file_2,
+    welcomeCarouselOpenness_3: AppIconsPalette.file_3,
     windowBodyAccountNameAva: AppIconsPalette.cat,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -604,6 +721,15 @@ class AppIcons extends ThemeExtension <AppIcons> {
     String? tipBalance,
     String? tipPrise,
     String? tipQuality,
+    String? welcomeCarouselFunctionality_1,
+    String? welcomeCarouselFunctionality_2,
+    String? welcomeCarouselFunctionality_3,
+    String? welcomeCarouselMindfulness_1,
+    String? welcomeCarouselMindfulness_2,
+    String? welcomeCarouselMindfulness_3,
+    String? welcomeCarouselOpenness_1,
+    String? welcomeCarouselOpenness_2,
+    String? welcomeCarouselOpenness_3,
     String? windowBodyAccountNameAva,
     String? windowBodyAccountNameEdit,
     String? windowBodyActionChoice,
@@ -648,6 +774,15 @@ class AppIcons extends ThemeExtension <AppIcons> {
         tipBalance: tipBalance ?? this.tipBalance,
         tipPrise: tipPrise ?? this.tipPrise,
         tipQuality: tipQuality ?? this.tipQuality,
+        welcomeCarouselFunctionality_1: welcomeCarouselFunctionality_1 ?? this.welcomeCarouselFunctionality_1,
+        welcomeCarouselFunctionality_2: welcomeCarouselFunctionality_2 ?? this.welcomeCarouselFunctionality_2,
+        welcomeCarouselFunctionality_3: welcomeCarouselFunctionality_3 ?? this.welcomeCarouselFunctionality_3,
+        welcomeCarouselMindfulness_1: welcomeCarouselMindfulness_1 ?? this.welcomeCarouselMindfulness_1,
+        welcomeCarouselMindfulness_2: welcomeCarouselMindfulness_2 ?? this.welcomeCarouselMindfulness_2,
+        welcomeCarouselMindfulness_3: welcomeCarouselMindfulness_3 ?? this.welcomeCarouselMindfulness_3,
+        welcomeCarouselOpenness_1: welcomeCarouselOpenness_1 ?? this.welcomeCarouselOpenness_1,
+        welcomeCarouselOpenness_2: welcomeCarouselOpenness_2 ?? this.welcomeCarouselOpenness_2,
+        welcomeCarouselOpenness_3: welcomeCarouselOpenness_3 ?? this.welcomeCarouselOpenness_3,
         windowBodyAccountNameAva: windowBodyAccountNameAva ?? this.windowBodyAccountNameAva,
         windowBodyAccountNameEdit: windowBodyAccountNameEdit ?? this.windowBodyAccountNameEdit,
         windowBodyActionChoice: windowBodyActionChoice ?? this.windowBodyActionChoice,

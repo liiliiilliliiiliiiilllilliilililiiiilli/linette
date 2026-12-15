@@ -539,9 +539,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageWelcomeBodyBottomGo": MessageLookupByLibrary.simpleMessage(
       "Let\'s go!",
     ),
-    "pageWelcomeBodyCenter": MessageLookupByLibrary.simpleMessage(
-      "1) Bypass restrictions\n\n2) Help others\n\n3) Get money",
-    ),
+    "pageWelcomeBodyCenterCarouselFunctionality":
+        MessageLookupByLibrary.simpleMessage("Functionality"),
+    "pageWelcomeBodyCenterCarouselMindfulness":
+        MessageLookupByLibrary.simpleMessage("Mindfulness"),
+    "pageWelcomeBodyCenterCarouselOpenness":
+        MessageLookupByLibrary.simpleMessage("Openness"),
     "pageWelcomeBodyTopSubtitle": MessageLookupByLibrary.simpleMessage(
       "Plan to save the world",
     ),

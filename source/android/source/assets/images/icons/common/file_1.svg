@@ -1,0 +1,20 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_1218_62546)">
+<path d="M8.81981 0.863263C19.1426 0.507306 30.8891 0.863263 40.5 1.21922C45.8393 5.84666 51.1787 10.8301 56.1621 16.1694C56.518 30.7637 56.1621 48.2055 55.8061 63.1557C40.8559 63.5117 23.77 63.1557 8.46385 62.7998C8.10789 42.8662 8.46385 20.4409 8.81981 0.863263Z" stroke-width="1.375" stroke-linecap="round" stroke-linejoin="round" stroke="#808080" stroke-opacity="0.85"/>
+<path d="M40.1435 1.5752C39.7876 6.55859 40.1435 11.8979 40.4995 16.5254C45.4829 16.8813 50.8222 16.5254 55.8056 16.1694" stroke-width="1.375" stroke-linecap="round" stroke-linejoin="round" stroke="#808080" stroke-opacity="0.85"/>
+<path d="M9.88719 1.93113C19.498 1.57518 29.8208 1.93113 39.0757 2.28709M57.2295 18.3052C57.5854 31.4756 57.2295 46.7817 56.8735 61.02M7.39549 39.3066C7.03953 47.8496 7.39549 55.6806 7.75145 61.7319" stroke-width="0.75" stroke-linecap="round" stroke="#808080" stroke-opacity="0.35"/>
+<path d="M22.7017 20.7969C20.5659 22.5767 18.4302 24.3564 16.6504 26.1362C18.7861 27.916 20.9219 29.6958 23.0576 31.4756" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" stroke="#808080" stroke-opacity="0.85"/>
+<path d="M34.0933 19.373C32.3135 23.6445 30.5337 28.272 28.7539 32.5435" stroke-width="1.25" stroke-linecap="round" stroke="#808080" stroke-opacity="0.85"/>
+<path d="M39.4321 20.7969C41.5679 22.5767 43.7036 24.3564 45.4834 26.1362C43.3477 27.916 41.2119 29.6958 39.0762 31.4756" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" stroke="#808080" stroke-opacity="0.85"/>
+<path d="M16.2949 39.3066C22.7021 38.9507 29.8213 39.3066 35.5166 39.3066" stroke-width="1.25" stroke-linecap="round" stroke="#808080" stroke-opacity="0.85"/>
+<path d="M39.7871 39.3066C42.6348 39.3066 45.4824 39.3066 47.9741 39.3066" stroke-width="1.25" stroke-linecap="round" stroke="#808080" stroke-opacity="0.55"/>
+<path d="M20.2109 46.0698C28.042 45.7139 37.6528 46.0698 45.4839 46.0698" stroke-width="1.25" stroke-linecap="round" stroke="#808080" stroke-opacity="0.85"/>
+<path d="M20.2109 52.833C25.9062 52.833 32.3135 52.4771 37.2969 52.833" stroke-width="1.25" stroke-linecap="round" stroke="#808080" stroke-opacity="0.85"/>
+<path d="M41.9238 52.833C44.0596 52.833 46.1953 52.833 47.9751 52.833" stroke-linecap="round" stroke="#808080" stroke-opacity="0.4"/>
+</g>
+<defs>
+<clipPath id="clip0_1218_62546">
+<rect width="64" height="64" fill="white"/>
+</clipPath>
+</defs>
+</svg>

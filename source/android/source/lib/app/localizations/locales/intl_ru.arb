@@ -6,7 +6,9 @@
 	"pageWelcomeBodyTopTitle": " Linette ",
 	"pageWelcomeBodyTopTitleDot": "•",
 	"pageWelcomeBodyTopSubtitle": "План по спасению мира",
-	"pageWelcomeBodyCenter": "1) Обходите ограничения\n\n2) Помогайте окружающим\n\n3) Получайте деньги",
+	"pageWelcomeBodyCenterCarouselFunctionality": "Функциональность",
+	"pageWelcomeBodyCenterCarouselOpenness": "Открытость",
+	"pageWelcomeBodyCenterCarouselMindfulness": "Осмысленность",
 	"pageWelcomeBodyBottomGo": "Поехали!",
 	"pageWelcomeBodyBottomChangeLanguage": "Изменить язык",
 

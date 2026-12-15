@@ -90,11 +90,31 @@ class Texts {
     );
   }
 
-  /// `1) Bypass restrictions\n\n2) Help others\n\n3) Get money`
-  String get pageWelcomeBodyCenter {
+  /// `Functionality`
+  String get pageWelcomeBodyCenterCarouselFunctionality {
     return Intl.message(
-      '1) Bypass restrictions\n\n2) Help others\n\n3) Get money',
-      name: 'pageWelcomeBodyCenter',
+      'Functionality',
+      name: 'pageWelcomeBodyCenterCarouselFunctionality',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Openness`
+  String get pageWelcomeBodyCenterCarouselOpenness {
+    return Intl.message(
+      'Openness',
+      name: 'pageWelcomeBodyCenterCarouselOpenness',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Mindfulness`
+  String get pageWelcomeBodyCenterCarouselMindfulness {
+    return Intl.message(
+      'Mindfulness',
+      name: 'pageWelcomeBodyCenterCarouselMindfulness',
       desc: '',
       args: [],
     );

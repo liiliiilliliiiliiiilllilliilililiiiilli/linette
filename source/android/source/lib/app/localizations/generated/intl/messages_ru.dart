@@ -541,9 +541,12 @@ class MessageLookup extends MessageLookupByLibrary {
       "Изменить язык",
     ),
     "pageWelcomeBodyBottomGo": MessageLookupByLibrary.simpleMessage("Поехали!"),
-    "pageWelcomeBodyCenter": MessageLookupByLibrary.simpleMessage(
-      "1) Обходите ограничения\n\n2) Помогайте окружающим\n\n3) Получайте деньги",
-    ),
+    "pageWelcomeBodyCenterCarouselFunctionality":
+        MessageLookupByLibrary.simpleMessage("Функциональность"),
+    "pageWelcomeBodyCenterCarouselMindfulness":
+        MessageLookupByLibrary.simpleMessage("Осмысленность"),
+    "pageWelcomeBodyCenterCarouselOpenness":
+        MessageLookupByLibrary.simpleMessage("Открытость"),
     "pageWelcomeBodyTopSubtitle": MessageLookupByLibrary.simpleMessage(
       "План по спасению мира",
     ),

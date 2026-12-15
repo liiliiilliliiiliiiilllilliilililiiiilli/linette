@@ -6,7 +6,9 @@
 	"pageWelcomeBodyTopTitle": " Linette ",
 	"pageWelcomeBodyTopTitleDot": "•",
 	"pageWelcomeBodyTopSubtitle": "Plan to save the world",
-	"pageWelcomeBodyCenter": "1) Bypass restrictions\n\n2) Help others\n\n3) Get money",
+	"pageWelcomeBodyCenterCarouselFunctionality": "Functionality",
+	"pageWelcomeBodyCenterCarouselOpenness": "Openness",
+	"pageWelcomeBodyCenterCarouselMindfulness": "Mindfulness",
 	"pageWelcomeBodyBottomGo": "Let's go!",
 	"pageWelcomeBodyBottomChangeLanguage": "Change language",
 

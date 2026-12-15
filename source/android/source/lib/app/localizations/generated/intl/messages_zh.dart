@@ -486,9 +486,12 @@ class MessageLookup extends MessageLookupByLibrary {
       "更改语言",
     ),
     "pageWelcomeBodyBottomGo": MessageLookupByLibrary.simpleMessage("开始吧！"),
-    "pageWelcomeBodyCenter": MessageLookupByLibrary.simpleMessage(
-      "1）绕过限制\n\n2）帮助他人\n\n3）获得金钱",
-    ),
+    "pageWelcomeBodyCenterCarouselFunctionality":
+        MessageLookupByLibrary.simpleMessage("功能性"),
+    "pageWelcomeBodyCenterCarouselMindfulness":
+        MessageLookupByLibrary.simpleMessage("意义性"),
+    "pageWelcomeBodyCenterCarouselOpenness":
+        MessageLookupByLibrary.simpleMessage("开放性"),
     "pageWelcomeBodyTopSubtitle": MessageLookupByLibrary.simpleMessage(
       "拯救世界的计划",
     ),
