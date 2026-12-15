@@ -542,11 +542,11 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pageWelcomeBodyBottomGo": MessageLookupByLibrary.simpleMessage("Поехали!"),
     "pageWelcomeBodyCenterCarouselFunctionality":
-        MessageLookupByLibrary.simpleMessage("Функциональность"),
+        MessageLookupByLibrary.simpleMessage("💙 Функциональность 🩵"),
     "pageWelcomeBodyCenterCarouselMindfulness":
-        MessageLookupByLibrary.simpleMessage("Осмысленность"),
+        MessageLookupByLibrary.simpleMessage("💜 Осмысленность 🩷"),
     "pageWelcomeBodyCenterCarouselOpenness":
-        MessageLookupByLibrary.simpleMessage("Открытость"),
+        MessageLookupByLibrary.simpleMessage("🧡 Открытость 💛"),
     "pageWelcomeBodyTopSubtitle": MessageLookupByLibrary.simpleMessage(
       "План по спасению мира",
     ),

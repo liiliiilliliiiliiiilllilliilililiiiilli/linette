@@ -540,11 +540,11 @@ class MessageLookup extends MessageLookupByLibrary {
       "Let\'s go!",
     ),
     "pageWelcomeBodyCenterCarouselFunctionality":
-        MessageLookupByLibrary.simpleMessage("Functionality"),
+        MessageLookupByLibrary.simpleMessage("💙 Functionality 🩵"),
     "pageWelcomeBodyCenterCarouselMindfulness":
-        MessageLookupByLibrary.simpleMessage("Mindfulness"),
+        MessageLookupByLibrary.simpleMessage("💜 Mindfulness 🩷"),
     "pageWelcomeBodyCenterCarouselOpenness":
-        MessageLookupByLibrary.simpleMessage("Openness"),
+        MessageLookupByLibrary.simpleMessage("🧡 Openness 💛"),
     "pageWelcomeBodyTopSubtitle": MessageLookupByLibrary.simpleMessage(
       "Plan to save the world",
     ),

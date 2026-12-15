@@ -487,11 +487,11 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pageWelcomeBodyBottomGo": MessageLookupByLibrary.simpleMessage("开始吧！"),
     "pageWelcomeBodyCenterCarouselFunctionality":
-        MessageLookupByLibrary.simpleMessage("功能性"),
+        MessageLookupByLibrary.simpleMessage("💙 功能性 🩵"),
     "pageWelcomeBodyCenterCarouselMindfulness":
-        MessageLookupByLibrary.simpleMessage("意义性"),
+        MessageLookupByLibrary.simpleMessage("💜 意义性 🩷"),
     "pageWelcomeBodyCenterCarouselOpenness":
-        MessageLookupByLibrary.simpleMessage("开放性"),
+        MessageLookupByLibrary.simpleMessage("🧡 开放性 💛"),
     "pageWelcomeBodyTopSubtitle": MessageLookupByLibrary.simpleMessage(
       "拯救世界的计划",
     ),

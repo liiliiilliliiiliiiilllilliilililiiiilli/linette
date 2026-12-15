@@ -90,30 +90,30 @@ class Texts {
     );
   }
 
-  /// `Functionality`
+  /// `💙 Functionality 🩵`
   String get pageWelcomeBodyCenterCarouselFunctionality {
     return Intl.message(
-      'Functionality',
+      '💙 Functionality 🩵',
       name: 'pageWelcomeBodyCenterCarouselFunctionality',
       desc: '',
       args: [],
     );
   }
 
-  /// `Openness`
+  /// `🧡 Openness 💛`
   String get pageWelcomeBodyCenterCarouselOpenness {
     return Intl.message(
-      'Openness',
+      '🧡 Openness 💛',
       name: 'pageWelcomeBodyCenterCarouselOpenness',
       desc: '',
       args: [],
     );
   }
 
-  /// `Mindfulness`
+  /// `💜 Mindfulness 🩷`
   String get pageWelcomeBodyCenterCarouselMindfulness {
     return Intl.message(
-      'Mindfulness',
+      '💜 Mindfulness 🩷',
       name: 'pageWelcomeBodyCenterCarouselMindfulness',
       desc: '',
       args: [],
