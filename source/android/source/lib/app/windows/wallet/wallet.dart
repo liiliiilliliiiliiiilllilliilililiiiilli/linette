@@ -7,7 +7,7 @@ import 'package:linette/app/modules/texts/texts.dart';
 import 'package:linette/app/widgets/window/window.dart';
 import 'package:linette/app/widgets/window/widgets/body/widgets/action/action.dart';
 import 'package:linette/app/widgets/window/widgets/body/widgets/action/widgets/transitionactivity/transitionactivity.dart';
-import 'package:linette/app/widgets/window/widgets/body/widgets/action/models/character/character.dart';
+import 'package:linette/app/widgets/window/widgets/body/widgets/action/models/type/type.dart';
 import 'package:linette/app/widgets/window/widgets/body/widgets/separator/separator.dart';
 import 'package:linette/app/widgets/window/widgets/body/widgets/title/title.dart';
 import 'package:linette/app/widgets/window/widgets/bottom/models/action/action.dart';
@@ -88,13 +88,13 @@ class WalletWindow extends ConsumerWidget {
               ),
               ActionComponent (
                 context.texts.windowWalletBalanceActionAccumulate,
-                character: ActionCharacter.regular,
+                type: ActionType.regular,
                 onPress: onPress_1,
                 activity: const TransitionActivity ()
               ),
               ActionComponent (
                 context.texts.windowWalletBalanceActionTopUp,
-                character: ActionCharacter.regular,
+                type: ActionType.regular,
                 onPress: onPress_2,
                 activity: const TransitionActivity ()
               ),
@@ -115,7 +115,7 @@ class WalletWindow extends ConsumerWidget {
               ),
               ActionComponent (
                 context.texts.windowWalletIncomeActionWithdraw,
-                character: ActionCharacter.regular,
+                type: ActionType.regular,
                 onPress: onPress_3,
                 activity: const TransitionActivity ()
               )
@@ -124,7 +124,7 @@ class WalletWindow extends ConsumerWidget {
         ),
         actionRight: ActionModel (
           context.texts.windowWalletAction,
-          character: ActionCharacterModel.regular,
+          type: ActionTypeModel.regular,
           onPress: actionRightOnPress
         )
       )

@@ -44,7 +44,7 @@ class CardComponent extends HookWidget {
               width: 250,
               height: 250,
               colorFilter: ColorFilter.mode (
-                context.colors.caruselCardIcon,
+                context.colors.carouselCardIcon,
                 BlendMode.srcIn
               )
             )
@@ -59,7 +59,7 @@ class CardComponent extends HookWidget {
               fontFamily: context.fonts.archivo,
               fontWeight: FontWeight.w500,
               fontSize: 18,
-              color: context.colors.caruselCardText
+              color: context.colors.carouselCardText
             )
           )
         ]

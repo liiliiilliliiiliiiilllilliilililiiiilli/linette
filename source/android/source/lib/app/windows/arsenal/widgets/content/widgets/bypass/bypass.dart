@@ -26,7 +26,6 @@ class Bypass extends HookConsumerWidget {
   @override Widget build (BuildContext context, WidgetRef ref) {
 
     final ValueNotifier <bool> action_4_SwitchValue = useState (false);
-
     final ValueNotifier <bool> action_5_SwitchValue = useState (false);
 
 

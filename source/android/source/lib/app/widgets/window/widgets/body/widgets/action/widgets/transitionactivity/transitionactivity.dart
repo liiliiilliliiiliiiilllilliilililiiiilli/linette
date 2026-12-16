@@ -4,24 +4,24 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/icons/icons.dart';
-import '../../models/character/character.dart';
+import '../../models/type/type.dart';
 
 
 
 class TransitionActivity extends StatelessWidget {
 
-  final ActionCharacter character;
+  final ActionType type;
 
 
   const TransitionActivity ({
     super.key,
-    this.character = ActionCharacter.regular
+    this.type = ActionType.regular
   });
 
 
   @override Widget build (BuildContext context) {
 
-    final Color color = (character == ActionCharacter.regular)
+    final Color color = (type == ActionType.regular)
       ? context.colors.windowBodyActionRegular
       : context.colors.windowBodyActionCritical;
 

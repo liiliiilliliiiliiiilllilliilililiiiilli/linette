@@ -3,20 +3,20 @@
 import 'package:flutter/material.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/widgets/graph/graph.dart';
-import 'models/accent/accent.dart';
+import 'models/type/type.dart';
 
 
 
 class ArsenalGraphBlock extends StatelessWidget {
 
+  final ArsenalGraphBlockType type;
   final String title;
   final List <double>? graph;
-  final ArsenalGraphBlockAccent accent;
 
 
   const ArsenalGraphBlock ({
     super.key,
-    required this.accent,
+    required this.type,
     required this.title,
     required this.graph
   });
@@ -34,9 +34,9 @@ class ArsenalGraphBlock extends StatelessWidget {
     final Color colorGraphDotBorderOutside;
 
 
-    switch (accent) {
+    switch (type) {
 
-      case ArsenalGraphBlockAccent.exchange:
+      case ArsenalGraphBlockType.exchange:
 
         colorBack = context.colors.arsenalGraphBlockExchangeBack;
         colorBorder = context.colors.arsenalGraphBlockExchangeBorder;
@@ -49,7 +49,7 @@ class ArsenalGraphBlock extends StatelessWidget {
 
         break;
 
-      case ArsenalGraphBlockAccent.decentralization:
+      case ArsenalGraphBlockType.decentralization:
 
         colorBack = context.colors.arsenalGraphBlockDecentralizationBack;
         colorBorder = context.colors.arsenalGraphBlockDecentralizationBorder;
@@ -62,7 +62,7 @@ class ArsenalGraphBlock extends StatelessWidget {
 
         break;
 
-      case ArsenalGraphBlockAccent.spam:
+      case ArsenalGraphBlockType.spam:
 
         colorBack = context.colors.arsenalGraphBlockSpamBack;
         colorBorder = context.colors.arsenalGraphBlockSpamBorder;

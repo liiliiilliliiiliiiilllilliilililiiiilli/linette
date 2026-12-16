@@ -24,7 +24,7 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m1(num) => "${num}";
 
-  static String m2(num) => "${num} 个服务器";
+  static String m2(num) => "${num} 台服务器";
 
   static String m3(num) => "删除 (${num})";
 
@@ -32,7 +32,7 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m5(num) => "${num} 台服务器在线";
 
-  static String m6(num) => "${num} 个服务器";
+  static String m6(num) => "${num} 台服务器";
 
   static String m7(num) => "删除 (${num})";
 
@@ -57,8 +57,6 @@ class MessageLookup extends MessageLookupByLibrary {
       "彩色指示灯显示应用模式的运行状态。",
     ),
     "pageControlAppBar": MessageLookupByLibrary.simpleMessage("控制面板"),
-    "pageControlBodyArsenalBlocksDecentralizationGraph":
-        MessageLookupByLibrary.simpleMessage("[图表]"),
     "pageControlBodyArsenalBlocksDecentralizationStata_1_Name":
         MessageLookupByLibrary.simpleMessage("参与者："),
     "pageControlBodyArsenalBlocksDecentralizationStata_1_Value":
@@ -69,8 +67,6 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("71%"),
     "pageControlBodyArsenalBlocksDecentralizationTitle":
         MessageLookupByLibrary.simpleMessage("去中心化"),
-    "pageControlBodyArsenalBlocksExchangeGraph":
-        MessageLookupByLibrary.simpleMessage("[图表]"),
     "pageControlBodyArsenalBlocksExchangeStata_1_Name":
         MessageLookupByLibrary.simpleMessage("参与者："),
     "pageControlBodyArsenalBlocksExchangeStata_1_Value":
@@ -81,8 +77,6 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("83%"),
     "pageControlBodyArsenalBlocksExchangeTitle":
         MessageLookupByLibrary.simpleMessage("数据交换"),
-    "pageControlBodyArsenalBlocksSpamGraph":
-        MessageLookupByLibrary.simpleMessage("[图表]"),
     "pageControlBodyArsenalBlocksSpamStata_1_Name":
         MessageLookupByLibrary.simpleMessage("参与者："),
     "pageControlBodyArsenalBlocksSpamStata_1_Value":
@@ -96,7 +90,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageControlBodyConnectionsBlocksPublishedStata_1_Name":
         MessageLookupByLibrary.simpleMessage("可用："),
     "pageControlBodyConnectionsBlocksPublishedStata_1_Value":
-        MessageLookupByLibrary.simpleMessage("51%"),
+        MessageLookupByLibrary.simpleMessage("47%"),
     "pageControlBodyConnectionsBlocksPublishedStata_2_Name":
         MessageLookupByLibrary.simpleMessage("订阅者："),
     "pageControlBodyConnectionsBlocksPublishedStata_2_Value":
@@ -107,7 +101,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageControlBodyConnectionsBlocksSavedStata_1_Name":
         MessageLookupByLibrary.simpleMessage("可用："),
     "pageControlBodyConnectionsBlocksSavedStata_1_Value":
-        MessageLookupByLibrary.simpleMessage("74%"),
+        MessageLookupByLibrary.simpleMessage("76%"),
     "pageControlBodyConnectionsBlocksSavedStata_2_Name":
         MessageLookupByLibrary.simpleMessage("已更新："),
     "pageControlBodyConnectionsBlocksSavedStata_2_Value":
@@ -169,8 +163,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageDecentralizationBodyAction": MessageLookupByLibrary.simpleMessage(
       "去中心化功能设置",
     ),
-    "pageDecentralizationBodyArsenalGraphBlockGraph":
-        MessageLookupByLibrary.simpleMessage("[图表]"),
     "pageDecentralizationBodyArsenalGraphBlockStata_1_Name":
         MessageLookupByLibrary.simpleMessage("参与者："),
     "pageDecentralizationBodyArsenalGraphBlockStata_1_Value":
@@ -186,8 +178,6 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pageExchangeAppBar": MessageLookupByLibrary.simpleMessage("交换"),
     "pageExchangeBodyAction": MessageLookupByLibrary.simpleMessage("交换功能设置"),
-    "pageExchangeBodyArsenalGraphBlockGraph":
-        MessageLookupByLibrary.simpleMessage("[图表]"),
     "pageExchangeBodyArsenalGraphBlockStata_1_Name":
         MessageLookupByLibrary.simpleMessage("参与者："),
     "pageExchangeBodyArsenalGraphBlockStata_1_Value":
@@ -205,7 +195,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageHomeBodyBottom": MessageLookupByLibrary.simpleMessage("无连接"),
     "pageHomeBodyBottomBar_1": MessageLookupByLibrary.simpleMessage("了解更多"),
     "pageHomeBodyBottomBar_2": MessageLookupByLibrary.simpleMessage(
-      " 关于为绕过限制而创建的服务。",
+      "关于为绕过限制而创建的服务。",
     ),
     "pageHomeBodyCenterGoFinland": MessageLookupByLibrary.simpleMessage(
       "芬兰  |  tropic_rain",
@@ -224,7 +214,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pageHomeBodyTop": MessageLookupByLibrary.simpleMessage("连接未受保护"),
     "pageHomeDrawerBottom": MessageLookupByLibrary.simpleMessage("应用启动时启动系统"),
-    "pageHomeDrawerCenterAccout": MessageLookupByLibrary.simpleMessage("账户"),
+    "pageHomeDrawerCenterAccount": MessageLookupByLibrary.simpleMessage("账户"),
     "pageHomeDrawerCenterArsenal": MessageLookupByLibrary.simpleMessage("武器库"),
     "pageHomeDrawerCenterFeedback": MessageLookupByLibrary.simpleMessage("反馈"),
     "pageHomeDrawerCenterLanguage": MessageLookupByLibrary.simpleMessage("语言"),
@@ -235,8 +225,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyAction": MessageLookupByLibrary.simpleMessage("发布收益"),
     "pagePublishedBodyConnectionsGraphBlockTitle":
         MessageLookupByLibrary.simpleMessage("使用活跃度"),
-    "pagePublishedBodyConnectionsGraphBlockTitleGraph":
-        MessageLookupByLibrary.simpleMessage("[图表]"),
     "pagePublishedBodyConnectionsGroupOwnConnection_1_Country":
         MessageLookupByLibrary.simpleMessage("荷兰"),
     "pagePublishedBodyConnectionsGroupOwnConnection_1_Parameters":
@@ -248,7 +236,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyConnectionsGroupOwnConnection_2_Parameters":
         MessageLookupByLibrary.simpleMessage("128毫秒 / ~3小时"),
     "pagePublishedBodyConnectionsGroupOwnConnection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 条广告 / 15 ₽"),
+        MessageLookupByLibrary.simpleMessage("1 条广告 / 15₽"),
     "pagePublishedBodyConnectionsGroupOwnConnection_3_Country":
         MessageLookupByLibrary.simpleMessage("德国"),
     "pagePublishedBodyConnectionsGroupOwnConnection_3_Parameters":
@@ -272,19 +260,19 @@ class MessageLookup extends MessageLookupByLibrary {
       "可用：",
     ),
     "pagePublishedBodyStats_1_Value": MessageLookupByLibrary.simpleMessage(
-      "8 / 17 (51%)",
+      "8 / 17 (47%)",
     ),
     "pagePublishedBodyStats_2_Name": MessageLookupByLibrary.simpleMessage(
       "在线：",
     ),
     "pagePublishedBodyStats_2_Value": MessageLookupByLibrary.simpleMessage(
-      "15 / 17 (95%)",
+      "15 / 17 (88%)",
     ),
     "pagePublishedBodyStats_3_Name": MessageLookupByLibrary.simpleMessage(
       "地区可用性：",
     ),
     "pagePublishedBodyStats_3_Value": MessageLookupByLibrary.simpleMessage(
-      "191 / 298 (81%)",
+      "191 / 298 (64%)",
     ),
     "pagePublishedBodyStats_4_Name": MessageLookupByLibrary.simpleMessage(
       "订阅者：",
@@ -317,7 +305,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageResultsBodyConnectionGroups_1_Connection_2_Parameters":
         MessageLookupByLibrary.simpleMessage("128毫秒 / ~3小时"),
     "pageResultsBodyConnectionGroups_1_Connection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 条广告 / 15 ₽"),
+        MessageLookupByLibrary.simpleMessage("1 条广告 / 15₽"),
     "pageResultsBodyConnectionGroups_1_Connection_3_Country":
         MessageLookupByLibrary.simpleMessage("德国"),
     "pageResultsBodyConnectionGroups_1_Connection_3_Parameters":
@@ -339,7 +327,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageResultsBodyConnectionGroups_2_Connection_2_Parameters":
         MessageLookupByLibrary.simpleMessage("101毫秒 / ~3小时"),
     "pageResultsBodyConnectionGroups_2_Connection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 条广告 / 15 ₽"),
+        MessageLookupByLibrary.simpleMessage("1 条广告 / 15₽"),
     "pageResultsBodyConnectionGroups_2_UserName":
         MessageLookupByLibrary.simpleMessage("@nyan_cat"),
     "pageResultsBodyConnectionGroups_2_UserSubscribers":
@@ -402,7 +390,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyConnectionGroups_1_Connection_2_Parameters":
         MessageLookupByLibrary.simpleMessage("128毫秒 / ~3小时"),
     "pageSavedBodyConnectionGroups_1_Connection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 条广告 / 15 ₽"),
+        MessageLookupByLibrary.simpleMessage("1 条广告 / 15₽"),
     "pageSavedBodyConnectionGroups_1_Connection_3_Country":
         MessageLookupByLibrary.simpleMessage("德国"),
     "pageSavedBodyConnectionGroups_1_Connection_3_Parameters":
@@ -424,7 +412,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyConnectionGroups_2_Connection_2_Parameters":
         MessageLookupByLibrary.simpleMessage("101毫秒 / ~3小时"),
     "pageSavedBodyConnectionGroups_2_Connection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 条广告 / 15 ₽"),
+        MessageLookupByLibrary.simpleMessage("1 条广告 / 15₽"),
     "pageSavedBodyConnectionGroups_2_UserName":
         MessageLookupByLibrary.simpleMessage("@nyan_cat"),
     "pageSavedBodyConnectionGroups_2_UserSubscribers":
@@ -443,11 +431,11 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyListActionRightActive": m7,
     "pageSavedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage("可用："),
     "pageSavedBodyStats_1_Value": MessageLookupByLibrary.simpleMessage(
-      "32 / 42 (74%)",
+      "32 / 42 (76%)",
     ),
     "pageSavedBodyStats_2_Name": MessageLookupByLibrary.simpleMessage("在线："),
     "pageSavedBodyStats_2_Value": MessageLookupByLibrary.simpleMessage(
-      "21 / 42 (51%)",
+      "21 / 42 (50%)",
     ),
     "pageSavedBodyStats_3_Name": MessageLookupByLibrary.simpleMessage("最后更新："),
     "pageSavedBodyStats_3_Value": MessageLookupByLibrary.simpleMessage("3天前"),
@@ -459,9 +447,6 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pageSpamAppBar": MessageLookupByLibrary.simpleMessage("邮件群发"),
     "pageSpamBodyAction": MessageLookupByLibrary.simpleMessage("群发功能设置"),
-    "pageSpamBodyArsenalGraphBlockGraph": MessageLookupByLibrary.simpleMessage(
-      "[图表]",
-    ),
     "pageSpamBodyArsenalGraphBlockStata_1_Name":
         MessageLookupByLibrary.simpleMessage("参与者："),
     "pageSpamBodyArsenalGraphBlockStata_1_Value":
@@ -504,9 +489,8 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowAccountEnteredAction": MessageLookupByLibrary.simpleMessage("完成"),
     "windowAccountEnteredBodyActionsDeleteAccount":
         MessageLookupByLibrary.simpleMessage("删除账户"),
-    "windowAccountEnteredBodyActionsExit": MessageLookupByLibrary.simpleMessage(
-      "退出登录",
-    ),
+    "windowAccountEnteredBodyActionsLogOut":
+        MessageLookupByLibrary.simpleMessage("退出登录"),
     "windowAccountEnteredBodyActionsPublishedConnections":
         MessageLookupByLibrary.simpleMessage("已发布的连接"),
     "windowAccountEnteredBodyActionsSavedConnections":
@@ -602,52 +586,55 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowArsenalBodyTabsPlatform": MessageLookupByLibrary.simpleMessage("平台"),
     "windowArsenalBodyTabsSpam": MessageLookupByLibrary.simpleMessage("邮件群发"),
     "windowArsenalTitle": MessageLookupByLibrary.simpleMessage("应用程序的武器库"),
-    "windowConfirmationAccountDeletion_1_ActionLeft":
+    "windowConfirmAccountDeleteActionLeft":
         MessageLookupByLibrary.simpleMessage("取消"),
-    "windowConfirmationAccountDeletion_1_ActionRight":
+    "windowConfirmAccountDeleteActionRight":
         MessageLookupByLibrary.simpleMessage("删除 (1/2)"),
-    "windowConfirmationAccountDeletion_1_Body":
-        MessageLookupByLibrary.simpleMessage(
-          "账号及其所有数据（包括资金账户）将被永久删除。所有设备上的登录状态都将失效。",
-        ),
-    "windowConfirmationAccountDeletion_1_Title":
-        MessageLookupByLibrary.simpleMessage("请确认"),
-    "windowConfirmationAccountDeletion_2_ActionLeft":
-        MessageLookupByLibrary.simpleMessage("取消"),
-    "windowConfirmationAccountDeletion_2_ActionRight":
-        MessageLookupByLibrary.simpleMessage("确认删除"),
-    "windowConfirmationAccountDeletion_2_Body":
-        MessageLookupByLibrary.simpleMessage("您确定要永久删除您的账号吗？"),
-    "windowConfirmationAccountDeletion_2_Title":
-        MessageLookupByLibrary.simpleMessage("请确认"),
-    "windowConfirmationAccountExitActionLeft":
-        MessageLookupByLibrary.simpleMessage("取消"),
-    "windowConfirmationAccountExitActionRight":
-        MessageLookupByLibrary.simpleMessage("退出登录"),
-    "windowConfirmationAccountExitBody": MessageLookupByLibrary.simpleMessage(
-      "即将退出当前账号。登录信息仍会保留在此设备上。",
+    "windowConfirmAccountDeleteBody": MessageLookupByLibrary.simpleMessage(
+      "账号及其所有数据（包括资金账户）将被永久删除。所有设备上的登录状态都将失效。",
     ),
-    "windowConfirmationAccountExitTitle": MessageLookupByLibrary.simpleMessage(
+    "windowConfirmAccountDeleteTitle": MessageLookupByLibrary.simpleMessage(
       "请确认",
     ),
-    "windowConfirmationPublishedConnectionsDelitionActionLeft":
+    "windowConfirmAccountLogOutActionLeft":
         MessageLookupByLibrary.simpleMessage("取消"),
-    "windowConfirmationPublishedConnectionsDelitionActionRight":
-        MessageLookupByLibrary.simpleMessage("删除"),
-    "windowConfirmationPublishedConnectionsDelitionBody": m9,
-    "windowConfirmationPublishedConnectionsDelitionTitle":
-        MessageLookupByLibrary.simpleMessage("确认"),
-    "windowConfirmationSavedConnectionsDelitionActionLeft":
+    "windowConfirmAccountLogOutActionRight":
+        MessageLookupByLibrary.simpleMessage("退出登录"),
+    "windowConfirmAccountLogOutBody": MessageLookupByLibrary.simpleMessage(
+      "即将退出当前账号。登录信息仍会保留在此设备上。",
+    ),
+    "windowConfirmAccountLogOutTitle": MessageLookupByLibrary.simpleMessage(
+      "请确认",
+    ),
+    "windowConfirmPublishedConnectionsDeleteActionLeft":
         MessageLookupByLibrary.simpleMessage("取消"),
-    "windowConfirmationSavedConnectionsDelitionActionRight":
+    "windowConfirmPublishedConnectionsDeleteActionRight":
         MessageLookupByLibrary.simpleMessage("删除"),
-    "windowConfirmationSavedConnectionsDelitionBody": m10,
-    "windowConfirmationSavedConnectionsDelitionTitle":
+    "windowConfirmPublishedConnectionsDeleteBody": m9,
+    "windowConfirmPublishedConnectionsDeleteTitle":
         MessageLookupByLibrary.simpleMessage("确认"),
+    "windowConfirmSavedConnectionsDeleteActionLeft":
+        MessageLookupByLibrary.simpleMessage("取消"),
+    "windowConfirmSavedConnectionsDeleteActionRight":
+        MessageLookupByLibrary.simpleMessage("删除"),
+    "windowConfirmSavedConnectionsDeleteBody": m10,
+    "windowConfirmSavedConnectionsDeleteTitle":
+        MessageLookupByLibrary.simpleMessage("确认"),
+    "windowEnsureAccountDeleteActionLeft": MessageLookupByLibrary.simpleMessage(
+      "取消",
+    ),
+    "windowEnsureAccountDeleteActionRight":
+        MessageLookupByLibrary.simpleMessage("确认删除"),
+    "windowEnsureAccountDeleteBody": MessageLookupByLibrary.simpleMessage(
+      "您确定要永久删除您的账号吗？",
+    ),
+    "windowEnsureAccountDeleteTitle": MessageLookupByLibrary.simpleMessage(
+      "请确认",
+    ),
     "windowFeedbackAction": MessageLookupByLibrary.simpleMessage("确定"),
-    "windowFeedbackBody_1": MessageLookupByLibrary.simpleMessage("服务新闻发布在 "),
+    "windowFeedbackBody_1": MessageLookupByLibrary.simpleMessage("服务新闻发布在"),
     "windowFeedbackBody_2": MessageLookupByLibrary.simpleMessage(
-      "官方Telegram频道",
+      "官方 Telegram 频道",
     ),
     "windowFeedbackBody_2_Link": MessageLookupByLibrary.simpleMessage(
       "https://t.me/LinetteTelegramChannel",
@@ -656,7 +643,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowFeedbackTitle": MessageLookupByLibrary.simpleMessage("反馈"),
     "windowHintAction": MessageLookupByLibrary.simpleMessage("确定"),
     "windowHintBody": MessageLookupByLibrary.simpleMessage(
-      "如果您在访问远程资源时遇到问题，或者想在非安全网络中保护个人数据的隐私，一个可靠的VPN连接可能是解决方案之一。\n\nVPN（虚拟专用网络）是一种用于创建安全虚拟通信信道的网络间通信技术。加密的流量数据通过加密方法得到保护，因此攻击者在拦截后解密这些数据将需要数百万年甚至数亿年。\n\n除了VPN，还有许多其他方法可以在网上保护自己，例如网络代理或更改IP地址。几乎每种方法都共享VPN的工作原理，并且还有一系列单独的通信协议，针对特定场景（企业、个人解决方案或其他特定领域）进行了优化。\n\n尽管功能广泛，但这些技术基于简单的数学原理，实现起来并不复杂。如果您愿意，您可以部署自己的VPN服务器或设置私有代理——这是保持对您数据的控制和隐私的最佳方式。\n\nLinette 就像您自己可以成为的网络提供商一样，如果您仔细研究网络安全和编程基础。\n\n请记住：没有人能够物理上感知信息，但任何人都可以根据这些信息实现任何想法。",
+      "如果您在访问远程资源时遇到问题，或者想在非安全网络中保护个人数据的隐私，一个可靠的VPN连接可能是解决方案之一。\n\nVPN（虚拟专用网络）是一种用于创建安全虚拟通信信道的网络间通信技术。加密的流量数据通过加密方法得到保护，因此攻击者在拦截后解密这些数据将需要数百万年甚至数亿年。\n\n除了VPN，还有许多其他方法可以在网上保护自己，例如网络代理或更改IP地址。几乎每种方法都共享VPN的工作原理，并且还有一系列单独的通信协议，针对特定场景（企业、个人解决方案或其他特定领域）进行了优化。\n\n尽管功能广泛，但这些技术基于简单的数学原理，实现起来并不复杂。如果您愿意，您可以部署自己的VPN服务器或设置私有代理——这是保持对您数据的控制和隐私的最佳方式。\n\n如果您深入学习网络安全和编程基础，您也能成为自己的网络提供商——Linette 正是这样的服务。\n\n请记住：没有人能够物理上感知信息，但任何人都可以根据这些信息实现任何想法。",
     ),
     "windowHintTitle": MessageLookupByLibrary.simpleMessage("此应用程序的目的是什么？"),
     "windowLanguageAction": MessageLookupByLibrary.simpleMessage("完成"),
@@ -677,7 +664,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNetBodyParametersBlock_1_Parameter_1_Stata":
         MessageLookupByLibrary.simpleMessage("活动连接："),
     "windowNetBodyParametersBlock_1_Parameter_1_Value":
-        MessageLookupByLibrary.simpleMessage("WiFi"),
+        MessageLookupByLibrary.simpleMessage("Wi-Fi"),
     "windowNetBodyParametersBlock_1_Parameter_2_Stata":
         MessageLookupByLibrary.simpleMessage("移动网络："),
     "windowNetBodyParametersBlock_1_Parameter_2_Value":
@@ -707,11 +694,11 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNetBodyParametersBlock_2_Parameter_4_Stata":
         MessageLookupByLibrary.simpleMessage("信道编号："),
     "windowNetBodyParametersBlock_2_Parameter_4_Value":
-        MessageLookupByLibrary.simpleMessage("21"),
+        MessageLookupByLibrary.simpleMessage("14"),
     "windowNetBodyParametersBlock_2_Parameter_5_Stata":
         MessageLookupByLibrary.simpleMessage("RSSI："),
     "windowNetBodyParametersBlock_2_Parameter_5_Value":
-        MessageLookupByLibrary.simpleMessage("95%"),
+        MessageLookupByLibrary.simpleMessage("-45 dBm"),
     "windowNetBodyParametersBlock_2_Parameter_6_Stata":
         MessageLookupByLibrary.simpleMessage("连接速度："),
     "windowNetBodyParametersBlock_2_Parameter_6_Value":
@@ -751,7 +738,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNetBodyParametersBlock_4_Parameter_2_Stata":
         MessageLookupByLibrary.simpleMessage("私有DNS状态："),
     "windowNetBodyParametersBlock_4_Parameter_2_Value":
-        MessageLookupByLibrary.simpleMessage("DoH 已启用"),
+        MessageLookupByLibrary.simpleMessage("DoT 已启用"),
     "windowNetBodyParametersBlock_4_Parameter_3_Stata":
         MessageLookupByLibrary.simpleMessage("DNS提供商："),
     "windowNetBodyParametersBlock_4_Parameter_3_Value":
@@ -874,11 +861,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowWalletIncomeActionWithdraw": MessageLookupByLibrary.simpleMessage(
       "提现",
     ),
-    "windowWalletIncomeTableBottomAmount": MessageLookupByLibrary.simpleMessage(
-      "",
-    ),
-    "windowWalletIncomeTableBottomDescription":
-        MessageLookupByLibrary.simpleMessage(""),
     "windowWalletIncomeTableTopLeftAmount":
         MessageLookupByLibrary.simpleMessage("💵 7558₽"),
     "windowWalletIncomeTableTopLeftDescription":

@@ -82,7 +82,7 @@ class ArsenalWindow extends HookConsumerWidget {
         ),
         actionRight: ActionModel (
           context.texts.windowArsenalAction,
-          character: ActionCharacterModel.regular,
+          type: ActionTypeModel.regular,
           onPress: actionRightOnPress
         )
       )

@@ -2,7 +2,7 @@
 
 import 'package:flutter/material.dart';
 import 'package:linette/app/modules/colors/colors.dart';
-import 'model/type/type.dart';
+import 'models/type/type.dart';
 
 
 

@@ -8,8 +8,8 @@ import 'package:linette/app/pages/decentralization/decentralization.dart';
 import 'package:linette/app/pages/exchange/exchange.dart';
 import 'package:linette/app/pages/spam/spam.dart';
 import 'package:linette/app/widgets/arsenalblock/arsenalblock.dart';
-import 'package:linette/app/widgets/arsenalblock/models/accent/accent.dart';
 import 'package:linette/app/widgets/arsenalblock/models/stata/stata.dart';
+import 'package:linette/app/widgets/arsenalblock/models/type/type.dart';
 
 
 
@@ -59,7 +59,7 @@ class ArsenalBlocks extends ConsumerWidget {
             children: [
               Expanded (
                 child: ArsenalBlock (
-                  accent: ArsenalBlockAccent.exchange,
+                  type: ArsenalBlockType.exchange,
                   title: context.texts.pageControlBodyArsenalBlocksExchangeTitle,
                   stataFirst: ArsenalBlockStata (
                     name: context.texts.pageControlBodyArsenalBlocksExchangeStata_1_Name,
@@ -74,7 +74,7 @@ class ArsenalBlocks extends ConsumerWidget {
               ),
               Expanded (
                 child: ArsenalBlock (
-                  accent: ArsenalBlockAccent.decentralization,
+                  type: ArsenalBlockType.decentralization,
                   title: context.texts.pageControlBodyArsenalBlocksDecentralizationTitle,
                   stataFirst: ArsenalBlockStata (
                     name: context.texts.pageControlBodyArsenalBlocksDecentralizationStata_1_Name,
@@ -90,7 +90,7 @@ class ArsenalBlocks extends ConsumerWidget {
             ]
           ),
           ArsenalBlock (
-            accent: ArsenalBlockAccent.spam,
+            type: ArsenalBlockType.spam,
             title: context.texts.pageControlBodyArsenalBlocksSpamTitle,
             stataFirst: ArsenalBlockStata (
               name: context.texts.pageControlBodyArsenalBlocksSpamStata_1_Name,

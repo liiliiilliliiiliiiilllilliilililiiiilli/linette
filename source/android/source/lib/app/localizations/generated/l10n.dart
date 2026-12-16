@@ -286,10 +286,10 @@ class Texts {
   }
 
   /// `Account`
-  String get pageHomeDrawerCenterAccout {
+  String get pageHomeDrawerCenterAccount {
     return Intl.message(
       'Account',
-      name: 'pageHomeDrawerCenterAccout',
+      name: 'pageHomeDrawerCenterAccount',
       desc: '',
       args: [],
     );
@@ -375,16 +375,6 @@ class Texts {
     );
   }
 
-  /// `[chart]`
-  String get pageControlBodyArsenalBlocksExchangeGraph {
-    return Intl.message(
-      '[chart]',
-      name: 'pageControlBodyArsenalBlocksExchangeGraph',
-      desc: '',
-      args: [],
-    );
-  }
-
   /// `Decentralization`
   String get pageControlBodyArsenalBlocksDecentralizationTitle {
     return Intl.message(
@@ -430,16 +420,6 @@ class Texts {
     return Intl.message(
       '71%',
       name: 'pageControlBodyArsenalBlocksDecentralizationStata_2_Value',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `[chart]`
-  String get pageControlBodyArsenalBlocksDecentralizationGraph {
-    return Intl.message(
-      '[chart]',
-      name: 'pageControlBodyArsenalBlocksDecentralizationGraph',
       desc: '',
       args: [],
     );
@@ -495,16 +475,6 @@ class Texts {
     );
   }
 
-  /// `[chart]`
-  String get pageControlBodyArsenalBlocksSpamGraph {
-    return Intl.message(
-      '[chart]',
-      name: 'pageControlBodyArsenalBlocksSpamGraph',
-      desc: '',
-      args: [],
-    );
-  }
-
   /// `Saved connections`
   String get pageControlBodyConnectionsBlocksSavedTitle {
     return Intl.message(
@@ -525,10 +495,10 @@ class Texts {
     );
   }
 
-  /// `74%`
+  /// `76%`
   String get pageControlBodyConnectionsBlocksSavedStata_1_Value {
     return Intl.message(
-      '74%',
+      '76%',
       name: 'pageControlBodyConnectionsBlocksSavedStata_1_Value',
       desc: '',
       args: [],
@@ -585,10 +555,10 @@ class Texts {
     );
   }
 
-  /// `51%`
+  /// `47%`
   String get pageControlBodyConnectionsBlocksPublishedStata_1_Value {
     return Intl.message(
-      '51%',
+      '47%',
       name: 'pageControlBodyConnectionsBlocksPublishedStata_1_Value',
       desc: '',
       args: [],
@@ -1147,10 +1117,10 @@ class Texts {
     );
   }
 
-  /// `1 ad / 15 ₽`
+  /// `1 ad / 15₽`
   String get pageResultsBodyConnectionGroups_1_Connection_2_Price {
     return Intl.message(
-      '1 ad / 15 ₽',
+      '1 ad / 15₽',
       name: 'pageResultsBodyConnectionGroups_1_Connection_2_Price',
       desc: '',
       args: [],
@@ -1257,10 +1227,10 @@ class Texts {
     );
   }
 
-  /// `1 ad / 15 ₽`
+  /// `1 ad / 15₽`
   String get pageResultsBodyConnectionGroups_2_Connection_2_Price {
     return Intl.message(
-      '1 ad / 15 ₽',
+      '1 ad / 15₽',
       name: 'pageResultsBodyConnectionGroups_2_Connection_2_Price',
       desc: '',
       args: [],
@@ -1312,10 +1282,10 @@ class Texts {
     );
   }
 
-  /// `32 of 42 (74%)`
+  /// `32 of 42 (76%)`
   String get pageSavedBodyStats_1_Value {
     return Intl.message(
-      '32 of 42 (74%)',
+      '32 of 42 (76%)',
       name: 'pageSavedBodyStats_1_Value',
       desc: '',
       args: [],
@@ -1332,20 +1302,20 @@ class Texts {
     );
   }
 
-  /// `21 of 42 (51%)`
+  /// `21 of 42 (50%)`
   String get pageSavedBodyStats_2_Value {
     return Intl.message(
-      '21 of 42 (51%)',
+      '21 of 42 (50%)',
       name: 'pageSavedBodyStats_2_Value',
       desc: '',
       args: [],
     );
   }
 
-  /// `Last updated:  `
+  /// `Last update:  `
   String get pageSavedBodyStats_3_Name {
     return Intl.message(
-      'Last updated:  ',
+      'Last update:  ',
       name: 'pageSavedBodyStats_3_Name',
       desc: '',
       args: [],
@@ -1494,10 +1464,10 @@ class Texts {
     );
   }
 
-  /// `1 ad / 15 ₽`
+  /// `1 ad / 15₽`
   String get pageSavedBodyConnectionGroups_1_Connection_2_Price {
     return Intl.message(
-      '1 ad / 15 ₽',
+      '1 ad / 15₽',
       name: 'pageSavedBodyConnectionGroups_1_Connection_2_Price',
       desc: '',
       args: [],
@@ -1604,10 +1574,10 @@ class Texts {
     );
   }
 
-  /// `1 ad / 15 ₽`
+  /// `1 ad / 15₽`
   String get pageSavedBodyConnectionGroups_2_Connection_2_Price {
     return Intl.message(
-      '1 ad / 15 ₽',
+      '1 ad / 15₽',
       name: 'pageSavedBodyConnectionGroups_2_Connection_2_Price',
       desc: '',
       args: [],
@@ -1654,16 +1624,6 @@ class Texts {
     );
   }
 
-  /// `[chart]`
-  String get pagePublishedBodyConnectionsGraphBlockTitleGraph {
-    return Intl.message(
-      '[chart]',
-      name: 'pagePublishedBodyConnectionsGraphBlockTitleGraph',
-      desc: '',
-      args: [],
-    );
-  }
-
   /// `Published connections become available to all platform users. Their usage is affected by regional availability, price, and connection stability.`
   String get pagePublishedBodyHint {
     return Intl.message(
@@ -1684,10 +1644,10 @@ class Texts {
     );
   }
 
-  /// `8 of 17 (51%)`
+  /// `8 of 17 (47%)`
   String get pagePublishedBodyStats_1_Value {
     return Intl.message(
-      '8 of 17 (51%)',
+      '8 of 17 (47%)',
       name: 'pagePublishedBodyStats_1_Value',
       desc: '',
       args: [],
@@ -1704,10 +1664,10 @@ class Texts {
     );
   }
 
-  /// `15 of 17 (95%)`
+  /// `15 of 17 (88%)`
   String get pagePublishedBodyStats_2_Value {
     return Intl.message(
-      '15 of 17 (95%)',
+      '15 of 17 (88%)',
       name: 'pagePublishedBodyStats_2_Value',
       desc: '',
       args: [],
@@ -1724,10 +1684,10 @@ class Texts {
     );
   }
 
-  /// `191 of 298 (81%)`
+  /// `191 of 298 (64%)`
   String get pagePublishedBodyStats_3_Value {
     return Intl.message(
-      '191 of 298 (81%)',
+      '191 of 298 (64%)',
       name: 'pagePublishedBodyStats_3_Value',
       desc: '',
       args: [],
@@ -1886,10 +1846,10 @@ class Texts {
     );
   }
 
-  /// `1 ad / 15 ₽`
+  /// `1 ad / 15₽`
   String get pagePublishedBodyConnectionsGroupOwnConnection_2_Price {
     return Intl.message(
-      '1 ad / 15 ₽',
+      '1 ad / 15₽',
       name: 'pagePublishedBodyConnectionsGroupOwnConnection_2_Price',
       desc: '',
       args: [],
@@ -1961,16 +1921,6 @@ class Texts {
     return Intl.message(
       'Peer activity',
       name: 'pageExchangeBodyArsenalGraphBlockTitle',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `[chart]`
-  String get pageExchangeBodyArsenalGraphBlockGraph {
-    return Intl.message(
-      '[chart]',
-      name: 'pageExchangeBodyArsenalGraphBlockGraph',
       desc: '',
       args: [],
     );
@@ -2056,16 +2006,6 @@ class Texts {
     );
   }
 
-  /// `[chart]`
-  String get pageDecentralizationBodyArsenalGraphBlockGraph {
-    return Intl.message(
-      '[chart]',
-      name: 'pageDecentralizationBodyArsenalGraphBlockGraph',
-      desc: '',
-      args: [],
-    );
-  }
-
   /// `Participants:  `
   String get pageDecentralizationBodyArsenalGraphBlockStata_1_Name {
     return Intl.message(
@@ -2136,16 +2076,6 @@ class Texts {
     return Intl.message(
       'Attack activity',
       name: 'pageSpamBodyArsenalGraphBlockTitle',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `[chart]`
-  String get pageSpamBodyArsenalGraphBlockGraph {
-    return Intl.message(
-      '[chart]',
-      name: 'pageSpamBodyArsenalGraphBlockGraph',
       desc: '',
       args: [],
     );
@@ -2277,200 +2207,200 @@ class Texts {
   }
 
   /// `Confirm`
-  String get windowConfirmationSavedConnectionsDelitionTitle {
+  String get windowConfirmSavedConnectionsDeleteTitle {
     return Intl.message(
       'Confirm',
-      name: 'windowConfirmationSavedConnectionsDelitionTitle',
+      name: 'windowConfirmSavedConnectionsDeleteTitle',
       desc: '',
       args: [],
     );
   }
 
   /// `Multiple connections ({num}) will be deleted from storage.`
-  String windowConfirmationSavedConnectionsDelitionBody(int num) {
+  String windowConfirmSavedConnectionsDeleteBody(int num) {
     return Intl.message(
       'Multiple connections ($num) will be deleted from storage.',
-      name: 'windowConfirmationSavedConnectionsDelitionBody',
+      name: 'windowConfirmSavedConnectionsDeleteBody',
       desc: '',
       args: [num],
     );
   }
 
   /// `Cancel`
-  String get windowConfirmationSavedConnectionsDelitionActionLeft {
+  String get windowConfirmSavedConnectionsDeleteActionLeft {
     return Intl.message(
       'Cancel',
-      name: 'windowConfirmationSavedConnectionsDelitionActionLeft',
+      name: 'windowConfirmSavedConnectionsDeleteActionLeft',
       desc: '',
       args: [],
     );
   }
 
   /// `Delete`
-  String get windowConfirmationSavedConnectionsDelitionActionRight {
+  String get windowConfirmSavedConnectionsDeleteActionRight {
     return Intl.message(
       'Delete',
-      name: 'windowConfirmationSavedConnectionsDelitionActionRight',
+      name: 'windowConfirmSavedConnectionsDeleteActionRight',
       desc: '',
       args: [],
     );
   }
 
   /// `Confirm`
-  String get windowConfirmationPublishedConnectionsDelitionTitle {
+  String get windowConfirmPublishedConnectionsDeleteTitle {
     return Intl.message(
       'Confirm',
-      name: 'windowConfirmationPublishedConnectionsDelitionTitle',
+      name: 'windowConfirmPublishedConnectionsDeleteTitle',
       desc: '',
       args: [],
     );
   }
 
   /// `Multiple connections ({num}) will be deleted from public access.`
-  String windowConfirmationPublishedConnectionsDelitionBody(int num) {
+  String windowConfirmPublishedConnectionsDeleteBody(int num) {
     return Intl.message(
       'Multiple connections ($num) will be deleted from public access.',
-      name: 'windowConfirmationPublishedConnectionsDelitionBody',
+      name: 'windowConfirmPublishedConnectionsDeleteBody',
       desc: '',
       args: [num],
     );
   }
 
   /// `Cancel`
-  String get windowConfirmationPublishedConnectionsDelitionActionLeft {
+  String get windowConfirmPublishedConnectionsDeleteActionLeft {
     return Intl.message(
       'Cancel',
-      name: 'windowConfirmationPublishedConnectionsDelitionActionLeft',
+      name: 'windowConfirmPublishedConnectionsDeleteActionLeft',
       desc: '',
       args: [],
     );
   }
 
   /// `Delete`
-  String get windowConfirmationPublishedConnectionsDelitionActionRight {
+  String get windowConfirmPublishedConnectionsDeleteActionRight {
     return Intl.message(
       'Delete',
-      name: 'windowConfirmationPublishedConnectionsDelitionActionRight',
+      name: 'windowConfirmPublishedConnectionsDeleteActionRight',
       desc: '',
       args: [],
     );
   }
 
   /// `Confirm`
-  String get windowConfirmationAccountExitTitle {
+  String get windowConfirmAccountLogOutTitle {
     return Intl.message(
       'Confirm',
-      name: 'windowConfirmationAccountExitTitle',
+      name: 'windowConfirmAccountLogOutTitle',
       desc: '',
       args: [],
     );
   }
 
   /// `You will be logged out of your profile. Your login will remain saved on this device.`
-  String get windowConfirmationAccountExitBody {
+  String get windowConfirmAccountLogOutBody {
     return Intl.message(
       'You will be logged out of your profile. Your login will remain saved on this device.',
-      name: 'windowConfirmationAccountExitBody',
+      name: 'windowConfirmAccountLogOutBody',
       desc: '',
       args: [],
     );
   }
 
   /// `Cancel`
-  String get windowConfirmationAccountExitActionLeft {
+  String get windowConfirmAccountLogOutActionLeft {
     return Intl.message(
       'Cancel',
-      name: 'windowConfirmationAccountExitActionLeft',
+      name: 'windowConfirmAccountLogOutActionLeft',
       desc: '',
       args: [],
     );
   }
 
   /// `Log out`
-  String get windowConfirmationAccountExitActionRight {
+  String get windowConfirmAccountLogOutActionRight {
     return Intl.message(
       'Log out',
-      name: 'windowConfirmationAccountExitActionRight',
+      name: 'windowConfirmAccountLogOutActionRight',
       desc: '',
       args: [],
     );
   }
 
   /// `Confirm`
-  String get windowConfirmationAccountDeletion_1_Title {
+  String get windowConfirmAccountDeleteTitle {
     return Intl.message(
       'Confirm',
-      name: 'windowConfirmationAccountDeletion_1_Title',
+      name: 'windowConfirmAccountDeleteTitle',
       desc: '',
       args: [],
     );
   }
 
   /// `Your account and all its data, including financial accounts, will be permanently deleted. Logins on all devices will become invalid.`
-  String get windowConfirmationAccountDeletion_1_Body {
+  String get windowConfirmAccountDeleteBody {
     return Intl.message(
       'Your account and all its data, including financial accounts, will be permanently deleted. Logins on all devices will become invalid.',
-      name: 'windowConfirmationAccountDeletion_1_Body',
+      name: 'windowConfirmAccountDeleteBody',
       desc: '',
       args: [],
     );
   }
 
   /// `Cancel`
-  String get windowConfirmationAccountDeletion_1_ActionLeft {
+  String get windowConfirmAccountDeleteActionLeft {
     return Intl.message(
       'Cancel',
-      name: 'windowConfirmationAccountDeletion_1_ActionLeft',
+      name: 'windowConfirmAccountDeleteActionLeft',
       desc: '',
       args: [],
     );
   }
 
   /// `Delete (1/2)`
-  String get windowConfirmationAccountDeletion_1_ActionRight {
+  String get windowConfirmAccountDeleteActionRight {
     return Intl.message(
       'Delete (1/2)',
-      name: 'windowConfirmationAccountDeletion_1_ActionRight',
+      name: 'windowConfirmAccountDeleteActionRight',
       desc: '',
       args: [],
     );
   }
 
   /// `Confirm`
-  String get windowConfirmationAccountDeletion_2_Title {
+  String get windowEnsureAccountDeleteTitle {
     return Intl.message(
       'Confirm',
-      name: 'windowConfirmationAccountDeletion_2_Title',
+      name: 'windowEnsureAccountDeleteTitle',
       desc: '',
       args: [],
     );
   }
 
   /// `Are you sure you want to permanently delete your account?`
-  String get windowConfirmationAccountDeletion_2_Body {
+  String get windowEnsureAccountDeleteBody {
     return Intl.message(
       'Are you sure you want to permanently delete your account?',
-      name: 'windowConfirmationAccountDeletion_2_Body',
+      name: 'windowEnsureAccountDeleteBody',
       desc: '',
       args: [],
     );
   }
 
   /// `Cancel`
-  String get windowConfirmationAccountDeletion_2_ActionLeft {
+  String get windowEnsureAccountDeleteActionLeft {
     return Intl.message(
       'Cancel',
-      name: 'windowConfirmationAccountDeletion_2_ActionLeft',
+      name: 'windowEnsureAccountDeleteActionLeft',
       desc: '',
       args: [],
     );
   }
 
   /// `Yes, delete`
-  String get windowConfirmationAccountDeletion_2_ActionRight {
+  String get windowEnsureAccountDeleteActionRight {
     return Intl.message(
       'Yes, delete',
-      name: 'windowConfirmationAccountDeletion_2_ActionRight',
+      name: 'windowEnsureAccountDeleteActionRight',
       desc: '',
       args: [],
     );
@@ -3166,10 +3096,10 @@ class Texts {
     );
   }
 
-  /// `WiFi`
+  /// `Wi-Fi`
   String get windowNetBodyParametersBlock_1_Parameter_1_Value {
     return Intl.message(
-      'WiFi',
+      'Wi-Fi',
       name: 'windowNetBodyParametersBlock_1_Parameter_1_Value',
       desc: '',
       args: [],
@@ -3316,10 +3246,10 @@ class Texts {
     );
   }
 
-  /// `21`
+  /// `14`
   String get windowNetBodyParametersBlock_2_Parameter_4_Value {
     return Intl.message(
-      '21',
+      '14',
       name: 'windowNetBodyParametersBlock_2_Parameter_4_Value',
       desc: '',
       args: [],
@@ -3336,10 +3266,10 @@ class Texts {
     );
   }
 
-  /// `95%`
+  /// `-45 dBm`
   String get windowNetBodyParametersBlock_2_Parameter_5_Value {
     return Intl.message(
-      '95%',
+      '-45 dBm',
       name: 'windowNetBodyParametersBlock_2_Parameter_5_Value',
       desc: '',
       args: [],
@@ -3536,10 +3466,10 @@ class Texts {
     );
   }
 
-  /// `DoH is enabled`
+  /// `DoT is enabled`
   String get windowNetBodyParametersBlock_4_Parameter_2_Value {
     return Intl.message(
-      'DoH is enabled',
+      'DoT is enabled',
       name: 'windowNetBodyParametersBlock_4_Parameter_2_Value',
       desc: '',
       args: [],
@@ -3874,10 +3804,10 @@ class Texts {
   }
 
   /// `Log out`
-  String get windowAccountEnteredBodyActionsExit {
+  String get windowAccountEnteredBodyActionsLogOut {
     return Intl.message(
       'Log out',
-      name: 'windowAccountEnteredBodyActionsExit',
+      name: 'windowAccountEnteredBodyActionsLogOut',
       desc: '',
       args: [],
     );
@@ -4048,26 +3978,6 @@ class Texts {
     return Intl.message(
       'Per day',
       name: 'windowWalletIncomeTableTopRightDescription',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// ``
-  String get windowWalletIncomeTableBottomAmount {
-    return Intl.message(
-      '',
-      name: 'windowWalletIncomeTableBottomAmount',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// ``
-  String get windowWalletIncomeTableBottomDescription {
-    return Intl.message(
-      '',
-      name: 'windowWalletIncomeTableBottomDescription',
       desc: '',
       args: [],
     );

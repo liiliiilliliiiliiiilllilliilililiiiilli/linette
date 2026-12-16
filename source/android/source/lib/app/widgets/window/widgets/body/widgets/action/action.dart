@@ -5,14 +5,14 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/widgets/presser/presser.dart';
 import 'package:linette/app/widgets/presseranimator/presseranimator.dart';
-import 'models/character/character.dart';
+import 'models/type/type.dart';
 
 
 
 class ActionComponent extends HookWidget {
 
   final String text;
-  final ActionCharacter character;
+  final ActionType type;
   final void Function () onPress;
   final Widget activity;
 
@@ -20,7 +20,7 @@ class ActionComponent extends HookWidget {
   const ActionComponent (
     this.text, {
     super.key,
-    this.character = ActionCharacter.regular,
+    this.type = ActionType.regular,
     required this.onPress,
     required this.activity
   });
@@ -31,7 +31,7 @@ class ActionComponent extends HookWidget {
     final ValueNotifier <bool> isPressed = useState (false);
 
 
-    final Color color = (character == ActionCharacter.regular)
+    final Color color = (type == ActionType.regular)
       ? context.colors.windowBodyActionRegular
       : context.colors.windowBodyActionCritical;
 

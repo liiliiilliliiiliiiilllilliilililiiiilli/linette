@@ -44,7 +44,7 @@ class Stats extends StatelessWidget {
                 left: 16
               ),
               child: SvgPicture.asset (
-                context.icons.textFileldActionSearch,
+                context.icons.textFieldActionSearch,
                 width: 14,
                 height: 14,
                 colorFilter: ColorFilter.mode (

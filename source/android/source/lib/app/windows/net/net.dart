@@ -188,7 +188,7 @@ class NetWindow extends ConsumerWidget {
         ),
         actionRight: ActionModel (
           context.texts.windowNetAction,
-          character: ActionCharacterModel.regular,
+          type: ActionTypeModel.regular,
           onPress: actionRightOnPress
         )
       )

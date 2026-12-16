@@ -10,7 +10,7 @@ import 'package:linette/app/windows/arsenal/arsenal.dart';
 import 'package:linette/app/windows/arsenal/models/tab/tab.dart';
 import 'package:linette/app/widgets/action/action.dart';
 import 'package:linette/app/widgets/arsenalgraphblock/arsenalgraphblock.dart';
-import 'package:linette/app/widgets/arsenalgraphblock/models/accent/accent.dart';
+import 'package:linette/app/widgets/arsenalgraphblock/models/type/type.dart';
 import 'package:linette/app/widgets/hint/hint.dart';
 import 'package:linette/app/widgets/stats/stats.dart';
 import 'package:linette/app/widgets/stats/widgets/stata/stata.dart';
@@ -82,7 +82,7 @@ class BodyComponent extends ConsumerWidget {
           child: Column (
             children: [
               ArsenalGraphBlock (
-                accent: ArsenalGraphBlockAccent.spam,
+                type: ArsenalGraphBlockType.spam,
                 title: context.texts.pageSpamBodyArsenalGraphBlockTitle,
                 graph: const [1.8, 2.4, 3.2, 4.1, 3.7, 4.5, 3.9, 3.2, 3.6, 2.9]
               ),

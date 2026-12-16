@@ -36,7 +36,7 @@ class AppIconsPalette {
   static const String goArrow = 'assets/images/icons/common/go_arrow.svg';
   static const String heart = 'assets/images/icons/common/heart.svg';
   static const String heartKey = 'assets/images/icons/common/heart_key.svg';
-  static const String hotAirBaloon = 'assets/images/icons/common/hot_air_baloon.svg';
+  static const String hotAirBalloon = 'assets/images/icons/common/hot_air_balloon.svg';
   static const String info = 'assets/images/icons/common/info.svg';
   static const String kungfu_1 = 'assets/images/icons/common/kungfu_1.svg';
   static const String kungfu_2 = 'assets/images/icons/common/kungfu_2.svg';
@@ -45,8 +45,8 @@ class AppIconsPalette {
   static const String lava = 'assets/images/icons/common/lava.png';
   static const String letter = 'assets/images/icons/common/letter.svg';
   static const String location = 'assets/images/icons/common/location.svg';
-  static const String loop = 'assets/images/icons/common/loop.svg';
   static const String magicWand = 'assets/images/icons/common/magic_wand.svg';
+  static const String magnifier = 'assets/images/icons/common/magnifier.svg';
   static const String medal = 'assets/images/icons/common/medal.svg';
   static const String menu = 'assets/images/icons/common/menu.svg';
   static const String moon = 'assets/images/icons/common/moon.svg';
@@ -113,10 +113,10 @@ class AppIcons extends ThemeExtension <AppIcons> {
   final String listActionsLeftNotActive;
   final String listActionsRight;
   final String menuControllerControllerLeft;
-  final String textFileldActionFilter;
-  final String textFileldActionSearch;
+  final String textFieldActionFilter;
+  final String textFieldActionSearch;
   final String tipControlBalance;
-  final String tipControlPrise;
+  final String tipControlPrice;
   final String tipControlQuality;
   final String windowBodyAccountNameEdit;
   final String windowBodyActionChoice;
@@ -164,10 +164,10 @@ class AppIcons extends ThemeExtension <AppIcons> {
     required this.listActionsLeftNotActive,
     required this.listActionsRight,
     required this.menuControllerControllerLeft,
-    required this.textFileldActionFilter,
-    required this.textFileldActionSearch,
+    required this.textFieldActionFilter,
+    required this.textFieldActionSearch,
     required this.tipControlBalance,
-    required this.tipControlPrise,
+    required this.tipControlPrice,
     required this.tipControlQuality,
     required this.windowBodyAccountNameEdit,
     required this.windowBodyActionChoice,
@@ -216,10 +216,10 @@ class AppIcons extends ThemeExtension <AppIcons> {
     listActionsLeftNotActive: AppIconsPalette.pencil,
     listActionsRight: AppIconsPalette.trash,
     menuControllerControllerLeft: AppIconsPalette.info,
-    textFileldActionFilter: AppIconsPalette.filter,
-    textFileldActionSearch: AppIconsPalette.loop,
+    textFieldActionFilter: AppIconsPalette.filter,
+    textFieldActionSearch: AppIconsPalette.magnifier,
     tipControlBalance: AppIconsPalette.scales,
-    tipControlPrise: AppIconsPalette.priceTag,
+    tipControlPrice: AppIconsPalette.priceTag,
     tipControlQuality: AppIconsPalette.medal,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -267,10 +267,10 @@ class AppIcons extends ThemeExtension <AppIcons> {
     listActionsLeftNotActive: AppIconsPalette.pencil,
     listActionsRight: AppIconsPalette.trash,
     menuControllerControllerLeft: AppIconsPalette.info,
-    textFileldActionFilter: AppIconsPalette.filter,
-    textFileldActionSearch: AppIconsPalette.loop,
+    textFieldActionFilter: AppIconsPalette.filter,
+    textFieldActionSearch: AppIconsPalette.magnifier,
     tipControlBalance: AppIconsPalette.scales,
-    tipControlPrise: AppIconsPalette.priceTag,
+    tipControlPrice: AppIconsPalette.priceTag,
     tipControlQuality: AppIconsPalette.medal,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -318,10 +318,10 @@ class AppIcons extends ThemeExtension <AppIcons> {
     listActionsLeftNotActive: AppIconsPalette.pencil,
     listActionsRight: AppIconsPalette.trash,
     menuControllerControllerLeft: AppIconsPalette.info,
-    textFileldActionFilter: AppIconsPalette.filter,
-    textFileldActionSearch: AppIconsPalette.loop,
+    textFieldActionFilter: AppIconsPalette.filter,
+    textFieldActionSearch: AppIconsPalette.magnifier,
     tipControlBalance: AppIconsPalette.scales,
-    tipControlPrise: AppIconsPalette.priceTag,
+    tipControlPrice: AppIconsPalette.priceTag,
     tipControlQuality: AppIconsPalette.medal,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -369,10 +369,10 @@ class AppIcons extends ThemeExtension <AppIcons> {
     listActionsLeftNotActive: AppIconsPalette.pencil,
     listActionsRight: AppIconsPalette.trash,
     menuControllerControllerLeft: AppIconsPalette.info,
-    textFileldActionFilter: AppIconsPalette.filter,
-    textFileldActionSearch: AppIconsPalette.loop,
+    textFieldActionFilter: AppIconsPalette.filter,
+    textFieldActionSearch: AppIconsPalette.magnifier,
     tipControlBalance: AppIconsPalette.scales,
-    tipControlPrise: AppIconsPalette.priceTag,
+    tipControlPrice: AppIconsPalette.priceTag,
     tipControlQuality: AppIconsPalette.medal,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -420,10 +420,10 @@ class AppIcons extends ThemeExtension <AppIcons> {
     listActionsLeftNotActive: AppIconsPalette.pencil,
     listActionsRight: AppIconsPalette.trash,
     menuControllerControllerLeft: AppIconsPalette.info,
-    textFileldActionFilter: AppIconsPalette.filter,
-    textFileldActionSearch: AppIconsPalette.loop,
+    textFieldActionFilter: AppIconsPalette.filter,
+    textFieldActionSearch: AppIconsPalette.magnifier,
     tipControlBalance: AppIconsPalette.scales,
-    tipControlPrise: AppIconsPalette.priceTag,
+    tipControlPrice: AppIconsPalette.priceTag,
     tipControlQuality: AppIconsPalette.medal,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -471,10 +471,10 @@ class AppIcons extends ThemeExtension <AppIcons> {
     listActionsLeftNotActive: AppIconsPalette.pencil,
     listActionsRight: AppIconsPalette.trash,
     menuControllerControllerLeft: AppIconsPalette.info,
-    textFileldActionFilter: AppIconsPalette.filter,
-    textFileldActionSearch: AppIconsPalette.loop,
+    textFieldActionFilter: AppIconsPalette.filter,
+    textFieldActionSearch: AppIconsPalette.magnifier,
     tipControlBalance: AppIconsPalette.scales,
-    tipControlPrise: AppIconsPalette.priceTag,
+    tipControlPrice: AppIconsPalette.priceTag,
     tipControlQuality: AppIconsPalette.medal,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -510,7 +510,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionLeftArsenal: AppIconsPalette.cottonCandy,
     drawerOptionLeftFeedback: AppIconsPalette.heart,
     drawerOptionLeftLanguage: AppIconsPalette.language,
-    drawerOptionLeftNet: AppIconsPalette.hotAirBaloon,
+    drawerOptionLeftNet: AppIconsPalette.hotAirBalloon,
     drawerOptionLeftWallet: AppIconsPalette.gift,
     drawerOptionRight: AppIconsPalette.navigateArrow,
     flagFinland: AppIconsPalette.finlandFlag,
@@ -522,10 +522,10 @@ class AppIcons extends ThemeExtension <AppIcons> {
     listActionsLeftNotActive: AppIconsPalette.pencil,
     listActionsRight: AppIconsPalette.trash,
     menuControllerControllerLeft: AppIconsPalette.info,
-    textFileldActionFilter: AppIconsPalette.filter,
-    textFileldActionSearch: AppIconsPalette.loop,
+    textFieldActionFilter: AppIconsPalette.filter,
+    textFieldActionSearch: AppIconsPalette.magnifier,
     tipControlBalance: AppIconsPalette.scales,
-    tipControlPrise: AppIconsPalette.priceTag,
+    tipControlPrice: AppIconsPalette.priceTag,
     tipControlQuality: AppIconsPalette.medal,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -561,7 +561,7 @@ class AppIcons extends ThemeExtension <AppIcons> {
     drawerOptionLeftArsenal: AppIconsPalette.cottonCandy,
     drawerOptionLeftFeedback: AppIconsPalette.heart,
     drawerOptionLeftLanguage: AppIconsPalette.language,
-    drawerOptionLeftNet: AppIconsPalette.hotAirBaloon,
+    drawerOptionLeftNet: AppIconsPalette.hotAirBalloon,
     drawerOptionLeftWallet: AppIconsPalette.gift,
     drawerOptionRight: AppIconsPalette.navigateArrow,
     flagFinland: AppIconsPalette.finlandFlag,
@@ -573,10 +573,10 @@ class AppIcons extends ThemeExtension <AppIcons> {
     listActionsLeftNotActive: AppIconsPalette.pencil,
     listActionsRight: AppIconsPalette.trash,
     menuControllerControllerLeft: AppIconsPalette.info,
-    textFileldActionFilter: AppIconsPalette.filter,
-    textFileldActionSearch: AppIconsPalette.loop,
+    textFieldActionFilter: AppIconsPalette.filter,
+    textFieldActionSearch: AppIconsPalette.magnifier,
     tipControlBalance: AppIconsPalette.scales,
-    tipControlPrise: AppIconsPalette.priceTag,
+    tipControlPrice: AppIconsPalette.priceTag,
     tipControlQuality: AppIconsPalette.medal,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -624,10 +624,10 @@ class AppIcons extends ThemeExtension <AppIcons> {
     listActionsLeftNotActive: AppIconsPalette.pencil,
     listActionsRight: AppIconsPalette.trash,
     menuControllerControllerLeft: AppIconsPalette.info,
-    textFileldActionFilter: AppIconsPalette.filter,
-    textFileldActionSearch: AppIconsPalette.loop,
+    textFieldActionFilter: AppIconsPalette.filter,
+    textFieldActionSearch: AppIconsPalette.magnifier,
     tipControlBalance: AppIconsPalette.scales,
-    tipControlPrise: AppIconsPalette.priceTag,
+    tipControlPrice: AppIconsPalette.priceTag,
     tipControlQuality: AppIconsPalette.medal,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -675,10 +675,10 @@ class AppIcons extends ThemeExtension <AppIcons> {
     listActionsLeftNotActive: AppIconsPalette.pencil,
     listActionsRight: AppIconsPalette.trash,
     menuControllerControllerLeft: AppIconsPalette.info,
-    textFileldActionFilter: AppIconsPalette.filter,
-    textFileldActionSearch: AppIconsPalette.loop,
+    textFieldActionFilter: AppIconsPalette.filter,
+    textFieldActionSearch: AppIconsPalette.magnifier,
     tipControlBalance: AppIconsPalette.scales,
-    tipControlPrise: AppIconsPalette.priceTag,
+    tipControlPrice: AppIconsPalette.priceTag,
     tipControlQuality: AppIconsPalette.medal,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -727,10 +727,10 @@ class AppIcons extends ThemeExtension <AppIcons> {
     String? listActionsLeftNotActive,
     String? listActionsRight,
     String? menuControllerControllerLeft,
-    String? textFileldActionFilter,
-    String? textFileldActionSearch,
+    String? textFieldActionFilter,
+    String? textFieldActionSearch,
     String? tipControlBalance,
-    String? tipControlPrise,
+    String? tipControlPrice,
     String? tipControlQuality,
     String? windowBodyAccountNameEdit,
     String? windowBodyActionChoice,
@@ -780,10 +780,10 @@ class AppIcons extends ThemeExtension <AppIcons> {
         listActionsLeftNotActive: listActionsLeftNotActive ?? this.listActionsLeftNotActive,
         listActionsRight: listActionsRight ?? this.listActionsRight,
         menuControllerControllerLeft: menuControllerControllerLeft ?? this.menuControllerControllerLeft,
-        textFileldActionFilter: textFileldActionFilter ?? this.textFileldActionFilter,
-        textFileldActionSearch: textFileldActionSearch ?? this.textFileldActionSearch,
+        textFieldActionFilter: textFieldActionFilter ?? this.textFieldActionFilter,
+        textFieldActionSearch: textFieldActionSearch ?? this.textFieldActionSearch,
         tipControlBalance: tipControlBalance ?? this.tipControlBalance,
-        tipControlPrise: tipControlPrise ?? this.tipControlPrise,
+        tipControlPrice: tipControlPrice ?? this.tipControlPrice,
         tipControlQuality: tipControlQuality ?? this.tipControlQuality,
         windowBodyAccountNameEdit: windowBodyAccountNameEdit ?? this.windowBodyAccountNameEdit,
         windowBodyActionChoice: windowBodyActionChoice ?? this.windowBodyActionChoice,

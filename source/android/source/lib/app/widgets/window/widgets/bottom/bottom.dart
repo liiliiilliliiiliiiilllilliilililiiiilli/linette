@@ -53,24 +53,24 @@ class BottomComponent extends HookConsumerWidget {
 
     final Color? actionLeftColor = (actionLeft != null)
 
-      ? switch (actionLeft!.character) {
+      ? switch (actionLeft!.type) {
 
-        ActionCharacterModel.regular => context.colors.windowBottomTextRegular,
-        ActionCharacterModel.secondary => context.colors.windowBottomTextSecondary,
-        ActionCharacterModel.important => context.colors.windowBottomTextImportant,
-        ActionCharacterModel.disabled => context.colors.windowBottomTextDisabled,
+        ActionTypeModel.regular => context.colors.windowBottomTextRegular,
+        ActionTypeModel.secondary => context.colors.windowBottomTextSecondary,
+        ActionTypeModel.important => context.colors.windowBottomTextImportant,
+        ActionTypeModel.disabled => context.colors.windowBottomTextDisabled,
 
       }
 
       : null;
 
 
-    final Color actionRightColor = switch (actionRight.character) {
+    final Color actionRightColor = switch (actionRight.type) {
 
-      ActionCharacterModel.regular => context.colors.windowBottomTextRegular,
-      ActionCharacterModel.secondary => context.colors.windowBottomTextSecondary,
-      ActionCharacterModel.important => context.colors.windowBottomTextImportant,
-      ActionCharacterModel.disabled => context.colors.windowBottomTextDisabled
+      ActionTypeModel.regular => context.colors.windowBottomTextRegular,
+      ActionTypeModel.secondary => context.colors.windowBottomTextSecondary,
+      ActionTypeModel.important => context.colors.windowBottomTextImportant,
+      ActionTypeModel.disabled => context.colors.windowBottomTextDisabled
 
     };
 

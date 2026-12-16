@@ -8,8 +8,8 @@ import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/fonts/fonts.dart';
 import 'package:linette/app/widgets/presser/presser.dart';
 import 'package:linette/app/widgets/presseranimator/presseranimator.dart';
-import 'models/color/color.dart';
 import 'models/icons/icons.dart';
+import 'models/type/type.dart';
 
 
 
@@ -19,7 +19,7 @@ class TextButtonComponent extends HookWidget {
   final bool isExpanded;
   final void Function ()? onPress;
   final TextButtonIcons? icons;
-  final TextButtonColor colorAccent;
+  final TextButtonType type;
 
 
   const TextButtonComponent (
@@ -28,7 +28,7 @@ class TextButtonComponent extends HookWidget {
     this.isExpanded = false,
     required this.onPress,
     this.icons,
-    this.colorAccent = TextButtonColor.regular
+    this.type = TextButtonType.regular
   });
 
 
@@ -60,10 +60,10 @@ class TextButtonComponent extends HookWidget {
     }
 
 
-    final Color color = switch (colorAccent) {
+    final Color color = switch (type) {
 
-      TextButtonColor.regular => context.colors.textButton,
-      TextButtonColor.secondary => context.colors.textButtonSecondary
+      TextButtonType.regular => context.colors.textButton,
+      TextButtonType.secondary => context.colors.textButtonSecondary
 
     };
 

@@ -2,7 +2,7 @@
 
 import 'package:flutter/material.dart';
 import 'package:linette/app/modules/colors/colors.dart';
-import 'widgets/accoutoption/accoutoption.dart';
+import 'widgets/accountoption/accountoption.dart';
 import 'widgets/arsenaloption/arsenaloption.dart';
 import 'widgets/feedbackoption/feedbackoption.dart';
 import 'widgets/languageoption/languageoption.dart';
@@ -39,7 +39,7 @@ class Main extends StatelessWidget {
               ArsenalOption (),
               NetOption (),
               Separator (),
-              AccoutOption (),
+              AccountOption (),
               WalletOption ()
             ]
           )

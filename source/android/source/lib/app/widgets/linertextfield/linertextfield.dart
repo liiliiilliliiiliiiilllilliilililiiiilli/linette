@@ -358,13 +358,13 @@ class LinerTextField extends HookWidget {
                     hint,
                     focusNode: focusNode,
                     iconFirst: TextFieldIcon (
-                      context.icons.textFileldActionFilter,
+                      context.icons.textFieldActionFilter,
                       isActive: isIconFirstActive,
                       onPress: iconFirstOnPress
                     ),
                     isIconFirstVisible: isIconFirstVisible,
                     iconSecond: TextFieldIcon (
-                      context.icons.textFileldActionSearch,
+                      context.icons.textFieldActionSearch,
                       size: 15,
                       onPress: onIconSecondPress
                     ),

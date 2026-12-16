@@ -29,7 +29,7 @@ class Tips extends StatelessWidget {
           ),
           Tip (
             context.texts.pageControlBodySortingTipsTips_2,
-            icon: context.icons.tipControlPrise
+            icon: context.icons.tipControlPrice
           ),
           Tip (
             context.texts.pageControlBodySortingTipsTips_3,

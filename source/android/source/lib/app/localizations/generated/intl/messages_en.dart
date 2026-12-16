@@ -71,8 +71,6 @@ class MessageLookup extends MessageLookupByLibrary {
       "Colored indicators show the activity of app modes.",
     ),
     "pageControlAppBar": MessageLookupByLibrary.simpleMessage("Control panel"),
-    "pageControlBodyArsenalBlocksDecentralizationGraph":
-        MessageLookupByLibrary.simpleMessage("[chart]"),
     "pageControlBodyArsenalBlocksDecentralizationStata_1_Name":
         MessageLookupByLibrary.simpleMessage("Participants: "),
     "pageControlBodyArsenalBlocksDecentralizationStata_1_Value":
@@ -83,8 +81,6 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("71%"),
     "pageControlBodyArsenalBlocksDecentralizationTitle":
         MessageLookupByLibrary.simpleMessage("Decentralization"),
-    "pageControlBodyArsenalBlocksExchangeGraph":
-        MessageLookupByLibrary.simpleMessage("[chart]"),
     "pageControlBodyArsenalBlocksExchangeStata_1_Name":
         MessageLookupByLibrary.simpleMessage("Participants: "),
     "pageControlBodyArsenalBlocksExchangeStata_1_Value":
@@ -95,8 +91,6 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("83%"),
     "pageControlBodyArsenalBlocksExchangeTitle":
         MessageLookupByLibrary.simpleMessage("Data Exchange"),
-    "pageControlBodyArsenalBlocksSpamGraph":
-        MessageLookupByLibrary.simpleMessage("[chart]"),
     "pageControlBodyArsenalBlocksSpamStata_1_Name":
         MessageLookupByLibrary.simpleMessage("Participants: "),
     "pageControlBodyArsenalBlocksSpamStata_1_Value":
@@ -110,7 +104,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageControlBodyConnectionsBlocksPublishedStata_1_Name":
         MessageLookupByLibrary.simpleMessage("Working: "),
     "pageControlBodyConnectionsBlocksPublishedStata_1_Value":
-        MessageLookupByLibrary.simpleMessage("51%"),
+        MessageLookupByLibrary.simpleMessage("47%"),
     "pageControlBodyConnectionsBlocksPublishedStata_2_Name":
         MessageLookupByLibrary.simpleMessage("Subscribers: "),
     "pageControlBodyConnectionsBlocksPublishedStata_2_Value":
@@ -121,7 +115,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageControlBodyConnectionsBlocksSavedStata_1_Name":
         MessageLookupByLibrary.simpleMessage("Working: "),
     "pageControlBodyConnectionsBlocksSavedStata_1_Value":
-        MessageLookupByLibrary.simpleMessage("74%"),
+        MessageLookupByLibrary.simpleMessage("76%"),
     "pageControlBodyConnectionsBlocksSavedStata_2_Name":
         MessageLookupByLibrary.simpleMessage("Updated: "),
     "pageControlBodyConnectionsBlocksSavedStata_2_Value":
@@ -185,8 +179,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageDecentralizationBodyAction": MessageLookupByLibrary.simpleMessage(
       "Decentralization feature settings",
     ),
-    "pageDecentralizationBodyArsenalGraphBlockGraph":
-        MessageLookupByLibrary.simpleMessage("[chart]"),
     "pageDecentralizationBodyArsenalGraphBlockStata_1_Name":
         MessageLookupByLibrary.simpleMessage("Participants:  "),
     "pageDecentralizationBodyArsenalGraphBlockStata_1_Value":
@@ -204,8 +196,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageExchangeBodyAction": MessageLookupByLibrary.simpleMessage(
       "Exchange feature settings",
     ),
-    "pageExchangeBodyArsenalGraphBlockGraph":
-        MessageLookupByLibrary.simpleMessage("[chart]"),
     "pageExchangeBodyArsenalGraphBlockStata_1_Name":
         MessageLookupByLibrary.simpleMessage("Participants:  "),
     "pageExchangeBodyArsenalGraphBlockStata_1_Value":
@@ -248,7 +238,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageHomeDrawerBottom": MessageLookupByLibrary.simpleMessage(
       "Start the system on app launch",
     ),
-    "pageHomeDrawerCenterAccout": MessageLookupByLibrary.simpleMessage(
+    "pageHomeDrawerCenterAccount": MessageLookupByLibrary.simpleMessage(
       "Account",
     ),
     "pageHomeDrawerCenterArsenal": MessageLookupByLibrary.simpleMessage(
@@ -273,8 +263,6 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pagePublishedBodyConnectionsGraphBlockTitle":
         MessageLookupByLibrary.simpleMessage("Usage activity"),
-    "pagePublishedBodyConnectionsGraphBlockTitleGraph":
-        MessageLookupByLibrary.simpleMessage("[chart]"),
     "pagePublishedBodyConnectionsGroupOwnConnection_1_Country":
         MessageLookupByLibrary.simpleMessage("Netherlands"),
     "pagePublishedBodyConnectionsGroupOwnConnection_1_Parameters":
@@ -286,7 +274,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyConnectionsGroupOwnConnection_2_Parameters":
         MessageLookupByLibrary.simpleMessage("128ms / ~3h"),
     "pagePublishedBodyConnectionsGroupOwnConnection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 ad / 15 ₽"),
+        MessageLookupByLibrary.simpleMessage("1 ad / 15₽"),
     "pagePublishedBodyConnectionsGroupOwnConnection_3_Country":
         MessageLookupByLibrary.simpleMessage("Germany"),
     "pagePublishedBodyConnectionsGroupOwnConnection_3_Parameters":
@@ -310,19 +298,19 @@ class MessageLookup extends MessageLookupByLibrary {
       "Working:  ",
     ),
     "pagePublishedBodyStats_1_Value": MessageLookupByLibrary.simpleMessage(
-      "8 of 17 (51%)",
+      "8 of 17 (47%)",
     ),
     "pagePublishedBodyStats_2_Name": MessageLookupByLibrary.simpleMessage(
       "Online:  ",
     ),
     "pagePublishedBodyStats_2_Value": MessageLookupByLibrary.simpleMessage(
-      "15 of 17 (95%)",
+      "15 of 17 (88%)",
     ),
     "pagePublishedBodyStats_3_Name": MessageLookupByLibrary.simpleMessage(
       "Regional availability:  ",
     ),
     "pagePublishedBodyStats_3_Value": MessageLookupByLibrary.simpleMessage(
-      "191 of 298 (81%)",
+      "191 of 298 (64%)",
     ),
     "pagePublishedBodyStats_4_Name": MessageLookupByLibrary.simpleMessage(
       "Subscribers:  ",
@@ -355,7 +343,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageResultsBodyConnectionGroups_1_Connection_2_Parameters":
         MessageLookupByLibrary.simpleMessage("128ms / ~3h"),
     "pageResultsBodyConnectionGroups_1_Connection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 ad / 15 ₽"),
+        MessageLookupByLibrary.simpleMessage("1 ad / 15₽"),
     "pageResultsBodyConnectionGroups_1_Connection_3_Country":
         MessageLookupByLibrary.simpleMessage("Germany"),
     "pageResultsBodyConnectionGroups_1_Connection_3_Parameters":
@@ -377,7 +365,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageResultsBodyConnectionGroups_2_Connection_2_Parameters":
         MessageLookupByLibrary.simpleMessage("101ms / ~3h"),
     "pageResultsBodyConnectionGroups_2_Connection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 ad / 15 ₽"),
+        MessageLookupByLibrary.simpleMessage("1 ad / 15₽"),
     "pageResultsBodyConnectionGroups_2_UserName":
         MessageLookupByLibrary.simpleMessage("@nyan_cat"),
     "pageResultsBodyConnectionGroups_2_UserSubscribers":
@@ -442,7 +430,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyConnectionGroups_1_Connection_2_Parameters":
         MessageLookupByLibrary.simpleMessage("128ms / ~3h"),
     "pageSavedBodyConnectionGroups_1_Connection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 ad / 15 ₽"),
+        MessageLookupByLibrary.simpleMessage("1 ad / 15₽"),
     "pageSavedBodyConnectionGroups_1_Connection_3_Country":
         MessageLookupByLibrary.simpleMessage("Germany"),
     "pageSavedBodyConnectionGroups_1_Connection_3_Parameters":
@@ -464,7 +452,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyConnectionGroups_2_Connection_2_Parameters":
         MessageLookupByLibrary.simpleMessage("101ms / ~3h"),
     "pageSavedBodyConnectionGroups_2_Connection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 ad / 15 ₽"),
+        MessageLookupByLibrary.simpleMessage("1 ad / 15₽"),
     "pageSavedBodyConnectionGroups_2_UserName":
         MessageLookupByLibrary.simpleMessage("@nyan_cat"),
     "pageSavedBodyConnectionGroups_2_UserSubscribers":
@@ -487,16 +475,16 @@ class MessageLookup extends MessageLookupByLibrary {
       "Working:  ",
     ),
     "pageSavedBodyStats_1_Value": MessageLookupByLibrary.simpleMessage(
-      "32 of 42 (74%)",
+      "32 of 42 (76%)",
     ),
     "pageSavedBodyStats_2_Name": MessageLookupByLibrary.simpleMessage(
       "Online:  ",
     ),
     "pageSavedBodyStats_2_Value": MessageLookupByLibrary.simpleMessage(
-      "21 of 42 (51%)",
+      "21 of 42 (50%)",
     ),
     "pageSavedBodyStats_3_Name": MessageLookupByLibrary.simpleMessage(
-      "Last updated:  ",
+      "Last update:  ",
     ),
     "pageSavedBodyStats_3_Value": MessageLookupByLibrary.simpleMessage(
       "3d ago",
@@ -510,9 +498,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSpamAppBar": MessageLookupByLibrary.simpleMessage("Spam"),
     "pageSpamBodyAction": MessageLookupByLibrary.simpleMessage(
       "Spam feature settings",
-    ),
-    "pageSpamBodyArsenalGraphBlockGraph": MessageLookupByLibrary.simpleMessage(
-      "[chart]",
     ),
     "pageSpamBodyArsenalGraphBlockStata_1_Name":
         MessageLookupByLibrary.simpleMessage("Participants:  "),
@@ -558,9 +543,8 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowAccountEnteredAction": MessageLookupByLibrary.simpleMessage("Done"),
     "windowAccountEnteredBodyActionsDeleteAccount":
         MessageLookupByLibrary.simpleMessage("Delete account"),
-    "windowAccountEnteredBodyActionsExit": MessageLookupByLibrary.simpleMessage(
-      "Log out",
-    ),
+    "windowAccountEnteredBodyActionsLogOut":
+        MessageLookupByLibrary.simpleMessage("Log out"),
     "windowAccountEnteredBodyActionsPublishedConnections":
         MessageLookupByLibrary.simpleMessage("Published connections"),
     "windowAccountEnteredBodyActionsSavedConnections":
@@ -668,50 +652,51 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowArsenalTitle": MessageLookupByLibrary.simpleMessage(
       "App\'s arsenal",
     ),
-    "windowConfirmationAccountDeletion_1_ActionLeft":
+    "windowConfirmAccountDeleteActionLeft":
         MessageLookupByLibrary.simpleMessage("Cancel"),
-    "windowConfirmationAccountDeletion_1_ActionRight":
+    "windowConfirmAccountDeleteActionRight":
         MessageLookupByLibrary.simpleMessage("Delete (1/2)"),
-    "windowConfirmationAccountDeletion_1_Body":
-        MessageLookupByLibrary.simpleMessage(
-          "Your account and all its data, including financial accounts, will be permanently deleted. Logins on all devices will become invalid.",
-        ),
-    "windowConfirmationAccountDeletion_1_Title":
-        MessageLookupByLibrary.simpleMessage("Confirm"),
-    "windowConfirmationAccountDeletion_2_ActionLeft":
-        MessageLookupByLibrary.simpleMessage("Cancel"),
-    "windowConfirmationAccountDeletion_2_ActionRight":
-        MessageLookupByLibrary.simpleMessage("Yes, delete"),
-    "windowConfirmationAccountDeletion_2_Body":
-        MessageLookupByLibrary.simpleMessage(
-          "Are you sure you want to permanently delete your account?",
-        ),
-    "windowConfirmationAccountDeletion_2_Title":
-        MessageLookupByLibrary.simpleMessage("Confirm"),
-    "windowConfirmationAccountExitActionLeft":
-        MessageLookupByLibrary.simpleMessage("Cancel"),
-    "windowConfirmationAccountExitActionRight":
-        MessageLookupByLibrary.simpleMessage("Log out"),
-    "windowConfirmationAccountExitBody": MessageLookupByLibrary.simpleMessage(
-      "You will be logged out of your profile. Your login will remain saved on this device.",
+    "windowConfirmAccountDeleteBody": MessageLookupByLibrary.simpleMessage(
+      "Your account and all its data, including financial accounts, will be permanently deleted. Logins on all devices will become invalid.",
     ),
-    "windowConfirmationAccountExitTitle": MessageLookupByLibrary.simpleMessage(
+    "windowConfirmAccountDeleteTitle": MessageLookupByLibrary.simpleMessage(
       "Confirm",
     ),
-    "windowConfirmationPublishedConnectionsDelitionActionLeft":
+    "windowConfirmAccountLogOutActionLeft":
         MessageLookupByLibrary.simpleMessage("Cancel"),
-    "windowConfirmationPublishedConnectionsDelitionActionRight":
-        MessageLookupByLibrary.simpleMessage("Delete"),
-    "windowConfirmationPublishedConnectionsDelitionBody": m9,
-    "windowConfirmationPublishedConnectionsDelitionTitle":
-        MessageLookupByLibrary.simpleMessage("Confirm"),
-    "windowConfirmationSavedConnectionsDelitionActionLeft":
+    "windowConfirmAccountLogOutActionRight":
+        MessageLookupByLibrary.simpleMessage("Log out"),
+    "windowConfirmAccountLogOutBody": MessageLookupByLibrary.simpleMessage(
+      "You will be logged out of your profile. Your login will remain saved on this device.",
+    ),
+    "windowConfirmAccountLogOutTitle": MessageLookupByLibrary.simpleMessage(
+      "Confirm",
+    ),
+    "windowConfirmPublishedConnectionsDeleteActionLeft":
         MessageLookupByLibrary.simpleMessage("Cancel"),
-    "windowConfirmationSavedConnectionsDelitionActionRight":
+    "windowConfirmPublishedConnectionsDeleteActionRight":
         MessageLookupByLibrary.simpleMessage("Delete"),
-    "windowConfirmationSavedConnectionsDelitionBody": m10,
-    "windowConfirmationSavedConnectionsDelitionTitle":
+    "windowConfirmPublishedConnectionsDeleteBody": m9,
+    "windowConfirmPublishedConnectionsDeleteTitle":
         MessageLookupByLibrary.simpleMessage("Confirm"),
+    "windowConfirmSavedConnectionsDeleteActionLeft":
+        MessageLookupByLibrary.simpleMessage("Cancel"),
+    "windowConfirmSavedConnectionsDeleteActionRight":
+        MessageLookupByLibrary.simpleMessage("Delete"),
+    "windowConfirmSavedConnectionsDeleteBody": m10,
+    "windowConfirmSavedConnectionsDeleteTitle":
+        MessageLookupByLibrary.simpleMessage("Confirm"),
+    "windowEnsureAccountDeleteActionLeft": MessageLookupByLibrary.simpleMessage(
+      "Cancel",
+    ),
+    "windowEnsureAccountDeleteActionRight":
+        MessageLookupByLibrary.simpleMessage("Yes, delete"),
+    "windowEnsureAccountDeleteBody": MessageLookupByLibrary.simpleMessage(
+      "Are you sure you want to permanently delete your account?",
+    ),
+    "windowEnsureAccountDeleteTitle": MessageLookupByLibrary.simpleMessage(
+      "Confirm",
+    ),
     "windowFeedbackAction": MessageLookupByLibrary.simpleMessage("Ok"),
     "windowFeedbackBody_1": MessageLookupByLibrary.simpleMessage(
       "Service news is published in the ",
@@ -755,7 +740,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNetBodyParametersBlock_1_Parameter_1_Stata":
         MessageLookupByLibrary.simpleMessage("Active connection:"),
     "windowNetBodyParametersBlock_1_Parameter_1_Value":
-        MessageLookupByLibrary.simpleMessage("WiFi"),
+        MessageLookupByLibrary.simpleMessage("Wi-Fi"),
     "windowNetBodyParametersBlock_1_Parameter_2_Stata":
         MessageLookupByLibrary.simpleMessage("Mobile network:"),
     "windowNetBodyParametersBlock_1_Parameter_2_Value":
@@ -785,11 +770,11 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNetBodyParametersBlock_2_Parameter_4_Stata":
         MessageLookupByLibrary.simpleMessage("Network channel number:"),
     "windowNetBodyParametersBlock_2_Parameter_4_Value":
-        MessageLookupByLibrary.simpleMessage("21"),
+        MessageLookupByLibrary.simpleMessage("14"),
     "windowNetBodyParametersBlock_2_Parameter_5_Stata":
         MessageLookupByLibrary.simpleMessage("RSSI:"),
     "windowNetBodyParametersBlock_2_Parameter_5_Value":
-        MessageLookupByLibrary.simpleMessage("95%"),
+        MessageLookupByLibrary.simpleMessage("-45 dBm"),
     "windowNetBodyParametersBlock_2_Parameter_6_Stata":
         MessageLookupByLibrary.simpleMessage("Connection speed:"),
     "windowNetBodyParametersBlock_2_Parameter_6_Value":
@@ -829,7 +814,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNetBodyParametersBlock_4_Parameter_2_Stata":
         MessageLookupByLibrary.simpleMessage("Private DNS Status:"),
     "windowNetBodyParametersBlock_4_Parameter_2_Value":
-        MessageLookupByLibrary.simpleMessage("DoH is enabled"),
+        MessageLookupByLibrary.simpleMessage("DoT is enabled"),
     "windowNetBodyParametersBlock_4_Parameter_3_Stata":
         MessageLookupByLibrary.simpleMessage("DNS Provider:"),
     "windowNetBodyParametersBlock_4_Parameter_3_Value":
@@ -964,11 +949,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowWalletIncomeActionWithdraw": MessageLookupByLibrary.simpleMessage(
       "Withdraw",
     ),
-    "windowWalletIncomeTableBottomAmount": MessageLookupByLibrary.simpleMessage(
-      "",
-    ),
-    "windowWalletIncomeTableBottomDescription":
-        MessageLookupByLibrary.simpleMessage(""),
     "windowWalletIncomeTableTopLeftAmount":
         MessageLookupByLibrary.simpleMessage("💵 7558₽"),
     "windowWalletIncomeTableTopLeftDescription":

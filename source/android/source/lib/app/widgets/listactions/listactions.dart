@@ -7,11 +7,11 @@ import 'package:linette/app/modules/icons/icons.dart';
 import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/modules/texts/texts.dart';
 import 'package:linette/app/hooks/connectionsgroupschoose/connectionsgroupschoose.dart';
-import 'package:linette/app/windows/confirmationpublishedconnectionsdelition/confirmationpublishedconnectionsdelition.dart';
-import 'package:linette/app/windows/confirmationsavedconnectionsdelition/confirmationsavedconnectionsdelition.dart';
+import 'package:linette/app/windows/confirmpublishedconnectionsdelete/confirmpublishedconnectionsdelete.dart';
+import 'package:linette/app/windows/confirmsavedconnectionsdelete/confirmsavedconnectionsdelete.dart';
 import 'package:linette/app/widgets/textbutton/textbutton.dart';
-import 'package:linette/app/widgets/textbutton/models/color/color.dart';
 import 'package:linette/app/widgets/textbutton/models/icons/icons.dart';
+import 'package:linette/app/widgets/textbutton/models/type/type.dart';
 import 'models/type/type.dart';
 
 
@@ -61,11 +61,11 @@ class ListActions extends HookWidget {
 
       final Widget window = switch (type) {
 
-        ListActionsType.saved => ConfirmationSavedConnectionsDelitionWindow (
+        ListActionsType.saved => ConfirmSavedConnectionsDeleteWindow (
           chooseCount: choose.deletionCount,
           onConfirm: onConfirm
         ),
-        ListActionsType.published => ConfirmationPublishedConnectionsDelitionWindow (
+        ListActionsType.published => ConfirmPublishedConnectionsDeleteWindow (
           chooseCount: choose.deletionCount,
           onConfirm: onConfirm
         )
@@ -236,7 +236,7 @@ class ListActions extends HookWidget {
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
               TextButtonComponent (
-                colorAccent: TextButtonColor.secondary,
+                type: TextButtonType.secondary,
                 textLeft,
                 onPress: onPresLeft,
                 icons: TextButtonIcons (

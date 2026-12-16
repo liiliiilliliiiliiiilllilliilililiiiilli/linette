@@ -8,14 +8,14 @@ import 'package:linette/app/modules/icons/icons.dart';
 import 'package:linette/app/widgets/graph/graph.dart';
 import 'package:linette/app/widgets/presser/presser.dart';
 import 'package:linette/app/widgets/presseranimator/presseranimator.dart';
-import 'models/accent/accent.dart';
 import 'models/stata/stata.dart';
+import 'models/type/type.dart';
 
 
 
 class ArsenalBlock extends HookWidget {
 
-  final ArsenalBlockAccent accent;
+  final ArsenalBlockType type;
   final String title;
   final ArsenalBlockStata stataFirst;
   final ArsenalBlockStata stataSecond;
@@ -25,7 +25,7 @@ class ArsenalBlock extends HookWidget {
 
   const ArsenalBlock ({
     super.key,
-    required this.accent,
+    required this.type,
     required this.title,
     required this.stataFirst,
     required this.stataSecond,
@@ -49,9 +49,9 @@ class ArsenalBlock extends HookWidget {
     final Color colorIcon;
 
 
-    switch (accent) {
+    switch (type) {
 
-      case ArsenalBlockAccent.exchange:
+      case ArsenalBlockType.exchange:
 
         colorBack = context.colors.arsenalBlockExchangeBack;
         colorBorder = context.colors.arsenalBlockExchangeBorder;
@@ -64,7 +64,7 @@ class ArsenalBlock extends HookWidget {
 
         break;
 
-      case ArsenalBlockAccent.decentralization:
+      case ArsenalBlockType.decentralization:
 
         colorBack = context.colors.arsenalBlockDecentralizationBack;
         colorBorder = context.colors.arsenalBlockDecentralizationBorder;
@@ -77,7 +77,7 @@ class ArsenalBlock extends HookWidget {
 
         break;
 
-      case ArsenalBlockAccent.spam:
+      case ArsenalBlockType.spam:
 
         colorBack = context.colors.arsenalBlockSpamBack;
         colorBorder = context.colors.arsenalBlockSpamBorder;

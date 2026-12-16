@@ -1,16 +1,16 @@
-// Window global widget - Bottom - Action model
+// Window global widget - Bottom - Type model
 
 class ActionModel {
 
   final String text;
-  final ActionCharacterModel character;
+  final ActionTypeModel type;
   final bool isDisabled;
   final void Function () onPress;
 
 
   const ActionModel (
     this.text, {
-    required this.character,
+    required this.type,
     this.isDisabled = false,
     required this.onPress
   });
@@ -19,7 +19,7 @@ class ActionModel {
 
 
 
-enum ActionCharacterModel {
+enum ActionTypeModel {
 
   regular,
   secondary,

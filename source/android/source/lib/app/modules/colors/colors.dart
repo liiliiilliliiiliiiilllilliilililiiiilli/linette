@@ -165,10 +165,10 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color buttonIconInside;
   final Color buttonIconOutside;
   final Color buttonText;
-  final Color caruselCardIcon;
-  final Color caruselCardText;
-  final Color caruselDotChosen;
-  final Color caruselDotNotChosen;
+  final Color carouselCardIcon;
+  final Color carouselCardText;
+  final Color carouselDotChosen;
+  final Color carouselDotNotChosen;
   final Color checkFill;
   final Color checkVote;
   final Color circleBack;
@@ -237,7 +237,7 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color filterOptionTextNotChosen;
   final Color filterOptionsBack;
   final Color filterOptionsBorder;
-  final Color filterOptionsShadowInsise;
+  final Color filterOptionsShadowInside;
   final Color hintBack;
   final Color hintBorder;
   final Color hintText;
@@ -411,10 +411,10 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.buttonIconInside,
     required this.buttonIconOutside,
     required this.buttonText,
-    required this.caruselCardIcon,
-    required this.caruselCardText,
-    required this.caruselDotChosen,
-    required this.caruselDotNotChosen,
+    required this.carouselCardIcon,
+    required this.carouselCardText,
+    required this.carouselDotChosen,
+    required this.carouselDotNotChosen,
     required this.checkFill,
     required this.checkVote,
     required this.circleBack,
@@ -483,7 +483,7 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.filterOptionTextNotChosen,
     required this.filterOptionsBack,
     required this.filterOptionsBorder,
-    required this.filterOptionsShadowInsise,
+    required this.filterOptionsShadowInside,
     required this.hintBack,
     required this.hintBorder,
     required this.hintText,
@@ -658,10 +658,10 @@ class AppColors extends ThemeExtension <AppColors> {
     buttonIconInside: AppColorsPalette.black,
     buttonIconOutside: AppColorsPalette.green_10,
     buttonText: AppColorsPalette.black,
-    caruselCardIcon: AppColorsPalette.green_10,
-    caruselCardText: AppColorsPalette.cream,
-    caruselDotChosen: AppColorsPalette.cream,
-    caruselDotNotChosen: AppColorsPalette.grey,
+    carouselCardIcon: AppColorsPalette.green_10,
+    carouselCardText: AppColorsPalette.cream,
+    carouselDotChosen: AppColorsPalette.cream,
+    carouselDotNotChosen: AppColorsPalette.grey,
     checkFill: AppColorsPalette.green_10,
     checkVote: AppColorsPalette.grey_3,
     circleBack: AppColorsPalette.black,
@@ -730,7 +730,7 @@ class AppColors extends ThemeExtension <AppColors> {
     filterOptionTextNotChosen: AppColorsPalette.cream,
     filterOptionsBack: AppColorsPalette.grey_2,
     filterOptionsBorder: AppColorsPalette.grey_7,
-    filterOptionsShadowInsise: AppColorsPalette.grey_2,
+    filterOptionsShadowInside: AppColorsPalette.grey_2,
     hintBack: AppColorsPalette.grey_3,
     hintBorder: AppColorsPalette.grey_7,
     hintText: AppColorsPalette.grey_14,
@@ -904,10 +904,10 @@ class AppColors extends ThemeExtension <AppColors> {
     buttonIconInside: AppColorsPalette.cream,
     buttonIconOutside: AppColorsPalette.black,
     buttonText: AppColorsPalette.cream,
-    caruselCardIcon: AppColorsPalette.black,
-    caruselCardText: AppColorsPalette.black,
-    caruselDotChosen: AppColorsPalette.black,
-    caruselDotNotChosen: AppColorsPalette.grey,
+    carouselCardIcon: AppColorsPalette.black,
+    carouselCardText: AppColorsPalette.black,
+    carouselDotChosen: AppColorsPalette.black,
+    carouselDotNotChosen: AppColorsPalette.grey,
     checkFill: AppColorsPalette.green_10,
     checkVote: AppColorsPalette.cream,
     circleBack: AppColorsPalette.cream,
@@ -976,7 +976,7 @@ class AppColors extends ThemeExtension <AppColors> {
     filterOptionTextNotChosen: AppColorsPalette.black,
     filterOptionsBack: AppColorsPalette.grey_18,
     filterOptionsBorder: AppColorsPalette.grey_17,
-    filterOptionsShadowInsise: AppColorsPalette.grey_18,
+    filterOptionsShadowInside: AppColorsPalette.grey_18,
     hintBack: AppColorsPalette.white,
     hintBorder: AppColorsPalette.grey_17,
     hintText: AppColorsPalette.black,
@@ -1151,10 +1151,10 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? buttonIconInside,
     Color? buttonIconOutside,
     Color? buttonText,
-    Color? caruselCardIcon,
-    Color? caruselCardText,
-    Color? caruselDotChosen,
-    Color? caruselDotNotChosen,
+    Color? carouselCardIcon,
+    Color? carouselCardText,
+    Color? carouselDotChosen,
+    Color? carouselDotNotChosen,
     Color? checkFill,
     Color? checkVote,
     Color? circleBack,
@@ -1223,7 +1223,7 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? filterOptionTextNotChosen,
     Color? filterOptionsBack,
     Color? filterOptionsBorder,
-    Color? filterOptionsShadowInsise,
+    Color? filterOptionsShadowInside,
     Color? hintBack,
     Color? hintBorder,
     Color? hintText,
@@ -1399,10 +1399,10 @@ class AppColors extends ThemeExtension <AppColors> {
         buttonIconInside: buttonIconInside ?? this.buttonIconInside,
         buttonIconOutside: buttonIconOutside ?? this.buttonIconOutside,
         buttonText: buttonText ?? this.buttonText,
-        caruselCardIcon: caruselCardIcon ?? this.caruselCardIcon,
-        caruselCardText: caruselCardText ?? this.caruselCardText,
-        caruselDotChosen: caruselDotChosen ?? this.caruselDotChosen,
-        caruselDotNotChosen: caruselDotNotChosen ?? this.caruselDotNotChosen,
+        carouselCardIcon: carouselCardIcon ?? this.carouselCardIcon,
+        carouselCardText: carouselCardText ?? this.carouselCardText,
+        carouselDotChosen: carouselDotChosen ?? this.carouselDotChosen,
+        carouselDotNotChosen: carouselDotNotChosen ?? this.carouselDotNotChosen,
         checkFill: checkFill ?? this.checkFill,
         checkVote: checkVote ?? this.checkVote,
         circleBack: circleBack ?? this.circleBack,
@@ -1471,7 +1471,7 @@ class AppColors extends ThemeExtension <AppColors> {
         filterOptionTextNotChosen: filterOptionTextNotChosen ?? this.filterOptionTextNotChosen,
         filterOptionsBack: filterOptionsBack ?? this.filterOptionsBack,
         filterOptionsBorder: filterOptionsBorder ?? this.filterOptionsBorder,
-        filterOptionsShadowInsise: filterOptionsShadowInsise ?? this.filterOptionsShadowInsise,
+        filterOptionsShadowInside: filterOptionsShadowInside ?? this.filterOptionsShadowInside,
         hintBack: hintBack ?? this.hintBack,
         hintBorder: hintBorder ?? this.hintBorder,
         hintText: hintText ?? this.hintText,
@@ -1660,10 +1660,10 @@ class AppColors extends ThemeExtension <AppColors> {
         buttonIconInside: Color.lerp (buttonIconInside, other.buttonIconInside, t) ?? buttonIconInside,
         buttonIconOutside: Color.lerp (buttonIconOutside, other.buttonIconOutside, t) ?? buttonIconOutside,
         buttonText: Color.lerp (buttonText, other.buttonText, t) ?? buttonText,
-        caruselCardIcon: Color.lerp (caruselCardIcon, other.caruselCardIcon, t) ?? caruselCardIcon,
-        caruselCardText: Color.lerp (caruselCardText, other.caruselCardText, t) ?? caruselCardText,
-        caruselDotChosen: Color.lerp (caruselDotChosen, other.caruselDotChosen, t) ?? caruselDotChosen,
-        caruselDotNotChosen: Color.lerp (caruselDotNotChosen, other.caruselDotNotChosen, t) ?? caruselDotNotChosen,
+        carouselCardIcon: Color.lerp (carouselCardIcon, other.carouselCardIcon, t) ?? carouselCardIcon,
+        carouselCardText: Color.lerp (carouselCardText, other.carouselCardText, t) ?? carouselCardText,
+        carouselDotChosen: Color.lerp (carouselDotChosen, other.carouselDotChosen, t) ?? carouselDotChosen,
+        carouselDotNotChosen: Color.lerp (carouselDotNotChosen, other.carouselDotNotChosen, t) ?? carouselDotNotChosen,
         checkFill: Color.lerp (checkFill, other.checkFill, t) ?? checkFill,
         checkVote: Color.lerp (checkVote, other.checkVote, t) ?? checkVote,
         circleBack: Color.lerp (circleBack, other.circleBack, t) ?? circleBack,
@@ -1732,7 +1732,7 @@ class AppColors extends ThemeExtension <AppColors> {
         filterOptionTextNotChosen: Color.lerp (filterOptionTextNotChosen, other.filterOptionTextNotChosen, t) ?? filterOptionTextNotChosen,
         filterOptionsBack: Color.lerp (filterOptionsBack, other.filterOptionsBack, t) ?? filterOptionsBack,
         filterOptionsBorder: Color.lerp (filterOptionsBorder, other.filterOptionsBorder, t) ?? filterOptionsBorder,
-        filterOptionsShadowInsise: Color.lerp (filterOptionsShadowInsise, other.filterOptionsShadowInsise, t) ?? filterOptionsShadowInsise,
+        filterOptionsShadowInside: Color.lerp (filterOptionsShadowInside, other.filterOptionsShadowInside, t) ?? filterOptionsShadowInside,
         hintBack: Color.lerp (hintBack, other.hintBack, t) ?? hintBack,
         hintBorder: Color.lerp (hintBorder, other.hintBorder, t) ?? hintBorder,
         hintText: Color.lerp (hintText, other.hintText, t) ?? hintText,

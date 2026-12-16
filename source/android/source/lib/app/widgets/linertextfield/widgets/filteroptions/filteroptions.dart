@@ -60,8 +60,8 @@ class FilterOptions extends StatelessWidget {
                     begin: Alignment.centerLeft,
                     end: Alignment.centerRight,
                     colors: [
-                      context.colors.filterOptionsShadowInsise,
-                      context.colors.filterOptionsShadowInsise.withAlpha (0)
+                      context.colors.filterOptionsShadowInside,
+                      context.colors.filterOptionsShadowInside.withAlpha (0)
                     ]
                   )
                 )
@@ -80,8 +80,8 @@ class FilterOptions extends StatelessWidget {
                     begin: Alignment.centerRight,
                     end: Alignment.centerLeft,
                     colors: [
-                      context.colors.filterOptionsShadowInsise,
-                      context.colors.filterOptionsShadowInsise.withAlpha (0)
+                      context.colors.filterOptionsShadowInside,
+                      context.colors.filterOptionsShadowInside.withAlpha (0)
                     ]
                   )
                 )

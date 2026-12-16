@@ -71,8 +71,6 @@ class MessageLookup extends MessageLookupByLibrary {
       "Цветные индикаторы показывают активность режимов приложения.",
     ),
     "pageControlAppBar": MessageLookupByLibrary.simpleMessage("Управление"),
-    "pageControlBodyArsenalBlocksDecentralizationGraph":
-        MessageLookupByLibrary.simpleMessage("[график]"),
     "pageControlBodyArsenalBlocksDecentralizationStata_1_Name":
         MessageLookupByLibrary.simpleMessage("Участники: "),
     "pageControlBodyArsenalBlocksDecentralizationStata_1_Value":
@@ -83,8 +81,6 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("71%"),
     "pageControlBodyArsenalBlocksDecentralizationTitle":
         MessageLookupByLibrary.simpleMessage("Децентрализация"),
-    "pageControlBodyArsenalBlocksExchangeGraph":
-        MessageLookupByLibrary.simpleMessage("[график]"),
     "pageControlBodyArsenalBlocksExchangeStata_1_Name":
         MessageLookupByLibrary.simpleMessage("Участники: "),
     "pageControlBodyArsenalBlocksExchangeStata_1_Value":
@@ -95,8 +91,6 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("83%"),
     "pageControlBodyArsenalBlocksExchangeTitle":
         MessageLookupByLibrary.simpleMessage("Обмен данными"),
-    "pageControlBodyArsenalBlocksSpamGraph":
-        MessageLookupByLibrary.simpleMessage("[график]"),
     "pageControlBodyArsenalBlocksSpamStata_1_Name":
         MessageLookupByLibrary.simpleMessage("Участники: "),
     "pageControlBodyArsenalBlocksSpamStata_1_Value":
@@ -110,7 +104,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageControlBodyConnectionsBlocksPublishedStata_1_Name":
         MessageLookupByLibrary.simpleMessage("Рабочие: "),
     "pageControlBodyConnectionsBlocksPublishedStata_1_Value":
-        MessageLookupByLibrary.simpleMessage("51%"),
+        MessageLookupByLibrary.simpleMessage("47%"),
     "pageControlBodyConnectionsBlocksPublishedStata_2_Name":
         MessageLookupByLibrary.simpleMessage("Абоненты: "),
     "pageControlBodyConnectionsBlocksPublishedStata_2_Value":
@@ -121,7 +115,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageControlBodyConnectionsBlocksSavedStata_1_Name":
         MessageLookupByLibrary.simpleMessage("Рабочие: "),
     "pageControlBodyConnectionsBlocksSavedStata_1_Value":
-        MessageLookupByLibrary.simpleMessage("74%"),
+        MessageLookupByLibrary.simpleMessage("76%"),
     "pageControlBodyConnectionsBlocksSavedStata_2_Name":
         MessageLookupByLibrary.simpleMessage("Обновлено: "),
     "pageControlBodyConnectionsBlocksSavedStata_2_Value":
@@ -185,8 +179,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageDecentralizationBodyAction": MessageLookupByLibrary.simpleMessage(
       "Настройки функции децентрализации",
     ),
-    "pageDecentralizationBodyArsenalGraphBlockGraph":
-        MessageLookupByLibrary.simpleMessage("[график]"),
     "pageDecentralizationBodyArsenalGraphBlockStata_1_Name":
         MessageLookupByLibrary.simpleMessage("Участники:  "),
     "pageDecentralizationBodyArsenalGraphBlockStata_1_Value":
@@ -198,14 +190,12 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageDecentralizationBodyArsenalGraphBlockTitle":
         MessageLookupByLibrary.simpleMessage("Активность сети"),
     "pageDecentralizationBodyHint": MessageLookupByLibrary.simpleMessage(
-      "Создание децентрализованной интернет-сети на случай, если интернета вообще нет. Если Вы подключены к децентрализованной сети и у кого-то из ее отдаленных членов есть выход в свободный интернет, Вы сможете выйти в него через данного посредника, в том числе обновив данные для приложения.",
+      "Создание децентрализованной интернет-сети на случай, если интернета вообще нет. Если вы подключены к децентрализованной сети и у кого-то из ее отдаленных членов есть выход в свободный интернет, вы сможете выйти в него через данного посредника, в том числе обновив данные для приложения.",
     ),
     "pageExchangeAppBar": MessageLookupByLibrary.simpleMessage("Обмен"),
     "pageExchangeBodyAction": MessageLookupByLibrary.simpleMessage(
       "Настройки функции обмена",
     ),
-    "pageExchangeBodyArsenalGraphBlockGraph":
-        MessageLookupByLibrary.simpleMessage("[график]"),
     "pageExchangeBodyArsenalGraphBlockStata_1_Name":
         MessageLookupByLibrary.simpleMessage("Участники:  "),
     "pageExchangeBodyArsenalGraphBlockStata_1_Value":
@@ -250,7 +240,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageHomeDrawerBottom": MessageLookupByLibrary.simpleMessage(
       "Включение системы при запуске приложения",
     ),
-    "pageHomeDrawerCenterAccout": MessageLookupByLibrary.simpleMessage(
+    "pageHomeDrawerCenterAccount": MessageLookupByLibrary.simpleMessage(
       "Аккаунт",
     ),
     "pageHomeDrawerCenterArsenal": MessageLookupByLibrary.simpleMessage(
@@ -277,8 +267,6 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pagePublishedBodyConnectionsGraphBlockTitle":
         MessageLookupByLibrary.simpleMessage("Активность использования"),
-    "pagePublishedBodyConnectionsGraphBlockTitleGraph":
-        MessageLookupByLibrary.simpleMessage("[график]"),
     "pagePublishedBodyConnectionsGroupOwnConnection_1_Country":
         MessageLookupByLibrary.simpleMessage("Нидерланды"),
     "pagePublishedBodyConnectionsGroupOwnConnection_1_Parameters":
@@ -290,7 +278,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyConnectionsGroupOwnConnection_2_Parameters":
         MessageLookupByLibrary.simpleMessage("128мс / ~3ч"),
     "pagePublishedBodyConnectionsGroupOwnConnection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 реклама / 15 ₽"),
+        MessageLookupByLibrary.simpleMessage("1 реклама / 15₽"),
     "pagePublishedBodyConnectionsGroupOwnConnection_3_Country":
         MessageLookupByLibrary.simpleMessage("Германия"),
     "pagePublishedBodyConnectionsGroupOwnConnection_3_Parameters":
@@ -314,19 +302,19 @@ class MessageLookup extends MessageLookupByLibrary {
       "Рабочие:  ",
     ),
     "pagePublishedBodyStats_1_Value": MessageLookupByLibrary.simpleMessage(
-      "8 из 17 (51%)",
+      "8 из 17 (47%)",
     ),
     "pagePublishedBodyStats_2_Name": MessageLookupByLibrary.simpleMessage(
       "Онлайн:  ",
     ),
     "pagePublishedBodyStats_2_Value": MessageLookupByLibrary.simpleMessage(
-      "15 из 17 (95%)",
+      "15 из 17 (88%)",
     ),
     "pagePublishedBodyStats_3_Name": MessageLookupByLibrary.simpleMessage(
       "Доступность в регионах:  ",
     ),
     "pagePublishedBodyStats_3_Value": MessageLookupByLibrary.simpleMessage(
-      "191 из 298 (81%)",
+      "191 из 298 (64%)",
     ),
     "pagePublishedBodyStats_4_Name": MessageLookupByLibrary.simpleMessage(
       "Абоненты:  ",
@@ -359,7 +347,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageResultsBodyConnectionGroups_1_Connection_2_Parameters":
         MessageLookupByLibrary.simpleMessage("128мс / ~3ч"),
     "pageResultsBodyConnectionGroups_1_Connection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 реклама / 15 ₽"),
+        MessageLookupByLibrary.simpleMessage("1 реклама / 15₽"),
     "pageResultsBodyConnectionGroups_1_Connection_3_Country":
         MessageLookupByLibrary.simpleMessage("Германия"),
     "pageResultsBodyConnectionGroups_1_Connection_3_Parameters":
@@ -381,7 +369,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageResultsBodyConnectionGroups_2_Connection_2_Parameters":
         MessageLookupByLibrary.simpleMessage("101мс / ~3ч"),
     "pageResultsBodyConnectionGroups_2_Connection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 реклама / 15 ₽"),
+        MessageLookupByLibrary.simpleMessage("1 реклама / 15₽"),
     "pageResultsBodyConnectionGroups_2_UserName":
         MessageLookupByLibrary.simpleMessage("@nyan_cat"),
     "pageResultsBodyConnectionGroups_2_UserSubscribers":
@@ -446,7 +434,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyConnectionGroups_1_Connection_2_Parameters":
         MessageLookupByLibrary.simpleMessage("128мс / ~3ч"),
     "pageSavedBodyConnectionGroups_1_Connection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 реклама / 15 ₽"),
+        MessageLookupByLibrary.simpleMessage("1 реклама / 15₽"),
     "pageSavedBodyConnectionGroups_1_Connection_3_Country":
         MessageLookupByLibrary.simpleMessage("Германия"),
     "pageSavedBodyConnectionGroups_1_Connection_3_Parameters":
@@ -468,7 +456,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyConnectionGroups_2_Connection_2_Parameters":
         MessageLookupByLibrary.simpleMessage("101мс / ~3ч"),
     "pageSavedBodyConnectionGroups_2_Connection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 реклама / 15 ₽"),
+        MessageLookupByLibrary.simpleMessage("1 реклама / 15₽"),
     "pageSavedBodyConnectionGroups_2_UserName":
         MessageLookupByLibrary.simpleMessage("@nyan_cat"),
     "pageSavedBodyConnectionGroups_2_UserSubscribers":
@@ -491,13 +479,13 @@ class MessageLookup extends MessageLookupByLibrary {
       "Рабочие:  ",
     ),
     "pageSavedBodyStats_1_Value": MessageLookupByLibrary.simpleMessage(
-      "32 из 42 (74%)",
+      "32 из 42 (76%)",
     ),
     "pageSavedBodyStats_2_Name": MessageLookupByLibrary.simpleMessage(
       "Онлайн:  ",
     ),
     "pageSavedBodyStats_2_Value": MessageLookupByLibrary.simpleMessage(
-      "21 из 42 (51%)",
+      "21 из 42 (50%)",
     ),
     "pageSavedBodyStats_3_Name": MessageLookupByLibrary.simpleMessage(
       "Последнее обновление:  ",
@@ -514,9 +502,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSpamAppBar": MessageLookupByLibrary.simpleMessage("Спам"),
     "pageSpamBodyAction": MessageLookupByLibrary.simpleMessage(
       "Настройки функции спама",
-    ),
-    "pageSpamBodyArsenalGraphBlockGraph": MessageLookupByLibrary.simpleMessage(
-      "[график]",
     ),
     "pageSpamBodyArsenalGraphBlockStata_1_Name":
         MessageLookupByLibrary.simpleMessage("Участники:  "),
@@ -562,9 +547,8 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "windowAccountEnteredBodyActionsDeleteAccount":
         MessageLookupByLibrary.simpleMessage("Удалить аккаунт"),
-    "windowAccountEnteredBodyActionsExit": MessageLookupByLibrary.simpleMessage(
-      "Выйти",
-    ),
+    "windowAccountEnteredBodyActionsLogOut":
+        MessageLookupByLibrary.simpleMessage("Выйти"),
     "windowAccountEnteredBodyActionsPublishedConnections":
         MessageLookupByLibrary.simpleMessage("Опубликованные подключения"),
     "windowAccountEnteredBodyActionsSavedConnections":
@@ -620,7 +604,7 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("Обход"),
     "windowArsenalBodySectionsDecentralizationInstruction":
         MessageLookupByLibrary.simpleMessage(
-          "Создание децентрализованной интернет-сети на случай, если интернета вообще нет. Если Вы подключены к децентрализованной сети и у кого-то из ее отдаленных членов есть выход в свободный интернет, Вы сможете выйти в него через данного посредника, в том числе обновив данные для приложения.",
+          "Создание децентрализованной интернет-сети на случай, если интернета вообще нет. Если вы подключены к децентрализованной сети и у кого-то из ее отдаленных членов есть выход в свободный интернет, вы сможете выйти в него через данного посредника, в том числе обновив данные для приложения.",
         ),
     "windowArsenalBodySectionsDecentralizationTitle":
         MessageLookupByLibrary.simpleMessage("Децентрализация"),
@@ -676,50 +660,51 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowArsenalTitle": MessageLookupByLibrary.simpleMessage(
       "Арсенал приложения",
     ),
-    "windowConfirmationAccountDeletion_1_ActionLeft":
+    "windowConfirmAccountDeleteActionLeft":
         MessageLookupByLibrary.simpleMessage("Отмена"),
-    "windowConfirmationAccountDeletion_1_ActionRight":
+    "windowConfirmAccountDeleteActionRight":
         MessageLookupByLibrary.simpleMessage("Удалить (1/2)"),
-    "windowConfirmationAccountDeletion_1_Body":
-        MessageLookupByLibrary.simpleMessage(
-          "Будет безвозвратно удален аккаунт со всеми данными, включая денежные счета. Логины на всех устройствах станут недействительны.",
-        ),
-    "windowConfirmationAccountDeletion_1_Title":
-        MessageLookupByLibrary.simpleMessage("Подтвердите"),
-    "windowConfirmationAccountDeletion_2_ActionLeft":
-        MessageLookupByLibrary.simpleMessage("Отмена"),
-    "windowConfirmationAccountDeletion_2_ActionRight":
-        MessageLookupByLibrary.simpleMessage("Да, удалить"),
-    "windowConfirmationAccountDeletion_2_Body":
-        MessageLookupByLibrary.simpleMessage(
-          "Вы действительно хотите навсегда удалить свой аккаунт?",
-        ),
-    "windowConfirmationAccountDeletion_2_Title":
-        MessageLookupByLibrary.simpleMessage("Подтвердите"),
-    "windowConfirmationAccountExitActionLeft":
-        MessageLookupByLibrary.simpleMessage("Отмена"),
-    "windowConfirmationAccountExitActionRight":
-        MessageLookupByLibrary.simpleMessage("Выйти"),
-    "windowConfirmationAccountExitBody": MessageLookupByLibrary.simpleMessage(
-      "Будет произведен выход из профиля. Логин на устройстве сохранится.",
+    "windowConfirmAccountDeleteBody": MessageLookupByLibrary.simpleMessage(
+      "Будет безвозвратно удален аккаунт со всеми данными, включая денежные счета. Логины на всех устройствах станут недействительны.",
     ),
-    "windowConfirmationAccountExitTitle": MessageLookupByLibrary.simpleMessage(
+    "windowConfirmAccountDeleteTitle": MessageLookupByLibrary.simpleMessage(
       "Подтвердите",
     ),
-    "windowConfirmationPublishedConnectionsDelitionActionLeft":
+    "windowConfirmAccountLogOutActionLeft":
         MessageLookupByLibrary.simpleMessage("Отмена"),
-    "windowConfirmationPublishedConnectionsDelitionActionRight":
-        MessageLookupByLibrary.simpleMessage("Удалить"),
-    "windowConfirmationPublishedConnectionsDelitionBody": m9,
-    "windowConfirmationPublishedConnectionsDelitionTitle":
-        MessageLookupByLibrary.simpleMessage("Подтвердите"),
-    "windowConfirmationSavedConnectionsDelitionActionLeft":
+    "windowConfirmAccountLogOutActionRight":
+        MessageLookupByLibrary.simpleMessage("Выйти"),
+    "windowConfirmAccountLogOutBody": MessageLookupByLibrary.simpleMessage(
+      "Будет произведен выход из профиля. Логин на устройстве сохранится.",
+    ),
+    "windowConfirmAccountLogOutTitle": MessageLookupByLibrary.simpleMessage(
+      "Подтвердите",
+    ),
+    "windowConfirmPublishedConnectionsDeleteActionLeft":
         MessageLookupByLibrary.simpleMessage("Отмена"),
-    "windowConfirmationSavedConnectionsDelitionActionRight":
+    "windowConfirmPublishedConnectionsDeleteActionRight":
         MessageLookupByLibrary.simpleMessage("Удалить"),
-    "windowConfirmationSavedConnectionsDelitionBody": m10,
-    "windowConfirmationSavedConnectionsDelitionTitle":
+    "windowConfirmPublishedConnectionsDeleteBody": m9,
+    "windowConfirmPublishedConnectionsDeleteTitle":
         MessageLookupByLibrary.simpleMessage("Подтвердите"),
+    "windowConfirmSavedConnectionsDeleteActionLeft":
+        MessageLookupByLibrary.simpleMessage("Отмена"),
+    "windowConfirmSavedConnectionsDeleteActionRight":
+        MessageLookupByLibrary.simpleMessage("Удалить"),
+    "windowConfirmSavedConnectionsDeleteBody": m10,
+    "windowConfirmSavedConnectionsDeleteTitle":
+        MessageLookupByLibrary.simpleMessage("Подтвердите"),
+    "windowEnsureAccountDeleteActionLeft": MessageLookupByLibrary.simpleMessage(
+      "Отмена",
+    ),
+    "windowEnsureAccountDeleteActionRight":
+        MessageLookupByLibrary.simpleMessage("Да, удалить"),
+    "windowEnsureAccountDeleteBody": MessageLookupByLibrary.simpleMessage(
+      "Вы действительно хотите навсегда удалить свой аккаунт?",
+    ),
+    "windowEnsureAccountDeleteTitle": MessageLookupByLibrary.simpleMessage(
+      "Подтвердите",
+    ),
     "windowFeedbackAction": MessageLookupByLibrary.simpleMessage("Ок"),
     "windowFeedbackBody_1": MessageLookupByLibrary.simpleMessage(
       "Новости сервиса публикуются в ",
@@ -736,7 +721,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "windowHintAction": MessageLookupByLibrary.simpleMessage("Ок"),
     "windowHintBody": MessageLookupByLibrary.simpleMessage(
-      "Если вы сталкиваетесь с проблемами доступа к удаленным ресурсам или хотите сохранить конфиденциальность личных данных в небезопасной сети, одним из решений может стать надежное VPN соединение.\n\nVPN (Virtual Private Network) - технология межсетевой коммуникации для создания безопасных виртуальных каналов связи. Шифруемые данные трафика защищены криптографическими методами так, что злоумышленнику при перехвате на их дешифровку потребуются миллионы и миллионы лет.\n\nПомимо VPN существует множество иных способов обезопасить себя в сети, например сетевые прокси или изменение IP адреса. Почти каждый из них разделяет принципы работы VPN, а также имеет ряд отдельных протоколов связи, разработанных для лучшей работы в определенных сценариях (корпоративные, персональные решения или иные специфические области).\n\nНесмотря на свои широкие возможности, такие технологии основаны на простых математических принципах и несложны в реализации. При желании, вы можете развернуть свой собственный VPN сервер или настроить приватный прокси - это лучший способ сохранить контроль и приватность Ваших данных.\n\nLinette - такой же сетевой провайдер, каким вы можете стать для самих себя, если внимательно изучите кибербезопасность и основы программирования.\n\nПомните: никто не может ощутить информацию физически, но кто угодно может воплотить любую идею, основанную на этой информации.",
+      "Если вы сталкиваетесь с проблемами доступа к удаленным ресурсам или хотите сохранить конфиденциальность личных данных в небезопасной сети, одним из решений может стать надежное VPN соединение.\n\nVPN (Virtual Private Network) - технология межсетевой коммуникации для создания безопасных виртуальных каналов связи. Шифруемые данные трафика защищены криптографическими методами так, что злоумышленнику при перехвате на их дешифровку потребуются миллионы и миллионы лет.\n\nПомимо VPN существует множество иных способов обезопасить себя в сети, например сетевые прокси или изменение IP адреса. Почти каждый из них разделяет принципы работы VPN, а также имеет ряд отдельных протоколов связи, разработанных для лучшей работы в определенных сценариях (корпоративные, персональные решения или иные специфические области).\n\nНесмотря на свои широкие возможности, такие технологии основаны на простых математических принципах и несложны в реализации. При желании, вы можете развернуть свой собственный VPN сервер или настроить приватный прокси - это лучший способ сохранить контроль и приватность ваших данных.\n\nLinette - такой же сетевой провайдер, каким вы можете стать для самих себя, если внимательно изучите кибербезопасность и основы программирования.\n\nПомните: никто не может ощутить информацию физически, но кто угодно может воплотить любую идею, основанную на этой информации.",
     ),
     "windowHintTitle": MessageLookupByLibrary.simpleMessage(
       "Для чего создано это приложение?",
@@ -767,7 +752,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNetBodyParametersBlock_1_Parameter_1_Stata":
         MessageLookupByLibrary.simpleMessage("Активное соединение:"),
     "windowNetBodyParametersBlock_1_Parameter_1_Value":
-        MessageLookupByLibrary.simpleMessage("WiFi"),
+        MessageLookupByLibrary.simpleMessage("Wi-Fi"),
     "windowNetBodyParametersBlock_1_Parameter_2_Stata":
         MessageLookupByLibrary.simpleMessage("Мобильная сеть:"),
     "windowNetBodyParametersBlock_1_Parameter_2_Value":
@@ -797,11 +782,11 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNetBodyParametersBlock_2_Parameter_4_Stata":
         MessageLookupByLibrary.simpleMessage("Номер сетевого канала:"),
     "windowNetBodyParametersBlock_2_Parameter_4_Value":
-        MessageLookupByLibrary.simpleMessage("21"),
+        MessageLookupByLibrary.simpleMessage("14"),
     "windowNetBodyParametersBlock_2_Parameter_5_Stata":
         MessageLookupByLibrary.simpleMessage("RSSI:"),
     "windowNetBodyParametersBlock_2_Parameter_5_Value":
-        MessageLookupByLibrary.simpleMessage("95%"),
+        MessageLookupByLibrary.simpleMessage("-45 dBm"),
     "windowNetBodyParametersBlock_2_Parameter_6_Stata":
         MessageLookupByLibrary.simpleMessage("Скорость соединения:"),
     "windowNetBodyParametersBlock_2_Parameter_6_Value":
@@ -841,7 +826,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNetBodyParametersBlock_4_Parameter_2_Stata":
         MessageLookupByLibrary.simpleMessage("Статус Private DNS:"),
     "windowNetBodyParametersBlock_4_Parameter_2_Value":
-        MessageLookupByLibrary.simpleMessage("Включен DoH"),
+        MessageLookupByLibrary.simpleMessage("Включен DoT"),
     "windowNetBodyParametersBlock_4_Parameter_3_Stata":
         MessageLookupByLibrary.simpleMessage("Поставщик DNS:"),
     "windowNetBodyParametersBlock_4_Parameter_3_Value":
@@ -974,11 +959,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowWalletIncomeActionWithdraw": MessageLookupByLibrary.simpleMessage(
       "Вывести средства",
     ),
-    "windowWalletIncomeTableBottomAmount": MessageLookupByLibrary.simpleMessage(
-      "",
-    ),
-    "windowWalletIncomeTableBottomDescription":
-        MessageLookupByLibrary.simpleMessage(""),
     "windowWalletIncomeTableTopLeftAmount":
         MessageLookupByLibrary.simpleMessage("💵 7558₽"),
     "windowWalletIncomeTableTopLeftDescription":
