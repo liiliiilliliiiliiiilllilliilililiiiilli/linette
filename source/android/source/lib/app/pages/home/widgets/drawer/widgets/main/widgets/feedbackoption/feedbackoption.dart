@@ -20,8 +20,8 @@ class FeedbackOption extends StatelessWidget {
     return (
 
       DrawerOption (
+        context.texts.pageHomeDrawerCenterFeedback,
         iconLeft: context.icons.drawerOptionLeftFeedback,
-        text: context.texts.pageHomeDrawerCenterFeedback,
         window: const FeedbackWindow ()
       )
 

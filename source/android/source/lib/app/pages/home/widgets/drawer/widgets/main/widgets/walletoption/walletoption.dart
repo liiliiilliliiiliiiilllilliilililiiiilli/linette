@@ -20,8 +20,8 @@ class WalletOption extends StatelessWidget {
     return (
 
       DrawerOption (
+        context.texts.pageHomeDrawerCenterWallet,
         iconLeft: context.icons.drawerOptionLeftWallet,
-        text: context.texts.pageHomeDrawerCenterWallet,
         window: const WalletWindow ()
       )
 

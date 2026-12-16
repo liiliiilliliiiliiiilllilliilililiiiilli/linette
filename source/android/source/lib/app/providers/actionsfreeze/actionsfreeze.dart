@@ -26,7 +26,7 @@ class ActionsFreezeNotifier extends AsyncNotifier <bool> {
 
   Future <void> freeze ({int duration = 71}) async {
 
-    timer?.cancel ();  // Сбрасывание предыдущего таймера, если он присутствовал
+    timer?.cancel ();
 
 
     state = const AsyncValue.data (true);

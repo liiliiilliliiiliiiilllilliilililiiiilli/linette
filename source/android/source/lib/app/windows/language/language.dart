@@ -123,8 +123,8 @@ class LanguageWindow extends HookConsumerWidget {
         ),
         actionRight: ActionModel (
           context.texts.windowLanguageAction,
-          onPress: actionRightOnPress,
-          color: ActionColorModel.green
+          character: ActionCharacterModel.regular,
+          onPress: actionRightOnPress
         )
       )
 

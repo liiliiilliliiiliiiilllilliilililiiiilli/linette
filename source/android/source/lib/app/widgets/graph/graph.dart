@@ -228,13 +228,13 @@ class _GraphPainter extends CustomPainter {
       ..color = colorDotBack;
 
 
-    final Paint dotInsideBorderPaint = Paint ()
+    final Paint dotBorderInsidePaint = Paint ()
       ..color = colorDotBorderInside
       ..style = PaintingStyle.stroke
       ..strokeWidth = dotBorderWidth;
 
 
-    final Paint dotOutsideBorderPaint = Paint ()
+    final Paint dotBorderOutsidePaint = Paint ()
       ..color = colorDotBorderOutside
       ..style = PaintingStyle.stroke
       ..strokeWidth = dotBorderWidth;
@@ -244,9 +244,9 @@ class _GraphPainter extends CustomPainter {
 
       canvas.drawCircle (point, dotRadius, dotBackPaint);
 
-      canvas.drawCircle (point, dotRadius, dotInsideBorderPaint);
+      canvas.drawCircle (point, dotRadius, dotBorderInsidePaint);
 
-      canvas.drawCircle (point, (dotRadius + dotBorderWidth), dotOutsideBorderPaint);
+      canvas.drawCircle (point, (dotRadius + dotBorderWidth), dotBorderOutsidePaint);
 
     }
 

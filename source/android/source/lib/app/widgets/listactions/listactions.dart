@@ -193,7 +193,7 @@ class ListActions extends HookWidget {
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
               TextButtonComponent (
-                colorAccent: TextButtonColor.grey,
+                colorAccent: TextButtonColor.secondary,
                 textLeft,
                 onPress: onPresLeft,
                 icons: TextButtonIcons (

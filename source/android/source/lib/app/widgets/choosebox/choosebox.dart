@@ -87,23 +87,23 @@ class ChooseBox extends HookWidget {
     }, [isVisible]);
 
 
-    final Color colorInsides;
-    final Color colorOutsides;
+    final Color colorBack;
+    final Color colorBorder;
 
 
     switch (isSelected) {
 
       case true:
 
-        colorInsides = context.colors.radioButtonInsidesChosen;
-        colorOutsides = context.colors.radioButtonOutsidesChosen;
+        colorBack = context.colors.radioButtonBackChosen;
+        colorBorder = context.colors.radioButtonBorderChosen;
 
         break;
 
       case false:
 
-        colorInsides = context.colors.radioButtonInsidesNotChosen;
-        colorOutsides = context.colors.radioButtonOutsidesNotChosen;
+        colorBack = context.colors.radioButtonBackNotChosen;
+        colorBorder = context.colors.radioButtonBorderNotChosen;
 
         break;
 
@@ -141,7 +141,7 @@ class ChooseBox extends HookWidget {
             decoration: BoxDecoration (
               border: Border.all (
                 width: 1.5,
-                color: colorOutsides
+                color: colorBorder
               ),
               borderRadius: BorderRadius.circular (6),
               color: context.colors.radioButtonBack
@@ -157,7 +157,7 @@ class ChooseBox extends HookWidget {
                 height: 11,
                 decoration: BoxDecoration (
                   borderRadius: BorderRadius.circular (2.5),
-                  color: colorInsides
+                  color: colorBack
                 )
               )
             )

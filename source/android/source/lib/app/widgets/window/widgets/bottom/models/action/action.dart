@@ -3,27 +3,27 @@
 class ActionModel {
 
   final String text;
-  final void Function () onPress;
+  final ActionCharacterModel character;
   final bool isDisabled;
-  final ActionColorModel color;
+  final void Function () onPress;
 
 
   const ActionModel (
     this.text, {
-    required this.onPress,
+    required this.character,
     this.isDisabled = false,
-    required this.color
+    required this.onPress
   });
 
 }
 
 
 
-enum ActionColorModel {
+enum ActionCharacterModel {
 
-  disabled,
-  grey,
-  green,
-  red
+  regular,
+  secondary,
+  important,
+  disabled
 
 }

@@ -12,16 +12,16 @@ import 'models/character/character.dart';
 class ActionComponent extends HookWidget {
 
   final String text;
-  final void Function () onPress;
   final ActionCharacter character;
+  final void Function () onPress;
   final Widget activity;
 
 
   const ActionComponent (
     this.text, {
     super.key,
-    required this.onPress,
     this.character = ActionCharacter.regular,
+    required this.onPress,
     required this.activity
   });
 

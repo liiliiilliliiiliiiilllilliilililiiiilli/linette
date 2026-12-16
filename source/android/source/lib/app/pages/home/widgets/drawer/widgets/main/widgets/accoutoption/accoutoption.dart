@@ -20,8 +20,8 @@ class AccoutOption extends StatelessWidget {
     return (
 
       DrawerOption (
+        context.texts.pageHomeDrawerCenterAccout,
         iconLeft: context.icons.drawerOptionLeftAccount,
-        text: context.texts.pageHomeDrawerCenterAccout,
         window: const AccoutWindow ()
       )
 

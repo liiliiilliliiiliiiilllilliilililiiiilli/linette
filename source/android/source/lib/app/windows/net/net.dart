@@ -188,8 +188,8 @@ class NetWindow extends ConsumerWidget {
         ),
         actionRight: ActionModel (
           context.texts.windowNetAction,
-          onPress: actionRightOnPress,
-          color: ActionColorModel.green
+          character: ActionCharacterModel.regular,
+          onPress: actionRightOnPress
         )
       )
 

@@ -13,8 +13,6 @@ class AppColorsPalette {
   static const Color black = Color (0xff000000);
   static const Color grey = Color (0xff808080);
   static const Color white = Color (0xffffffff);
-  static const Color red = Color (0xfff44336);
-  static const Color green = Color (0xff4caf50);
   static const Color blue = Color (0xff0645ad);
   static const Color cream = Color (0xfff2f2f2);
   static const Color transparent_1_grey_1 = Color (0x40000000);
@@ -24,7 +22,9 @@ class AppColorsPalette {
   static const Color transparent_2_grey_3 = Color (0x80ffffff);
   static const Color transparent_2_green_1 = Color (0x808b9e80);
   static const Color transparent_3_grey_1 = Color (0x94000000);
-  static const Color transparent_4_grey_1 = Color (0xc4808080);
+  static const Color transparent_4_grey_1 = Color (0xbf070707);
+  static const Color transparent_4_grey_2 = Color (0xbf808080);
+  static const Color transparent_4_grey_3 = Color (0xbffafafa);
   static const Color grey_1 = Color (0xff010101);
   static const Color grey_2 = Color (0xff070707);
   static const Color grey_3 = Color (0xff0b0b0b);
@@ -147,8 +147,6 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color arsenalGraphBlockSpamGraphLine;
   final Color arsenalGraphBlockSpamGraphLineDrop;
   final Color arsenalGraphBlockSpamTitle;
-  final Color blockBack;
-  final Color blockBorder;
   final Color bodyBack;
   final Color bodyBackPrime;
   final Color bodyTitleElement;
@@ -164,8 +162,8 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color buttonConnectBorder;
   final Color buttonConnectIcon;
   final Color buttonConnectShadow;
-  final Color buttonIconInner;
-  final Color buttonIconOuter;
+  final Color buttonIconInside;
+  final Color buttonIconOutside;
   final Color buttonText;
   final Color caruselCardIcon;
   final Color caruselCardText;
@@ -190,9 +188,6 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color connectionsBlockBack;
   final Color connectionsBlockBorder;
   final Color connectionsBlockStataName;
-  final Color connectionsBlockStataValueBad;
-  final Color connectionsBlockStataValueGood;
-  final Color connectionsBlockStataValueMedium;
   final Color connectionsBlockTitle;
   final Color connectionsBlockValue;
   final Color connectionsGraphBlockBack;
@@ -220,6 +215,7 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color controllerIndicatorSpamActiveBack;
   final Color controllerIndicatorSpamBorder;
   final Color controllerIndicatorSpamNotActiveBack;
+  final Color cursor;
   final Color drawerBack;
   final Color drawerBottomBarBack;
   final Color drawerBottomBarBorder;
@@ -254,10 +250,12 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color noisePrimary;
   final Color noiseSecondary;
   final Color radioButtonBack;
-  final Color radioButtonInsidesChosen;
-  final Color radioButtonInsidesNotChosen;
-  final Color radioButtonOutsidesChosen;
-  final Color radioButtonOutsidesNotChosen;
+  final Color radioButtonBackChosen;
+  final Color radioButtonBackNotChosen;
+  final Color radioButtonBorderChosen;
+  final Color radioButtonBorderNotChosen;
+  final Color selection;
+  final Color selectionHandle;
   final Color sortingTipLeftBack;
   final Color sortingTipLeftBorder;
   final Color sortingTipLeftIcon;
@@ -270,6 +268,7 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color statsValueMedium;
   final Color statsValueNeutral;
   final Color status;
+  final Color statusBar;
   final Color switchBackActive;
   final Color switchBackNotActive;
   final Color switchBorderActive;
@@ -281,10 +280,9 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color textButtonSecondary;
   final Color textFieldBack;
   final Color textFieldBorder;
-  final Color textFieldCursor;
   final Color textFieldHint;
-  final Color textFieldIcon;
   final Color textFieldIconActive;
+  final Color textFieldIconNotActive;
   final Color textFieldText;
   final Color veil;
   final Color windowBarrier;
@@ -323,9 +321,9 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color windowBodyUserNameText;
   final Color windowBodyUserSubscribers;
   final Color windowBottomTextDisabled;
-  final Color windowBottomTextGreen;
-  final Color windowBottomTextGrey;
-  final Color windowBottomTextRed;
+  final Color windowBottomTextImportant;
+  final Color windowBottomTextRegular;
+  final Color windowBottomTextSecondary;
   final Color windowShadow;
   final Color windowTopBack;
   final Color windowTopBorderBottom;
@@ -395,8 +393,6 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.arsenalGraphBlockSpamGraphLine,
     required this.arsenalGraphBlockSpamGraphLineDrop,
     required this.arsenalGraphBlockSpamTitle,
-    required this.blockBack,
-    required this.blockBorder,
     required this.bodyBack,
     required this.bodyBackPrime,
     required this.bodyTitleElement,
@@ -412,8 +408,8 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.buttonConnectBorder,
     required this.buttonConnectIcon,
     required this.buttonConnectShadow,
-    required this.buttonIconInner,
-    required this.buttonIconOuter,
+    required this.buttonIconInside,
+    required this.buttonIconOutside,
     required this.buttonText,
     required this.caruselCardIcon,
     required this.caruselCardText,
@@ -438,9 +434,6 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.connectionsBlockBack,
     required this.connectionsBlockBorder,
     required this.connectionsBlockStataName,
-    required this.connectionsBlockStataValueBad,
-    required this.connectionsBlockStataValueGood,
-    required this.connectionsBlockStataValueMedium,
     required this.connectionsBlockTitle,
     required this.connectionsBlockValue,
     required this.connectionsGraphBlockBack,
@@ -468,6 +461,7 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.controllerIndicatorSpamActiveBack,
     required this.controllerIndicatorSpamBorder,
     required this.controllerIndicatorSpamNotActiveBack,
+    required this.cursor,
     required this.drawerBack,
     required this.drawerBottomBarBack,
     required this.drawerBottomBarBorder,
@@ -502,10 +496,12 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.noisePrimary,
     required this.noiseSecondary,
     required this.radioButtonBack,
-    required this.radioButtonInsidesChosen,
-    required this.radioButtonInsidesNotChosen,
-    required this.radioButtonOutsidesChosen,
-    required this.radioButtonOutsidesNotChosen,
+    required this.radioButtonBackChosen,
+    required this.radioButtonBackNotChosen,
+    required this.radioButtonBorderChosen,
+    required this.radioButtonBorderNotChosen,
+    required this.selection,
+    required this.selectionHandle,
     required this.sortingTipLeftBack,
     required this.sortingTipLeftBorder,
     required this.sortingTipLeftIcon,
@@ -518,6 +514,7 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.statsValueMedium,
     required this.statsValueNeutral,
     required this.status,
+    required this.statusBar,
     required this.switchBackActive,
     required this.switchBackNotActive,
     required this.switchBorderActive,
@@ -529,10 +526,9 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.textButtonSecondary,
     required this.textFieldBack,
     required this.textFieldBorder,
-    required this.textFieldCursor,
     required this.textFieldHint,
-    required this.textFieldIcon,
     required this.textFieldIconActive,
+    required this.textFieldIconNotActive,
     required this.textFieldText,
     required this.veil,
     required this.windowBarrier,
@@ -571,9 +567,9 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.windowBodyUserNameText,
     required this.windowBodyUserSubscribers,
     required this.windowBottomTextDisabled,
-    required this.windowBottomTextGreen,
-    required this.windowBottomTextGrey,
-    required this.windowBottomTextRed,
+    required this.windowBottomTextImportant,
+    required this.windowBottomTextRegular,
+    required this.windowBottomTextSecondary,
     required this.windowShadow,
     required this.windowTopBack,
     required this.windowTopBorderBottom,
@@ -592,7 +588,7 @@ class AppColors extends ThemeExtension <AppColors> {
     appBarButtonBorder: AppColorsPalette.grey_10,
     appBarButtonIcon: AppColorsPalette.grey,
     appBarTitleElement: AppColorsPalette.green_10,
-    appBarTitleShadow: AppColorsPalette.transparent_4_grey_1,
+    appBarTitleShadow: AppColorsPalette.transparent_4_grey_2,
     appBarTitleText: AppColorsPalette.cream,
     arsenalBlockDecentralizationBack: AppColorsPalette.green_1,
     arsenalBlockDecentralizationBorder: AppColorsPalette.green_3,
@@ -644,12 +640,10 @@ class AppColors extends ThemeExtension <AppColors> {
     arsenalGraphBlockSpamGraphLine: AppColorsPalette.red_5,
     arsenalGraphBlockSpamGraphLineDrop: AppColorsPalette.red_2,
     arsenalGraphBlockSpamTitle: AppColorsPalette.cream,
-    blockBack: AppColorsPalette.grey_5,
-    blockBorder: AppColorsPalette.green_5,
     bodyBack: AppColorsPalette.black,
     bodyBackPrime: AppColorsPalette.grey_2,
     bodyTitleElement: AppColorsPalette.green_10,
-    bodyTitleShadow: AppColorsPalette.transparent_4_grey_1,
+    bodyTitleShadow: AppColorsPalette.transparent_4_grey_2,
     bodyTitleText: AppColorsPalette.cream,
     bottomBarBack: AppColorsPalette.transparent_2_grey_2,
     bottomBarBorder: AppColorsPalette.black,
@@ -661,8 +655,8 @@ class AppColors extends ThemeExtension <AppColors> {
     buttonConnectBorder: AppColorsPalette.black,
     buttonConnectIcon: AppColorsPalette.grey_1,
     buttonConnectShadow: AppColorsPalette.transparent_3_grey_1,
-    buttonIconInner: AppColorsPalette.black,
-    buttonIconOuter: AppColorsPalette.green_10,
+    buttonIconInside: AppColorsPalette.black,
+    buttonIconOutside: AppColorsPalette.green_10,
     buttonText: AppColorsPalette.black,
     caruselCardIcon: AppColorsPalette.green_10,
     caruselCardText: AppColorsPalette.cream,
@@ -687,9 +681,6 @@ class AppColors extends ThemeExtension <AppColors> {
     connectionsBlockBack: AppColorsPalette.grey_3,
     connectionsBlockBorder: AppColorsPalette.grey_10,
     connectionsBlockStataName: AppColorsPalette.grey,
-    connectionsBlockStataValueBad: AppColorsPalette.red_4,
-    connectionsBlockStataValueGood: AppColorsPalette.green_8,
-    connectionsBlockStataValueMedium: AppColorsPalette.yellow_3,
     connectionsBlockTitle: AppColorsPalette.cream,
     connectionsBlockValue: AppColorsPalette.cream,
     connectionsGraphBlockBack: AppColorsPalette.grey_3,
@@ -717,6 +708,7 @@ class AppColors extends ThemeExtension <AppColors> {
     controllerIndicatorSpamActiveBack: AppColorsPalette.red_6,
     controllerIndicatorSpamBorder: AppColorsPalette.red_1,
     controllerIndicatorSpamNotActiveBack: AppColorsPalette.black,
+    cursor: AppColorsPalette.green_10,
     drawerBack: AppColorsPalette.grey_3,
     drawerBottomBarBack: AppColorsPalette.grey_2,
     drawerBottomBarBorder: AppColorsPalette.grey_7,
@@ -751,10 +743,12 @@ class AppColors extends ThemeExtension <AppColors> {
     noisePrimary: AppColorsPalette.green_7,
     noiseSecondary: AppColorsPalette.black,
     radioButtonBack: AppColorsPalette.black,
-    radioButtonInsidesChosen: AppColorsPalette.green_10,
-    radioButtonInsidesNotChosen: AppColorsPalette.black,
-    radioButtonOutsidesChosen: AppColorsPalette.transparent_2_green_1,
-    radioButtonOutsidesNotChosen: AppColorsPalette.transparent_1_grey_2,
+    radioButtonBackChosen: AppColorsPalette.green_10,
+    radioButtonBackNotChosen: AppColorsPalette.black,
+    radioButtonBorderChosen: AppColorsPalette.transparent_2_green_1,
+    radioButtonBorderNotChosen: AppColorsPalette.transparent_1_grey_2,
+    selection: AppColorsPalette.transparent_2_green_1,
+    selectionHandle: AppColorsPalette.green_10,
     sortingTipLeftBack: AppColorsPalette.grey_3,
     sortingTipLeftBorder: AppColorsPalette.grey_11,
     sortingTipLeftIcon: AppColorsPalette.cream,
@@ -767,6 +761,7 @@ class AppColors extends ThemeExtension <AppColors> {
     statsValueMedium: AppColorsPalette.yellow_3,
     statsValueNeutral: AppColorsPalette.cream,
     status: AppColorsPalette.cream,
+    statusBar: AppColorsPalette.transparent_4_grey_1,
     switchBackActive: AppColorsPalette.green_10,
     switchBackNotActive: AppColorsPalette.grey_11,
     switchBorderActive: AppColorsPalette.green_10,
@@ -778,10 +773,9 @@ class AppColors extends ThemeExtension <AppColors> {
     textButtonSecondary: AppColorsPalette.grey_16,
     textFieldBack: AppColorsPalette.black,
     textFieldBorder: AppColorsPalette.grey_10,
-    textFieldCursor: AppColorsPalette.green_10,
     textFieldHint: AppColorsPalette.grey,
-    textFieldIcon: AppColorsPalette.grey,
     textFieldIconActive: AppColorsPalette.green_10,
+    textFieldIconNotActive: AppColorsPalette.grey,
     textFieldText: AppColorsPalette.cream,
     veil: AppColorsPalette.black,
     windowBarrier: AppColorsPalette.transparent_2_grey_1,
@@ -820,9 +814,9 @@ class AppColors extends ThemeExtension <AppColors> {
     windowBodyUserNameText: AppColorsPalette.cream,
     windowBodyUserSubscribers: AppColorsPalette.grey,
     windowBottomTextDisabled: AppColorsPalette.grey_13,
-    windowBottomTextGreen: AppColorsPalette.green_10,
-    windowBottomTextGrey: AppColorsPalette.grey_16,
-    windowBottomTextRed: AppColorsPalette.red_4,
+    windowBottomTextImportant: AppColorsPalette.red_4,
+    windowBottomTextRegular: AppColorsPalette.green_10,
+    windowBottomTextSecondary: AppColorsPalette.grey_16,
     windowShadow: AppColorsPalette.transparent_1_grey_1,
     windowTopBack: AppColorsPalette.grey_9,
     windowTopBorderBottom: AppColorsPalette.grey_4,
@@ -840,7 +834,7 @@ class AppColors extends ThemeExtension <AppColors> {
     appBarButtonBorder: AppColorsPalette.grey_17,
     appBarButtonIcon: AppColorsPalette.grey_13,
     appBarTitleElement: AppColorsPalette.green_10,
-    appBarTitleShadow: AppColorsPalette.transparent_4_grey_1,
+    appBarTitleShadow: AppColorsPalette.transparent_4_grey_2,
     appBarTitleText: AppColorsPalette.black,
     arsenalBlockDecentralizationBack: AppColorsPalette.green_12,
     arsenalBlockDecentralizationBorder: AppColorsPalette.green_8,
@@ -892,12 +886,10 @@ class AppColors extends ThemeExtension <AppColors> {
     arsenalGraphBlockSpamGraphLine: AppColorsPalette.black,
     arsenalGraphBlockSpamGraphLineDrop: AppColorsPalette.red_6,
     arsenalGraphBlockSpamTitle: AppColorsPalette.black,
-    blockBack: AppColorsPalette.white,
-    blockBorder: AppColorsPalette.grey_17,
     bodyBack: AppColorsPalette.cream,
     bodyBackPrime: AppColorsPalette.grey_18,
     bodyTitleElement: AppColorsPalette.green_10,
-    bodyTitleShadow: AppColorsPalette.transparent_4_grey_1,
+    bodyTitleShadow: AppColorsPalette.transparent_4_grey_2,
     bodyTitleText: AppColorsPalette.black,
     bottomBarBack: AppColorsPalette.transparent_2_grey_3,
     bottomBarBorder: AppColorsPalette.grey_17,
@@ -909,8 +901,8 @@ class AppColors extends ThemeExtension <AppColors> {
     buttonConnectBorder: AppColorsPalette.black,
     buttonConnectIcon: AppColorsPalette.grey_1,
     buttonConnectShadow: AppColorsPalette.transparent_3_grey_1,
-    buttonIconInner: AppColorsPalette.cream,
-    buttonIconOuter: AppColorsPalette.black,
+    buttonIconInside: AppColorsPalette.cream,
+    buttonIconOutside: AppColorsPalette.black,
     buttonText: AppColorsPalette.cream,
     caruselCardIcon: AppColorsPalette.black,
     caruselCardText: AppColorsPalette.black,
@@ -935,9 +927,6 @@ class AppColors extends ThemeExtension <AppColors> {
     connectionsBlockBack: AppColorsPalette.white,
     connectionsBlockBorder: AppColorsPalette.grey_17,
     connectionsBlockStataName: AppColorsPalette.black,
-    connectionsBlockStataValueBad: AppColorsPalette.red_4,
-    connectionsBlockStataValueGood: AppColorsPalette.green_8,
-    connectionsBlockStataValueMedium: AppColorsPalette.yellow_4,
     connectionsBlockTitle: AppColorsPalette.black,
     connectionsBlockValue: AppColorsPalette.black,
     connectionsGraphBlockBack: AppColorsPalette.white,
@@ -965,6 +954,7 @@ class AppColors extends ThemeExtension <AppColors> {
     controllerIndicatorSpamActiveBack: AppColorsPalette.red_6,
     controllerIndicatorSpamBorder: AppColorsPalette.red_3,
     controllerIndicatorSpamNotActiveBack: AppColorsPalette.cream,
+    cursor: AppColorsPalette.green_10,
     drawerBack: AppColorsPalette.cream,
     drawerBottomBarBack: AppColorsPalette.grey_18,
     drawerBottomBarBorder: AppColorsPalette.grey_17,
@@ -999,10 +989,12 @@ class AppColors extends ThemeExtension <AppColors> {
     noisePrimary: AppColorsPalette.green_2,
     noiseSecondary: AppColorsPalette.green_13,
     radioButtonBack: AppColorsPalette.white,
-    radioButtonInsidesChosen: AppColorsPalette.green_10,
-    radioButtonInsidesNotChosen: AppColorsPalette.white,
-    radioButtonOutsidesChosen: AppColorsPalette.transparent_2_green_1,
-    radioButtonOutsidesNotChosen: AppColorsPalette.transparent_1_grey_2,
+    radioButtonBackChosen: AppColorsPalette.green_10,
+    radioButtonBackNotChosen: AppColorsPalette.white,
+    radioButtonBorderChosen: AppColorsPalette.transparent_2_green_1,
+    radioButtonBorderNotChosen: AppColorsPalette.transparent_1_grey_2,
+    selection: AppColorsPalette.transparent_2_green_1,
+    selectionHandle: AppColorsPalette.green_10,
     sortingTipLeftBack: AppColorsPalette.white,
     sortingTipLeftBorder: AppColorsPalette.grey,
     sortingTipLeftIcon: AppColorsPalette.black,
@@ -1015,6 +1007,7 @@ class AppColors extends ThemeExtension <AppColors> {
     statsValueMedium: AppColorsPalette.yellow_4,
     statsValueNeutral: AppColorsPalette.black,
     status: AppColorsPalette.black,
+    statusBar: AppColorsPalette.transparent_4_grey_3,
     switchBackActive: AppColorsPalette.green_10,
     switchBackNotActive: AppColorsPalette.white,
     switchBorderActive: AppColorsPalette.green_10,
@@ -1026,10 +1019,9 @@ class AppColors extends ThemeExtension <AppColors> {
     textButtonSecondary: AppColorsPalette.black,
     textFieldBack: AppColorsPalette.white,
     textFieldBorder: AppColorsPalette.grey_17,
-    textFieldCursor: AppColorsPalette.green_10,
     textFieldHint: AppColorsPalette.grey_13,
-    textFieldIcon: AppColorsPalette.grey_13,
     textFieldIconActive: AppColorsPalette.green_6,
+    textFieldIconNotActive: AppColorsPalette.grey_13,
     textFieldText: AppColorsPalette.black,
     veil: AppColorsPalette.grey_2,
     windowBarrier: AppColorsPalette.transparent_2_grey_1,
@@ -1068,9 +1060,9 @@ class AppColors extends ThemeExtension <AppColors> {
     windowBodyUserNameText: AppColorsPalette.black,
     windowBodyUserSubscribers: AppColorsPalette.grey,
     windowBottomTextDisabled: AppColorsPalette.grey,
-    windowBottomTextGreen: AppColorsPalette.black,
-    windowBottomTextGrey: AppColorsPalette.black,
-    windowBottomTextRed: AppColorsPalette.red_4,
+    windowBottomTextImportant: AppColorsPalette.red_4,
+    windowBottomTextRegular: AppColorsPalette.black,
+    windowBottomTextSecondary: AppColorsPalette.black,
     windowShadow: AppColorsPalette.transparent_1_grey_1,
     windowTopBack: AppColorsPalette.grey_18,
     windowTopBorderBottom: AppColorsPalette.grey_17,
@@ -1141,8 +1133,6 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? arsenalGraphBlockSpamGraphLine,
     Color? arsenalGraphBlockSpamGraphLineDrop,
     Color? arsenalGraphBlockSpamTitle,
-    Color? blockBack,
-    Color? blockBorder,
     Color? bodyBack,
     Color? bodyBackPrime,
     Color? bodyTitleElement,
@@ -1158,8 +1148,8 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? buttonConnectBorder,
     Color? buttonConnectIcon,
     Color? buttonConnectShadow,
-    Color? buttonIconInner,
-    Color? buttonIconOuter,
+    Color? buttonIconInside,
+    Color? buttonIconOutside,
     Color? buttonText,
     Color? caruselCardIcon,
     Color? caruselCardText,
@@ -1184,9 +1174,6 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? connectionsBlockBack,
     Color? connectionsBlockBorder,
     Color? connectionsBlockStataName,
-    Color? connectionsBlockStataValueBad,
-    Color? connectionsBlockStataValueGood,
-    Color? connectionsBlockStataValueMedium,
     Color? connectionsBlockTitle,
     Color? connectionsBlockValue,
     Color? connectionsGraphBlockBack,
@@ -1214,6 +1201,7 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? controllerIndicatorSpamActiveBack,
     Color? controllerIndicatorSpamBorder,
     Color? controllerIndicatorSpamNotActiveBack,
+    Color? cursor,
     Color? drawerBack,
     Color? drawerBottomBarBack,
     Color? drawerBottomBarBorder,
@@ -1248,10 +1236,12 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? noisePrimary,
     Color? noiseSecondary,
     Color? radioButtonBack,
-    Color? radioButtonInsidesChosen,
-    Color? radioButtonInsidesNotChosen,
-    Color? radioButtonOutsidesChosen,
-    Color? radioButtonOutsidesNotChosen,
+    Color? radioButtonBackChosen,
+    Color? radioButtonBackNotChosen,
+    Color? radioButtonBorderChosen,
+    Color? radioButtonBorderNotChosen,
+    Color? selection,
+    Color? selectionHandle,
     Color? sortingTipLeftBack,
     Color? sortingTipLeftBorder,
     Color? sortingTipLeftIcon,
@@ -1264,6 +1254,7 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? statsValueMedium,
     Color? statsValueNeutral,
     Color? status,
+    Color? statusBar,
     Color? switchBackActive,
     Color? switchBackNotActive,
     Color? switchBorderActive,
@@ -1275,10 +1266,9 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? textButtonSecondary,
     Color? textFieldBack,
     Color? textFieldBorder,
-    Color? textFieldCursor,
     Color? textFieldHint,
-    Color? textFieldIcon,
     Color? textFieldIconActive,
+    Color? textFieldIconNotActive,
     Color? textFieldText,
     Color? veil,
     Color? windowBarrier,
@@ -1317,9 +1307,9 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? windowBodyUserNameText,
     Color? windowBodyUserSubscribers,
     Color? windowBottomTextDisabled,
-    Color? windowBottomTextGreen,
-    Color? windowBottomTextGrey,
-    Color? windowBottomTextRed,
+    Color? windowBottomTextImportant,
+    Color? windowBottomTextRegular,
+    Color? windowBottomTextSecondary,
     Color? windowShadow,
     Color? windowTopBack,
     Color? windowTopBorderBottom,
@@ -1391,8 +1381,6 @@ class AppColors extends ThemeExtension <AppColors> {
         arsenalGraphBlockSpamGraphLine: arsenalGraphBlockSpamGraphLine ?? this.arsenalGraphBlockSpamGraphLine,
         arsenalGraphBlockSpamGraphLineDrop: arsenalGraphBlockSpamGraphLineDrop ?? this.arsenalGraphBlockSpamGraphLineDrop,
         arsenalGraphBlockSpamTitle: arsenalGraphBlockSpamTitle ?? this.arsenalGraphBlockSpamTitle,
-        blockBack: blockBack ?? this.blockBack,
-        blockBorder: blockBorder ?? this.blockBorder,
         bodyBack: bodyBack ?? this.bodyBack,
         bodyBackPrime: bodyBackPrime ?? this.bodyBackPrime,
         bodyTitleElement: bodyTitleElement ?? this.bodyTitleElement,
@@ -1408,8 +1396,8 @@ class AppColors extends ThemeExtension <AppColors> {
         buttonConnectBorder: buttonConnectBorder ?? this.buttonConnectBorder,
         buttonConnectIcon: buttonConnectIcon ?? this.buttonConnectIcon,
         buttonConnectShadow: buttonConnectShadow ?? this.buttonConnectShadow,
-        buttonIconInner: buttonIconInner ?? this.buttonIconInner,
-        buttonIconOuter: buttonIconOuter ?? this.buttonIconOuter,
+        buttonIconInside: buttonIconInside ?? this.buttonIconInside,
+        buttonIconOutside: buttonIconOutside ?? this.buttonIconOutside,
         buttonText: buttonText ?? this.buttonText,
         caruselCardIcon: caruselCardIcon ?? this.caruselCardIcon,
         caruselCardText: caruselCardText ?? this.caruselCardText,
@@ -1434,9 +1422,6 @@ class AppColors extends ThemeExtension <AppColors> {
         connectionsBlockBack: connectionsBlockBack ?? this.connectionsBlockBack,
         connectionsBlockBorder: connectionsBlockBorder ?? this.connectionsBlockBorder,
         connectionsBlockStataName: connectionsBlockStataName ?? this.connectionsBlockStataName,
-        connectionsBlockStataValueBad: connectionsBlockStataValueBad ?? this.connectionsBlockStataValueBad,
-        connectionsBlockStataValueGood: connectionsBlockStataValueGood ?? this.connectionsBlockStataValueGood,
-        connectionsBlockStataValueMedium: connectionsBlockStataValueMedium ?? this.connectionsBlockStataValueMedium,
         connectionsBlockTitle: connectionsBlockTitle ?? this.connectionsBlockTitle,
         connectionsBlockValue: connectionsBlockValue ?? this.connectionsBlockValue,
         connectionsGraphBlockBack: connectionsGraphBlockBack ?? this.connectionsGraphBlockBack,
@@ -1464,6 +1449,7 @@ class AppColors extends ThemeExtension <AppColors> {
         controllerIndicatorSpamActiveBack: controllerIndicatorSpamActiveBack ?? this.controllerIndicatorSpamActiveBack,
         controllerIndicatorSpamBorder: controllerIndicatorSpamBorder ?? this.controllerIndicatorSpamBorder,
         controllerIndicatorSpamNotActiveBack: controllerIndicatorSpamNotActiveBack ?? this.controllerIndicatorSpamNotActiveBack,
+        cursor: cursor ?? this.cursor,
         drawerBack: drawerBack ?? this.drawerBack,
         drawerBottomBarBack: drawerBottomBarBack ?? this.drawerBottomBarBack,
         drawerBottomBarBorder: drawerBottomBarBorder ?? this.drawerBottomBarBorder,
@@ -1498,10 +1484,12 @@ class AppColors extends ThemeExtension <AppColors> {
         noisePrimary: noisePrimary ?? this.noisePrimary,
         noiseSecondary: noiseSecondary ?? this.noiseSecondary,
         radioButtonBack: radioButtonBack ?? this.radioButtonBack,
-        radioButtonInsidesChosen: radioButtonInsidesChosen ?? this.radioButtonInsidesChosen,
-        radioButtonInsidesNotChosen: radioButtonInsidesNotChosen ?? this.radioButtonInsidesNotChosen,
-        radioButtonOutsidesChosen: radioButtonOutsidesChosen ?? this.radioButtonOutsidesChosen,
-        radioButtonOutsidesNotChosen: radioButtonOutsidesNotChosen ?? this.radioButtonOutsidesNotChosen,
+        radioButtonBackChosen: radioButtonBackChosen ?? this.radioButtonBackChosen,
+        radioButtonBackNotChosen: radioButtonBackNotChosen ?? this.radioButtonBackNotChosen,
+        radioButtonBorderChosen: radioButtonBorderChosen ?? this.radioButtonBorderChosen,
+        radioButtonBorderNotChosen: radioButtonBorderNotChosen ?? this.radioButtonBorderNotChosen,
+        selection: selection ?? this.selection,
+        selectionHandle: selectionHandle ?? this.selectionHandle,
         sortingTipLeftBack: sortingTipLeftBack ?? this.sortingTipLeftBack,
         sortingTipLeftBorder: sortingTipLeftBorder ?? this.sortingTipLeftBorder,
         sortingTipLeftIcon: sortingTipLeftIcon ?? this.sortingTipLeftIcon,
@@ -1514,6 +1502,7 @@ class AppColors extends ThemeExtension <AppColors> {
         statsValueMedium: statsValueMedium ?? this.statsValueMedium,
         statsValueNeutral: statsValueNeutral ?? this.statsValueNeutral,
         status: status ?? this.status,
+        statusBar: statusBar ?? this.statusBar,
         switchBackActive: switchBackActive ?? this.switchBackActive,
         switchBackNotActive: switchBackNotActive ?? this.switchBackNotActive,
         switchBorderActive: switchBorderActive ?? this.switchBorderActive,
@@ -1525,10 +1514,9 @@ class AppColors extends ThemeExtension <AppColors> {
         textButtonSecondary: textButtonSecondary ?? this.textButtonSecondary,
         textFieldBack: textFieldBack ?? this.textFieldBack,
         textFieldBorder: textFieldBorder ?? this.textFieldBorder,
-        textFieldCursor: textFieldCursor ?? this.textFieldCursor,
         textFieldHint: textFieldHint ?? this.textFieldHint,
-        textFieldIcon: textFieldIcon ?? this.textFieldIcon,
         textFieldIconActive: textFieldIconActive ?? this.textFieldIconActive,
+        textFieldIconNotActive: textFieldIconNotActive ?? this.textFieldIconNotActive,
         textFieldText: textFieldText ?? this.textFieldText,
         veil: veil ?? this.veil,
         windowBarrier: windowBarrier ?? this.windowBarrier,
@@ -1567,9 +1555,9 @@ class AppColors extends ThemeExtension <AppColors> {
         windowBodyUserNameText: windowBodyUserNameText ?? this.windowBodyUserNameText,
         windowBodyUserSubscribers: windowBodyUserSubscribers ?? this.windowBodyUserSubscribers,
         windowBottomTextDisabled: windowBottomTextDisabled ?? this.windowBottomTextDisabled,
-        windowBottomTextGreen: windowBottomTextGreen ?? this.windowBottomTextGreen,
-        windowBottomTextGrey: windowBottomTextGrey ?? this.windowBottomTextGrey,
-        windowBottomTextRed: windowBottomTextRed ?? this.windowBottomTextRed,
+        windowBottomTextImportant: windowBottomTextImportant ?? this.windowBottomTextImportant,
+        windowBottomTextRegular: windowBottomTextRegular ?? this.windowBottomTextRegular,
+        windowBottomTextSecondary: windowBottomTextSecondary ?? this.windowBottomTextSecondary,
         windowShadow: windowShadow ?? this.windowShadow,
         windowTopBack: windowTopBack ?? this.windowTopBack,
         windowTopBorderBottom: windowTopBorderBottom ?? this.windowTopBorderBottom,
@@ -1654,8 +1642,6 @@ class AppColors extends ThemeExtension <AppColors> {
         arsenalGraphBlockSpamGraphLine: Color.lerp (arsenalGraphBlockSpamGraphLine, other.arsenalGraphBlockSpamGraphLine, t) ?? arsenalGraphBlockSpamGraphLine,
         arsenalGraphBlockSpamGraphLineDrop: Color.lerp (arsenalGraphBlockSpamGraphLineDrop, other.arsenalGraphBlockSpamGraphLineDrop, t) ?? arsenalGraphBlockSpamGraphLineDrop,
         arsenalGraphBlockSpamTitle: Color.lerp (arsenalGraphBlockSpamTitle, other.arsenalGraphBlockSpamTitle, t) ?? arsenalGraphBlockSpamTitle,
-        blockBack: Color.lerp (blockBack, other.blockBack, t) ?? blockBack,
-        blockBorder: Color.lerp (blockBorder, other.blockBorder, t) ?? blockBorder,
         bodyBack: Color.lerp (bodyBack, other.bodyBack, t) ?? bodyBack,
         bodyBackPrime: Color.lerp (bodyBackPrime, other.bodyBackPrime, t) ?? bodyBackPrime,
         bodyTitleElement: Color.lerp (bodyTitleElement, other.bodyTitleElement, t) ?? bodyTitleElement,
@@ -1671,8 +1657,8 @@ class AppColors extends ThemeExtension <AppColors> {
         buttonConnectBorder: Color.lerp (buttonConnectBorder, other.buttonConnectBorder, t) ?? buttonConnectBorder,
         buttonConnectIcon: Color.lerp (buttonConnectIcon, other.buttonConnectIcon, t) ?? buttonConnectIcon,
         buttonConnectShadow: Color.lerp (buttonConnectShadow, other.buttonConnectShadow, t) ?? buttonConnectShadow,
-        buttonIconInner: Color.lerp (buttonIconInner, other.buttonIconInner, t) ?? buttonIconInner,
-        buttonIconOuter: Color.lerp (buttonIconOuter, other.buttonIconOuter, t) ?? buttonIconOuter,
+        buttonIconInside: Color.lerp (buttonIconInside, other.buttonIconInside, t) ?? buttonIconInside,
+        buttonIconOutside: Color.lerp (buttonIconOutside, other.buttonIconOutside, t) ?? buttonIconOutside,
         buttonText: Color.lerp (buttonText, other.buttonText, t) ?? buttonText,
         caruselCardIcon: Color.lerp (caruselCardIcon, other.caruselCardIcon, t) ?? caruselCardIcon,
         caruselCardText: Color.lerp (caruselCardText, other.caruselCardText, t) ?? caruselCardText,
@@ -1697,9 +1683,6 @@ class AppColors extends ThemeExtension <AppColors> {
         connectionsBlockBack: Color.lerp (connectionsBlockBack, other.connectionsBlockBack, t) ?? connectionsBlockBack,
         connectionsBlockBorder: Color.lerp (connectionsBlockBorder, other.connectionsBlockBorder, t) ?? connectionsBlockBorder,
         connectionsBlockStataName: Color.lerp (connectionsBlockStataName, other.connectionsBlockStataName, t) ?? connectionsBlockStataName,
-        connectionsBlockStataValueBad: Color.lerp (connectionsBlockStataValueBad, other.connectionsBlockStataValueBad, t) ?? connectionsBlockStataValueBad,
-        connectionsBlockStataValueGood: Color.lerp (connectionsBlockStataValueGood, other.connectionsBlockStataValueGood, t) ?? connectionsBlockStataValueGood,
-        connectionsBlockStataValueMedium: Color.lerp (connectionsBlockStataValueMedium, other.connectionsBlockStataValueMedium, t) ?? connectionsBlockStataValueMedium,
         connectionsBlockTitle: Color.lerp (connectionsBlockTitle, other.connectionsBlockTitle, t) ?? connectionsBlockTitle,
         connectionsBlockValue: Color.lerp (connectionsBlockValue, other.connectionsBlockValue, t) ?? connectionsBlockValue,
         connectionsGraphBlockBack: Color.lerp (connectionsGraphBlockBack, other.connectionsGraphBlockBack, t) ?? connectionsGraphBlockBack,
@@ -1727,6 +1710,7 @@ class AppColors extends ThemeExtension <AppColors> {
         controllerIndicatorSpamActiveBack: Color.lerp (controllerIndicatorSpamActiveBack, other.controllerIndicatorSpamActiveBack, t) ?? controllerIndicatorSpamActiveBack,
         controllerIndicatorSpamBorder: Color.lerp (controllerIndicatorSpamBorder, other.controllerIndicatorSpamBorder, t) ?? controllerIndicatorSpamBorder,
         controllerIndicatorSpamNotActiveBack: Color.lerp (controllerIndicatorSpamNotActiveBack, other.controllerIndicatorSpamNotActiveBack, t) ?? controllerIndicatorSpamNotActiveBack,
+        cursor: Color.lerp (cursor, other.cursor, t) ?? cursor,
         drawerBack: Color.lerp (drawerBack, other.drawerBack, t) ?? drawerBack,
         drawerBottomBarBack: Color.lerp (drawerBottomBarBack, other.drawerBottomBarBack, t) ?? drawerBottomBarBack,
         drawerBottomBarBorder: Color.lerp (drawerBottomBarBorder, other.drawerBottomBarBorder, t) ?? drawerBottomBarBorder,
@@ -1761,10 +1745,12 @@ class AppColors extends ThemeExtension <AppColors> {
         noisePrimary: Color.lerp (noisePrimary, other.noisePrimary, t) ?? noisePrimary,
         noiseSecondary: Color.lerp (noiseSecondary, other.noiseSecondary, t) ?? noiseSecondary,
         radioButtonBack: Color.lerp (radioButtonBack, other.radioButtonBack, t) ?? radioButtonBack,
-        radioButtonInsidesChosen: Color.lerp (radioButtonInsidesChosen, other.radioButtonInsidesChosen, t) ?? radioButtonInsidesChosen,
-        radioButtonInsidesNotChosen: Color.lerp (radioButtonInsidesNotChosen, other.radioButtonInsidesNotChosen, t) ?? radioButtonInsidesNotChosen,
-        radioButtonOutsidesChosen: Color.lerp (radioButtonOutsidesChosen, other.radioButtonOutsidesChosen, t) ?? radioButtonOutsidesChosen,
-        radioButtonOutsidesNotChosen: Color.lerp (radioButtonOutsidesNotChosen, other.radioButtonOutsidesNotChosen, t) ?? radioButtonOutsidesNotChosen,
+        radioButtonBackChosen: Color.lerp (radioButtonBackChosen, other.radioButtonBackChosen, t) ?? radioButtonBackChosen,
+        radioButtonBackNotChosen: Color.lerp (radioButtonBackNotChosen, other.radioButtonBackNotChosen, t) ?? radioButtonBackNotChosen,
+        radioButtonBorderChosen: Color.lerp (radioButtonBorderChosen, other.radioButtonBorderChosen, t) ?? radioButtonBorderChosen,
+        radioButtonBorderNotChosen: Color.lerp (radioButtonBorderNotChosen, other.radioButtonBorderNotChosen, t) ?? radioButtonBorderNotChosen,
+        selection: Color.lerp (selection, other.selection, t) ?? selection,
+        selectionHandle: Color.lerp (selectionHandle, other.selectionHandle, t) ?? selectionHandle,
         sortingTipLeftBack: Color.lerp (sortingTipLeftBack, other.sortingTipLeftBack, t) ?? sortingTipLeftBack,
         sortingTipLeftBorder: Color.lerp (sortingTipLeftBorder, other.sortingTipLeftBorder, t) ?? sortingTipLeftBorder,
         sortingTipLeftIcon: Color.lerp (sortingTipLeftIcon, other.sortingTipLeftIcon, t) ?? sortingTipLeftIcon,
@@ -1777,6 +1763,7 @@ class AppColors extends ThemeExtension <AppColors> {
         statsValueMedium: Color.lerp (statsValueMedium, other.statsValueMedium, t) ?? statsValueMedium,
         statsValueNeutral: Color.lerp (statsValueNeutral, other.statsValueNeutral, t) ?? statsValueNeutral,
         status: Color.lerp (status, other.status, t) ?? status,
+        statusBar: Color.lerp (statusBar, other.statusBar, t) ?? statusBar,
         switchBackActive: Color.lerp (switchBackActive, other.switchBackActive, t) ?? switchBackActive,
         switchBackNotActive: Color.lerp (switchBackNotActive, other.switchBackNotActive, t) ?? switchBackNotActive,
         switchBorderActive: Color.lerp (switchBorderActive, other.switchBorderActive, t) ?? switchBorderActive,
@@ -1788,10 +1775,9 @@ class AppColors extends ThemeExtension <AppColors> {
         textButtonSecondary: Color.lerp (textButtonSecondary, other.textButtonSecondary, t) ?? textButtonSecondary,
         textFieldBack: Color.lerp (textFieldBack, other.textFieldBack, t) ?? textFieldBack,
         textFieldBorder: Color.lerp (textFieldBorder, other.textFieldBorder, t) ?? textFieldBorder,
-        textFieldCursor: Color.lerp (textFieldCursor, other.textFieldCursor, t) ?? textFieldCursor,
         textFieldHint: Color.lerp (textFieldHint, other.textFieldHint, t) ?? textFieldHint,
-        textFieldIcon: Color.lerp (textFieldIcon, other.textFieldIcon, t) ?? textFieldIcon,
         textFieldIconActive: Color.lerp (textFieldIconActive, other.textFieldIconActive, t) ?? textFieldIconActive,
+        textFieldIconNotActive: Color.lerp (textFieldIconNotActive, other.textFieldIconNotActive, t) ?? textFieldIconNotActive,
         textFieldText: Color.lerp (textFieldText, other.textFieldText, t) ?? textFieldText,
         veil: Color.lerp (veil, other.veil, t) ?? veil,
         windowBarrier: Color.lerp (windowBarrier, other.windowBarrier, t) ?? windowBarrier,
@@ -1830,9 +1816,9 @@ class AppColors extends ThemeExtension <AppColors> {
         windowBodyUserNameText: Color.lerp (windowBodyUserNameText, other.windowBodyUserNameText, t) ?? windowBodyUserNameText,
         windowBodyUserSubscribers: Color.lerp (windowBodyUserSubscribers, other.windowBodyUserSubscribers, t) ?? windowBodyUserSubscribers,
         windowBottomTextDisabled: Color.lerp (windowBottomTextDisabled, other.windowBottomTextDisabled, t) ?? windowBottomTextDisabled,
-        windowBottomTextGreen: Color.lerp (windowBottomTextGreen, other.windowBottomTextGreen, t) ?? windowBottomTextGreen,
-        windowBottomTextGrey: Color.lerp (windowBottomTextGrey, other.windowBottomTextGrey, t) ?? windowBottomTextGrey,
-        windowBottomTextRed: Color.lerp (windowBottomTextRed, other.windowBottomTextRed, t) ?? windowBottomTextRed,
+        windowBottomTextImportant: Color.lerp (windowBottomTextImportant, other.windowBottomTextImportant, t) ?? windowBottomTextImportant,
+        windowBottomTextRegular: Color.lerp (windowBottomTextRegular, other.windowBottomTextRegular, t) ?? windowBottomTextRegular,
+        windowBottomTextSecondary: Color.lerp (windowBottomTextSecondary, other.windowBottomTextSecondary, t) ?? windowBottomTextSecondary,
         windowShadow: Color.lerp (windowShadow, other.windowShadow, t) ?? windowShadow,
         windowTopBack: Color.lerp (windowTopBack, other.windowTopBack, t) ?? windowTopBack,
         windowTopBorderBottom: Color.lerp (windowTopBorderBottom, other.windowTopBorderBottom, t) ?? windowTopBorderBottom,

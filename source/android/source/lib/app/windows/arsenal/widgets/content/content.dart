@@ -175,7 +175,7 @@ class Content extends HookWidget {
                 child: section
               )
             ),
-            Positioned (  // Левое исчезновение
+            Positioned (
               width: padding.left,
               top: 0,
               left: 0,
@@ -197,7 +197,7 @@ class Content extends HookWidget {
                 )
               )
             ),
-            Positioned (  // Правое исчезновение
+            Positioned (
               width: padding.right,
               top: 0,
               right: 0,

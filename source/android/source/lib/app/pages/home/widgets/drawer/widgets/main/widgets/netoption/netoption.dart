@@ -20,8 +20,8 @@ class NetOption extends StatelessWidget {
     return (
 
       DrawerOption (
+        context.texts.pageHomeDrawerCenterNet,
         iconLeft: context.icons.drawerOptionLeftNet,
-        text: context.texts.pageHomeDrawerCenterNet,
         window: const NetWindow ()
       )
 

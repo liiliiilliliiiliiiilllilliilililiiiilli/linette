@@ -35,9 +35,9 @@ class AccoutWindow extends HookConsumerWidget {
     }
 
 
-    final ActionColorModel color = !actionIsActive.value
-      ? ActionColorModel.disabled
-      : ActionColorModel.green;
+    final ActionCharacterModel color = !actionIsActive.value
+      ? ActionCharacterModel.disabled
+      : ActionCharacterModel.regular;
 
 
     return (
@@ -58,9 +58,9 @@ class AccoutWindow extends HookConsumerWidget {
         ),
         actionRight: ActionModel (
           context.texts.windowAccountEnteredAction,
-          onPress: actionRightOnPress,
+          character: color,
           isDisabled: !actionIsActive.value,
-          color: color
+          onPress: actionRightOnPress
         )
       )
 

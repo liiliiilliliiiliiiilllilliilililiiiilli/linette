@@ -30,23 +30,23 @@ class RadioItem extends HookWidget {
     final ValueNotifier <bool> isPressed = useState (false);
 
 
-    final Color colorInsides;
-    final Color colorOutsides;
+    final Color colorBack;
+    final Color colorBorder;
 
 
     switch (isChosen) {
 
       case true:
 
-        colorInsides = context.colors.radioButtonInsidesChosen;
-        colorOutsides = context.colors.radioButtonOutsidesChosen;
+        colorBack = context.colors.radioButtonBackChosen;
+        colorBorder = context.colors.radioButtonBorderChosen;
 
         break;
 
       case false:
 
-        colorInsides = context.colors.radioButtonInsidesNotChosen;
-        colorOutsides = context.colors.radioButtonOutsidesNotChosen;
+        colorBack = context.colors.radioButtonBackNotChosen;
+        colorBorder = context.colors.radioButtonBorderNotChosen;
 
         break;
 
@@ -75,7 +75,7 @@ class RadioItem extends HookWidget {
                     shape: BoxShape.circle,
                     border: Border.all (
                       width: 1.5,
-                      color: colorOutsides
+                      color: colorBorder
                     ),
                     color: context.colors.radioButtonBack
                   ),
@@ -90,7 +90,7 @@ class RadioItem extends HookWidget {
                       height: 11,
                       decoration: BoxDecoration (
                         shape: BoxShape.circle,
-                        color: colorInsides
+                        color: colorBack
                       )
                     )
                   )

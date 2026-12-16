@@ -28,7 +28,7 @@ class TextButtonComponent extends HookWidget {
     this.isExpanded = false,
     required this.onPress,
     this.icons,
-    this.colorAccent = TextButtonColor.green
+    this.colorAccent = TextButtonColor.regular
   });
 
 
@@ -62,8 +62,8 @@ class TextButtonComponent extends HookWidget {
 
     final Color color = switch (colorAccent) {
 
-      TextButtonColor.green => context.colors.textButton,
-      TextButtonColor.grey => context.colors.textButtonSecondary
+      TextButtonColor.regular => context.colors.textButton,
+      TextButtonColor.secondary => context.colors.textButtonSecondary
 
     };
 

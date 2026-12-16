@@ -21,10 +21,10 @@ class DrawerOption extends HookWidget {
   final Widget window;
 
 
-  const DrawerOption ({
+  const DrawerOption (
+    this.text, {
     super.key,
     required this.iconLeft,
-    required this.text,
     this.textRight,
     required this.window
   });

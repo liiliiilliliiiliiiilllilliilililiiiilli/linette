@@ -149,7 +149,7 @@ class ButtonComponent extends HookWidget {
                               width: iconRight.size,
                               height: iconRight.size,
                               colorFilter: ColorFilter.mode (
-                                context.colors.buttonIconOuter,
+                                context.colors.buttonIconOutside,
                                 BlendMode.srcIn
                               )
                             )
@@ -219,7 +219,7 @@ class ButtonComponent extends HookWidget {
                             width: iconRight.size,
                             height: iconRight.size,
                             colorFilter: ColorFilter.mode (
-                              context.colors.buttonIconOuter,
+                              context.colors.buttonIconOutside,
                               BlendMode.srcIn
                             )
                           )

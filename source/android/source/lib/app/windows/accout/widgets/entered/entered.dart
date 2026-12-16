@@ -141,29 +141,29 @@ class Entered extends ConsumerWidget {
           const User (),
           ActionComponent (
             context.texts.windowAccountEnteredBodyActionsSavedConnections,
-            onPress: onPress_1,
             character: ActionCharacter.regular,
+            onPress: onPress_1,
             activity: const TransitionActivity ()
           ),
           ActionComponent (
             context.texts.windowAccountEnteredBodyActionsPublishedConnections,
-            onPress: onPress_2,
             character: ActionCharacter.regular,
+            onPress: onPress_2,
             activity: const TransitionActivity ()
           ),
           const Separator (),
           ActionComponent (
             context.texts.windowAccountEnteredBodyActionsExit,
-            onPress: onPress_3,
             character: ActionCharacter.critical,
+            onPress: onPress_3,
             activity: const TransitionActivity (
               character: ActionCharacter.critical
             )
           ),
           ActionComponent (
             context.texts.windowAccountEnteredBodyActionsDeleteAccount,
-            onPress: onPress_4,
             character: ActionCharacter.critical,
+            onPress: onPress_4,
             activity: const TransitionActivity (
               character: ActionCharacter.critical
             )

@@ -57,8 +57,8 @@ class LanguageOption extends ConsumerWidget {
     return (
 
       DrawerOption (
+        context.texts.pageHomeDrawerCenterLanguage,
         iconLeft: context.icons.drawerOptionLeftLanguage,
-        text: context.texts.pageHomeDrawerCenterLanguage,
         textRight: textCurrentLanguage,
         window: const LanguageWindow ()
       )

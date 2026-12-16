@@ -80,8 +80,8 @@ class FeedbackWindow extends ConsumerWidget {
         ),
         actionRight: ActionModel (
           context.texts.windowFeedbackAction,
-          onPress: actionRightOnPress,
-          color: ActionColorModel.green
+          character: ActionCharacterModel.regular,
+          onPress: actionRightOnPress
         )
       )
 

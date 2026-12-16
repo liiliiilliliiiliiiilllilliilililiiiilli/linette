@@ -15,7 +15,7 @@ import 'models/stata/stata.dart';
 
 class ArsenalBlock extends HookWidget {
 
-  final ArsenalBlockAccent type;
+  final ArsenalBlockAccent accent;
   final String title;
   final ArsenalBlockStata stataFirst;
   final ArsenalBlockStata stataSecond;
@@ -25,7 +25,7 @@ class ArsenalBlock extends HookWidget {
 
   const ArsenalBlock ({
     super.key,
-    required this.type,
+    required this.accent,
     required this.title,
     required this.stataFirst,
     required this.stataSecond,
@@ -49,7 +49,7 @@ class ArsenalBlock extends HookWidget {
     final Color colorIcon;
 
 
-    switch (type) {
+    switch (accent) {
 
       case ArsenalBlockAccent.exchange:
 

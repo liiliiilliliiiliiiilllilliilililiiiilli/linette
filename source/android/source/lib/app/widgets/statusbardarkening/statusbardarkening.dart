@@ -28,7 +28,7 @@ class StatusBarDarkening extends StatelessWidget {
 
       Container (
         height: heightStatusBar,
-        color: context.colors.appBarBack.withAlpha (192)
+        color: context.colors.statusBar
       )
 
     );

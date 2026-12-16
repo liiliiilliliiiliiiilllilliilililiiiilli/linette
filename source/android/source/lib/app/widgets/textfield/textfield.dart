@@ -266,11 +266,11 @@ class TextFieldComponent extends HookWidget {
           isPressed: shouldAnimateField,
           scaleRate: 0.99,
           child: Theme (
-            data: Theme.of (context).copyWith (
+            data: Theme.of(context).copyWith(
               textSelectionTheme: TextSelectionThemeData (
-                cursorColor: context.colors.textFieldCursor,
-                selectionColor: context.colors.textFieldCursor.withAlpha (127),
-                selectionHandleColor: context.colors.textFieldCursor
+                cursorColor: context.colors.cursor,
+                selectionColor: context.colors.selection,
+                selectionHandleColor: context.colors.selectionHandle
               )
             ),
             child: TextField (
@@ -362,16 +362,16 @@ class TextFieldComponent extends HookWidget {
                                                   milliseconds: 128
                                                 ),
                                                 tween: ColorTween (
-                                                  end: (iconFirst.isActive)
+                                                  end: iconFirst.isActive
                                                     ? context.colors.textFieldIconActive
-                                                    : context.colors.textFieldIcon
+                                                    : context.colors.textFieldIconNotActive
                                                 ),
                                                 curve: Curves.easeOut,
                                                 builder: (BuildContext context, Color? color, Widget? child) {
                                                   return (
                                                     ColorFiltered (
                                                       colorFilter: ColorFilter.mode (
-                                                        color ?? context.colors.textFieldIcon,
+                                                        color ?? context.colors.textFieldIconNotActive,
                                                         BlendMode.srcIn
                                                       ),
                                                       child: child
@@ -417,7 +417,7 @@ class TextFieldComponent extends HookWidget {
                                       width: iconSecond.size,
                                       height: iconSecond.size,
                                       colorFilter: ColorFilter.mode (
-                                        context.colors.textFieldIcon,
+                                        context.colors.textFieldIconNotActive,
                                         BlendMode.srcIn
                                       )
                                     )

@@ -61,13 +61,13 @@ class ConfirmationConnectionsDelitionWindow extends StatelessWidget {
         ),
         actionLeft: ActionModel (
           context.texts.windowConfirmationConnectionsDelitionActionLeft,
-          onPress: actionLeftOnPress,
-          color: ActionColorModel.grey
+          character: ActionCharacterModel.secondary,
+          onPress: actionLeftOnPress
         ),
         actionRight: ActionModel (
           context.texts.windowConfirmationConnectionsDelitionActionRight,
-          onPress: actionRightOnPress,
-          color: ActionColorModel.red
+          character: ActionCharacterModel.important,
+          onPress: actionRightOnPress
         )
       )
 

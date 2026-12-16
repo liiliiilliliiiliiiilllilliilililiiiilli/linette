@@ -148,9 +148,9 @@ class PublishWindow extends HookConsumerWidget {
     }
 
 
-    final ActionColorModel colorWindowActionRight = !actionRightIsActive.value
-      ? ActionColorModel.disabled
-      : ActionColorModel.green;
+    final ActionCharacterModel colorWindowActionRight = !actionRightIsActive.value
+      ? ActionCharacterModel.disabled
+      : ActionCharacterModel.regular;
 
 
     return (
@@ -274,13 +274,13 @@ class PublishWindow extends HookConsumerWidget {
         actionLeft: ActionModel (
           context.texts.windowPublicationActionLeft,
           onPress: onPressWindowActionLeft,
-          color: ActionColorModel.grey
+          character: ActionCharacterModel.secondary
         ),
         actionRight: ActionModel (
           context.texts.windowPublicationActionRight,
           onPress: onPressWindowActionRight,
           isDisabled: !actionRightIsActive.value,
-          color: colorWindowActionRight
+          character: colorWindowActionRight
         )
       )
 

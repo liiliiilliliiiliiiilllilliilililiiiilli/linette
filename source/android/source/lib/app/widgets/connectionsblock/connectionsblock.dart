@@ -43,7 +43,7 @@ class ConnectionsBlock extends HookWidget {
 
       case ConnectionsBlockStataQuality.good:
 
-        colorStataFirstValue = context.colors.connectionsBlockStataValueGood;
+        colorStataFirstValue = context.colors.connectionStatsGood;
 
         break;
 
@@ -72,7 +72,7 @@ class ConnectionsBlock extends HookWidget {
 
       case ConnectionsBlockStataQuality.good:
 
-        colorStataSecondValue = context.colors.connectionsBlockStataValueGood;
+        colorStataSecondValue = context.colors.connectionStatsGood;
 
         break;
 

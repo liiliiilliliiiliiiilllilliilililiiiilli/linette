@@ -84,7 +84,7 @@ class TextComponent extends StatelessWidget {
                   alignment: Alignment.centerRight,
                   clipBehavior: Clip.none,
                   children: [
-                    for (final Widget child in previousChildren) (  // Уходящий текст не задает ширину кнопки
+                    for (final Widget child in previousChildren) (
                       Positioned (
                         right: 0,
                         top: 0,

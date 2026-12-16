@@ -36,7 +36,7 @@ class Stats extends StatelessWidget {
 
       case Quality.good:
 
-        color_1 = context.colors.connectionsBlockStataValueGood;
+        color_1 = context.colors.connectionStatsGood;
 
         break;
 

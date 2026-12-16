@@ -50,8 +50,8 @@ class HintWindow extends ConsumerWidget {
         ),
         actionRight: ActionModel (
           context.texts.windowHintAction,
-          onPress: actionRightOnPress,
-          color: ActionColorModel.green
+          character: ActionCharacterModel.regular,
+          onPress: actionRightOnPress
         )
       )
 

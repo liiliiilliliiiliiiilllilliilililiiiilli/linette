@@ -88,14 +88,14 @@ class WalletWindow extends ConsumerWidget {
               ),
               ActionComponent (
                 context.texts.windowWalletBalanceActionAccumulate,
-                onPress: onPress_1,
                 character: ActionCharacter.regular,
+                onPress: onPress_1,
                 activity: const TransitionActivity ()
               ),
               ActionComponent (
                 context.texts.windowWalletBalanceActionTopUp,
-                onPress: onPress_2,
                 character: ActionCharacter.regular,
+                onPress: onPress_2,
                 activity: const TransitionActivity ()
               ),
               const Separator (),
@@ -115,8 +115,8 @@ class WalletWindow extends ConsumerWidget {
               ),
               ActionComponent (
                 context.texts.windowWalletIncomeActionWithdraw,
-                onPress: onPress_3,
                 character: ActionCharacter.regular,
+                onPress: onPress_3,
                 activity: const TransitionActivity ()
               )
             ]
@@ -124,8 +124,8 @@ class WalletWindow extends ConsumerWidget {
         ),
         actionRight: ActionModel (
           context.texts.windowWalletAction,
-          onPress: actionRightOnPress,
-          color: ActionColorModel.green
+          character: ActionCharacterModel.regular,
+          onPress: actionRightOnPress
         )
       )
 

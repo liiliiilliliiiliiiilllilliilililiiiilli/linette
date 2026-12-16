@@ -87,13 +87,13 @@ class ConfirmationAccountDeletion_2_Window extends ConsumerWidget {
           ),
           actionLeft: ActionModel (
             context.texts.windowConfirmationAccountDeletion_2_ActionLeft,
-            onPress: actionLeftOnPress,
-            color: ActionColorModel.grey
+            character: ActionCharacterModel.secondary,
+            onPress: actionLeftOnPress
           ),
           actionRight: ActionModel (
             context.texts.windowConfirmationAccountDeletion_2_ActionRight,
-            onPress: actionRightOnPress,
-            color: ActionColorModel.red
+            character: ActionCharacterModel.important,
+            onPress: actionRightOnPress
           )
         )
       )

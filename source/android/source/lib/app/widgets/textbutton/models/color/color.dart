@@ -2,7 +2,7 @@
 
 enum TextButtonColor {
 
-  green,
-  grey
+  regular,
+  secondary
 
 }

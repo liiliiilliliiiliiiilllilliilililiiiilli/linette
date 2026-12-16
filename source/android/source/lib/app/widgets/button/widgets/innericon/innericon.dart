@@ -41,7 +41,7 @@ class InnerIconComponent extends StatelessWidget {
               width: icon.size,
               height: icon.size,
               colorFilter: ColorFilter.mode (
-                context.colors.buttonIconInner,
+                context.colors.buttonIconInside,
                 BlendMode.srcIn
               )
             )
@@ -54,7 +54,7 @@ class InnerIconComponent extends StatelessWidget {
               width: icon.size,
               height: icon.size,
               colorFilter: ColorFilter.mode (
-                context.colors.buttonIconInner,
+                context.colors.buttonIconInside,
                 BlendMode.srcIn
               )
             )

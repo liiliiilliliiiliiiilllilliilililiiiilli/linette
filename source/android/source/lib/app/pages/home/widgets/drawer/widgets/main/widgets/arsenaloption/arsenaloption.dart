@@ -20,8 +20,8 @@ class ArsenalOption extends StatelessWidget {
     return (
 
       DrawerOption (
+        context.texts.pageHomeDrawerCenterArsenal,
         iconLeft: context.icons.drawerOptionLeftArsenal,
-        text: context.texts.pageHomeDrawerCenterArsenal,
         window: const ArsenalWindow ()
       )
 

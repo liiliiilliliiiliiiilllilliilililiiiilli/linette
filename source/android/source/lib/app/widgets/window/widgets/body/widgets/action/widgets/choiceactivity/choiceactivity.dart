@@ -90,7 +90,7 @@ class ChoiceActivity extends HookConsumerWidget {
                         alignment: Alignment.centerRight,
                         clipBehavior: Clip.none,
                         children: [
-                          for (final Widget child in previousChildren) (  // Уходящая надпись не задает ширину
+                          for (final Widget child in previousChildren) (
                             Positioned (
                               right: 0,
                               top: 0,

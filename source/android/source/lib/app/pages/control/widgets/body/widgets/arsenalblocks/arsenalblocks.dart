@@ -59,7 +59,7 @@ class ArsenalBlocks extends ConsumerWidget {
             children: [
               Expanded (
                 child: ArsenalBlock (
-                  type: ArsenalBlockAccent.exchange,
+                  accent: ArsenalBlockAccent.exchange,
                   title: context.texts.pageControlBodyArsenalBlocksExchangeTitle,
                   stataFirst: ArsenalBlockStata (
                     name: context.texts.pageControlBodyArsenalBlocksExchangeStata_1_Name,
@@ -74,7 +74,7 @@ class ArsenalBlocks extends ConsumerWidget {
               ),
               Expanded (
                 child: ArsenalBlock (
-                  type: ArsenalBlockAccent.decentralization,
+                  accent: ArsenalBlockAccent.decentralization,
                   title: context.texts.pageControlBodyArsenalBlocksDecentralizationTitle,
                   stataFirst: ArsenalBlockStata (
                     name: context.texts.pageControlBodyArsenalBlocksDecentralizationStata_1_Name,
@@ -90,7 +90,7 @@ class ArsenalBlocks extends ConsumerWidget {
             ]
           ),
           ArsenalBlock (
-            type: ArsenalBlockAccent.spam,
+            accent: ArsenalBlockAccent.spam,
             title: context.texts.pageControlBodyArsenalBlocksSpamTitle,
             stataFirst: ArsenalBlockStata (
               name: context.texts.pageControlBodyArsenalBlocksSpamStata_1_Name,

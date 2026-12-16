@@ -37,7 +37,7 @@ class DotsComponent extends StatelessWidget {
               height: 8,
               decoration: BoxDecoration (
                 shape: BoxShape.circle,
-                color: (i == page)
+                color: i == page
                   ? context.colors.caruselDotChosen
                   : context.colors.caruselDotNotChosen
               )

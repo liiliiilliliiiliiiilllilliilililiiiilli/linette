@@ -236,7 +236,7 @@ class KeyboardShift extends HookWidget {
           return (
 
             (nodeContext.widget is EditableText) ||
-            (nodeContext.findAncestorWidgetOfExactType<EditableText>() != null)
+            (nodeContext.findAncestorWidgetOfExactType <EditableText> () != null)
 
           );
 

@@ -45,7 +45,7 @@ class ConnectionsGraphBlock extends StatelessWidget {
           ),
           child: Column (
             crossAxisAlignment: CrossAxisAlignment.start,
-            spacing: 8,
+            spacing: 12,
             children: [
               Text (
                 title,
