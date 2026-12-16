@@ -47,21 +47,21 @@ class BodyComponent extends StatelessWidget {
             headerPinned: const HeaderPinned (),
             connections: [
               Connection (
-                flag: context.icons.connectionFlagNetherlands,
+                flag: context.icons.flagNetherlands,
                 country: context.texts.pagePublishedBodyConnectionsGroupOwnConnection_1_Country,
                 parameters: context.texts.pagePublishedBodyConnectionsGroupOwnConnection_1_Parameters,
                 firstParameterQuality: Quality.medium,
                 price: context.texts.pagePublishedBodyConnectionsGroupOwnConnection_1_Price
               ),
               Connection (
-                flag: context.icons.connectionFlagNetherlands,
+                flag: context.icons.flagNetherlands,
                 country: context.texts.pagePublishedBodyConnectionsGroupOwnConnection_2_Country,
                 parameters: context.texts.pagePublishedBodyConnectionsGroupOwnConnection_2_Parameters,
                 firstParameterQuality: Quality.medium,
                 price: context.texts.pagePublishedBodyConnectionsGroupOwnConnection_2_Price
               ),
               Connection (
-                flag: context.icons.connectionFlagFinland,
+                flag: context.icons.flagFinland,
                 country: context.texts.pagePublishedBodyConnectionsGroupOwnConnection_3_Country,
                 parameters: context.texts.pagePublishedBodyConnectionsGroupOwnConnection_3_Parameters,
                 firstParameterQuality: Quality.good,

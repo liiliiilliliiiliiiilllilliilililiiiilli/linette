@@ -37,19 +37,19 @@ class Main extends HookWidget {
 
     final List <List <String>> frames = useMemoized (() => [
       [
-        context.icons.welcomeCarouselFunctionality_1,
-        context.icons.welcomeCarouselFunctionality_2,
-        context.icons.welcomeCarouselFunctionality_3
+        context.icons.carouselWelcomeFunctionality_1,
+        context.icons.carouselWelcomeFunctionality_2,
+        context.icons.carouselWelcomeFunctionality_3
       ],
       [
-        context.icons.welcomeCarouselOpenness_1,
-        context.icons.welcomeCarouselOpenness_2,
-        context.icons.welcomeCarouselOpenness_3
+        context.icons.carouselWelcomeOpenness_1,
+        context.icons.carouselWelcomeOpenness_2,
+        context.icons.carouselWelcomeOpenness_3
       ],
       [
-        context.icons.welcomeCarouselMindfulness_1,
-        context.icons.welcomeCarouselMindfulness_2,
-        context.icons.welcomeCarouselMindfulness_3
+        context.icons.carouselWelcomeMindfulness_1,
+        context.icons.carouselWelcomeMindfulness_2,
+        context.icons.carouselWelcomeMindfulness_3
       ]
     ], [context.icons]);
 

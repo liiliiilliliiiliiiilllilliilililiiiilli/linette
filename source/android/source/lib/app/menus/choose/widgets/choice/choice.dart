@@ -50,7 +50,7 @@ class Choice extends HookWidget {
               children: [
                 if (isChosen) (
                   SvgPicture.asset (
-                    context.icons.windowBodyActionChoiceVariant,
+                    context.icons.windowBodyActionChoiceVariantChosen,
                     width: 12.5,
                     height: 12.5,
                     colorFilter: ColorFilter.mode (

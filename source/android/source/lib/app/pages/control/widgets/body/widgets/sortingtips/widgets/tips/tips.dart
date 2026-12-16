@@ -25,15 +25,15 @@ class Tips extends StatelessWidget {
         children: [
           Tip (
             context.texts.pageControlBodySortingTipsTips_1,
-            icon: context.icons.tipQuality
+            icon: context.icons.tipControlQuality
           ),
           Tip (
             context.texts.pageControlBodySortingTipsTips_2,
-            icon: context.icons.tipPrise
+            icon: context.icons.tipControlPrise
           ),
           Tip (
             context.texts.pageControlBodySortingTipsTips_3,
-            icon: context.icons.tipBalance
+            icon: context.icons.tipControlBalance
           )
         ]
       )

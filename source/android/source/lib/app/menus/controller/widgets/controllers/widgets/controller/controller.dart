@@ -60,7 +60,7 @@ class Controller extends HookWidget {
                     spacing: 12,
                     children: [
                       SvgPicture.asset (
-                        context.icons.windowControllerMenuControllerLeft,
+                        context.icons.menuControllerControllerLeft,
                         width: 17,
                         height: 17,
                         colorFilter: ColorFilter.mode (

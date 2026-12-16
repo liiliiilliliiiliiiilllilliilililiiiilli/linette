@@ -29,7 +29,7 @@ class Ava extends StatelessWidget {
           )
         ),
         child: ClipOval (
-          child: Image.asset (context.icons.windowBodyAccountNameAva)
+          child: Image.asset (context.icons.ava_3)
         )
       )
 

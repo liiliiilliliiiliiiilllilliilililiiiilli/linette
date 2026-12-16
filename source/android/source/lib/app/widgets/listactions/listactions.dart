@@ -104,8 +104,8 @@ class ListActions extends HookWidget {
 
         textLeft = context.texts.pageSavedBodyListActionLeft;
         textRight = context.texts.pageSavedBodyListActionRight;
-        iconLeft = context.icons.connectionsListActionLeftNotActive;
-        iconRight = context.icons.connectionsListActionRight;
+        iconLeft = context.icons.listActionsLeftNotActive;
+        iconRight = context.icons.listActionsRight;
 
         break;
 
@@ -113,8 +113,8 @@ class ListActions extends HookWidget {
 
         textLeft = context.texts.pageSavedBodyListActionLeftActive;
         textRight = context.texts.pageSavedBodyListActionRightActive (choose.count);
-        iconLeft = context.icons.connectionsListActionLeftActive;
-        iconRight = context.icons.connectionsListActionRight;
+        iconLeft = context.icons.listActionsLeftActive;
+        iconRight = context.icons.listActionsRight;
 
         break;
 
@@ -122,8 +122,8 @@ class ListActions extends HookWidget {
 
         textLeft = context.texts.pagePublishedBodyListActionLeft;
         textRight = context.texts.pagePublishedBodyListActionRight;
-        iconLeft = context.icons.connectionsListActionLeftNotActive;
-        iconRight = context.icons.connectionsListActionRight;
+        iconLeft = context.icons.listActionsLeftNotActive;
+        iconRight = context.icons.listActionsRight;
 
         break;
 
@@ -131,8 +131,8 @@ class ListActions extends HookWidget {
 
         textLeft = context.texts.pagePublishedBodyListActionLeftActive;
         textRight = context.texts.pagePublishedBodyListActionRightActive (choose.count);
-        iconLeft = context.icons.connectionsListActionLeftActive;
-        iconRight = context.icons.connectionsListActionRight;
+        iconLeft = context.icons.listActionsLeftActive;
+        iconRight = context.icons.listActionsRight;
 
         break;
 

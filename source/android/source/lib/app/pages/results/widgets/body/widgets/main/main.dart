@@ -29,26 +29,26 @@ class MainComponent extends StatelessWidget {
         scrollController: scrollController,
         groups: [
           ConnectionsGroup (
-            userAva: context.icons.connectionsGroup_1_Ava,
+            userAva: context.icons.ava_1,
             userName: context.texts.pageResultsBodyConnectionGroups_1_UserName,
             userSubscribers: context.texts.pageResultsBodyConnectionGroups_1_UserSubscribers,
             connections: [
               Connection (
-                flag: context.icons.connectionFlagNetherlands,
+                flag: context.icons.flagNetherlands,
                 country: context.texts.pageResultsBodyConnectionGroups_1_Connection_1_Country,
                 parameters: context.texts.pageResultsBodyConnectionGroups_1_Connection_1_Parameters,
                 firstParameterQuality: Quality.good,
                 price: context.texts.pageResultsBodyConnectionGroups_1_Connection_1_Price
               ),
               Connection (
-                flag: context.icons.connectionFlagFinland,
+                flag: context.icons.flagFinland,
                 country: context.texts.pageResultsBodyConnectionGroups_1_Connection_2_Country,
                 parameters: context.texts.pageResultsBodyConnectionGroups_1_Connection_2_Parameters,
                 firstParameterQuality: Quality.good,
                 price: context.texts.pageResultsBodyConnectionGroups_1_Connection_2_Price
               ),
               Connection (
-                flag: context.icons.connectionFlagGermany,
+                flag: context.icons.flagGermany,
                 country: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Country,
                 parameters: context.texts.pageResultsBodyConnectionGroups_1_Connection_3_Parameters,
                 firstParameterQuality: Quality.medium,
@@ -57,19 +57,19 @@ class MainComponent extends StatelessWidget {
             ]
           ),
           ConnectionsGroup (
-            userAva: context.icons.connectionsGroup_2_Ava,
+            userAva: context.icons.ava_2,
             userName: context.texts.pageResultsBodyConnectionGroups_2_UserName,
             userSubscribers: context.texts.pageResultsBodyConnectionGroups_2_UserSubscribers,
             connections: [
               Connection (
-                flag: context.icons.connectionFlagGermany,
+                flag: context.icons.flagGermany,
                 country: context.texts.pageResultsBodyConnectionGroups_2_Connection_1_Country,
                 parameters: context.texts.pageResultsBodyConnectionGroups_2_Connection_1_Parameters,
                 firstParameterQuality: Quality.good,
                 price: context.texts.pageResultsBodyConnectionGroups_2_Connection_1_Price
               ),
               Connection (
-                flag: context.icons.connectionFlagGermany,
+                flag: context.icons.flagGermany,
                 country: context.texts.pageResultsBodyConnectionGroups_2_Connection_2_Country,
                 parameters: context.texts.pageResultsBodyConnectionGroups_2_Connection_2_Parameters,
                 firstParameterQuality: Quality.bad,
