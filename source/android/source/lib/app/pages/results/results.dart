@@ -3,7 +3,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:linette/app/modules/colors/colors.dart';
-import 'package:linette/app/hooks/usescrollfab/usescrollfab.dart';
+import 'package:linette/app/hooks/scrollfab/scrollfab.dart';
 import 'package:linette/app/widgets/pagewrapper/pagewrapper.dart';
 import 'widgets/appbar/appbar.dart';
 import 'widgets/body/body.dart';

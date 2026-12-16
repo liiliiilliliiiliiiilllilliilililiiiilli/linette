@@ -38,7 +38,9 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m8(num) => "${num} 位订阅者";
 
-  static String m9(num) => "将从存储中删除多个连接（${num}个）。";
+  static String m9(num) => "将从公开访问中删除多个连接（${num}）。";
+
+  static String m10(num) => "将从存储中删除多个连接（${num}）。";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -628,13 +630,20 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowConfirmationAccountExitTitle": MessageLookupByLibrary.simpleMessage(
       "请确认",
     ),
-    "windowConfirmationConnectionsDelitionActionLeft":
+    "windowConfirmationPublishedConnectionsDelitionActionLeft":
         MessageLookupByLibrary.simpleMessage("取消"),
-    "windowConfirmationConnectionsDelitionActionRight":
+    "windowConfirmationPublishedConnectionsDelitionActionRight":
         MessageLookupByLibrary.simpleMessage("删除"),
-    "windowConfirmationConnectionsDelitionBody": m9,
-    "windowConfirmationConnectionsDelitionTitle":
-        MessageLookupByLibrary.simpleMessage("请确认"),
+    "windowConfirmationPublishedConnectionsDelitionBody": m9,
+    "windowConfirmationPublishedConnectionsDelitionTitle":
+        MessageLookupByLibrary.simpleMessage("确认"),
+    "windowConfirmationSavedConnectionsDelitionActionLeft":
+        MessageLookupByLibrary.simpleMessage("取消"),
+    "windowConfirmationSavedConnectionsDelitionActionRight":
+        MessageLookupByLibrary.simpleMessage("删除"),
+    "windowConfirmationSavedConnectionsDelitionBody": m10,
+    "windowConfirmationSavedConnectionsDelitionTitle":
+        MessageLookupByLibrary.simpleMessage("确认"),
     "windowFeedbackAction": MessageLookupByLibrary.simpleMessage("确定"),
     "windowFeedbackBody_1": MessageLookupByLibrary.simpleMessage("服务新闻发布在 "),
     "windowFeedbackBody_2": MessageLookupByLibrary.simpleMessage(

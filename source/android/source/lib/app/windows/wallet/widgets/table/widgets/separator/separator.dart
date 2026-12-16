@@ -11,8 +11,8 @@ class Separator extends StatelessWidget {
   final SeparatorType type;
 
 
-  const Separator (
-    this.type, {
+  const Separator ({
+    required this.type,
     super.key
   });
 

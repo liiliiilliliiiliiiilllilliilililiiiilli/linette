@@ -43,6 +43,9 @@ class MessageLookup extends MessageLookupByLibrary {
       "${Intl.plural(num, one: '${num} subscriber', other: '${num} subscribers')}";
 
   static String m9(num) =>
+      "Multiple connections (${num}) will be deleted from public access.";
+
+  static String m10(num) =>
       "Multiple connections (${num}) will be deleted from storage.";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
@@ -695,12 +698,19 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowConfirmationAccountExitTitle": MessageLookupByLibrary.simpleMessage(
       "Confirm",
     ),
-    "windowConfirmationConnectionsDelitionActionLeft":
+    "windowConfirmationPublishedConnectionsDelitionActionLeft":
         MessageLookupByLibrary.simpleMessage("Cancel"),
-    "windowConfirmationConnectionsDelitionActionRight":
+    "windowConfirmationPublishedConnectionsDelitionActionRight":
         MessageLookupByLibrary.simpleMessage("Delete"),
-    "windowConfirmationConnectionsDelitionBody": m9,
-    "windowConfirmationConnectionsDelitionTitle":
+    "windowConfirmationPublishedConnectionsDelitionBody": m9,
+    "windowConfirmationPublishedConnectionsDelitionTitle":
+        MessageLookupByLibrary.simpleMessage("Confirm"),
+    "windowConfirmationSavedConnectionsDelitionActionLeft":
+        MessageLookupByLibrary.simpleMessage("Cancel"),
+    "windowConfirmationSavedConnectionsDelitionActionRight":
+        MessageLookupByLibrary.simpleMessage("Delete"),
+    "windowConfirmationSavedConnectionsDelitionBody": m10,
+    "windowConfirmationSavedConnectionsDelitionTitle":
         MessageLookupByLibrary.simpleMessage("Confirm"),
     "windowFeedbackAction": MessageLookupByLibrary.simpleMessage("Ok"),
     "windowFeedbackBody_1": MessageLookupByLibrary.simpleMessage(

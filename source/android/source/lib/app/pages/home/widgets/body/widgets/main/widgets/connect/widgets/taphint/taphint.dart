@@ -1,6 +1,5 @@
 // Home page - Body - Main - Connect - Tap hint
 
-import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:flutter_svg/flutter_svg.dart';
@@ -8,6 +7,7 @@ import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/fonts/fonts.dart';
 import 'package:linette/app/modules/icons/icons.dart';
 import 'package:linette/app/modules/texts/texts.dart';
+import 'package:linette/app/hooks/periodicpulse/periodicpulse.dart';
 
 
 
@@ -28,10 +28,21 @@ class TapHint extends HookWidget {
     );
 
 
-    final CurvedAnimation curvedAnimation = CurvedAnimation (
-      parent: controller,
-      curve: Curves.easeInOut
-    );
+    final CurvedAnimation curvedAnimation = useMemoized (() {
+
+      return (
+
+        CurvedAnimation (
+          parent: controller,
+          curve: Curves.easeInOut
+        )
+
+      );
+
+    }, [controller]);
+
+
+    useEffect (() => curvedAnimation.dispose, [curvedAnimation]);
 
 
     final Animation <double> scaleAnimation = useMemoized (() {
@@ -42,7 +53,7 @@ class TapHint extends HookWidget {
 
       );
 
-    }, [controller]);
+    }, [curvedAnimation]);
 
 
     final Animation <double> opacityAnimation = useMemoized (() {
@@ -53,37 +64,14 @@ class TapHint extends HookWidget {
 
       );
 
-    }, [controller]);
+    }, [curvedAnimation]);
 
 
-    useEffect (() {  // Анимация начинается с середины
-
-      Timer? initialTimer;
-      Timer? periodicTimer;
-
-
-      initialTimer = Timer (const Duration (milliseconds: 3600), () {
-
-        controller.forward().then((_) => controller.reverse ());
-
-        periodicTimer = Timer.periodic (const Duration (milliseconds: 7200), (t) async {
-
-          await controller.forward ();
-          await controller.reverse ();
-
-        });
-
-      });
-
-
-      return () {
-
-        initialTimer?.cancel ();
-        periodicTimer?.cancel ();
-
-      };
-
-    }, const []);
+    usePeriodicPulse (
+      controller,
+      initialDelay: const Duration (milliseconds: 3600),
+      gap: const Duration (milliseconds: 5000)
+    );
 
 
     return (

@@ -1,4 +1,4 @@
-// Use scroll fab reveal
+// Scroll fab reveal hook
 
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
@@ -48,7 +48,7 @@ AnimationController useScrollReveal (ScrollController scrollController, {double 
 
 
       final double offset = scrollController.offset;
-      final double delta = offset - lastOffset.value;
+      final double delta = (offset - lastOffset.value);
 
 
       lastOffset.value = offset;

@@ -5,6 +5,7 @@ import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/texts/texts.dart';
 import 'package:linette/app/widgets/liner/liner.dart';
 import 'package:linette/app/widgets/listactions/listactions.dart';
+import 'package:linette/app/widgets/listactions/models/type/type.dart';
 
 
 
@@ -29,7 +30,9 @@ class HeaderPinned extends StatelessWidget {
           const SizedBox (
             height: 8 * 2
           ),
-          const ListActions ()
+          const ListActions (
+            type: ListActionsType.published
+          )
         ]
       )
 

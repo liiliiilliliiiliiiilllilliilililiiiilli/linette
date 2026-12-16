@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/modules/texts/texts.dart';
-import 'package:linette/app/hooks/usefilteroptions/usefilteroptions.dart';
+import 'package:linette/app/hooks/filteroptions/filteroptions.dart';
 import 'package:linette/app/pages/results/results.dart';
 import 'package:linette/app/widgets/linertextfield/linertextfield.dart';
 

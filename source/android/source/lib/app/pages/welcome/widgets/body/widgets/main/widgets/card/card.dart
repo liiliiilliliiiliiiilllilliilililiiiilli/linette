@@ -1,11 +1,11 @@
 // Welcome page - Body - Main - Card
 
-import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/fonts/fonts.dart';
+import 'package:linette/app/hooks/periodictick/periodictick.dart';
 
 
 
@@ -15,10 +15,10 @@ class CardComponent extends HookWidget {
   final String caption;
 
 
-  const CardComponent (
-    this.frames,
-    this.caption, {
-    super.key
+  const CardComponent ({
+    super.key,
+    required this.frames,
+    required this.caption
   });
 
 
@@ -27,18 +27,11 @@ class CardComponent extends HookWidget {
     final ValueNotifier <int> frame = useState (0);
 
 
-    useEffect (() {
+    usePeriodicTick (const Duration (milliseconds: 150), () {
 
-      final Timer timer = Timer.periodic (const Duration (milliseconds: 150), (_) {
+      frame.value = ((frame.value + 1) % frames.length);
 
-        frame.value = ((frame.value + 1) % frames.length);
-
-      });
-
-
-      return () => timer.cancel ();
-
-    }, [frames]);
+    });
 
 
     return (

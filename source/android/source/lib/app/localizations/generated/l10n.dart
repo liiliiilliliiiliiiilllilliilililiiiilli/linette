@@ -2277,40 +2277,80 @@ class Texts {
   }
 
   /// `Confirm`
-  String get windowConfirmationConnectionsDelitionTitle {
+  String get windowConfirmationSavedConnectionsDelitionTitle {
     return Intl.message(
       'Confirm',
-      name: 'windowConfirmationConnectionsDelitionTitle',
+      name: 'windowConfirmationSavedConnectionsDelitionTitle',
       desc: '',
       args: [],
     );
   }
 
   /// `Multiple connections ({num}) will be deleted from storage.`
-  String windowConfirmationConnectionsDelitionBody(int num) {
+  String windowConfirmationSavedConnectionsDelitionBody(int num) {
     return Intl.message(
       'Multiple connections ($num) will be deleted from storage.',
-      name: 'windowConfirmationConnectionsDelitionBody',
+      name: 'windowConfirmationSavedConnectionsDelitionBody',
       desc: '',
       args: [num],
     );
   }
 
   /// `Cancel`
-  String get windowConfirmationConnectionsDelitionActionLeft {
+  String get windowConfirmationSavedConnectionsDelitionActionLeft {
     return Intl.message(
       'Cancel',
-      name: 'windowConfirmationConnectionsDelitionActionLeft',
+      name: 'windowConfirmationSavedConnectionsDelitionActionLeft',
       desc: '',
       args: [],
     );
   }
 
   /// `Delete`
-  String get windowConfirmationConnectionsDelitionActionRight {
+  String get windowConfirmationSavedConnectionsDelitionActionRight {
     return Intl.message(
       'Delete',
-      name: 'windowConfirmationConnectionsDelitionActionRight',
+      name: 'windowConfirmationSavedConnectionsDelitionActionRight',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Confirm`
+  String get windowConfirmationPublishedConnectionsDelitionTitle {
+    return Intl.message(
+      'Confirm',
+      name: 'windowConfirmationPublishedConnectionsDelitionTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Multiple connections ({num}) will be deleted from public access.`
+  String windowConfirmationPublishedConnectionsDelitionBody(int num) {
+    return Intl.message(
+      'Multiple connections ($num) will be deleted from public access.',
+      name: 'windowConfirmationPublishedConnectionsDelitionBody',
+      desc: '',
+      args: [num],
+    );
+  }
+
+  /// `Cancel`
+  String get windowConfirmationPublishedConnectionsDelitionActionLeft {
+    return Intl.message(
+      'Cancel',
+      name: 'windowConfirmationPublishedConnectionsDelitionActionLeft',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Delete`
+  String get windowConfirmationPublishedConnectionsDelitionActionRight {
+    return Intl.message(
+      'Delete',
+      name: 'windowConfirmationPublishedConnectionsDelitionActionRight',
       desc: '',
       args: [],
     );

@@ -6,18 +6,24 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:linette/app/modules/icons/icons.dart';
 import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/modules/texts/texts.dart';
-import 'package:linette/app/hooks/useconnectionsgroupschoose/useconnectionsgroupschoose.dart';
-import 'package:linette/app/windows/confirmationconnectionsdelition/confirmationconnectionsdelition.dart';
+import 'package:linette/app/hooks/connectionsgroupschoose/connectionsgroupschoose.dart';
+import 'package:linette/app/windows/confirmationpublishedconnectionsdelition/confirmationpublishedconnectionsdelition.dart';
+import 'package:linette/app/windows/confirmationsavedconnectionsdelition/confirmationsavedconnectionsdelition.dart';
 import 'package:linette/app/widgets/textbutton/textbutton.dart';
 import 'package:linette/app/widgets/textbutton/models/color/color.dart';
 import 'package:linette/app/widgets/textbutton/models/icons/icons.dart';
+import 'models/type/type.dart';
 
 
 
 class ListActions extends HookWidget {
 
+  final ListActionsType type;
+
+
   const ListActions ({
-    super.key
+    super.key,
+    required this.type
   });
 
 
@@ -46,15 +52,31 @@ class ListActions extends HookWidget {
       bool isConfirmed = false;
 
 
+      void onConfirm () {
+
+        isConfirmed = true;
+
+      }
+
+
+      final Widget window = switch (type) {
+
+        ListActionsType.saved => ConfirmationSavedConnectionsDelitionWindow (
+          chooseCount: choose.deletionCount,
+          onConfirm: onConfirm
+        ),
+        ListActionsType.published => ConfirmationPublishedConnectionsDelitionWindow (
+          chooseCount: choose.deletionCount,
+          onConfirm: onConfirm
+        )
+
+      };
+
+
       await context.methods.openWindow (
         context,
         container,
-        window: ConfirmationConnectionsDelitionWindow (
-          chooseCount: choose.deletionCount,
-          onConfirm: () {
-            isConfirmed = true;
-          }
-        )
+        window: window
       );
 
 
@@ -73,23 +95,44 @@ class ListActions extends HookWidget {
     final String textLeft;
     final String textRight;
     final String iconLeft;
+    final String iconRight;
 
 
-    switch (choose.isChoosing) {
+    switch ((type, choose.isChoosing)) {
 
-      case false:
+      case (ListActionsType.saved, false):
 
         textLeft = context.texts.pageSavedBodyListActionLeft;
-        iconLeft = context.icons.savedConnectionsListActionLeft;
         textRight = context.texts.pageSavedBodyListActionRight;
+        iconLeft = context.icons.connectionsListActionLeftNotActive;
+        iconRight = context.icons.connectionsListActionRight;
 
         break;
 
-      case true:
+      case (ListActionsType.saved, true):
 
         textLeft = context.texts.pageSavedBodyListActionLeftActive;
-        iconLeft = context.icons.savedConnectionsListActionLeftActive;
         textRight = context.texts.pageSavedBodyListActionRightActive (choose.count);
+        iconLeft = context.icons.connectionsListActionLeftActive;
+        iconRight = context.icons.connectionsListActionRight;
+
+        break;
+
+      case (ListActionsType.published, false):
+
+        textLeft = context.texts.pagePublishedBodyListActionLeft;
+        textRight = context.texts.pagePublishedBodyListActionRight;
+        iconLeft = context.icons.connectionsListActionLeftNotActive;
+        iconRight = context.icons.connectionsListActionRight;
+
+        break;
+
+      case (ListActionsType.published, true):
+
+        textLeft = context.texts.pagePublishedBodyListActionLeftActive;
+        textRight = context.texts.pagePublishedBodyListActionRightActive (choose.count);
+        iconLeft = context.icons.connectionsListActionLeftActive;
+        iconRight = context.icons.connectionsListActionRight;
 
         break;
 
@@ -210,7 +253,7 @@ class ListActions extends HookWidget {
                   onPress: onPressRight,
                   icons: TextButtonIcons (
                     left: TextButtonIcon (
-                      context.icons.savedConnectionsListActionRight,
+                      iconRight,
                       size: 15.5
                     )
                   )
@@ -218,7 +261,7 @@ class ListActions extends HookWidget {
                 builder: (BuildContext context, Widget? child) {
                   return (
                     IgnorePointer (
-                      ignoring: (rightVisibility.value < 1),
+                      ignoring: rightVisibility.value < 1,
                       child: FadeTransition (
                         opacity: rightVisibility,
                         child: child

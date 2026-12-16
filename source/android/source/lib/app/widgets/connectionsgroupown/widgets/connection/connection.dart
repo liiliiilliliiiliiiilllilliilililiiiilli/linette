@@ -6,7 +6,7 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/modules/texts/texts.dart';
-import 'package:linette/app/hooks/useconnectionsgroupschoose/useconnectionsgroupschoose.dart';
+import 'package:linette/app/hooks/connectionsgroupschoose/connectionsgroupschoose.dart';
 import 'package:linette/app/pages/home/home.dart';
 import 'package:linette/app/menus/actions/actions.dart';
 import 'package:linette/app/menus/actions/widgets/action/action.dart';

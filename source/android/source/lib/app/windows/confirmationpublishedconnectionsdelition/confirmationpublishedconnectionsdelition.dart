@@ -1,4 +1,4 @@
-// Confirmation connections delition window
+// Confirmation published connections delition window
 
 import 'package:flutter/material.dart';
 import 'package:linette/app/modules/colors/colors.dart';
@@ -9,13 +9,13 @@ import 'package:linette/app/widgets/window/widgets/bottom/models/action/action.d
 
 
 
-class ConfirmationConnectionsDelitionWindow extends StatelessWidget {
+class ConfirmationPublishedConnectionsDelitionWindow extends StatelessWidget {
 
   final int chooseCount;
   final void Function ()? onConfirm;
 
 
-  const ConfirmationConnectionsDelitionWindow ({
+  const ConfirmationPublishedConnectionsDelitionWindow ({
     super.key,
     required this.chooseCount,
     required this.onConfirm
@@ -44,14 +44,14 @@ class ConfirmationConnectionsDelitionWindow extends StatelessWidget {
 
       Window (
         width: 340,
-        title: context.texts.windowConfirmationConnectionsDelitionTitle,
+        title: context.texts.windowConfirmationPublishedConnectionsDelitionTitle,
         body: SingleChildScrollView (
           padding: const EdgeInsets.symmetric (
             horizontal: 20,
             vertical: 14
           ),
           child: Text (
-            context.texts.windowConfirmationConnectionsDelitionBody (chooseCount),
+            context.texts.windowConfirmationPublishedConnectionsDelitionBody (chooseCount),
             style: TextStyle (
               fontWeight: FontWeight.w400,
               fontSize: 16,
@@ -60,12 +60,12 @@ class ConfirmationConnectionsDelitionWindow extends StatelessWidget {
           )
         ),
         actionLeft: ActionModel (
-          context.texts.windowConfirmationConnectionsDelitionActionLeft,
+          context.texts.windowConfirmationPublishedConnectionsDelitionActionLeft,
           character: ActionCharacterModel.secondary,
           onPress: actionLeftOnPress
         ),
         actionRight: ActionModel (
-          context.texts.windowConfirmationConnectionsDelitionActionRight,
+          context.texts.windowConfirmationPublishedConnectionsDelitionActionRight,
           character: ActionCharacterModel.important,
           onPress: actionRightOnPress
         )

@@ -5,7 +5,7 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:linette/app/modules/icons/icons.dart';
 import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/modules/texts/texts.dart';
-import 'package:linette/app/hooks/usescrollfab/usescrollfab.dart';
+import 'package:linette/app/hooks/scrollfab/scrollfab.dart';
 import 'package:linette/app/widgets/button/button.dart';
 import 'package:linette/app/widgets/button/widgets/text/text.dart';
 import 'package:linette/app/widgets/button/models/icon/icon.dart';

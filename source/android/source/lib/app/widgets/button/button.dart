@@ -1,11 +1,11 @@
 // Button global widget
 
-import 'dart:async';
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:linette/app/modules/colors/colors.dart';
+import 'package:linette/app/hooks/periodicpulse/periodicpulse.dart';
 import 'package:linette/app/widgets/presser/presser.dart';
 import 'package:linette/app/widgets/presseranimator/presseranimator.dart';
 import 'widgets/innericon/innericon.dart';
@@ -62,11 +62,7 @@ class ButtonComponent extends HookWidget {
     }, [controller]);
 
 
-    useEffect (() {
-
-      return () => curvedAnimation.dispose ();
-
-    }, [curvedAnimation]);
+    useEffect (() => curvedAnimation.dispose, [curvedAnimation]);
 
 
     final Animation <Offset> slideAnimation = useMemoized (() {
@@ -77,37 +73,18 @@ class ButtonComponent extends HookWidget {
 
       );
 
-    }, [controller]);
+    }, [curvedAnimation]);
 
 
-    useEffect (() {  // Анимация начинается с середины
-
-      Timer? initialTimer;
-      Timer? periodicTimer;
+    final bool hasSideIcon = (icons?.right != null);
 
 
-      initialTimer = Timer (const Duration (milliseconds: 2500), () {
-
-        controller.forward().then((_) => controller.reverse ());
-
-        periodicTimer = Timer.periodic (const Duration (milliseconds: 5000), (t) async {
-
-          await controller.forward ();
-          await controller.reverse ();
-
-        });
-
-      });
-
-
-      return () {
-
-        initialTimer?.cancel ();
-        periodicTimer?.cancel ();
-
-      };
-
-    }, const []);
+    usePeriodicPulse (
+      controller,
+      initialDelay: const Duration (milliseconds: 2500),
+      gap: const Duration (milliseconds: 2800),
+      isEnabled: hasSideIcon
+    );
 
 
     final double paddingLeft = (iconsInner?.left != null)

@@ -43,6 +43,9 @@ class MessageLookup extends MessageLookupByLibrary {
       "${Intl.plural(num, one: '${num} абонент', few: '${num} абонента', many: '${num} абонентов', other: '${num} абонента')}";
 
   static String m9(num) =>
+      "Из публичного доступа будет удалено множество подключений (${num}).";
+
+  static String m10(num) =>
       "Из хранилища будет удалено множество подключений (${num}).";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
@@ -703,12 +706,19 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowConfirmationAccountExitTitle": MessageLookupByLibrary.simpleMessage(
       "Подтвердите",
     ),
-    "windowConfirmationConnectionsDelitionActionLeft":
+    "windowConfirmationPublishedConnectionsDelitionActionLeft":
         MessageLookupByLibrary.simpleMessage("Отмена"),
-    "windowConfirmationConnectionsDelitionActionRight":
+    "windowConfirmationPublishedConnectionsDelitionActionRight":
         MessageLookupByLibrary.simpleMessage("Удалить"),
-    "windowConfirmationConnectionsDelitionBody": m9,
-    "windowConfirmationConnectionsDelitionTitle":
+    "windowConfirmationPublishedConnectionsDelitionBody": m9,
+    "windowConfirmationPublishedConnectionsDelitionTitle":
+        MessageLookupByLibrary.simpleMessage("Подтвердите"),
+    "windowConfirmationSavedConnectionsDelitionActionLeft":
+        MessageLookupByLibrary.simpleMessage("Отмена"),
+    "windowConfirmationSavedConnectionsDelitionActionRight":
+        MessageLookupByLibrary.simpleMessage("Удалить"),
+    "windowConfirmationSavedConnectionsDelitionBody": m10,
+    "windowConfirmationSavedConnectionsDelitionTitle":
         MessageLookupByLibrary.simpleMessage("Подтвердите"),
     "windowFeedbackAction": MessageLookupByLibrary.simpleMessage("Ок"),
     "windowFeedbackBody_1": MessageLookupByLibrary.simpleMessage(

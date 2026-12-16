@@ -292,17 +292,29 @@
 	"windowHintBody": "Если вы сталкиваетесь с проблемами доступа к удаленным ресурсам или хотите сохранить конфиденциальность личных данных в небезопасной сети, одним из решений может стать надежное VPN соединение.\n\nVPN (Virtual Private Network) - технология межсетевой коммуникации для создания безопасных виртуальных каналов связи. Шифруемые данные трафика защищены криптографическими методами так, что злоумышленнику при перехвате на их дешифровку потребуются миллионы и миллионы лет.\n\nПомимо VPN существует множество иных способов обезопасить себя в сети, например сетевые прокси или изменение IP адреса. Почти каждый из них разделяет принципы работы VPN, а также имеет ряд отдельных протоколов связи, разработанных для лучшей работы в определенных сценариях (корпоративные, персональные решения или иные специфические области).\n\nНесмотря на свои широкие возможности, такие технологии основаны на простых математических принципах и несложны в реализации. При желании, вы можете развернуть свой собственный VPN сервер или настроить приватный прокси - это лучший способ сохранить контроль и приватность Ваших данных.\n\nLinette - такой же сетевой провайдер, каким вы можете стать для самих себя, если внимательно изучите кибербезопасность и основы программирования.\n\nПомните: никто не может ощутить информацию физически, но кто угодно может воплотить любую идею, основанную на этой информации.",
 	"windowHintAction": "Ок",
 
-	"windowConfirmationConnectionsDelitionTitle": "Подтвердите",
-	"windowConfirmationConnectionsDelitionBody": "Из хранилища будет удалено множество подключений ({num}).",
-	"@windowConfirmationConnectionsDelitionBody": {
+	"windowConfirmationSavedConnectionsDelitionTitle": "Подтвердите",
+	"windowConfirmationSavedConnectionsDelitionBody": "Из хранилища будет удалено множество подключений ({num}).",
+	"@windowConfirmationSavedConnectionsDelitionBody": {
 		"placeholders": {
 			"num": {
 				"type": "int"
 			}
 		}
 	},
-	"windowConfirmationConnectionsDelitionActionLeft": "Отмена",
-	"windowConfirmationConnectionsDelitionActionRight": "Удалить",
+	"windowConfirmationSavedConnectionsDelitionActionLeft": "Отмена",
+	"windowConfirmationSavedConnectionsDelitionActionRight": "Удалить",
+
+	"windowConfirmationPublishedConnectionsDelitionTitle": "Подтвердите",
+	"windowConfirmationPublishedConnectionsDelitionBody": "Из публичного доступа будет удалено множество подключений ({num}).",
+	"@windowConfirmationPublishedConnectionsDelitionBody": {
+		"placeholders": {
+			"num": {
+				"type": "int"
+			}
+		}
+	},
+	"windowConfirmationPublishedConnectionsDelitionActionLeft": "Отмена",
+	"windowConfirmationPublishedConnectionsDelitionActionRight": "Удалить",
 
 	"windowConfirmationAccountExitTitle": "Подтвердите",
 	"windowConfirmationAccountExitBody": "Будет произведен выход из профиля. Логин на устройстве сохранится.",

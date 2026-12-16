@@ -1,4 +1,4 @@
-// Use scroll fab hook
+// Scroll fab hook
 
 import 'dart:async';
 import 'package:flutter/material.dart';

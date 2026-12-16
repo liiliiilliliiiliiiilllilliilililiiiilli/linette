@@ -4,7 +4,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:linette/app/modules/texts/texts.dart';
-import 'package:linette/app/hooks/useconnectionsgroupschoose/useconnectionsgroupschoose.dart';
+import 'package:linette/app/hooks/connectionsgroupschoose/connectionsgroupschoose.dart';
 import 'widgets/action/action.dart';
 import 'widgets/connection/connection.dart';
 import 'widgets/user/user.dart';

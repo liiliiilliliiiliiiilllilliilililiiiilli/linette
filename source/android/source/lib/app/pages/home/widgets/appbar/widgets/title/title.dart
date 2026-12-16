@@ -23,16 +23,20 @@ class TitleComponent extends HookWidget {
     const double glowWidth = 0.32;
 
 
-    final AnimationController animationController = useAnimationController(
-      duration: Duration (seconds: (common * 4 / speed / periodicity).toInt()),
+    final AnimationController animationController = useAnimationController (
+      duration: Duration (milliseconds: (common * 4 / speed / periodicity * 1000).round()),
       initialValue: 0.32
-    )..repeat();
+    );
 
 
-    final double animationValue = useAnimation (animationController);
+    useEffect (() {
+
+      animationController.repeat ();
 
 
-    final double transformValue = (common * (1 - animationValue) * 2.5 * speed / periodicity) - 0.5;
+      return null;
+
+    }, [animationController]);
 
 
     return (
@@ -43,26 +47,8 @@ class TitleComponent extends HookWidget {
           child: Column (
             mainAxisSize: MainAxisSize.min,
             children: [
-              ShaderMask (
-                blendMode: BlendMode.srcIn,
-                shaderCallback: (bounds) {
-                  return (
-                    LinearGradient(
-                      begin: const Alignment (1, 0),
-                      end: const Alignment (-1, 0),
-                      stops: [
-                        (transformValue - glowWidth).clamp(0, 1),
-                        transformValue.clamp (0, 1),
-                        (transformValue + glowWidth).clamp(0, 1)
-                      ],
-                      colors: [
-                        context.colors.appBarTitleText,
-                        context.colors.appBarTitleShadow,
-                        context.colors.appBarTitleText
-                      ]
-                    ).createShader(bounds)
-                  );
-                },
+              AnimatedBuilder (
+                animation: animationController,
                 child: Text (
                   context.texts.pageHomeAppBar,
                   style: TextStyle (
@@ -71,7 +57,34 @@ class TitleComponent extends HookWidget {
                     fontSize: 25,
                     color: context.colors.appBarTitleText
                   )
-                )
+                ),
+                builder: (BuildContext context, Widget? child) {
+                  final double transformValue = ((common * (1 - animationController.value) * 2.5 * speed / periodicity) - 0.5);
+                  return (
+                    ShaderMask (
+                      blendMode: BlendMode.srcIn,
+                      shaderCallback: (bounds) {
+                        return (
+                          LinearGradient(
+                            begin: const Alignment (1, 0),
+                            end: const Alignment (-1, 0),
+                            stops: [
+                              (transformValue - glowWidth).clamp(0, 1),
+                              transformValue.clamp (0, 1),
+                              (transformValue + glowWidth).clamp(0, 1)
+                            ],
+                            colors: [
+                              context.colors.appBarTitleText,
+                              context.colors.appBarTitleShadow,
+                              context.colors.appBarTitleText
+                            ]
+                          ).createShader(bounds)
+                        );
+                      },
+                      child: child
+                    )
+                  );
+                }
               ),
               Transform.translate (
                 offset: const Offset (0, -0.5),

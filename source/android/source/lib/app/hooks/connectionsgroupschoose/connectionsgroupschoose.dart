@@ -1,4 +1,4 @@
-// Use connections groups choose hook
+// Connections groups choose hook
 
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';

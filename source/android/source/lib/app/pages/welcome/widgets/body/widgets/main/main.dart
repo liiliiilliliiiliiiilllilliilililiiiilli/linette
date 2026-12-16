@@ -1,11 +1,11 @@
 // Welcome page - Body - Main
 
-import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/icons/icons.dart';
 import 'package:linette/app/modules/texts/texts.dart';
+import 'package:linette/app/hooks/periodictick/periodictick.dart';
 import 'widgets/card/card.dart';
 import 'widgets/dots/dots.dart';
 
@@ -61,32 +61,25 @@ class Main extends HookWidget {
     ];
 
 
-    useEffect (() {
+    usePeriodicTick (const Duration (milliseconds: 5000), () {
 
-      final Timer timer = Timer.periodic (const Duration (milliseconds: 5000), (_) {
+      if (isUserScrolling.value) {
 
-        if (isUserScrolling.value) {
+        return;
 
-          return;
-
-        }
+      }
 
 
-        if (controller.hasClients) {
+      if (controller.hasClients) {
 
-          controller.nextPage (
-            duration: const Duration (milliseconds: 300),
-            curve: Curves.easeInOutCubic
-          );
+        controller.nextPage (
+          duration: const Duration (milliseconds: 300),
+          curve: Curves.easeInOutCubic
+        );
 
-        }
+      }
 
-      });
-
-
-      return () => timer.cancel ();
-
-    }, [autoReset.value]);
+    }, resetToken: autoReset.value);
 
 
     bool onNotification (ScrollNotification notification) {
@@ -131,11 +124,10 @@ class Main extends HookWidget {
                         page.value = index % count;
                       },
                       itemBuilder: (BuildContext context, int index) {
-                        final int i = index % count;
                         return (
                           CardComponent (
-                            frames [i],
-                            captions [i]
+                            frames: frames [index % count],
+                            caption: captions [index % count]
                           )
                         );
                       }

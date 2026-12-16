@@ -49,14 +49,18 @@ class TableComponent extends StatelessWidget {
                   Expanded (
                     child: topLeft
                   ),
-                  const Separator (SeparatorType.vertical),
+                  const Separator (
+                    type: SeparatorType.vertical
+                  ),
                   Expanded (
                     child: topRight
                   )
                 ]
               )
             ),
-            const Separator (SeparatorType.horizontal),
+            const Separator (
+              type: SeparatorType.horizontal
+            ),
             bottom
           ]
         )
