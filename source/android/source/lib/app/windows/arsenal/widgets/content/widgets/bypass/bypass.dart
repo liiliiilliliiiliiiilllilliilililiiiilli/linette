@@ -28,8 +28,8 @@ class Bypass extends ConsumerWidget {
     final SettingsNotifier settingsNotifier = ref.read (settingsProvider.notifier);
 
     final bool isBypassEnabled = ref.watch (settingsProvider.select ((s) => s.valueOrNull?.isBypassEnabled ?? false));
-    final bool autoDeleteBadConnections = ref.watch (settingsProvider.select ((s) => s.valueOrNull?.autoDeleteBadConnections ?? false));
-    final bool startOnLaunch = ref.watch (settingsProvider.select ((s) => s.valueOrNull?.startOnLaunch ?? false));
+    final bool doAutoDeleteBadConnections = ref.watch (settingsProvider.select ((s) => s.valueOrNull?.doAutoDeleteBadConnections ?? false));
+    final bool doAutoStartOnLaunch = ref.watch (settingsProvider.select ((s) => s.valueOrNull?.doAutoStartOnLaunch ?? false));
 
 
     void onPressSwitch () {
@@ -80,14 +80,14 @@ class Bypass extends ConsumerWidget {
 
     void action_4_OnPress () {
 
-      settingsNotifier.apply ((s) => s.copyWith (autoDeleteBadConnections: !s.autoDeleteBadConnections));
+      settingsNotifier.apply ((s) => s.copyWith (doAutoDeleteBadConnections: !s.doAutoDeleteBadConnections));
 
     }
 
 
     void action_5_OnPress () {
 
-      settingsNotifier.apply ((s) => s.copyWith (startOnLaunch: !s.startOnLaunch));
+      settingsNotifier.apply ((s) => s.copyWith (doAutoStartOnLaunch: !s.doAutoStartOnLaunch));
 
     }
 
@@ -130,12 +130,12 @@ class Bypass extends ConsumerWidget {
               ActionComponent (
                 context.texts.windowArsenalBodySectionsBypassAction_4,
                 onPress: action_4_OnPress,
-                activity: SwitchActivity (autoDeleteBadConnections)
+                activity: SwitchActivity (doAutoDeleteBadConnections)
               ),
               ActionComponent (
                 context.texts.windowArsenalBodySectionsBypassAction_5,
                 onPress: action_5_OnPress,
-                activity: SwitchActivity (startOnLaunch)
+                activity: SwitchActivity (doAutoStartOnLaunch)
               )
             ]
           )

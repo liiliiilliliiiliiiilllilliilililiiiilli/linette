@@ -543,6 +543,10 @@ class MessageLookup extends MessageLookupByLibrary {
         ),
     "windowArsenalBodySectionsExchangeTitle":
         MessageLookupByLibrary.simpleMessage("数据交换"),
+    "windowArsenalBodySectionsPlatformAction_1":
+        MessageLookupByLibrary.simpleMessage("当平台负载过高时，断开与平台的连接"),
+    "windowArsenalBodySectionsPlatformAction_2":
+        MessageLookupByLibrary.simpleMessage("保存已用连接"),
     "windowArsenalBodySectionsPlatformInstruction":
         MessageLookupByLibrary.simpleMessage(
           "服务商（开发者）在平台上发布自己的连接——免费或收费（付费或含广告）。连接并配置平台后，系统会根据连接可用性和服务商评分，将新连接保存到您的设备中。",

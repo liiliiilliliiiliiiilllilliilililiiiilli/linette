@@ -381,6 +381,8 @@
 	"windowArsenalBodySectionsExchangeInstruction": "The app can connect to a distributed network to share and receive bypass data, updates, and coordination info. This helps during attacks on platform servers or when only a local intranet is available.",
 	"windowArsenalBodySectionsPlatformTitle": "Platform",
 	"windowArsenalBodySectionsPlatformInstruction": "Providers (developers) publish their own connections on the platform, either for free or for a fee (paid or ad-supported). Once you connect and configure the platform, new connections are saved to your device based on their uptime and the provider's rating.",
+	"windowArsenalBodySectionsPlatformAction_1": "Disconnect from the platform when it is under heavy load",
+	"windowArsenalBodySectionsPlatformAction_2": "Save used connections",
 	"windowArsenalBodySectionsSpamTitle": "Spam",
 	"windowArsenalBodySectionsSpamInstruction": "Every device with Linette installed can act as a mail sender targeting internet censors (RKN, Yandex, etc.). Using the platform, exchange, and decentralization mechanisms, devices can coordinate to send emails simultaneously. This helps reach the authorities and push back against unfair restrictions, allowing millions of people to voice their opinions with a higher chance of success.\n\nYou can customize the email body by choosing between a collective template or your own text.",
 	"windowArsenalBodySectionsSpamAction_1_1": "Email type",

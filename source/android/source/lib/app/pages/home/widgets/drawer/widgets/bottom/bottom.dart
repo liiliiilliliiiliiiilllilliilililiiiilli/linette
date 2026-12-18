@@ -23,21 +23,21 @@ class Bottom extends HookConsumerWidget {
 
     final SettingsNotifier settingsNotifier = ref.read (settingsProvider.notifier);
 
-    final bool startOnLaunch = ref.watch (settingsProvider.select ((s) => s.valueOrNull?.startOnLaunch ?? false));
+    final bool doAutoStartOnLaunch = ref.watch (settingsProvider.select ((s) => s.valueOrNull?.doAutoStartOnLaunch ?? false));
 
     final ValueNotifier <bool> isPressed = useState (false);
 
 
     void onPress () {
 
-      settingsNotifier.apply ((s) => s.copyWith (startOnLaunch: !s.startOnLaunch));
+      settingsNotifier.apply ((s) => s.copyWith (doAutoStartOnLaunch: !s.doAutoStartOnLaunch));
 
     }
 
 
     void onPressSwitch () {
 
-      settingsNotifier.apply ((s) => s.copyWith (startOnLaunch: !s.startOnLaunch));
+      settingsNotifier.apply ((s) => s.copyWith (doAutoStartOnLaunch: !s.doAutoStartOnLaunch));
 
     }
 
@@ -147,7 +147,7 @@ class Bottom extends HookConsumerWidget {
                   IgnorePointer (
                     ignoring: true,
                     child: Checkbox (
-                      value: startOnLaunch,
+                      value: doAutoStartOnLaunch,
                       onChanged: (change) => onPressSwitch (),
                       checkColor: context.colors.checkVote,
                       activeColor: context.colors.checkFill

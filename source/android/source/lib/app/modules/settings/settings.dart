@@ -28,26 +28,30 @@ enum SpamLetterSendingMethod {
 
 class AppSettings {
 
-  final bool startOnLaunch;
   final bool isBypassEnabled;
   final bool isPlatformEnabled;
   final bool isExchangeEnabled;
   final bool isDecentralizationEnabled;
   final bool isSpamEnabled;
-  final bool autoDeleteBadConnections;
+  final bool doAutoStartOnLaunch;
+  final bool doAutoTogglePlatform;
+  final bool doAutoSaveUsedConnections;
+  final bool doAutoDeleteBadConnections;
   final SpamLetterType spamLetterType;
   final SpamLetterTemplate spamLetterTemplate;
   final SpamLetterSendingMethod spamLetterSendingMethod;
 
 
   const AppSettings ({
-    this.startOnLaunch = false,
     this.isBypassEnabled = true,
     this.isPlatformEnabled = true,
     this.isExchangeEnabled = false,
     this.isDecentralizationEnabled = false,
     this.isSpamEnabled = false,
-    this.autoDeleteBadConnections = false,
+    this.doAutoStartOnLaunch = false,
+    this.doAutoTogglePlatform = false,
+    this.doAutoSaveUsedConnections = true,
+    this.doAutoDeleteBadConnections = false,
     this.spamLetterType = SpamLetterType.collective,
     this.spamLetterTemplate = SpamLetterTemplate.first,
     this.spamLetterSendingMethod = SpamLetterSendingMethod.synchronous
@@ -55,13 +59,15 @@ class AppSettings {
 
 
   AppSettings copyWith ({
-    bool? startOnLaunch,
     bool? isBypassEnabled,
     bool? isPlatformEnabled,
     bool? isExchangeEnabled,
     bool? isDecentralizationEnabled,
     bool? isSpamEnabled,
-    bool? autoDeleteBadConnections,
+    bool? doAutoStartOnLaunch,
+    bool? doAutoTogglePlatform,
+    bool? doAutoSaveUsedConnections,
+    bool? doAutoDeleteBadConnections,
     SpamLetterType? spamLetterType,
     SpamLetterTemplate? spamLetterTemplate,
     SpamLetterSendingMethod? spamLetterSendingMethod
@@ -70,13 +76,15 @@ class AppSettings {
     return (
 
       AppSettings (
-        startOnLaunch: startOnLaunch ?? this.startOnLaunch,
         isBypassEnabled: isBypassEnabled ?? this.isBypassEnabled,
         isPlatformEnabled: isPlatformEnabled ?? this.isPlatformEnabled,
         isExchangeEnabled: isExchangeEnabled ?? this.isExchangeEnabled,
         isDecentralizationEnabled: isDecentralizationEnabled ?? this.isDecentralizationEnabled,
         isSpamEnabled: isSpamEnabled ?? this.isSpamEnabled,
-        autoDeleteBadConnections: autoDeleteBadConnections ?? this.autoDeleteBadConnections,
+        doAutoStartOnLaunch: doAutoStartOnLaunch ?? this.doAutoStartOnLaunch,
+        doAutoTogglePlatform: doAutoTogglePlatform ?? this.doAutoTogglePlatform,
+        doAutoSaveUsedConnections: doAutoSaveUsedConnections ?? this.doAutoSaveUsedConnections,
+        doAutoDeleteBadConnections: doAutoDeleteBadConnections ?? this.doAutoDeleteBadConnections,
         spamLetterType: spamLetterType ?? this.spamLetterType,
         spamLetterTemplate: spamLetterTemplate ?? this.spamLetterTemplate,
         spamLetterSendingMethod: spamLetterSendingMethod ?? this.spamLetterSendingMethod
@@ -88,13 +96,15 @@ class AppSettings {
 
 
   Map <String, Object?> toJson () => {
-    'startOnLaunch': startOnLaunch,
     'isBypassEnabled': isBypassEnabled,
     'isPlatformEnabled': isPlatformEnabled,
     'isExchangeEnabled': isExchangeEnabled,
     'isDecentralizationEnabled': isDecentralizationEnabled,
     'isSpamEnabled': isSpamEnabled,
-    'autoDeleteBadConnections': autoDeleteBadConnections,
+    'doAutoStartOnLaunch': doAutoStartOnLaunch,
+    'doAutoTogglePlatform': doAutoTogglePlatform,
+    'doAutoSaveUsedConnections': doAutoSaveUsedConnections,
+    'doAutoDeleteBadConnections': doAutoDeleteBadConnections,
     'spamLetterType': spamLetterType.name,
     'spamLetterTemplate': spamLetterTemplate.name,
     'spamLetterSendingMethod': spamLetterSendingMethod.name
@@ -106,13 +116,15 @@ class AppSettings {
     return (
 
       AppSettings (
-        startOnLaunch: (json ['startOnLaunch'] as bool?) ?? false,
         isBypassEnabled: (json ['isBypassEnabled'] as bool?) ?? false,
         isPlatformEnabled: (json ['isPlatformEnabled'] as bool?) ?? false,
         isExchangeEnabled: (json ['isExchangeEnabled'] as bool?) ?? false,
         isDecentralizationEnabled: (json ['isDecentralizationEnabled'] as bool?) ?? false,
         isSpamEnabled: (json ['isSpamEnabled'] as bool?) ?? false,
-        autoDeleteBadConnections: (json ['autoDeleteBadConnections'] as bool?) ?? false,
+        doAutoStartOnLaunch: (json ['doAutoStartOnLaunch'] as bool?) ?? false,
+        doAutoTogglePlatform: (json ['doAutoTogglePlatform'] as bool?) ?? false,
+        doAutoSaveUsedConnections: (json ['doAutoSaveUsedConnections'] as bool?) ?? false,
+        doAutoDeleteBadConnections: (json ['doAutoDeleteBadConnections'] as bool?) ?? false,
         spamLetterType: _enumByName (SpamLetterType.values, json ['spamLetterType'], SpamLetterType.collective),
         spamLetterTemplate: _enumByName (SpamLetterTemplate.values, json ['spamLetterTemplate'], SpamLetterTemplate.first),
         spamLetterSendingMethod: _enumByName (SpamLetterSendingMethod.values, json ['spamLetterSendingMethod'], SpamLetterSendingMethod.synchronous)

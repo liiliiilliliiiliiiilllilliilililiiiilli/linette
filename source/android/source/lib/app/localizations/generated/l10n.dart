@@ -2936,6 +2936,26 @@ class Texts {
     );
   }
 
+  /// `Disconnect from the platform when it is under heavy load`
+  String get windowArsenalBodySectionsPlatformAction_1 {
+    return Intl.message(
+      'Disconnect from the platform when it is under heavy load',
+      name: 'windowArsenalBodySectionsPlatformAction_1',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Save used connections`
+  String get windowArsenalBodySectionsPlatformAction_2 {
+    return Intl.message(
+      'Save used connections',
+      name: 'windowArsenalBodySectionsPlatformAction_2',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Spam`
   String get windowArsenalBodySectionsSpamTitle {
     return Intl.message(

@@ -603,6 +603,12 @@ class MessageLookup extends MessageLookupByLibrary {
         ),
     "windowArsenalBodySectionsExchangeTitle":
         MessageLookupByLibrary.simpleMessage("Exchange"),
+    "windowArsenalBodySectionsPlatformAction_1":
+        MessageLookupByLibrary.simpleMessage(
+          "Disconnect from the platform when it is under heavy load",
+        ),
+    "windowArsenalBodySectionsPlatformAction_2":
+        MessageLookupByLibrary.simpleMessage("Save used connections"),
     "windowArsenalBodySectionsPlatformInstruction":
         MessageLookupByLibrary.simpleMessage(
           "Providers (developers) publish their own connections on the platform, either for free or for a fee (paid or ad-supported). Once you connect and configure the platform, new connections are saved to your device based on their uptime and the provider\'s rating.",

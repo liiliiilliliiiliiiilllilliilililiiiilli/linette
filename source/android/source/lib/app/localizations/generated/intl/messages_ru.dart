@@ -611,6 +611,14 @@ class MessageLookup extends MessageLookupByLibrary {
         ),
     "windowArsenalBodySectionsExchangeTitle":
         MessageLookupByLibrary.simpleMessage("Обмен"),
+    "windowArsenalBodySectionsPlatformAction_1":
+        MessageLookupByLibrary.simpleMessage(
+          "Отключаться от платформы при ее высокой нагрузке",
+        ),
+    "windowArsenalBodySectionsPlatformAction_2":
+        MessageLookupByLibrary.simpleMessage(
+          "Cохранять использованные подключения",
+        ),
     "windowArsenalBodySectionsPlatformInstruction":
         MessageLookupByLibrary.simpleMessage(
           "Провайдеры (разработчики) публикуют на платформе собственные подключения - свободно или за плату (деньги или реклама). При подключении и настройке платформы на устройстве сохраняются новые подключения, согласно их работоспособности и рейтингу провайдера.",
