@@ -6,6 +6,7 @@ import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/modules/texts/texts.dart';
 import 'package:linette/app/pages/published/published.dart';
 import 'package:linette/app/pages/saved/saved.dart';
+import 'package:linette/app/windows/accountdata/accountdata.dart';
 import 'package:linette/app/windows/confirmaccountdelete/confirmaccountdelete.dart';
 import 'package:linette/app/windows/confirmaccountlogout/confirmaccountlogout.dart';
 import 'package:linette/app/widgets/window/widgets/body/widgets/action/action.dart';
@@ -25,7 +26,36 @@ class Entered extends ConsumerWidget {
 
   @override Widget build (BuildContext context, WidgetRef ref) {
 
-    void onPress_1 () async {
+    void onPressUser () async {
+
+      final BuildContext contextRoot = Navigator.of(context, rootNavigator: true).context;
+
+      final ProviderContainer container = ProviderScope.containerOf (contextRoot);
+
+
+      context.methods.navigateBack (context);
+
+
+      await Future.delayed (const Duration (milliseconds: 150));
+
+
+      if (!contextRoot.mounted) {
+
+        return;
+
+      }
+
+
+      await contextRoot.methods.openWindow (
+        contextRoot,
+        container,
+        window: const AccountDataWindow ()
+      );
+
+    }
+
+
+    void onPressAction_1 () async {
 
       final BuildContext contextRoot = Navigator.of(context, rootNavigator: true).context;
 
@@ -50,7 +80,7 @@ class Entered extends ConsumerWidget {
     }
 
 
-    void onPress_2 () async {
+    void onPressAction_2 () async {
 
       final BuildContext contextRoot = Navigator.of(context, rootNavigator: true).context;
 
@@ -75,7 +105,7 @@ class Entered extends ConsumerWidget {
     }
 
 
-    void onPress_3 () async {
+    void onPressAction_3 () async {
 
       final BuildContext contextRoot = Navigator.of(context, rootNavigator: true).context;
 
@@ -104,7 +134,7 @@ class Entered extends ConsumerWidget {
     }
 
 
-    void onPress_4 () async {
+    void onPressAction_4 () async {
 
       final BuildContext contextRoot = Navigator.of(context, rootNavigator: true).context;
 
@@ -138,24 +168,26 @@ class Entered extends ConsumerWidget {
       Column (
         spacing: 8 * 3,
         children: [
-          const User (),
+          User (
+            onPress: onPressUser
+          ),
           ActionComponent (
             context.texts.windowAccountEnteredBodyActionsSavedConnections,
             type: ActionType.regular,
-            onPress: onPress_1,
+            onPress: onPressAction_1,
             activity: const TransitionActivity ()
           ),
           ActionComponent (
             context.texts.windowAccountEnteredBodyActionsPublishedConnections,
             type: ActionType.regular,
-            onPress: onPress_2,
+            onPress: onPressAction_2,
             activity: const TransitionActivity ()
           ),
           const Separator (),
           ActionComponent (
             context.texts.windowAccountEnteredBodyActionsLogOut,
             type: ActionType.critical,
-            onPress: onPress_3,
+            onPress: onPressAction_3,
             activity: const TransitionActivity (
               type: ActionType.critical
             )
@@ -163,7 +195,7 @@ class Entered extends ConsumerWidget {
           ActionComponent (
             context.texts.windowAccountEnteredBodyActionsDeleteAccount,
             type: ActionType.critical,
-            onPress: onPress_4,
+            onPress: onPressAction_4,
             activity: const TransitionActivity (
               type: ActionType.critical
             )

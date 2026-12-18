@@ -19,6 +19,7 @@ class TextFieldComponent extends HookWidget {
   final TextFieldIcon? iconSecond;
   final bool isIconFirstVisible;
   final bool isPassword;
+  final String text;
   final TextEditingController? controller;
   final ValueChanged <String>? onChanged;
   final double paddingHorizontal;
@@ -33,10 +34,11 @@ class TextFieldComponent extends HookWidget {
     this.iconSecond,
     this.isIconFirstVisible = true,
     this.isPassword = false,
+    this.text = '',
     this.controller,
     this.onChanged,
     this.paddingHorizontal = 15.5,
-    this.paddingVertical = 15.5
+    this.paddingVertical = 15.5,
   });
 
 
@@ -51,14 +53,16 @@ class TextFieldComponent extends HookWidget {
 
 
     final ValueNotifier <bool> isPressed = useState (false);
-
     final ValueNotifier <bool> shouldAnimateField = useState (false);
-
     final ValueNotifier <bool> isPressedIconFirst = useState (false);
     final ValueNotifier <bool> isPressedIconSecond = useState (false);
 
 
-    final TextEditingController textFieldController = controller ?? useTextEditingController ();
+    final TextEditingController innerController = useTextEditingController (
+      text: text
+    );
+
+    final TextEditingController textFieldController = controller ?? innerController;
 
     final ValueNotifier <bool> obscureText = useState (isPassword);
 

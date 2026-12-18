@@ -286,6 +286,8 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color textFieldText;
   final Color veil;
   final Color windowBarrier;
+  final Color windowBodyAccountDataAvaChangerEdit;
+  final Color windowBodyAccountDataAvaChangerOverlay;
   final Color windowBodyActionChoiceActivityBack;
   final Color windowBodyActionChoiceActivityBorder;
   final Color windowBodyActionChoiceActivitySeparator;
@@ -532,6 +534,8 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.textFieldText,
     required this.veil,
     required this.windowBarrier,
+    required this.windowBodyAccountDataAvaChangerEdit,
+    required this.windowBodyAccountDataAvaChangerOverlay,
     required this.windowBodyActionChoiceActivityBack,
     required this.windowBodyActionChoiceActivityBorder,
     required this.windowBodyActionChoiceActivitySeparator,
@@ -779,6 +783,8 @@ class AppColors extends ThemeExtension <AppColors> {
     textFieldText: AppColorsPalette.cream,
     veil: AppColorsPalette.black,
     windowBarrier: AppColorsPalette.transparent_2_grey_1,
+    windowBodyAccountDataAvaChangerEdit: AppColorsPalette.cream,
+    windowBodyAccountDataAvaChangerOverlay: AppColorsPalette.transparent_2_grey_1,
     windowBodyActionChoiceActivityBack: AppColorsPalette.grey_10,
     windowBodyActionChoiceActivityBorder: AppColorsPalette.black,
     windowBodyActionChoiceActivitySeparator: AppColorsPalette.grey_12,
@@ -1025,6 +1031,8 @@ class AppColors extends ThemeExtension <AppColors> {
     textFieldText: AppColorsPalette.black,
     veil: AppColorsPalette.grey_2,
     windowBarrier: AppColorsPalette.transparent_2_grey_1,
+    windowBodyAccountDataAvaChangerEdit: AppColorsPalette.cream,
+    windowBodyAccountDataAvaChangerOverlay: AppColorsPalette.transparent_2_grey_1,
     windowBodyActionChoiceActivityBack: AppColorsPalette.white,
     windowBodyActionChoiceActivityBorder: AppColorsPalette.black,
     windowBodyActionChoiceActivitySeparator: AppColorsPalette.grey_17,
@@ -1272,6 +1280,8 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? textFieldText,
     Color? veil,
     Color? windowBarrier,
+    Color? windowBodyAccountDataAvaChangerEdit,
+    Color? windowBodyAccountDataAvaChangerOverlay,
     Color? windowBodyActionChoiceActivityBack,
     Color? windowBodyActionChoiceActivityBorder,
     Color? windowBodyActionChoiceActivitySeparator,
@@ -1520,6 +1530,8 @@ class AppColors extends ThemeExtension <AppColors> {
         textFieldText: textFieldText ?? this.textFieldText,
         veil: veil ?? this.veil,
         windowBarrier: windowBarrier ?? this.windowBarrier,
+        windowBodyAccountDataAvaChangerEdit: windowBodyAccountDataAvaChangerEdit ?? this.windowBodyAccountDataAvaChangerEdit,
+        windowBodyAccountDataAvaChangerOverlay: windowBodyAccountDataAvaChangerOverlay ?? this.windowBodyAccountDataAvaChangerOverlay,
         windowBodyActionChoiceActivityBack: windowBodyActionChoiceActivityBack ?? this.windowBodyActionChoiceActivityBack,
         windowBodyActionChoiceActivityBorder: windowBodyActionChoiceActivityBorder ?? this.windowBodyActionChoiceActivityBorder,
         windowBodyActionChoiceActivitySeparator: windowBodyActionChoiceActivitySeparator ?? this.windowBodyActionChoiceActivitySeparator,
@@ -1781,6 +1793,8 @@ class AppColors extends ThemeExtension <AppColors> {
         textFieldText: Color.lerp (textFieldText, other.textFieldText, t) ?? textFieldText,
         veil: Color.lerp (veil, other.veil, t) ?? veil,
         windowBarrier: Color.lerp (windowBarrier, other.windowBarrier, t) ?? windowBarrier,
+        windowBodyAccountDataAvaChangerEdit: Color.lerp (windowBodyAccountDataAvaChangerEdit, other.windowBodyAccountDataAvaChangerEdit, t) ?? windowBodyAccountDataAvaChangerEdit,
+        windowBodyAccountDataAvaChangerOverlay: Color.lerp (windowBodyAccountDataAvaChangerOverlay, other.windowBodyAccountDataAvaChangerOverlay, t) ?? windowBodyAccountDataAvaChangerOverlay,
         windowBodyActionChoiceActivityBack: Color.lerp (windowBodyActionChoiceActivityBack, other.windowBodyActionChoiceActivityBack, t) ?? windowBodyActionChoiceActivityBack,
         windowBodyActionChoiceActivityBorder: Color.lerp (windowBodyActionChoiceActivityBorder, other.windowBodyActionChoiceActivityBorder, t) ?? windowBodyActionChoiceActivityBorder,
         windowBodyActionChoiceActivitySeparator: Color.lerp (windowBodyActionChoiceActivitySeparator, other.windowBodyActionChoiceActivitySeparator, t) ?? windowBodyActionChoiceActivitySeparator,

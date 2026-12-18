@@ -539,6 +539,22 @@ class MessageLookup extends MessageLookupByLibrary {
       " Linette ",
     ),
     "pageWelcomeBodyTopTitleDot": MessageLookupByLibrary.simpleMessage("•"),
+    "windowAccountDataActionLeft": MessageLookupByLibrary.simpleMessage(
+      "Отмена",
+    ),
+    "windowAccountDataActionRight": MessageLookupByLibrary.simpleMessage(
+      "Готово",
+    ),
+    "windowAccountDataBodyAvaChangerHint": MessageLookupByLibrary.simpleMessage(
+      "Изменить",
+    ),
+    "windowAccountDataBodyTextFieldHint": MessageLookupByLibrary.simpleMessage(
+      "id",
+    ),
+    "windowAccountDataBodyTextFieldText": MessageLookupByLibrary.simpleMessage(
+      "nyan_cat",
+    ),
+    "windowAccountDataTitle": MessageLookupByLibrary.simpleMessage("Аккаунт"),
     "windowAccountEnteredAction": MessageLookupByLibrary.simpleMessage(
       "Готово",
     ),

@@ -11,21 +11,18 @@ import 'widgets/data/data.dart';
 
 class User extends HookWidget {
 
+  final void Function () onPress;
+
+
   const User ({
-    super.key
+    super.key,
+    required this.onPress
   });
 
 
   @override Widget build (BuildContext context) {
 
     final ValueNotifier <bool> isPressed = useState (false);
-
-
-    void onPress () {
-
-      return;
-
-    }
 
 
     return (

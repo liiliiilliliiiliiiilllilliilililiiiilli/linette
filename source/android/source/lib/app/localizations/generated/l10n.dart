@@ -3843,6 +3843,66 @@ class Texts {
     );
   }
 
+  /// `Account`
+  String get windowAccountDataTitle {
+    return Intl.message(
+      'Account',
+      name: 'windowAccountDataTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Change`
+  String get windowAccountDataBodyAvaChangerHint {
+    return Intl.message(
+      'Change',
+      name: 'windowAccountDataBodyAvaChangerHint',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `nyan_cat`
+  String get windowAccountDataBodyTextFieldText {
+    return Intl.message(
+      'nyan_cat',
+      name: 'windowAccountDataBodyTextFieldText',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `id`
+  String get windowAccountDataBodyTextFieldHint {
+    return Intl.message(
+      'id',
+      name: 'windowAccountDataBodyTextFieldHint',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Cancel`
+  String get windowAccountDataActionLeft {
+    return Intl.message(
+      'Cancel',
+      name: 'windowAccountDataActionLeft',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Done`
+  String get windowAccountDataActionRight {
+    return Intl.message(
+      'Done',
+      name: 'windowAccountDataActionRight',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Wallet`
   String get windowWalletTitle {
     return Intl.message(

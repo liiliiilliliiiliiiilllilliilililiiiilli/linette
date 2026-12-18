@@ -537,6 +537,22 @@ class MessageLookup extends MessageLookupByLibrary {
       " Linette ",
     ),
     "pageWelcomeBodyTopTitleDot": MessageLookupByLibrary.simpleMessage("•"),
+    "windowAccountDataActionLeft": MessageLookupByLibrary.simpleMessage(
+      "Cancel",
+    ),
+    "windowAccountDataActionRight": MessageLookupByLibrary.simpleMessage(
+      "Done",
+    ),
+    "windowAccountDataBodyAvaChangerHint": MessageLookupByLibrary.simpleMessage(
+      "Change",
+    ),
+    "windowAccountDataBodyTextFieldHint": MessageLookupByLibrary.simpleMessage(
+      "id",
+    ),
+    "windowAccountDataBodyTextFieldText": MessageLookupByLibrary.simpleMessage(
+      "nyan_cat",
+    ),
+    "windowAccountDataTitle": MessageLookupByLibrary.simpleMessage("Account"),
     "windowAccountEnteredAction": MessageLookupByLibrary.simpleMessage("Done"),
     "windowAccountEnteredBodyActionsDeleteAccount":
         MessageLookupByLibrary.simpleMessage("Delete account"),

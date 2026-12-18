@@ -483,6 +483,13 @@
 	"windowAccountEnteredBodyActionsDeleteAccount": "删除账户",
 	"windowAccountEnteredAction": "完成",
 
+	"windowAccountDataTitle": "账户",
+	"windowAccountDataBodyAvaChangerHint": "更改",
+	"windowAccountDataBodyTextFieldText": "nyan_cat",
+	"windowAccountDataBodyTextFieldHint": "id",
+	"windowAccountDataActionLeft": "取消",
+	"windowAccountDataActionRight": "完成",
+
 	"windowWalletTitle": "钱包",
 	"windowWalletBalanceTitle": "余额",
 	"windowWalletBalanceTableTopLeftAmount": "💵 150₽",

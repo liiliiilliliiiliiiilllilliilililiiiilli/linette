@@ -483,6 +483,13 @@
 	"windowAccountEnteredBodyActionsDeleteAccount": "Удалить аккаунт",
 	"windowAccountEnteredAction": "Готово",
 
+	"windowAccountDataTitle": "Аккаунт",
+	"windowAccountDataBodyAvaChangerHint": "Изменить",
+	"windowAccountDataBodyTextFieldText": "nyan_cat",
+	"windowAccountDataBodyTextFieldHint": "id",
+	"windowAccountDataActionLeft": "Отмена",
+	"windowAccountDataActionRight": "Готово",
+
 	"windowWalletTitle": "Кошелек",
 	"windowWalletBalanceTitle": "Баланс",
 	"windowWalletBalanceTableTopLeftAmount": "💵 150₽",

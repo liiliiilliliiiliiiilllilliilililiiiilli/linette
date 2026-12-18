@@ -483,6 +483,13 @@
 	"windowAccountEnteredBodyActionsDeleteAccount": "Delete account",
 	"windowAccountEnteredAction": "Done",
 
+	"windowAccountDataTitle": "Account",
+	"windowAccountDataBodyAvaChangerHint": "Change",
+	"windowAccountDataBodyTextFieldText": "nyan_cat",
+	"windowAccountDataBodyTextFieldHint": "id",
+	"windowAccountDataActionLeft": "Cancel",
+	"windowAccountDataActionRight": "Done",
+
 	"windowWalletTitle": "Wallet",
 	"windowWalletBalanceTitle": "Balance",
 	"windowWalletBalanceTableTopLeftAmount": "💵 150₽",

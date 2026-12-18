@@ -483,6 +483,18 @@ class MessageLookup extends MessageLookupByLibrary {
       " Linette ",
     ),
     "pageWelcomeBodyTopTitleDot": MessageLookupByLibrary.simpleMessage("•"),
+    "windowAccountDataActionLeft": MessageLookupByLibrary.simpleMessage("取消"),
+    "windowAccountDataActionRight": MessageLookupByLibrary.simpleMessage("完成"),
+    "windowAccountDataBodyAvaChangerHint": MessageLookupByLibrary.simpleMessage(
+      "更改",
+    ),
+    "windowAccountDataBodyTextFieldHint": MessageLookupByLibrary.simpleMessage(
+      "id",
+    ),
+    "windowAccountDataBodyTextFieldText": MessageLookupByLibrary.simpleMessage(
+      "nyan_cat",
+    ),
+    "windowAccountDataTitle": MessageLookupByLibrary.simpleMessage("账户"),
     "windowAccountEnteredAction": MessageLookupByLibrary.simpleMessage("完成"),
     "windowAccountEnteredBodyActionsDeleteAccount":
         MessageLookupByLibrary.simpleMessage("删除账户"),
