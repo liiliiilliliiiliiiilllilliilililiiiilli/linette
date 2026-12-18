@@ -585,10 +585,6 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("Импортировать подключения"),
     "windowArsenalBodySectionsBypassAction_3":
         MessageLookupByLibrary.simpleMessage("Экспортировать подключения"),
-    "windowArsenalBodySectionsBypassAction_4":
-        MessageLookupByLibrary.simpleMessage(
-          "Автоматически удалять некачественные подключения",
-        ),
     "windowArsenalBodySectionsBypassAction_5":
         MessageLookupByLibrary.simpleMessage(
           "Включение системы при запуске приложения",
@@ -613,11 +609,15 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("Обмен"),
     "windowArsenalBodySectionsPlatformAction_1":
         MessageLookupByLibrary.simpleMessage(
-          "Отключаться от платформы при ее высокой нагрузке",
+          "Cохранять использованные подключения",
         ),
     "windowArsenalBodySectionsPlatformAction_2":
         MessageLookupByLibrary.simpleMessage(
-          "Cохранять использованные подключения",
+          "Удалять некачественные подключения",
+        ),
+    "windowArsenalBodySectionsPlatformAction_3":
+        MessageLookupByLibrary.simpleMessage(
+          "Отключаться от платформы при высокой нагрузке",
         ),
     "windowArsenalBodySectionsPlatformInstruction":
         MessageLookupByLibrary.simpleMessage(

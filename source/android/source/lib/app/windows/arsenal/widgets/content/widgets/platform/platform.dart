@@ -24,8 +24,9 @@ class Platform extends ConsumerWidget {
     final SettingsNotifier settingsNotifier = ref.read (settingsProvider.notifier);
 
     final bool isPlatformEnabled = ref.watch (settingsProvider.select ((s) => s.valueOrNull?.isPlatformEnabled ?? false));
-    final bool doAutoTogglePlatform = ref.watch (settingsProvider.select ((s) => s.valueOrNull?.doAutoTogglePlatform ?? false));
     final bool doAutoSaveUsedConnections = ref.watch (settingsProvider.select ((s) => s.valueOrNull?.doAutoSaveUsedConnections ?? false));
+    final bool doAutoDeleteBadConnections = ref.watch (settingsProvider.select ((s) => s.valueOrNull?.doAutoDeleteBadConnections ?? false));
+    final bool doAutoTogglePlatform = ref.watch (settingsProvider.select ((s) => s.valueOrNull?.doAutoTogglePlatform ?? false));
 
 
     void onPressSwitch () {
@@ -37,14 +38,21 @@ class Platform extends ConsumerWidget {
 
     void action_1_OnPress () {
 
-      settingsNotifier.apply ((s) => s.copyWith (doAutoTogglePlatform: !s.doAutoTogglePlatform));
+      settingsNotifier.apply ((s) => s.copyWith (doAutoSaveUsedConnections: !s.doAutoSaveUsedConnections));
 
     }
 
 
     void action_2_OnPress () {
 
-      settingsNotifier.apply ((s) => s.copyWith (doAutoSaveUsedConnections: !s.doAutoSaveUsedConnections));
+      settingsNotifier.apply ((s) => s.copyWith (doAutoDeleteBadConnections: !s.doAutoDeleteBadConnections));
+
+    }
+
+
+    void action_3_OnPress () {
+
+      settingsNotifier.apply ((s) => s.copyWith (doAutoTogglePlatform: !s.doAutoTogglePlatform));
 
     }
 
@@ -72,12 +80,17 @@ class Platform extends ConsumerWidget {
               ActionComponent (
                 context.texts.windowArsenalBodySectionsPlatformAction_1,
                 onPress: action_1_OnPress,
-                activity: SwitchActivity (doAutoTogglePlatform)
+                activity: SwitchActivity (doAutoSaveUsedConnections)
               ),
               ActionComponent (
                 context.texts.windowArsenalBodySectionsPlatformAction_2,
                 onPress: action_2_OnPress,
-                activity: SwitchActivity (doAutoSaveUsedConnections)
+                activity: SwitchActivity (doAutoDeleteBadConnections)
+              ),
+              ActionComponent (
+                context.texts.windowArsenalBodySectionsPlatformAction_3,
+                onPress: action_3_OnPress,
+                activity: SwitchActivity (doAutoTogglePlatform)
               )
             ]
           )

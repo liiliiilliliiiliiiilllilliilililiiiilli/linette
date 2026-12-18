@@ -2856,16 +2856,6 @@ class Texts {
     );
   }
 
-  /// `Automatically remove low-quality connections`
-  String get windowArsenalBodySectionsBypassAction_4 {
-    return Intl.message(
-      'Automatically remove low-quality connections',
-      name: 'windowArsenalBodySectionsBypassAction_4',
-      desc: '',
-      args: [],
-    );
-  }
-
   /// `Start the system on app launch`
   String get windowArsenalBodySectionsBypassAction_5 {
     return Intl.message(
@@ -2936,21 +2926,31 @@ class Texts {
     );
   }
 
-  /// `Disconnect from the platform when it is under heavy load`
+  /// `Save used connections`
   String get windowArsenalBodySectionsPlatformAction_1 {
     return Intl.message(
-      'Disconnect from the platform when it is under heavy load',
+      'Save used connections',
       name: 'windowArsenalBodySectionsPlatformAction_1',
       desc: '',
       args: [],
     );
   }
 
-  /// `Save used connections`
+  /// `Delete low-quality connections`
   String get windowArsenalBodySectionsPlatformAction_2 {
     return Intl.message(
-      'Save used connections',
+      'Delete low-quality connections',
       name: 'windowArsenalBodySectionsPlatformAction_2',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Disconnect from the platform under high load`
+  String get windowArsenalBodySectionsPlatformAction_3 {
+    return Intl.message(
+      'Disconnect from the platform under high load',
+      name: 'windowArsenalBodySectionsPlatformAction_3',
       desc: '',
       args: [],
     );

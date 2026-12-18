@@ -579,10 +579,6 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("Import connections"),
     "windowArsenalBodySectionsBypassAction_3":
         MessageLookupByLibrary.simpleMessage("Export connections"),
-    "windowArsenalBodySectionsBypassAction_4":
-        MessageLookupByLibrary.simpleMessage(
-          "Automatically remove low-quality connections",
-        ),
     "windowArsenalBodySectionsBypassAction_5":
         MessageLookupByLibrary.simpleMessage("Start the system on app launch"),
     "windowArsenalBodySectionsBypassInstruction":
@@ -604,11 +600,13 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowArsenalBodySectionsExchangeTitle":
         MessageLookupByLibrary.simpleMessage("Exchange"),
     "windowArsenalBodySectionsPlatformAction_1":
-        MessageLookupByLibrary.simpleMessage(
-          "Disconnect from the platform when it is under heavy load",
-        ),
-    "windowArsenalBodySectionsPlatformAction_2":
         MessageLookupByLibrary.simpleMessage("Save used connections"),
+    "windowArsenalBodySectionsPlatformAction_2":
+        MessageLookupByLibrary.simpleMessage("Delete low-quality connections"),
+    "windowArsenalBodySectionsPlatformAction_3":
+        MessageLookupByLibrary.simpleMessage(
+          "Disconnect from the platform under high load",
+        ),
     "windowArsenalBodySectionsPlatformInstruction":
         MessageLookupByLibrary.simpleMessage(
           "Providers (developers) publish their own connections on the platform, either for free or for a fee (paid or ad-supported). Once you connect and configure the platform, new connections are saved to your device based on their uptime and the provider\'s rating.",
