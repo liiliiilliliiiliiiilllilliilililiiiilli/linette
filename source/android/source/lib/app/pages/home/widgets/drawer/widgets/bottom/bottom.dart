@@ -2,6 +2,8 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:linette/app/providers/settings/settings.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/fonts/fonts.dart';
 import 'package:linette/app/modules/texts/texts.dart';
@@ -10,22 +12,32 @@ import 'package:linette/app/widgets/presseranimator/presseranimator.dart';
 
 
 
-class Bottom extends HookWidget {
+class Bottom extends HookConsumerWidget {
 
   const Bottom ({
     super.key
   });
 
 
-  @override build (BuildContext context) {
+  @override build (BuildContext context, WidgetRef ref) {
+
+    final SettingsNotifier settingsNotifier = ref.read (settingsProvider.notifier);
+
+    final bool startOnLaunch = ref.watch (settingsProvider.select ((s) => s.valueOrNull?.startOnLaunch ?? false));
 
     final ValueNotifier <bool> isPressed = useState (false);
-    final ValueNotifier <bool> isChecked = useState (false);
 
 
     void onPress () {
 
-      isChecked.value = !isChecked.value;
+      settingsNotifier.apply ((s) => s.copyWith (startOnLaunch: !s.startOnLaunch));
+
+    }
+
+
+    void onPressSwitch () {
+
+      settingsNotifier.apply ((s) => s.copyWith (startOnLaunch: !s.startOnLaunch));
 
     }
 
@@ -36,7 +48,7 @@ class Bottom extends HookWidget {
       const double deadZoneHeight = 9.5;
 
 
-      final bool isInDeadZone = localY > (componentHeight - deadZoneHeight);
+      final bool isInDeadZone = (localY > (componentHeight - deadZoneHeight));
 
 
       return isInDeadZone;
@@ -135,8 +147,8 @@ class Bottom extends HookWidget {
                   IgnorePointer (
                     ignoring: true,
                     child: Checkbox (
-                      value: isChecked.value,
-                      onChanged: (context) {},
+                      value: startOnLaunch,
+                      onChanged: (change) => onPressSwitch (),
                       checkColor: context.colors.checkVote,
                       activeColor: context.colors.checkFill
                     )

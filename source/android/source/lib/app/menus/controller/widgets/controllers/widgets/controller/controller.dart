@@ -14,30 +14,23 @@ import 'package:linette/app/widgets/switch/switch.dart';
 class Controller extends HookWidget {
 
   final String text;
-  final void Function () onPress;
   final bool switchValue;
+  final void Function () onPressText;
+  final void Function () onPressSwitch;
 
 
   const Controller (
     this.text, {
     super.key,
-    required this.onPress,
-    required this.switchValue
+    required this.switchValue,
+    required this.onPressText,
+    required this.onPressSwitch
   });
 
 
   @override Widget build (BuildContext context) {
 
     final ValueNotifier <bool> isPressed = useState (false);
-
-    final ValueNotifier <bool> switchState = useState (switchValue);
-
-
-    void switchOnChanged (bool change) {
-
-      switchState.value = !switchState.value;
-
-    }
 
 
     return (
@@ -47,7 +40,7 @@ class Controller extends HookWidget {
         children: [
           Expanded (
             child: Presser (
-              onPress: onPress,
+              onPress: onPressText,
               isPressed: isPressed,
               child: PresserAnimator (
                 isPressed: isPressed,
@@ -94,8 +87,8 @@ class Controller extends HookWidget {
                 )
               ),
               SwitchComponent (
-                value: switchState.value,
-                onChanged: switchOnChanged
+                value: switchValue,
+                onChanged: (change) => onPressSwitch ()
               )
             ]
           )

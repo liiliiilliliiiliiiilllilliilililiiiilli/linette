@@ -20,78 +20,78 @@ class RightButton extends ConsumerWidget {
 
   @override Widget build (BuildContext context, WidgetRef ref) {
 
-    final AppThemeOption? themeState = ref.watch(themeProvider).valueOrNull;
+    final AppTheme? themeState = ref.watch(themeProvider).valueOrNull;
 
 
     void onPress () {
 
       switch (themeState) {
 
-        case AppThemeOption.darkGreenRegular:
+        case AppTheme.darkGreenRegular:
 
-          context.methods.changeTheme (ref, AppThemeBaseOption.lightGreen);
-
-          break;
-
-        case AppThemeOption.lightGreenRegular:
-
-          context.methods.changeTheme (ref, AppThemeBaseOption.darkGreen);
+          context.methods.changeTheme (ref, AppThemeBrightness.lightGreen);
 
           break;
 
-        case AppThemeOption.darkGreenHalloween:
+        case AppTheme.lightGreenRegular:
 
-          context.methods.changeTheme (ref, AppThemeBaseOption.lightGreen);
-
-          break;
-
-        case AppThemeOption.lightGreenHalloween:
-
-          context.methods.changeTheme (ref, AppThemeBaseOption.darkGreen);
+          context.methods.changeTheme (ref, AppThemeBrightness.darkGreen);
 
           break;
 
-        case AppThemeOption.darkGreenNewYear:
+        case AppTheme.darkGreenHalloween:
 
-          context.methods.changeTheme (ref, AppThemeBaseOption.lightGreen);
-
-          break;
-
-        case AppThemeOption.lightGreenNewYear:
-
-          context.methods.changeTheme (ref, AppThemeBaseOption.darkGreen);
+          context.methods.changeTheme (ref, AppThemeBrightness.lightGreen);
 
           break;
 
+        case AppTheme.lightGreenHalloween:
 
-        case AppThemeOption.darkGreenValentine:
-
-          context.methods.changeTheme (ref, AppThemeBaseOption.lightGreen);
+          context.methods.changeTheme (ref, AppThemeBrightness.darkGreen);
 
           break;
 
-        case AppThemeOption.lightGreenValentine:
+        case AppTheme.darkGreenNewYear:
 
-          context.methods.changeTheme (ref, AppThemeBaseOption.darkGreen);
+          context.methods.changeTheme (ref, AppThemeBrightness.lightGreen);
+
+          break;
+
+        case AppTheme.lightGreenNewYear:
+
+          context.methods.changeTheme (ref, AppThemeBrightness.darkGreen);
 
           break;
 
 
-        case AppThemeOption.darkGreenEaster:
+        case AppTheme.darkGreenValentine:
 
-          context.methods.changeTheme (ref, AppThemeBaseOption.lightGreen);
+          context.methods.changeTheme (ref, AppThemeBrightness.lightGreen);
 
           break;
 
-        case AppThemeOption.lightGreenEaster:
+        case AppTheme.lightGreenValentine:
 
-          context.methods.changeTheme (ref, AppThemeBaseOption.darkGreen);
+          context.methods.changeTheme (ref, AppThemeBrightness.darkGreen);
+
+          break;
+
+
+        case AppTheme.darkGreenEaster:
+
+          context.methods.changeTheme (ref, AppThemeBrightness.lightGreen);
+
+          break;
+
+        case AppTheme.lightGreenEaster:
+
+          context.methods.changeTheme (ref, AppThemeBrightness.darkGreen);
 
           break;
 
         default:
 
-          context.methods.changeTheme (ref, AppThemeBaseOption.darkGreen);
+          context.methods.changeTheme (ref, AppThemeBrightness.darkGreen);
 
           break;
 

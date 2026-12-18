@@ -6,7 +6,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 
 
-enum AppThemeOption {
+enum AppTheme {
 
   darkGreenRegular,
   lightGreenRegular,
@@ -23,7 +23,7 @@ enum AppThemeOption {
 
 
 
-enum AppThemeBaseOption {
+enum AppThemeBrightness {
 
   darkGreen,
   lightGreen
@@ -32,7 +32,7 @@ enum AppThemeBaseOption {
 
 
 
-enum AppThemeSeasonOption {
+enum AppThemeSeason {
 
   regular,
   halloween,
@@ -44,35 +44,35 @@ enum AppThemeSeasonOption {
 
 
 
-const AppThemeOption themeDefault = AppThemeOption.darkGreenRegular;
+const AppTheme themeDefault = AppTheme.darkGreenRegular;
 
 
 
-final AsyncNotifierProvider <ThemeNotifier, AppThemeOption> themeProvider = AsyncNotifierProvider (ThemeNotifier.new);
+final AsyncNotifierProvider <ThemeNotifier, AppTheme> themeProvider = AsyncNotifierProvider (ThemeNotifier.new);
 
 
 
-class ThemeNotifier extends AsyncNotifier <AppThemeOption> {
+class ThemeNotifier extends AsyncNotifier <AppTheme> {
 
-  @override Future <AppThemeOption> build () async {
+  @override Future <AppTheme> build () async {
 
-    final AppThemeBaseOption themeBase = await getSavedThemeBase () ?? getSystemThemeBase ();
+    final AppThemeBrightness themeBase = await getSavedThemeBase () ?? getSystemThemeBase ();
 
-    final AppThemeSeasonOption themeSeason = getThemeSeason ();
+    final AppThemeSeason themeSeason = getThemeSeason ();
 
 
-    final AppThemeOption theme = switch ((themeBase, themeSeason)) {
+    final AppTheme theme = switch ((themeBase, themeSeason)) {
 
-      (AppThemeBaseOption.darkGreen, AppThemeSeasonOption.regular) => AppThemeOption.darkGreenRegular,
-      (AppThemeBaseOption.lightGreen, AppThemeSeasonOption.regular) => AppThemeOption.lightGreenRegular,
-      (AppThemeBaseOption.darkGreen, AppThemeSeasonOption.halloween) => AppThemeOption.darkGreenHalloween,
-      (AppThemeBaseOption.lightGreen, AppThemeSeasonOption.halloween) => AppThemeOption.lightGreenHalloween,
-      (AppThemeBaseOption.darkGreen, AppThemeSeasonOption.newYear) => AppThemeOption.darkGreenNewYear,
-      (AppThemeBaseOption.lightGreen, AppThemeSeasonOption.newYear) => AppThemeOption.lightGreenNewYear,
-      (AppThemeBaseOption.darkGreen, AppThemeSeasonOption.valentine) => AppThemeOption.darkGreenValentine,
-      (AppThemeBaseOption.lightGreen, AppThemeSeasonOption.valentine) => AppThemeOption.lightGreenValentine,
-      (AppThemeBaseOption.darkGreen, AppThemeSeasonOption.easter) => AppThemeOption.darkGreenEaster,
-      (AppThemeBaseOption.lightGreen, AppThemeSeasonOption.easter) => AppThemeOption.lightGreenEaster
+      (AppThemeBrightness.darkGreen, AppThemeSeason.regular) => AppTheme.darkGreenRegular,
+      (AppThemeBrightness.lightGreen, AppThemeSeason.regular) => AppTheme.lightGreenRegular,
+      (AppThemeBrightness.darkGreen, AppThemeSeason.halloween) => AppTheme.darkGreenHalloween,
+      (AppThemeBrightness.lightGreen, AppThemeSeason.halloween) => AppTheme.lightGreenHalloween,
+      (AppThemeBrightness.darkGreen, AppThemeSeason.newYear) => AppTheme.darkGreenNewYear,
+      (AppThemeBrightness.lightGreen, AppThemeSeason.newYear) => AppTheme.lightGreenNewYear,
+      (AppThemeBrightness.darkGreen, AppThemeSeason.valentine) => AppTheme.darkGreenValentine,
+      (AppThemeBrightness.lightGreen, AppThemeSeason.valentine) => AppTheme.lightGreenValentine,
+      (AppThemeBrightness.darkGreen, AppThemeSeason.easter) => AppTheme.darkGreenEaster,
+      (AppThemeBrightness.lightGreen, AppThemeSeason.easter) => AppTheme.lightGreenEaster
 
     };
 
@@ -82,11 +82,11 @@ class ThemeNotifier extends AsyncNotifier <AppThemeOption> {
   }
 
 
-  static AppThemeBaseOption getSystemThemeBase () {
+  static AppThemeBrightness getSystemThemeBase () {
 
-    final AppThemeBaseOption themeBase = (PlatformDispatcher.instance.platformBrightness == Brightness.dark)
-      ? AppThemeBaseOption.darkGreen
-      : AppThemeBaseOption.lightGreen;
+    final AppThemeBrightness themeBase = (PlatformDispatcher.instance.platformBrightness == Brightness.dark)
+      ? AppThemeBrightness.darkGreen
+      : AppThemeBrightness.lightGreen;
 
 
     return themeBase;
@@ -94,7 +94,7 @@ class ThemeNotifier extends AsyncNotifier <AppThemeOption> {
   }
 
 
-  static Future <AppThemeBaseOption?> getSavedThemeBase () async {
+  static Future <AppThemeBrightness?> getSavedThemeBase () async {
 
     final SharedPreferences sharedPreferences = await SharedPreferences.getInstance ();
 
@@ -102,7 +102,7 @@ class ThemeNotifier extends AsyncNotifier <AppThemeOption> {
     final String? savedTheme = sharedPreferences.getString ('theme');
 
 
-    for (final AppThemeBaseOption option in AppThemeBaseOption.values) {
+    for (final AppThemeBrightness option in AppThemeBrightness.values) {
 
       if (savedTheme == option.name) {
 
@@ -118,7 +118,7 @@ class ThemeNotifier extends AsyncNotifier <AppThemeOption> {
   }
 
 
-  AppThemeSeasonOption getThemeSeason () {
+  AppThemeSeason getThemeSeason () {
 
     bool isEasterDate (DateTime current) {
 
@@ -165,7 +165,7 @@ class ThemeNotifier extends AsyncNotifier <AppThemeOption> {
     }
 
 
-    final AppThemeSeasonOption themeSeason;
+    final AppThemeSeason themeSeason;
 
 
     final DateTime date = DateTime.now ();
@@ -173,31 +173,31 @@ class ThemeNotifier extends AsyncNotifier <AppThemeOption> {
 
     if (((date.month == 10) && (date.day >= 25)) || ((date.month == 11) && (date.day <= 2))) {  // Хэллоуин (25.10 - 2.11)
 
-      themeSeason = AppThemeSeasonOption.halloween;
+      themeSeason = AppThemeSeason.halloween;
 
     }
 
     else if (((date.month == 12) && (date.day >= 20)) || ((date.month == 1) && (date.day <= 10))) {  // Новый год (20.12 - 10.01)
 
-      themeSeason = AppThemeSeasonOption.newYear;
+      themeSeason = AppThemeSeason.newYear;
 
     }
 
     else if (((date.month == 2) && (date.day >= 7)) || ((date.month == 2) && (date.day <= 15))) {  // День святого Валентина (7.02 - 15.02)
 
-      themeSeason = AppThemeSeasonOption.valentine;
+      themeSeason = AppThemeSeason.valentine;
 
     }
 
     else if (isEasterDate (date)) {  // Пасха (определяется алгоритмически)
 
-      themeSeason = AppThemeSeasonOption.easter;
+      themeSeason = AppThemeSeason.easter;
 
     }
 
     else {  // Обычный день
 
-      themeSeason = AppThemeSeasonOption.regular;
+      themeSeason = AppThemeSeason.regular;
 
     }
 
@@ -207,26 +207,26 @@ class ThemeNotifier extends AsyncNotifier <AppThemeOption> {
   }
 
 
-  Future <void> changeState (AppThemeBaseOption themeBase) async {
+  Future <void> changeState (AppThemeBrightness themeBase) async {
 
     final SharedPreferences sharedPreferences = await SharedPreferences.getInstance ();
 
 
-    final AppThemeSeasonOption themeSeason = getThemeSeason ();
+    final AppThemeSeason themeSeason = getThemeSeason ();
 
 
-    final AppThemeOption theme = switch ((themeBase, themeSeason)) {
+    final AppTheme theme = switch ((themeBase, themeSeason)) {
 
-      (AppThemeBaseOption.darkGreen, AppThemeSeasonOption.regular) => AppThemeOption.darkGreenRegular,
-      (AppThemeBaseOption.lightGreen, AppThemeSeasonOption.regular) => AppThemeOption.lightGreenRegular,
-      (AppThemeBaseOption.darkGreen, AppThemeSeasonOption.halloween) => AppThemeOption.darkGreenHalloween,
-      (AppThemeBaseOption.lightGreen, AppThemeSeasonOption.halloween) => AppThemeOption.lightGreenHalloween,
-      (AppThemeBaseOption.darkGreen, AppThemeSeasonOption.newYear) => AppThemeOption.darkGreenNewYear,
-      (AppThemeBaseOption.lightGreen, AppThemeSeasonOption.newYear) => AppThemeOption.lightGreenNewYear,
-      (AppThemeBaseOption.darkGreen, AppThemeSeasonOption.valentine) => AppThemeOption.darkGreenValentine,
-      (AppThemeBaseOption.lightGreen, AppThemeSeasonOption.valentine) => AppThemeOption.lightGreenValentine,
-      (AppThemeBaseOption.darkGreen, AppThemeSeasonOption.easter) => AppThemeOption.darkGreenEaster,
-      (AppThemeBaseOption.lightGreen, AppThemeSeasonOption.easter) => AppThemeOption.lightGreenEaster
+      (AppThemeBrightness.darkGreen, AppThemeSeason.regular) => AppTheme.darkGreenRegular,
+      (AppThemeBrightness.lightGreen, AppThemeSeason.regular) => AppTheme.lightGreenRegular,
+      (AppThemeBrightness.darkGreen, AppThemeSeason.halloween) => AppTheme.darkGreenHalloween,
+      (AppThemeBrightness.lightGreen, AppThemeSeason.halloween) => AppTheme.lightGreenHalloween,
+      (AppThemeBrightness.darkGreen, AppThemeSeason.newYear) => AppTheme.darkGreenNewYear,
+      (AppThemeBrightness.lightGreen, AppThemeSeason.newYear) => AppTheme.lightGreenNewYear,
+      (AppThemeBrightness.darkGreen, AppThemeSeason.valentine) => AppTheme.darkGreenValentine,
+      (AppThemeBrightness.lightGreen, AppThemeSeason.valentine) => AppTheme.lightGreenValentine,
+      (AppThemeBrightness.darkGreen, AppThemeSeason.easter) => AppTheme.darkGreenEaster,
+      (AppThemeBrightness.lightGreen, AppThemeSeason.easter) => AppTheme.lightGreenEaster
 
     };
 

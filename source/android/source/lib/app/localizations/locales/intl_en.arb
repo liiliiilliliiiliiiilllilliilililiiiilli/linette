@@ -99,7 +99,6 @@
 
 	"pageResultsAppBar": "Results",
 	"pageResultsBodySearchHint": "Search",
-	"pageResultsBodySearchText": "Netherlands tropic_rain",
 	"pageResultsBodySearchFilterOptionsVariantDefault": "None",
 	"pageResultsBodySearchFilterOptions_1": "Location",
 	"pageResultsBodySearchFilterOptions_1_Variant_1": "Netherlands",
@@ -460,8 +459,8 @@
 
 	"windowAccountNotEnteredTitle": "Account",
 	"windowAccountNotEnteredBodyTitle": "Login / Register",
-	"windowAccountNotEnteredBodyTextFieldLogin": "Login",
-	"windowAccountNotEnteredBodyTextFieldPassword": "Password",
+	"windowAccountNotEnteredBodyTextFieldHintLogin": "Login",
+	"windowAccountNotEnteredBodyTextFieldHintPassword": "Password",
 	"windowAccountNotEnteredBodyHint_1": "Or",
 	"windowAccountNotEnteredBodyHint_2": "Login via Google",
 	"windowAccountNotEnteredAction": "Next",

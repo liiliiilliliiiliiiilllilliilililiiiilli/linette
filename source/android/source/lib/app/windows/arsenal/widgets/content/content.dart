@@ -57,9 +57,6 @@ class Content extends HookWidget {
     };
 
 
-    const Duration animDuration = Duration (milliseconds: 380);
-
-
     void switchToPreviousTab () {
 
       final int currentIndex = currentTab.index;
@@ -139,10 +136,10 @@ class Content extends HookWidget {
         FadeTransition (
           opacity: fadeCurve,
           child: SlideTransition (
-            position: Tween <Offset> (
+            position: Tween<Offset>(
               begin: beginOffset,
               end: Offset.zero
-            ).animate (slideCurve),
+            ).animate(slideCurve),
             child: Padding (
               padding: padding,
               child: child
@@ -163,11 +160,15 @@ class Content extends HookWidget {
         child: Stack (
           children: [
             AnimatedSize (
-              duration: animDuration,
+              duration: const Duration (
+                milliseconds: 380
+              ),
               curve: Curves.easeOutCubic,
               alignment: Alignment.topCenter,
               child: AnimatedSwitcher (
-                duration: animDuration,
+                duration: const Duration (
+                  milliseconds: 380
+                ),
                 switchInCurve: Curves.linear,
                 switchOutCurve: Curves.linear,
                 layoutBuilder: layoutBuilder,

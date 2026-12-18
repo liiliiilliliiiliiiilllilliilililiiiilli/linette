@@ -368,9 +368,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageResultsBodySearchFilterOptions_4_Variant_3":
         MessageLookupByLibrary.simpleMessage("< 25₽"),
     "pageResultsBodySearchHint": MessageLookupByLibrary.simpleMessage("搜索"),
-    "pageResultsBodySearchText": MessageLookupByLibrary.simpleMessage(
-      "荷兰 tropic_rain",
-    ),
     "pageResultsFloatingActionButton_1": MessageLookupByLibrary.simpleMessage(
       "回到顶部",
     ),
@@ -509,9 +506,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowAccountNotEnteredBodyHint_2": MessageLookupByLibrary.simpleMessage(
       "使用 Google 登录",
     ),
-    "windowAccountNotEnteredBodyTextFieldLogin":
+    "windowAccountNotEnteredBodyTextFieldHintLogin":
         MessageLookupByLibrary.simpleMessage("登录"),
-    "windowAccountNotEnteredBodyTextFieldPassword":
+    "windowAccountNotEnteredBodyTextFieldHintPassword":
         MessageLookupByLibrary.simpleMessage("密码"),
     "windowAccountNotEnteredBodyTitle": MessageLookupByLibrary.simpleMessage(
       "登录/注册",

@@ -7,7 +7,7 @@ import 'package:linette/app/widgets/switch/switch.dart';
 
 class SwitchActivity extends StatelessWidget {
 
-  final ValueNotifier <bool> state;
+  final bool state;
 
 
   const SwitchActivity (
@@ -24,7 +24,7 @@ class SwitchActivity extends StatelessWidget {
         child: Transform.translate (
           offset: const Offset (3.25, 0),
           child: SwitchComponent (
-            value: state.value,
+            value: state,
             onChanged: (cahnge) {}
           )
         )

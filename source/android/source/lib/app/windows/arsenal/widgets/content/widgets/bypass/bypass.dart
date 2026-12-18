@@ -1,8 +1,8 @@
 // Arsenal window - Content - Bypass
 
 import 'package:flutter/material.dart';
-import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:linette/app/providers/settings/settings.dart';
 import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/modules/texts/texts.dart';
 import 'package:linette/app/pages/saved/saved.dart';
@@ -16,7 +16,7 @@ import 'package:linette/app/widgets/window/widgets/body/widgets/switchtitle/swit
 
 
 
-class Bypass extends HookConsumerWidget {
+class Bypass extends ConsumerWidget {
 
   const Bypass ({
     super.key
@@ -25,8 +25,18 @@ class Bypass extends HookConsumerWidget {
 
   @override Widget build (BuildContext context, WidgetRef ref) {
 
-    final ValueNotifier <bool> action_4_SwitchValue = useState (false);
-    final ValueNotifier <bool> action_5_SwitchValue = useState (false);
+    final SettingsNotifier settingsNotifier = ref.read (settingsProvider.notifier);
+
+    final bool isBypassEnabled = ref.watch (settingsProvider.select ((s) => s.valueOrNull?.isBypassEnabled ?? false));
+    final bool autoDeleteBadConnections = ref.watch (settingsProvider.select ((s) => s.valueOrNull?.autoDeleteBadConnections ?? false));
+    final bool startOnLaunch = ref.watch (settingsProvider.select ((s) => s.valueOrNull?.startOnLaunch ?? false));
+
+
+    void onPressSwitch () {
+
+      settingsNotifier.apply ((s) => s.copyWith (isBypassEnabled: !s.isBypassEnabled));
+
+    }
 
 
     void action_1_OnPress () async {
@@ -56,28 +66,28 @@ class Bypass extends HookConsumerWidget {
 
     void action_2_OnPress () {
 
-
+      return;
 
     }
 
 
     void action_3_OnPress () {
 
-
+      return;
 
     }
 
 
     void action_4_OnPress () {
 
-      action_4_SwitchValue.value = !action_4_SwitchValue.value;
+      settingsNotifier.apply ((s) => s.copyWith (autoDeleteBadConnections: !s.autoDeleteBadConnections));
 
     }
 
 
     void action_5_OnPress () {
 
-      action_5_SwitchValue.value = !action_5_SwitchValue.value;
+      settingsNotifier.apply ((s) => s.copyWith (startOnLaunch: !s.startOnLaunch));
 
     }
 
@@ -89,7 +99,8 @@ class Bypass extends HookConsumerWidget {
         children: [
           SwitchTitle (
             context.texts.windowArsenalBodySectionsBypassTitle,
-            switchValue: false
+            switchValue: isBypassEnabled,
+            onPress: onPressSwitch
           ),
           Instruction (context.texts.windowArsenalBodySectionsBypassInstruction),
           const Padding (
@@ -119,12 +130,12 @@ class Bypass extends HookConsumerWidget {
               ActionComponent (
                 context.texts.windowArsenalBodySectionsBypassAction_4,
                 onPress: action_4_OnPress,
-                activity: SwitchActivity (action_4_SwitchValue)
+                activity: SwitchActivity (autoDeleteBadConnections)
               ),
               ActionComponent (
                 context.texts.windowArsenalBodySectionsBypassAction_5,
                 onPress: action_5_OnPress,
-                activity: SwitchActivity (action_5_SwitchValue)
+                activity: SwitchActivity (startOnLaunch)
               )
             ]
           )

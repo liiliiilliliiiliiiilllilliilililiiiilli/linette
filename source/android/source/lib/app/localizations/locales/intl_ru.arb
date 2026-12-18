@@ -99,7 +99,6 @@
 
 	"pageResultsAppBar": "Результаты",
 	"pageResultsBodySearchHint": "Поиск",
-	"pageResultsBodySearchText": "Нидерланды tropic_rain",
 	"pageResultsBodySearchFilterOptionsVariantDefault": "Нет",
 	"pageResultsBodySearchFilterOptions_1": "Локация",
 	"pageResultsBodySearchFilterOptions_1_Variant_1": "Нидерланды",
@@ -460,8 +459,8 @@
 
 	"windowAccountNotEnteredTitle": "Аккаунт",
 	"windowAccountNotEnteredBodyTitle": "Вход / Регистрация",
-	"windowAccountNotEnteredBodyTextFieldLogin": "Логин",
-	"windowAccountNotEnteredBodyTextFieldPassword": "Пароль",
+	"windowAccountNotEnteredBodyTextFieldHintLogin": "Логин",
+	"windowAccountNotEnteredBodyTextFieldHintPassword": "Пароль",
 	"windowAccountNotEnteredBodyHint_1": "Или",
 	"windowAccountNotEnteredBodyHint_2": "Войти через Google",
 	"windowAccountNotEnteredAction": "Далее",

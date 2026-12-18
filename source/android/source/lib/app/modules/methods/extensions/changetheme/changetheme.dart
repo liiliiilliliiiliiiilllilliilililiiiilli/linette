@@ -8,7 +8,7 @@ import 'package:linette/app/modules/methods/methods.dart';
 
 extension ChangeThemeExtension on AppMethods {
 
-  void changeTheme (WidgetRef ref, AppThemeBaseOption theme) {
+  void changeTheme (WidgetRef ref, AppThemeBrightness theme) {
 
     final ThemeNotifier themeNotifier = ref.read (themeProvider.notifier);
 

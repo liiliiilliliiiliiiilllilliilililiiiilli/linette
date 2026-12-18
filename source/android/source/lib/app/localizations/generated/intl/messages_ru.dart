@@ -410,9 +410,6 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageResultsBodySearchFilterOptions_4_Variant_3":
         MessageLookupByLibrary.simpleMessage("< 25₽"),
     "pageResultsBodySearchHint": MessageLookupByLibrary.simpleMessage("Поиск"),
-    "pageResultsBodySearchText": MessageLookupByLibrary.simpleMessage(
-      "Нидерланды tropic_rain",
-    ),
     "pageResultsFloatingActionButton_1": MessageLookupByLibrary.simpleMessage(
       "Наверх",
     ),
@@ -569,9 +566,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowAccountNotEnteredBodyHint_2": MessageLookupByLibrary.simpleMessage(
       "Войти через Google",
     ),
-    "windowAccountNotEnteredBodyTextFieldLogin":
+    "windowAccountNotEnteredBodyTextFieldHintLogin":
         MessageLookupByLibrary.simpleMessage("Логин"),
-    "windowAccountNotEnteredBodyTextFieldPassword":
+    "windowAccountNotEnteredBodyTextFieldHintPassword":
         MessageLookupByLibrary.simpleMessage("Пароль"),
     "windowAccountNotEnteredBodyTitle": MessageLookupByLibrary.simpleMessage(
       "Вход / Регистрация",

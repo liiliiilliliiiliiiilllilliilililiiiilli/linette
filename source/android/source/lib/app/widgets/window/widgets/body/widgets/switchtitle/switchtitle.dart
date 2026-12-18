@@ -11,26 +11,18 @@ class SwitchTitle extends HookWidget {
 
   final String text;
   final bool switchValue;
+  final void Function () onPress;
 
 
   const SwitchTitle (
     this.text, {
     super.key,
-    required this.switchValue
+    required this.switchValue,
+    required this.onPress
   });
 
 
   @override Widget build (BuildContext context) {
-
-    final ValueNotifier <bool> switchState = useState (switchValue);
-
-
-    void switchOnChanged (bool change) {
-
-      switchState.value = !switchState.value;
-
-    }
-
 
     return (
 
@@ -46,8 +38,8 @@ class SwitchTitle extends HookWidget {
             )
           ),
           SwitchComponent (
-            value: switchState.value,
-            onChanged: switchOnChanged
+            value: switchValue,
+            onChanged: (change) => onPress ()
           )
         ]
       )

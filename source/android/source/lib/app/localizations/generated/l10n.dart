@@ -845,16 +845,6 @@ class Texts {
     );
   }
 
-  /// `Netherlands tropic_rain`
-  String get pageResultsBodySearchText {
-    return Intl.message(
-      'Netherlands tropic_rain',
-      name: 'pageResultsBodySearchText',
-      desc: '',
-      args: [],
-    );
-  }
-
   /// `None`
   String get pageResultsBodySearchFilterOptionsVariantDefault {
     return Intl.message(
@@ -3702,20 +3692,20 @@ class Texts {
   }
 
   /// `Login`
-  String get windowAccountNotEnteredBodyTextFieldLogin {
+  String get windowAccountNotEnteredBodyTextFieldHintLogin {
     return Intl.message(
       'Login',
-      name: 'windowAccountNotEnteredBodyTextFieldLogin',
+      name: 'windowAccountNotEnteredBodyTextFieldHintLogin',
       desc: '',
       args: [],
     );
   }
 
   /// `Password`
-  String get windowAccountNotEnteredBodyTextFieldPassword {
+  String get windowAccountNotEnteredBodyTextFieldHintPassword {
     return Intl.message(
       'Password',
-      name: 'windowAccountNotEnteredBodyTextFieldPassword',
+      name: 'windowAccountNotEnteredBodyTextFieldHintPassword',
       desc: '',
       args: [],
     );

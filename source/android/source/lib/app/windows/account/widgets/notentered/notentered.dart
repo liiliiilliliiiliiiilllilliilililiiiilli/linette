@@ -27,8 +27,8 @@ class NotEntered extends StatelessWidget {
           Column (
             spacing: 16 / 1.5,
             children: [
-              TextFieldComponent (context.texts.windowAccountNotEnteredBodyTextFieldLogin),
-              TextFieldComponent (context.texts.windowAccountNotEnteredBodyTextFieldPassword)
+              TextFieldComponent (context.texts.windowAccountNotEnteredBodyTextFieldHintLogin),
+              TextFieldComponent (context.texts.windowAccountNotEnteredBodyTextFieldHintPassword)
             ]
           ),
           const Hint ()

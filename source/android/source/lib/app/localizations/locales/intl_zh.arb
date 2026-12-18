@@ -99,7 +99,6 @@
 
 	"pageResultsAppBar": "结果",
 	"pageResultsBodySearchHint": "搜索",
-	"pageResultsBodySearchText": "荷兰 tropic_rain",
 	"pageResultsBodySearchFilterOptionsVariantDefault": "无",
 	"pageResultsBodySearchFilterOptions_1": "地区",
 	"pageResultsBodySearchFilterOptions_1_Variant_1": "荷兰",
@@ -460,8 +459,8 @@
 
 	"windowAccountNotEnteredTitle": "账户",
 	"windowAccountNotEnteredBodyTitle": "登录/注册",
-	"windowAccountNotEnteredBodyTextFieldLogin": "登录",
-	"windowAccountNotEnteredBodyTextFieldPassword": "密码",
+	"windowAccountNotEnteredBodyTextFieldHintLogin": "登录",
+	"windowAccountNotEnteredBodyTextFieldHintPassword": "密码",
 	"windowAccountNotEnteredBodyHint_1": "或者",
 	"windowAccountNotEnteredBodyHint_2": "使用 Google 登录",
 	"windowAccountNotEnteredAction": "下一步",

@@ -10,17 +10,32 @@ extension PreloadImagesExtension on AppMethods {
 
   Future <void> preloadImages (BuildContext context, List <String> icons) async {
 
-    await Future.wait (icons.map ((path) async {
+    await Future.wait (icons.toSet().map((path) async {
 
-      if (path.toLowerCase().endsWith('.svg')) {
+      try {
 
-        await vg.loadPicture (SvgAssetLoader (path), null);
+        if (path.toLowerCase().endsWith('.svg')) {
 
-      } else {
+          await vg.loadPicture (SvgAssetLoader (path), null);
 
-        await precacheImage (AssetImage (path), context);
+        }
+
+        else {
+
+          if (!context.mounted) {
+
+            return;
+
+          }
+
+
+          await precacheImage (AssetImage (path), context);
+
+        }
 
       }
+
+      catch (_) {}
 
     }));
 
