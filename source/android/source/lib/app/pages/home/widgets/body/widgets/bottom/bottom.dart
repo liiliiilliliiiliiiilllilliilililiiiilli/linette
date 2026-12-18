@@ -4,6 +4,7 @@ import 'dart:ui';
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:linette/app/providers/theme/theme.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/fonts/fonts.dart';
 import 'package:linette/app/modules/methods/methods.dart';
@@ -14,14 +15,17 @@ import 'package:linette/app/widgets/presseranimator/presseranimator.dart';
 
 
 
-class Bottom extends HookWidget {
+class Bottom extends HookConsumerWidget {
 
   const Bottom ({
     super.key
   });
 
 
-  @override Widget build (BuildContext context) {
+  @override Widget build (BuildContext context, WidgetRef ref) {
+
+    final AppTheme? themeState = ref.watch(themeProvider).valueOrNull;
+
 
     final ValueNotifier <bool> isPressed = useState (false);
 
@@ -96,6 +100,17 @@ class Bottom extends HookWidget {
       : 0;
 
 
+    final Color colorText_1 = (
+      (themeState == AppTheme.darkGreenRegular) ||
+      (themeState == AppTheme.darkGreenHalloween) ||
+      (themeState == AppTheme.darkGreenNewYear) ||
+      (themeState == AppTheme.darkGreenValentine) ||
+      (themeState == AppTheme.darkGreenEaster)
+    )
+      ? context.colors.bottomBarTextPrime
+      : context.colors.bottomBarText;
+
+
     return (
 
       Presser (
@@ -147,7 +162,7 @@ class Bottom extends HookWidget {
                           TextSpan (
                             text: context.texts.pageHomeBodyBottomBar_1,
                             style: TextStyle (
-                              color: context.colors.bottomBarTextPrime
+                              color: colorText_1
                             )
                           ),
                           TextSpan (

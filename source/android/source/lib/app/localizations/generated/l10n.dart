@@ -2326,10 +2326,10 @@ class Texts {
     );
   }
 
-  /// `Your account and all its data, including financial accounts, will be permanently deleted. Logins on all devices will become invalid.`
+  /// `Your account and all data, including your balance, will be permanently deleted. Logins on all devices will be invalid.`
   String get windowConfirmAccountDeleteBody {
     return Intl.message(
-      'Your account and all its data, including financial accounts, will be permanently deleted. Logins on all devices will become invalid.',
+      'Your account and all data, including your balance, will be permanently deleted. Logins on all devices will be invalid.',
       name: 'windowConfirmAccountDeleteBody',
       desc: '',
       args: [],
@@ -2857,10 +2857,10 @@ class Texts {
   }
 
   /// `Start the system on app launch`
-  String get windowArsenalBodySectionsBypassAction_5 {
+  String get windowArsenalBodySectionsBypassAction_4 {
     return Intl.message(
       'Start the system on app launch',
-      name: 'windowArsenalBodySectionsBypassAction_5',
+      name: 'windowArsenalBodySectionsBypassAction_4',
       desc: '',
       args: [],
     );
@@ -2996,10 +2996,10 @@ class Texts {
     );
   }
 
-  /// `Individual`
+  /// `Personal`
   String get windowArsenalBodySectionsSpamAction_1_2_2 {
     return Intl.message(
-      'Individual',
+      'Personal',
       name: 'windowArsenalBodySectionsSpamAction_1_2_2',
       desc: '',
       args: [],
@@ -3256,10 +3256,10 @@ class Texts {
     );
   }
 
-  /// `14`
+  /// `11`
   String get windowNetBodyParametersBlock_2_Parameter_4_Value {
     return Intl.message(
-      '14',
+      '11',
       name: 'windowNetBodyParametersBlock_2_Parameter_4_Value',
       desc: '',
       args: [],

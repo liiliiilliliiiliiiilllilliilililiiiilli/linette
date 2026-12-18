@@ -585,7 +585,7 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("Импортировать подключения"),
     "windowArsenalBodySectionsBypassAction_3":
         MessageLookupByLibrary.simpleMessage("Экспортировать подключения"),
-    "windowArsenalBodySectionsBypassAction_5":
+    "windowArsenalBodySectionsBypassAction_4":
         MessageLookupByLibrary.simpleMessage(
           "Включение системы при запуске приложения",
         ),
@@ -609,7 +609,7 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("Обмен"),
     "windowArsenalBodySectionsPlatformAction_1":
         MessageLookupByLibrary.simpleMessage(
-          "Cохранять использованные подключения",
+          "Сохранять использованные подключения",
         ),
     "windowArsenalBodySectionsPlatformAction_2":
         MessageLookupByLibrary.simpleMessage(
@@ -630,7 +630,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowArsenalBodySectionsSpamAction_1_2_1":
         MessageLookupByLibrary.simpleMessage("Коллективное"),
     "windowArsenalBodySectionsSpamAction_1_2_2":
-        MessageLookupByLibrary.simpleMessage("Индивидуальное"),
+        MessageLookupByLibrary.simpleMessage("Свое"),
     "windowArsenalBodySectionsSpamAction_2_1":
         MessageLookupByLibrary.simpleMessage("Содержание письма"),
     "windowArsenalBodySectionsSpamAction_2_2_1":
@@ -670,7 +670,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowConfirmAccountDeleteActionRight":
         MessageLookupByLibrary.simpleMessage("Удалить (1/2)"),
     "windowConfirmAccountDeleteBody": MessageLookupByLibrary.simpleMessage(
-      "Будет безвозвратно удален аккаунт со всеми данными, включая денежные счета. Логины на всех устройствах станут недействительны.",
+      "Ваш аккаунт со всеми данными, включая денежные счета, будет безвозвратно удален. Логины на всех устройствах станут недействительны.",
     ),
     "windowConfirmAccountDeleteTitle": MessageLookupByLibrary.simpleMessage(
       "Подтвердите",
@@ -787,7 +787,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNetBodyParametersBlock_2_Parameter_4_Stata":
         MessageLookupByLibrary.simpleMessage("Номер сетевого канала:"),
     "windowNetBodyParametersBlock_2_Parameter_4_Value":
-        MessageLookupByLibrary.simpleMessage("14"),
+        MessageLookupByLibrary.simpleMessage("11"),
     "windowNetBodyParametersBlock_2_Parameter_5_Stata":
         MessageLookupByLibrary.simpleMessage("RSSI:"),
     "windowNetBodyParametersBlock_2_Parameter_5_Value":

@@ -579,7 +579,7 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("Import connections"),
     "windowArsenalBodySectionsBypassAction_3":
         MessageLookupByLibrary.simpleMessage("Export connections"),
-    "windowArsenalBodySectionsBypassAction_5":
+    "windowArsenalBodySectionsBypassAction_4":
         MessageLookupByLibrary.simpleMessage("Start the system on app launch"),
     "windowArsenalBodySectionsBypassInstruction":
         MessageLookupByLibrary.simpleMessage(
@@ -618,7 +618,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowArsenalBodySectionsSpamAction_1_2_1":
         MessageLookupByLibrary.simpleMessage("Collective"),
     "windowArsenalBodySectionsSpamAction_1_2_2":
-        MessageLookupByLibrary.simpleMessage("Individual"),
+        MessageLookupByLibrary.simpleMessage("Personal"),
     "windowArsenalBodySectionsSpamAction_2_1":
         MessageLookupByLibrary.simpleMessage("Email content"),
     "windowArsenalBodySectionsSpamAction_2_2_1":
@@ -658,7 +658,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowConfirmAccountDeleteActionRight":
         MessageLookupByLibrary.simpleMessage("Delete (1/2)"),
     "windowConfirmAccountDeleteBody": MessageLookupByLibrary.simpleMessage(
-      "Your account and all its data, including financial accounts, will be permanently deleted. Logins on all devices will become invalid.",
+      "Your account and all data, including your balance, will be permanently deleted. Logins on all devices will be invalid.",
     ),
     "windowConfirmAccountDeleteTitle": MessageLookupByLibrary.simpleMessage(
       "Confirm",
@@ -771,7 +771,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNetBodyParametersBlock_2_Parameter_4_Stata":
         MessageLookupByLibrary.simpleMessage("Network channel number:"),
     "windowNetBodyParametersBlock_2_Parameter_4_Value":
-        MessageLookupByLibrary.simpleMessage("14"),
+        MessageLookupByLibrary.simpleMessage("11"),
     "windowNetBodyParametersBlock_2_Parameter_5_Stata":
         MessageLookupByLibrary.simpleMessage("RSSI:"),
     "windowNetBodyParametersBlock_2_Parameter_5_Value":

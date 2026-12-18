@@ -148,13 +148,13 @@ class MessageLookup extends MessageLookupByLibrary {
       "平台功能已禁用。\n更改",
     ),
     "pageControlBodySortingTipsTips_1": MessageLookupByLibrary.simpleMessage(
-      "按质量排序",
+      "质量最优",
     ),
     "pageControlBodySortingTipsTips_2": MessageLookupByLibrary.simpleMessage(
-      "按价格排序",
+      "价格最低",
     ),
     "pageControlBodySortingTipsTips_3": MessageLookupByLibrary.simpleMessage(
-      "按综合排序",
+      "性价比最高",
     ),
     "pageControlFloatingActionButton": MessageLookupByLibrary.simpleMessage(
       "发布",
@@ -521,7 +521,7 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("导入连接"),
     "windowArsenalBodySectionsBypassAction_3":
         MessageLookupByLibrary.simpleMessage("导出连接"),
-    "windowArsenalBodySectionsBypassAction_5":
+    "windowArsenalBodySectionsBypassAction_4":
         MessageLookupByLibrary.simpleMessage("应用启动时启动系统"),
     "windowArsenalBodySectionsBypassInstruction":
         MessageLookupByLibrary.simpleMessage(
@@ -592,7 +592,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowConfirmAccountDeleteActionRight":
         MessageLookupByLibrary.simpleMessage("删除 (1/2)"),
     "windowConfirmAccountDeleteBody": MessageLookupByLibrary.simpleMessage(
-      "账号及其所有数据（包括资金账户）将被永久删除。所有设备上的登录状态都将失效。",
+      "您的账户及所有数据（包括账户余额）将被永久删除。所有设备上的登录信息都将失效。",
     ),
     "windowConfirmAccountDeleteTitle": MessageLookupByLibrary.simpleMessage(
       "请确认",
@@ -602,7 +602,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowConfirmAccountLogOutActionRight":
         MessageLookupByLibrary.simpleMessage("退出登录"),
     "windowConfirmAccountLogOutBody": MessageLookupByLibrary.simpleMessage(
-      "即将退出当前账号。登录信息仍会保留在此设备上。",
+      "即将退出当前账户。登录信息仍会保留在此设备上。",
     ),
     "windowConfirmAccountLogOutTitle": MessageLookupByLibrary.simpleMessage(
       "请确认",
@@ -627,7 +627,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowEnsureAccountDeleteActionRight":
         MessageLookupByLibrary.simpleMessage("确认删除"),
     "windowEnsureAccountDeleteBody": MessageLookupByLibrary.simpleMessage(
-      "您确定要永久删除您的账号吗？",
+      "您确定要永久删除您的账户吗？",
     ),
     "windowEnsureAccountDeleteTitle": MessageLookupByLibrary.simpleMessage(
       "请确认",
@@ -695,7 +695,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNetBodyParametersBlock_2_Parameter_4_Stata":
         MessageLookupByLibrary.simpleMessage("信道编号："),
     "windowNetBodyParametersBlock_2_Parameter_4_Value":
-        MessageLookupByLibrary.simpleMessage("14"),
+        MessageLookupByLibrary.simpleMessage("11"),
     "windowNetBodyParametersBlock_2_Parameter_5_Stata":
         MessageLookupByLibrary.simpleMessage("RSSI："),
     "windowNetBodyParametersBlock_2_Parameter_5_Value":

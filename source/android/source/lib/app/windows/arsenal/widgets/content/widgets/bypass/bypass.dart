@@ -77,7 +77,7 @@ class Bypass extends ConsumerWidget {
     }
 
 
-    void action_5_OnPress () {
+    void action_4_OnPress () {
 
       settingsNotifier.apply ((s) => s.copyWith (doAutoStartOnLaunch: !s.doAutoStartOnLaunch));
 
@@ -120,8 +120,8 @@ class Bypass extends ConsumerWidget {
                 activity: const LinkActivity ()
               ),
               ActionComponent (
-                context.texts.windowArsenalBodySectionsBypassAction_5,
-                onPress: action_5_OnPress,
+                context.texts.windowArsenalBodySectionsBypassAction_4,
+                onPress: action_4_OnPress,
                 activity: SwitchActivity (doAutoStartOnLaunch)
               )
             ]
