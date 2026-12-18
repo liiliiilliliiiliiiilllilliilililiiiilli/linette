@@ -483,7 +483,7 @@
 	"windowAccountEnteredBodyActionsDeleteAccount": "删除账户",
 	"windowAccountEnteredAction": "完成",
 
-	"windowAccountDataTitle": "账户",
+	"windowAccountDataTitle": "数据变更",
 	"windowAccountDataBodyAvaChangerHint": "更改",
 	"windowAccountDataBodyTextFieldText": "nyan_cat",
 	"windowAccountDataBodyTextFieldHint": "id",

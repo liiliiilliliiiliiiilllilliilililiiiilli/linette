@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 export 'extensions/changelanguage/changelanguage.dart';
 export 'extensions/changetheme/changetheme.dart';
 export 'extensions/closedrawer/closedrawer.dart';
+export 'extensions/closewindows/closewindows.dart';
 export 'extensions/freeze/freeze.dart';
 export 'extensions/getscreenwidth/getscreenwidth.dart';
 export 'extensions/holdsplashscreen/holdsplashscreen.dart';

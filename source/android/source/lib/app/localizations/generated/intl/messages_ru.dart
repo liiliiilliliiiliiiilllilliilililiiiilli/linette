@@ -554,7 +554,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowAccountDataBodyTextFieldText": MessageLookupByLibrary.simpleMessage(
       "nyan_cat",
     ),
-    "windowAccountDataTitle": MessageLookupByLibrary.simpleMessage("Аккаунт"),
+    "windowAccountDataTitle": MessageLookupByLibrary.simpleMessage(
+      "Изменение данных",
+    ),
     "windowAccountEnteredAction": MessageLookupByLibrary.simpleMessage(
       "Готово",
     ),

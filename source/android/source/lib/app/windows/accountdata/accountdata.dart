@@ -6,7 +6,6 @@ import 'package:linette/app/modules/icons/icons.dart';
 import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/modules/texts/texts.dart';
 import 'package:linette/app/windows/account/account.dart';
-import 'package:linette/app/windows/ensureaccountdelete/ensureaccountdelete.dart';
 import 'package:linette/app/widgets/avachanger/avachanger.dart';
 import 'package:linette/app/widgets/textfield/textfield.dart';
 import 'package:linette/app/widgets/window/window.dart';
@@ -75,7 +74,7 @@ class AccountDataWindow extends ConsumerWidget {
       await contextRoot.methods.openWindow (
         contextRoot,
         container,
-        window: const EnsureAccountDeleteWindow ()
+        window: const AccountWindow ()
       );
 
     }

@@ -3843,10 +3843,10 @@ class Texts {
     );
   }
 
-  /// `Account`
+  /// `Changing data`
   String get windowAccountDataTitle {
     return Intl.message(
-      'Account',
+      'Changing data',
       name: 'windowAccountDataTitle',
       desc: '',
       args: [],

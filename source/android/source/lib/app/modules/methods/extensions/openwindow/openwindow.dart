@@ -85,7 +85,7 @@ extension OpenWindowExtension on AppMethods {
 
     await showGeneralDialog (
       context: context,
-      barrierDismissible: true,
+      barrierDismissible: false,
       barrierLabel: 'Dismiss',
       barrierColor: context.colors.windowBarrier,
       transitionDuration: const Duration (

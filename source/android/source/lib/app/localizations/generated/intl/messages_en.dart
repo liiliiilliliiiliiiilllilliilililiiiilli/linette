@@ -552,7 +552,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowAccountDataBodyTextFieldText": MessageLookupByLibrary.simpleMessage(
       "nyan_cat",
     ),
-    "windowAccountDataTitle": MessageLookupByLibrary.simpleMessage("Account"),
+    "windowAccountDataTitle": MessageLookupByLibrary.simpleMessage(
+      "Changing data",
+    ),
     "windowAccountEnteredAction": MessageLookupByLibrary.simpleMessage("Done"),
     "windowAccountEnteredBodyActionsDeleteAccount":
         MessageLookupByLibrary.simpleMessage("Delete account"),

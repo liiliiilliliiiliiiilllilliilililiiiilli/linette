@@ -46,14 +46,13 @@ class AvaChanger extends HookWidget {
           child: Container (
             width: 128,
             height: 128,
-            padding: const EdgeInsets.all (4),
+            padding: const EdgeInsets.all (2.5),
             decoration: BoxDecoration (
               shape: BoxShape.circle,
               border: Border.all (
-                width: 1.75,
-                color: context.colors.circleBorder
-              ),
-              color: context.colors.circleBack
+                width: 2,
+                color: context.colors.windowBodyAccountDataAvaChangerBorder
+              )
             ),
             clipBehavior: Clip.antiAlias,
             child: ClipOval (
