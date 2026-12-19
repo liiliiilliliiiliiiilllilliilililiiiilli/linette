@@ -2,7 +2,9 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:flutter_svg/flutter_svg.dart';
+import 'package:linette/app/providers/connection/connection.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/icons/icons.dart';
 import 'package:linette/app/widgets/presser/presser.dart';
@@ -10,21 +12,26 @@ import 'package:linette/app/widgets/presseranimator/presseranimator.dart';
 
 
 
-class ConnectionButton extends HookWidget {
+class ConnectionButton extends HookConsumerWidget {
 
   const ConnectionButton ({
     super.key
   });
 
 
-  @override Widget build (BuildContext context) {
+  @override Widget build (BuildContext context, WidgetRef ref) {
+
+    final ConnectionNotifier connectionNotifier = ref.read (connectionProvider.notifier);
+
+    final GlobalKey anchorKey = ref.read (connectionAnchorKeyProvider);
+
 
     final ValueNotifier <bool> isPressed = useState (false);
 
 
     void onPress () {
 
-      return;
+      connectionNotifier.toggle ();
 
     }
 
@@ -67,6 +74,7 @@ class ConnectionButton extends HookWidget {
                 child: Opacity (
                   opacity: 0.9,
                   child: SizedBox (
+                    key: anchorKey,
                     width: 225,
                     height: 225,
                     child: Stack (

@@ -1,13 +1,12 @@
 // Home page - Body
 
 import 'package:flutter/material.dart';
-import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/pages/control/control.dart';
 import 'package:linette/app/widgets/swiper/swiper.dart';
+import 'widgets/background/background.dart';
 import 'widgets/bottom/bottom.dart';
 import 'widgets/main/main.dart';
-import 'widgets/noise/noise.dart';
 
 
 
@@ -43,21 +42,10 @@ class BodyComponent extends StatelessWidget {
       SwiperComponent (
         onSwipeLeft: onSwipeLeft,
         onSwipeRight: onSwipeRight,
-        child: Stack (
+        child: const Stack (
           children: [
-            Noise (
-              scale: 0.03 * 0.75,
-              speed: 0.2 * 8 * 0.33,
-              sharpness: 2,
-              blurSigma: 40,
-              resolution: 50,
-              topDarkness: 0.8,
-              topDarknessHeight: 0.375,
-              primaryColor: context.colors.noisePrimary,
-              secondaryColor: context.colors.noiseSecondary,
-              backgroundColor: context.colors.noiseBack
-            ),
-            const Column (
+            Background (),
+            Column (
               children: [
                 Main (),
                 Bottom ()

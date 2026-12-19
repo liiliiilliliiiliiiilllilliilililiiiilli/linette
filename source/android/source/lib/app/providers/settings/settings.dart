@@ -6,7 +6,7 @@ import 'package:linette/app/modules/settings/settings.dart';
 
 
 
-final settingsProvider = AsyncNotifierProvider <SettingsNotifier, AppSettings> (SettingsNotifier.new);
+final AsyncNotifierProvider <SettingsNotifier, AppSettings> settingsProvider = AsyncNotifierProvider (SettingsNotifier.new);
 
 
 

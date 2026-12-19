@@ -97,6 +97,8 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color appBarTitleElement;
   final Color appBarTitleShadow;
   final Color appBarTitleText;
+  final Color appBarTitleUnderline;
+  final Color appBarTitleUnderlinePulse;
   final Color arsenalBlockDecentralizationBack;
   final Color arsenalBlockDecentralizationBorder;
   final Color arsenalBlockDecentralizationGraphDotBack;
@@ -346,6 +348,8 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.appBarTitleElement,
     required this.appBarTitleShadow,
     required this.appBarTitleText,
+    required this.appBarTitleUnderline,
+    required this.appBarTitleUnderlinePulse,
     required this.arsenalBlockDecentralizationBack,
     required this.arsenalBlockDecentralizationBorder,
     required this.arsenalBlockDecentralizationGraphDotBack,
@@ -596,6 +600,8 @@ class AppColors extends ThemeExtension <AppColors> {
     appBarTitleElement: AppColorsPalette.green_10,
     appBarTitleShadow: AppColorsPalette.transparent_4_grey_2,
     appBarTitleText: AppColorsPalette.cream,
+    appBarTitleUnderline: AppColorsPalette.green_10,
+    appBarTitleUnderlinePulse: AppColorsPalette.cream,
     arsenalBlockDecentralizationBack: AppColorsPalette.green_1,
     arsenalBlockDecentralizationBorder: AppColorsPalette.green_3,
     arsenalBlockDecentralizationGraphDotBack: AppColorsPalette.green_1,
@@ -845,6 +851,8 @@ class AppColors extends ThemeExtension <AppColors> {
     appBarTitleElement: AppColorsPalette.green_10,
     appBarTitleShadow: AppColorsPalette.transparent_4_grey_2,
     appBarTitleText: AppColorsPalette.black,
+    appBarTitleUnderline: AppColorsPalette.green_10,
+    appBarTitleUnderlinePulse: AppColorsPalette.black,
     arsenalBlockDecentralizationBack: AppColorsPalette.green_12,
     arsenalBlockDecentralizationBorder: AppColorsPalette.green_8,
     arsenalBlockDecentralizationGraphDotBack: AppColorsPalette.green_12,
@@ -1095,6 +1103,8 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? appBarTitleElement,
     Color? appBarTitleShadow,
     Color? appBarTitleText,
+    Color? appBarTitleUnderline,
+    Color? appBarTitleUnderlinePulse,
     Color? arsenalBlockDecentralizationBack,
     Color? arsenalBlockDecentralizationBorder,
     Color? arsenalBlockDecentralizationGraphDotBack,
@@ -1346,6 +1356,8 @@ class AppColors extends ThemeExtension <AppColors> {
         appBarTitleElement: appBarTitleElement ?? this.appBarTitleElement,
         appBarTitleShadow: appBarTitleShadow ?? this.appBarTitleShadow,
         appBarTitleText: appBarTitleText ?? this.appBarTitleText,
+        appBarTitleUnderline: appBarTitleUnderline ?? this.appBarTitleUnderline,
+        appBarTitleUnderlinePulse: appBarTitleUnderlinePulse ?? this.appBarTitleUnderlinePulse,
         arsenalBlockDecentralizationBack: arsenalBlockDecentralizationBack ?? this.arsenalBlockDecentralizationBack,
         arsenalBlockDecentralizationBorder: arsenalBlockDecentralizationBorder ?? this.arsenalBlockDecentralizationBorder,
         arsenalBlockDecentralizationGraphDotBack: arsenalBlockDecentralizationGraphDotBack ?? this.arsenalBlockDecentralizationGraphDotBack,
@@ -1610,6 +1622,8 @@ class AppColors extends ThemeExtension <AppColors> {
         appBarTitleElement: Color.lerp (appBarTitleElement, other.appBarTitleElement, t) ?? appBarTitleElement,
         appBarTitleShadow: Color.lerp (appBarTitleShadow, other.appBarTitleShadow, t) ?? appBarTitleShadow,
         appBarTitleText: Color.lerp (appBarTitleText, other.appBarTitleText, t) ?? appBarTitleText,
+        appBarTitleUnderline: Color.lerp (appBarTitleUnderline, other.appBarTitleUnderline, t) ?? appBarTitleUnderline,
+        appBarTitleUnderlinePulse: Color.lerp (appBarTitleUnderlinePulse, other.appBarTitleUnderlinePulse, t) ?? appBarTitleUnderlinePulse,
         arsenalBlockDecentralizationBack: Color.lerp (arsenalBlockDecentralizationBack, other.arsenalBlockDecentralizationBack, t) ?? arsenalBlockDecentralizationBack,
         arsenalBlockDecentralizationBorder: Color.lerp (arsenalBlockDecentralizationBorder, other.arsenalBlockDecentralizationBorder, t) ?? arsenalBlockDecentralizationBorder,
         arsenalBlockDecentralizationGraphDotBack: Color.lerp (arsenalBlockDecentralizationGraphDotBack, other.arsenalBlockDecentralizationGraphDotBack, t) ?? arsenalBlockDecentralizationGraphDotBack,

@@ -1,0 +1,112 @@
+// Connection provider
+
+import 'dart:async';
+import 'package:flutter/material.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
+
+
+
+enum ConnectionStatus {
+  disconnected,
+  connecting,
+  connected
+}
+
+
+
+final NotifierProvider <ConnectionNotifier, ConnectionStatus> connectionProvider = NotifierProvider (ConnectionNotifier.new);
+
+
+
+class ConnectionNotifier extends Notifier <ConnectionStatus> {
+
+  static const Duration _connectingDuration = Duration (milliseconds: 2500);  // Временная заглушка, позже заменится реальным подтверждением от сети
+
+
+  Timer? _timer;
+
+
+  @override ConnectionStatus build () {
+
+    ref.onDispose (_cancel);
+
+
+    return ConnectionStatus.disconnected;
+
+  }
+
+
+  void _cancel () {
+
+    _timer?.cancel ();
+
+    _timer = null;
+
+  }
+
+
+  void connect () {
+
+    if (state != ConnectionStatus.disconnected) {
+
+      return;
+
+    }
+
+
+    _cancel ();
+
+
+    state = ConnectionStatus.connecting;
+
+
+    _timer = Timer (_connectingDuration, () {
+
+      state = ConnectionStatus.connected;
+
+    });
+
+  }
+
+
+  void disconnect () {
+
+    _cancel ();
+
+
+    state = ConnectionStatus.disconnected;
+
+  }
+
+
+  void toggle () {
+
+    if (state == ConnectionStatus.disconnected) {
+
+      connect ();
+
+    }
+
+    else {
+
+      disconnect ();
+
+    }
+
+  }
+
+
+  void setStatus (ConnectionStatus status) {  // Для будущих внешних сигналов (Wi-Fi, VPN и тд)
+
+    _cancel ();
+
+
+    state = status;
+
+  }
+
+}
+
+
+
+final Provider <GlobalKey> connectionAnchorKeyProvider = Provider ((ref) => GlobalKey (debugLabel: 'connectionAnchor'));
