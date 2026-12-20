@@ -24,23 +24,33 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m1(num) => "${num}";
 
-  static String m2(num) => "${num} 台服务器";
+  static String m2(days, hours, minutes, seconds) =>
+      "运行时间：${days}天${hours}时${minutes}分${seconds}秒";
 
-  static String m3(num) => "删除 (${num})";
+  static String m3(hours, minutes, seconds) =>
+      "运行时间：${hours}时${minutes}分${seconds}秒";
 
-  static String m4(num) => "更多 (${num})";
+  static String m4(minutes, seconds) => "运行时间：${minutes}分${seconds}秒";
 
-  static String m5(num) => "${num} 台服务器在线";
+  static String m5(seconds) => "运行时间：${seconds}秒";
 
   static String m6(num) => "${num} 台服务器";
 
   static String m7(num) => "删除 (${num})";
 
-  static String m8(num) => "${num} 位订阅者";
+  static String m8(num) => "更多 (${num})";
 
-  static String m9(num) => "将从公开访问中删除多个连接（${num}）。";
+  static String m9(num) => "${num} 台服务器在线";
 
-  static String m10(num) => "将从存储中删除多个连接（${num}）。";
+  static String m10(num) => "${num} 台服务器";
+
+  static String m11(num) => "删除 (${num})";
+
+  static String m12(num) => "${num} 位订阅者";
+
+  static String m13(num) => "将从公开访问中删除多个连接（${num}）。";
+
+  static String m14(num) => "将从存储中删除多个连接（${num}）。";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -212,11 +222,18 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageHomeBodyCenterTapToDisconnect": MessageLookupByLibrary.simpleMessage(
       "点击关闭系统",
     ),
-    "pageHomeBodyTopConnected": MessageLookupByLibrary.simpleMessage("连接已激活"),
-    "pageHomeBodyTopConnecting": MessageLookupByLibrary.simpleMessage("正在连接"),
-    "pageHomeBodyTopNotConnected": MessageLookupByLibrary.simpleMessage(
-      "连接不安全",
+    "pageHomeBodyTopConnectionConnected": MessageLookupByLibrary.simpleMessage(
+      "连接已激活",
     ),
+    "pageHomeBodyTopConnectionConnecting": MessageLookupByLibrary.simpleMessage(
+      "正在连接",
+    ),
+    "pageHomeBodyTopConnectionNotConnected":
+        MessageLookupByLibrary.simpleMessage("连接不安全"),
+    "pageHomeBodyTopParametersDays": m2,
+    "pageHomeBodyTopParametersHours": m3,
+    "pageHomeBodyTopParametersMinutes": m4,
+    "pageHomeBodyTopParametersSeconds": m5,
     "pageHomeDrawerBottom": MessageLookupByLibrary.simpleMessage("应用启动时启动系统"),
     "pageHomeDrawerCenterAccount": MessageLookupByLibrary.simpleMessage("账户"),
     "pageHomeDrawerCenterArsenal": MessageLookupByLibrary.simpleMessage("武器库"),
@@ -250,7 +267,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyHint": MessageLookupByLibrary.simpleMessage(
       "已发布的连接将对所有平台用户开放。其使用受地区可用性、价格和连接稳定性的影响。",
     ),
-    "pagePublishedBodyLiner": m2,
+    "pagePublishedBodyLiner": m6,
     "pagePublishedBodyListActionLeft": MessageLookupByLibrary.simpleMessage(
       "选择",
     ),
@@ -259,7 +276,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
       "全部删除",
     ),
-    "pagePublishedBodyListActionRightActive": m3,
+    "pagePublishedBodyListActionRightActive": m7,
     "pagePublishedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
       "可用：",
     ),
@@ -297,7 +314,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "返回",
     ),
     "pageResultsAppBar": MessageLookupByLibrary.simpleMessage("结果"),
-    "pageResultsBodyConnectionGroupsAction": m4,
+    "pageResultsBodyConnectionGroupsAction": m8,
     "pageResultsBodyConnectionGroups_1_Connection_1_Country":
         MessageLookupByLibrary.simpleMessage("荷兰"),
     "pageResultsBodyConnectionGroups_1_Connection_1_Parameters":
@@ -336,7 +353,7 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("@nyan_cat"),
     "pageResultsBodyConnectionGroups_2_UserSubscribers":
         MessageLookupByLibrary.simpleMessage("127 位订阅者"),
-    "pageResultsBodyLiner": m5,
+    "pageResultsBodyLiner": m9,
     "pageResultsBodySearchFilterOptionsVariantDefault":
         MessageLookupByLibrary.simpleMessage("无"),
     "pageResultsBodySearchFilterOptions_1":
@@ -421,7 +438,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyHint": MessageLookupByLibrary.simpleMessage(
       "使用该平台时，服务器连接会保存在设备的本地存储中。存储内容可作为单个文件导出和导入。您也可以通过输入目标服务器信息手动配置。",
     ),
-    "pageSavedBodyLiner": m6,
+    "pageSavedBodyLiner": m10,
     "pageSavedBodyListActionLeft": MessageLookupByLibrary.simpleMessage("选择"),
     "pageSavedBodyListActionLeftActive": MessageLookupByLibrary.simpleMessage(
       "取消",
@@ -429,7 +446,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
       "全部删除",
     ),
-    "pageSavedBodyListActionRightActive": m7,
+    "pageSavedBodyListActionRightActive": m11,
     "pageSavedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage("可用："),
     "pageSavedBodyStats_1_Value": MessageLookupByLibrary.simpleMessage(
       "32 / 42 (76%)",
@@ -511,7 +528,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowAccountEnteredBodyUserName": MessageLookupByLibrary.simpleMessage(
       "@nyan_cat",
     ),
-    "windowAccountEnteredBodyUserUsersNum": m8,
+    "windowAccountEnteredBodyUserUsersNum": m12,
     "windowAccountEnteredTitle": MessageLookupByLibrary.simpleMessage("账户"),
     "windowAccountNotEnteredAction": MessageLookupByLibrary.simpleMessage(
       "下一步",
@@ -627,14 +644,14 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("取消"),
     "windowConfirmPublishedConnectionsDeleteActionRight":
         MessageLookupByLibrary.simpleMessage("删除"),
-    "windowConfirmPublishedConnectionsDeleteBody": m9,
+    "windowConfirmPublishedConnectionsDeleteBody": m13,
     "windowConfirmPublishedConnectionsDeleteTitle":
         MessageLookupByLibrary.simpleMessage("确认"),
     "windowConfirmSavedConnectionsDeleteActionLeft":
         MessageLookupByLibrary.simpleMessage("取消"),
     "windowConfirmSavedConnectionsDeleteActionRight":
         MessageLookupByLibrary.simpleMessage("删除"),
-    "windowConfirmSavedConnectionsDeleteBody": m10,
+    "windowConfirmSavedConnectionsDeleteBody": m14,
     "windowConfirmSavedConnectionsDeleteTitle":
         MessageLookupByLibrary.simpleMessage("确认"),
     "windowEnsureAccountDeleteActionLeft": MessageLookupByLibrary.simpleMessage(

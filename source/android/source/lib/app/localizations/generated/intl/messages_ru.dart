@@ -24,28 +24,39 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m1(num) => "${num}";
 
-  static String m2(num) =>
-      "${Intl.plural(num, one: '${num} сервер', few: '${num} сервера', many: '${num} серверов', other: '${num} сервера')}";
+  static String m2(days, hours, minutes, seconds) =>
+      "Время работы: ${days} дн ${hours} ч ${minutes} мин ${seconds} сек";
 
-  static String m3(num) => "Удалить (${num})";
+  static String m3(hours, minutes, seconds) =>
+      "Время работы: ${hours} ч ${minutes} мин ${seconds} сек";
 
-  static String m4(num) => "Больше (${num})";
+  static String m4(minutes, seconds) =>
+      "Время работы: ${minutes} мин ${seconds} сек";
 
-  static String m5(num) =>
-      "${Intl.plural(num, one: '${num} сервер онлайн', few: '${num} сервера онлайн', many: '${num} серверов онлайн', other: '${num} сервера онлайн')}";
+  static String m5(seconds) => "Время работы: ${seconds} сек";
 
   static String m6(num) =>
       "${Intl.plural(num, one: '${num} сервер', few: '${num} сервера', many: '${num} серверов', other: '${num} сервера')}";
 
   static String m7(num) => "Удалить (${num})";
 
-  static String m8(num) =>
-      "${Intl.plural(num, one: '${num} абонент', few: '${num} абонента', many: '${num} абонентов', other: '${num} абонента')}";
+  static String m8(num) => "Больше (${num})";
 
   static String m9(num) =>
-      "Из публичного доступа будет удалено множество подключений (${num}).";
+      "${Intl.plural(num, one: '${num} сервер онлайн', few: '${num} сервера онлайн', many: '${num} серверов онлайн', other: '${num} сервера онлайн')}";
 
   static String m10(num) =>
+      "${Intl.plural(num, one: '${num} сервер', few: '${num} сервера', many: '${num} серверов', other: '${num} сервера')}";
+
+  static String m11(num) => "Удалить (${num})";
+
+  static String m12(num) =>
+      "${Intl.plural(num, one: '${num} абонент', few: '${num} абонента', many: '${num} абонентов', other: '${num} абонента')}";
+
+  static String m13(num) =>
+      "Из публичного доступа будет удалено множество подключений (${num}).";
+
+  static String m14(num) =>
       "Из хранилища будет удалено множество подключений (${num}).";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
@@ -234,15 +245,18 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageHomeBodyCenterTapToDisconnect": MessageLookupByLibrary.simpleMessage(
       "Нажмите для отключения системы",
     ),
-    "pageHomeBodyTopConnected": MessageLookupByLibrary.simpleMessage(
+    "pageHomeBodyTopConnectionConnected": MessageLookupByLibrary.simpleMessage(
       "Подключение активно",
     ),
-    "pageHomeBodyTopConnecting": MessageLookupByLibrary.simpleMessage(
+    "pageHomeBodyTopConnectionConnecting": MessageLookupByLibrary.simpleMessage(
       "Подключение",
     ),
-    "pageHomeBodyTopNotConnected": MessageLookupByLibrary.simpleMessage(
-      "Соединение не защищено",
-    ),
+    "pageHomeBodyTopConnectionNotConnected":
+        MessageLookupByLibrary.simpleMessage("Соединение не защищено"),
+    "pageHomeBodyTopParametersDays": m2,
+    "pageHomeBodyTopParametersHours": m3,
+    "pageHomeBodyTopParametersMinutes": m4,
+    "pageHomeBodyTopParametersSeconds": m5,
     "pageHomeDrawerBottom": MessageLookupByLibrary.simpleMessage(
       "Включение системы при запуске приложения",
     ),
@@ -294,7 +308,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyHint": MessageLookupByLibrary.simpleMessage(
       "Опубликованные подключения становятся доступны всем пользователям платформы. На активность их использования влияет работоспособность в регионах, цена и стабильность подключения.",
     ),
-    "pagePublishedBodyLiner": m2,
+    "pagePublishedBodyLiner": m6,
     "pagePublishedBodyListActionLeft": MessageLookupByLibrary.simpleMessage(
       "Выбрать",
     ),
@@ -303,7 +317,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
       "Удалить все",
     ),
-    "pagePublishedBodyListActionRightActive": m3,
+    "pagePublishedBodyListActionRightActive": m7,
     "pagePublishedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
       "Рабочие:  ",
     ),
@@ -341,7 +355,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Вернуться",
     ),
     "pageResultsAppBar": MessageLookupByLibrary.simpleMessage("Результаты"),
-    "pageResultsBodyConnectionGroupsAction": m4,
+    "pageResultsBodyConnectionGroupsAction": m8,
     "pageResultsBodyConnectionGroups_1_Connection_1_Country":
         MessageLookupByLibrary.simpleMessage("Нидерланды"),
     "pageResultsBodyConnectionGroups_1_Connection_1_Parameters":
@@ -380,7 +394,7 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("@nyan_cat"),
     "pageResultsBodyConnectionGroups_2_UserSubscribers":
         MessageLookupByLibrary.simpleMessage("127 абонентов"),
-    "pageResultsBodyLiner": m5,
+    "pageResultsBodyLiner": m9,
     "pageResultsBodySearchFilterOptionsVariantDefault":
         MessageLookupByLibrary.simpleMessage("Нет"),
     "pageResultsBodySearchFilterOptions_1":
@@ -467,7 +481,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyHint": MessageLookupByLibrary.simpleMessage(
       "При использовании платформы подключения к серверам сохраняются на устройстве в локальном хранилище. Хранилище можно экспортировать и импортировать единым файлом. Также конфигурации можно устанавливать вручную путем ввода данных целевых серверов.",
     ),
-    "pageSavedBodyLiner": m6,
+    "pageSavedBodyLiner": m10,
     "pageSavedBodyListActionLeft": MessageLookupByLibrary.simpleMessage(
       "Выбрать",
     ),
@@ -477,7 +491,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
       "Удалить все",
     ),
-    "pageSavedBodyListActionRightActive": m7,
+    "pageSavedBodyListActionRightActive": m11,
     "pageSavedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
       "Рабочие:  ",
     ),
@@ -577,7 +591,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowAccountEnteredBodyUserName": MessageLookupByLibrary.simpleMessage(
       "@nyan_cat",
     ),
-    "windowAccountEnteredBodyUserUsersNum": m8,
+    "windowAccountEnteredBodyUserUsersNum": m12,
     "windowAccountEnteredTitle": MessageLookupByLibrary.simpleMessage(
       "Аккаунт",
     ),
@@ -713,14 +727,14 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("Отмена"),
     "windowConfirmPublishedConnectionsDeleteActionRight":
         MessageLookupByLibrary.simpleMessage("Удалить"),
-    "windowConfirmPublishedConnectionsDeleteBody": m9,
+    "windowConfirmPublishedConnectionsDeleteBody": m13,
     "windowConfirmPublishedConnectionsDeleteTitle":
         MessageLookupByLibrary.simpleMessage("Подтвердите"),
     "windowConfirmSavedConnectionsDeleteActionLeft":
         MessageLookupByLibrary.simpleMessage("Отмена"),
     "windowConfirmSavedConnectionsDeleteActionRight":
         MessageLookupByLibrary.simpleMessage("Удалить"),
-    "windowConfirmSavedConnectionsDeleteBody": m10,
+    "windowConfirmSavedConnectionsDeleteBody": m14,
     "windowConfirmSavedConnectionsDeleteTitle":
         MessageLookupByLibrary.simpleMessage("Подтвердите"),
     "windowEnsureAccountDeleteActionLeft": MessageLookupByLibrary.simpleMessage(

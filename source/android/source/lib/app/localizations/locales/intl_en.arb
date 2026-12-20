@@ -13,9 +13,62 @@
 	"pageWelcomeBodyBottomChangeLanguage": "Change language",
 
 	"pageHomeAppBar": "Linette",
-	"pageHomeBodyTopNotConnected": "Connection is not secure",
-	"pageHomeBodyTopConnecting": "Connecting",
-	"pageHomeBodyTopConnected": "Connection is active",
+	"pageHomeBodyTopConnectionNotConnected": "Connection is not secure",
+	"pageHomeBodyTopConnectionConnecting": "Connecting",
+	"pageHomeBodyTopConnectionConnected": "Connection is active",
+	"pageHomeBodyTopParametersSeconds": "Uptime: {seconds} sec",
+	"@pageHomeBodyTopParametersSeconds": {
+		"placeholders": {
+			"seconds": {
+				"type": "int"
+			}
+		}
+	},
+
+	"pageHomeBodyTopParametersMinutes": "Uptime: {minutes} min {seconds} sec",
+	"@pageHomeBodyTopParametersMinutes": {
+		"placeholders": {
+			"minutes": {
+				"type": "int"
+			},
+			"seconds": {
+				"type": "int"
+			}
+		}
+	},
+
+	"pageHomeBodyTopParametersHours": "Uptime: {hours} h {minutes} min {seconds} sec",
+	"@pageHomeBodyTopParametersHours": {
+		"placeholders": {
+			"hours": {
+				"type": "int"
+			},
+			"minutes": {
+				"type": "int"
+			},
+			"seconds": {
+				"type": "int"
+			}
+		}
+	},
+
+	"pageHomeBodyTopParametersDays": "Uptime: {days} d {hours} h {minutes} min {seconds} sec",
+	"@pageHomeBodyTopParametersDays": {
+		"placeholders": {
+			"days": {
+				"type": "int"
+			},
+			"hours": {
+				"type": "int"
+			},
+			"minutes": {
+				"type": "int"
+			},
+			"seconds": {
+				"type": "int"
+			}
+		}
+	},
 	"pageHomeBodyCenterTapToConnect": "Tap to start the system",
 	"pageHomeBodyCenterTapToDisconnect": "Tap to stop the system",
 	"pageHomeBodyCenterGoNetherlands": "Netherlands  |  tropic_rain",

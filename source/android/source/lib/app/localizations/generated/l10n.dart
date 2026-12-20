@@ -146,32 +146,77 @@ class Texts {
   }
 
   /// `Connection is not secure`
-  String get pageHomeBodyTopNotConnected {
+  String get pageHomeBodyTopConnectionNotConnected {
     return Intl.message(
       'Connection is not secure',
-      name: 'pageHomeBodyTopNotConnected',
+      name: 'pageHomeBodyTopConnectionNotConnected',
       desc: '',
       args: [],
     );
   }
 
   /// `Connecting`
-  String get pageHomeBodyTopConnecting {
+  String get pageHomeBodyTopConnectionConnecting {
     return Intl.message(
       'Connecting',
-      name: 'pageHomeBodyTopConnecting',
+      name: 'pageHomeBodyTopConnectionConnecting',
       desc: '',
       args: [],
     );
   }
 
   /// `Connection is active`
-  String get pageHomeBodyTopConnected {
+  String get pageHomeBodyTopConnectionConnected {
     return Intl.message(
       'Connection is active',
-      name: 'pageHomeBodyTopConnected',
+      name: 'pageHomeBodyTopConnectionConnected',
       desc: '',
       args: [],
+    );
+  }
+
+  /// `Uptime: {seconds} sec`
+  String pageHomeBodyTopParametersSeconds(int seconds) {
+    return Intl.message(
+      'Uptime: $seconds sec',
+      name: 'pageHomeBodyTopParametersSeconds',
+      desc: '',
+      args: [seconds],
+    );
+  }
+
+  /// `Uptime: {minutes} min {seconds} sec`
+  String pageHomeBodyTopParametersMinutes(int minutes, int seconds) {
+    return Intl.message(
+      'Uptime: $minutes min $seconds sec',
+      name: 'pageHomeBodyTopParametersMinutes',
+      desc: '',
+      args: [minutes, seconds],
+    );
+  }
+
+  /// `Uptime: {hours} h {minutes} min {seconds} sec`
+  String pageHomeBodyTopParametersHours(int hours, int minutes, int seconds) {
+    return Intl.message(
+      'Uptime: $hours h $minutes min $seconds sec',
+      name: 'pageHomeBodyTopParametersHours',
+      desc: '',
+      args: [hours, minutes, seconds],
+    );
+  }
+
+  /// `Uptime: {days} d {hours} h {minutes} min {seconds} sec`
+  String pageHomeBodyTopParametersDays(
+    int days,
+    int hours,
+    int minutes,
+    int seconds,
+  ) {
+    return Intl.message(
+      'Uptime: $days d $hours h $minutes min $seconds sec',
+      name: 'pageHomeBodyTopParametersDays',
+      desc: '',
+      args: [days, hours, minutes, seconds],
     );
   }
 

@@ -13,9 +13,62 @@
 	"pageWelcomeBodyBottomChangeLanguage": "Изменить язык",
 
 	"pageHomeAppBar": "Linette",
-	"pageHomeBodyTopNotConnected": "Соединение не защищено",
-	"pageHomeBodyTopConnecting": "Подключение",
-	"pageHomeBodyTopConnected": "Подключение активно",
+	"pageHomeBodyTopConnectionNotConnected": "Соединение не защищено",
+	"pageHomeBodyTopConnectionConnecting": "Подключение",
+	"pageHomeBodyTopConnectionConnected": "Подключение активно",
+	"pageHomeBodyTopParametersSeconds": "Время работы: {seconds} сек",
+	"@pageHomeBodyTopParametersSeconds": {
+		"placeholders": {
+			"seconds": {
+				"type": "int"
+			}
+		}
+	},
+
+	"pageHomeBodyTopParametersMinutes": "Время работы: {minutes} мин {seconds} сек",
+	"@pageHomeBodyTopParametersMinutes": {
+		"placeholders": {
+			"minutes": {
+				"type": "int"
+			},
+			"seconds": {
+				"type": "int"
+			}
+		}
+	},
+
+	"pageHomeBodyTopParametersHours": "Время работы: {hours} ч {minutes} мин {seconds} сек",
+	"@pageHomeBodyTopParametersHours": {
+		"placeholders": {
+			"hours": {
+				"type": "int"
+			},
+			"minutes": {
+				"type": "int"
+			},
+			"seconds": {
+				"type": "int"
+			}
+		}
+	},
+
+	"pageHomeBodyTopParametersDays": "Время работы: {days} дн {hours} ч {minutes} мин {seconds} сек",
+	"@pageHomeBodyTopParametersDays": {
+		"placeholders": {
+			"days": {
+				"type": "int"
+			},
+			"hours": {
+				"type": "int"
+			},
+			"minutes": {
+				"type": "int"
+			},
+			"seconds": {
+				"type": "int"
+			}
+		}
+	},
 	"pageHomeBodyCenterTapToConnect": "Нажмите для запуска системы",
 	"pageHomeBodyCenterTapToDisconnect": "Нажмите для отключения системы",
 	"pageHomeBodyCenterGoNetherlands": "Нидерланды  |  tropic_rain",

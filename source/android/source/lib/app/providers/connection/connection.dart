@@ -21,6 +21,9 @@ final NotifierProvider <ConnectionNotifier, ConnectionStatus> connectionProvider
 class ConnectionNotifier extends Notifier <ConnectionStatus> {
 
   static const Duration _connectingDuration = Duration (milliseconds: 2500);  // Временная заглушка, позже заменится реальным подтверждением от сети
+  static const Duration _autoStartDelay = Duration (milliseconds: 1000);
+
+  static bool _hasAutoStarted = false;
 
 
   Timer? _timer;
@@ -102,6 +105,31 @@ class ConnectionNotifier extends Notifier <ConnectionStatus> {
 
 
     state = status;
+
+  }
+
+
+  void tryAutoStart ({required bool enabled}) {
+
+    if (_hasAutoStarted) {
+
+      return;
+
+    }
+
+
+    _hasAutoStarted = true;
+
+
+    if (enabled) {
+
+      _timer = Timer (_autoStartDelay, () {
+
+        connect ();
+
+      });
+
+    }
 
   }
 

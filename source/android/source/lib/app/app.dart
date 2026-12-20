@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:linette/app/providers/connection/connection.dart';
 import 'package:linette/app/providers/locale/locale.dart';
 import 'package:linette/app/providers/settings/settings.dart';
 import 'package:linette/app/providers/theme/theme.dart';
@@ -12,6 +13,7 @@ import 'package:linette/app/localizations/generated/l10n.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/icons/icons.dart';
 import 'package:linette/app/modules/methods/methods.dart';
+import 'package:linette/app/modules/settings/settings.dart';
 import 'package:linette/app/modules/texts/texts.dart';
 import 'package:linette/app/pages/control/control.dart';
 import 'package:linette/app/pages/decentralization/decentralization.dart';
@@ -39,6 +41,50 @@ class App extends HookConsumerWidget {
     final AppTheme? themeState = ref.watch(themeProvider).valueOrNull;
     final bool? welcomeState = ref.watch(welcomeProvider).valueOrNull;
     final bool isSettingsReady = ref.watch (settingsProvider.select ((s) => s.hasValue));
+
+
+    // Автозапуск подключения при холодном старте (после экрана приветствия):
+
+    useEffect (() {
+
+      if (!isSettingsReady) {
+
+        return null;
+
+      }
+
+
+      if (welcomeState != true) {
+
+        return null;
+
+      }
+
+
+      final AppSettings? settings = ref.read(settingsProvider).valueOrNull;
+
+
+      if (settings != null) {
+
+        WidgetsBinding.instance.addPostFrameCallback ((_) {
+
+          final ConnectionNotifier connectionNotifier = ref.read (connectionProvider.notifier);
+
+
+          connectionNotifier.tryAutoStart (
+
+            enabled: settings.doAutoStartOnLaunch
+
+          );
+
+        });
+
+      }
+
+
+      return null;
+
+    }, [isSettingsReady, welcomeState]);
 
 
     // Остановка, пока не инициализируются все глобальные состояния:

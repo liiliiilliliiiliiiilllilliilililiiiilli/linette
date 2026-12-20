@@ -272,6 +272,7 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color statsValueNeutral;
   final Color status;
   final Color statusBar;
+  final Color statusParameters;
   final Color switchBackActive;
   final Color switchBackNotActive;
   final Color switchBorderActive;
@@ -524,6 +525,7 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.statsValueNeutral,
     required this.status,
     required this.statusBar,
+    required this.statusParameters,
     required this.switchBackActive,
     required this.switchBackNotActive,
     required this.switchBorderActive,
@@ -777,6 +779,7 @@ class AppColors extends ThemeExtension <AppColors> {
     statsValueNeutral: AppColorsPalette.cream,
     status: AppColorsPalette.cream,
     statusBar: AppColorsPalette.transparent_4_grey_1,
+    statusParameters: AppColorsPalette.grey,
     switchBackActive: AppColorsPalette.green_10,
     switchBackNotActive: AppColorsPalette.grey_11,
     switchBorderActive: AppColorsPalette.green_10,
@@ -1029,6 +1032,7 @@ class AppColors extends ThemeExtension <AppColors> {
     statsValueNeutral: AppColorsPalette.black,
     status: AppColorsPalette.black,
     statusBar: AppColorsPalette.transparent_4_grey_3,
+    statusParameters: AppColorsPalette.black,
     switchBackActive: AppColorsPalette.green_10,
     switchBackNotActive: AppColorsPalette.white,
     switchBorderActive: AppColorsPalette.green_10,
@@ -1282,6 +1286,7 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? statsValueNeutral,
     Color? status,
     Color? statusBar,
+    Color? statusParameters,
     Color? switchBackActive,
     Color? switchBackNotActive,
     Color? switchBorderActive,
@@ -1536,6 +1541,7 @@ class AppColors extends ThemeExtension <AppColors> {
         statsValueNeutral: statsValueNeutral ?? this.statsValueNeutral,
         status: status ?? this.status,
         statusBar: statusBar ?? this.statusBar,
+        statusParameters: statusParameters ?? this.statusParameters,
         switchBackActive: switchBackActive ?? this.switchBackActive,
         switchBackNotActive: switchBackNotActive ?? this.switchBackNotActive,
         switchBorderActive: switchBorderActive ?? this.switchBorderActive,
@@ -1803,6 +1809,7 @@ class AppColors extends ThemeExtension <AppColors> {
         statsValueNeutral: Color.lerp (statsValueNeutral, other.statsValueNeutral, t) ?? statsValueNeutral,
         status: Color.lerp (status, other.status, t) ?? status,
         statusBar: Color.lerp (statusBar, other.statusBar, t) ?? statusBar,
+        statusParameters: Color.lerp (statusParameters, other.statusParameters, t) ?? statusParameters,
         switchBackActive: Color.lerp (switchBackActive, other.switchBackActive, t) ?? switchBackActive,
         switchBackNotActive: Color.lerp (switchBackNotActive, other.switchBackNotActive, t) ?? switchBackNotActive,
         switchBorderActive: Color.lerp (switchBorderActive, other.switchBorderActive, t) ?? switchBorderActive,

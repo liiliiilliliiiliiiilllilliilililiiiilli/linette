@@ -1,4 +1,4 @@
-// Home page - Body - Noise
+// Home page - Body - Background - Noise
 
 import 'dart:typed_data';
 import 'dart:math' as math;

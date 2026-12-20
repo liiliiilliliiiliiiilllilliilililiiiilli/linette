@@ -5,9 +5,9 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:linette/app/providers/connection/connection.dart';
 import 'package:linette/app/modules/colors/colors.dart';
-import '../noise/noise.dart';
-import '../water/water.dart';
-import '../waves/waves.dart';
+import 'widgets/noise/noise.dart';
+import 'widgets/water/water.dart';
+import 'widgets/waves/waves.dart';
 
 
 

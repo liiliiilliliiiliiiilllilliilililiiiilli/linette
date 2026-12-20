@@ -24,28 +24,38 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m1(num) => "${num}";
 
-  static String m2(num) =>
-      "${Intl.plural(num, one: '${num} server', other: '${num} servers')}";
+  static String m2(days, hours, minutes, seconds) =>
+      "Uptime: ${days} d ${hours} h ${minutes} min ${seconds} sec";
 
-  static String m3(num) => "Delete (${num})";
+  static String m3(hours, minutes, seconds) =>
+      "Uptime: ${hours} h ${minutes} min ${seconds} sec";
 
-  static String m4(num) => "More (${num})";
+  static String m4(minutes, seconds) => "Uptime: ${minutes} min ${seconds} sec";
 
-  static String m5(num) =>
-      "${Intl.plural(num, one: '${num} server online', other: '${num} servers online')}";
+  static String m5(seconds) => "Uptime: ${seconds} sec";
 
   static String m6(num) =>
       "${Intl.plural(num, one: '${num} server', other: '${num} servers')}";
 
   static String m7(num) => "Delete (${num})";
 
-  static String m8(num) =>
-      "${Intl.plural(num, one: '${num} subscriber', other: '${num} subscribers')}";
+  static String m8(num) => "More (${num})";
 
   static String m9(num) =>
-      "Multiple connections (${num}) will be deleted from public access.";
+      "${Intl.plural(num, one: '${num} server online', other: '${num} servers online')}";
 
   static String m10(num) =>
+      "${Intl.plural(num, one: '${num} server', other: '${num} servers')}";
+
+  static String m11(num) => "Delete (${num})";
+
+  static String m12(num) =>
+      "${Intl.plural(num, one: '${num} subscriber', other: '${num} subscribers')}";
+
+  static String m13(num) =>
+      "Multiple connections (${num}) will be deleted from public access.";
+
+  static String m14(num) =>
       "Multiple connections (${num}) will be deleted from storage.";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
@@ -232,15 +242,18 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageHomeBodyCenterTapToDisconnect": MessageLookupByLibrary.simpleMessage(
       "Tap to stop the system",
     ),
-    "pageHomeBodyTopConnected": MessageLookupByLibrary.simpleMessage(
+    "pageHomeBodyTopConnectionConnected": MessageLookupByLibrary.simpleMessage(
       "Connection is active",
     ),
-    "pageHomeBodyTopConnecting": MessageLookupByLibrary.simpleMessage(
+    "pageHomeBodyTopConnectionConnecting": MessageLookupByLibrary.simpleMessage(
       "Connecting",
     ),
-    "pageHomeBodyTopNotConnected": MessageLookupByLibrary.simpleMessage(
-      "Connection is not secure",
-    ),
+    "pageHomeBodyTopConnectionNotConnected":
+        MessageLookupByLibrary.simpleMessage("Connection is not secure"),
+    "pageHomeBodyTopParametersDays": m2,
+    "pageHomeBodyTopParametersHours": m3,
+    "pageHomeBodyTopParametersMinutes": m4,
+    "pageHomeBodyTopParametersSeconds": m5,
     "pageHomeDrawerBottom": MessageLookupByLibrary.simpleMessage(
       "Start the system on app launch",
     ),
@@ -290,7 +303,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyHint": MessageLookupByLibrary.simpleMessage(
       "Published connections become available to all platform users. Their usage is affected by regional availability, price, and connection stability.",
     ),
-    "pagePublishedBodyLiner": m2,
+    "pagePublishedBodyLiner": m6,
     "pagePublishedBodyListActionLeft": MessageLookupByLibrary.simpleMessage(
       "Select",
     ),
@@ -299,7 +312,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
       "Delete all",
     ),
-    "pagePublishedBodyListActionRightActive": m3,
+    "pagePublishedBodyListActionRightActive": m7,
     "pagePublishedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
       "Working:  ",
     ),
@@ -337,7 +350,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Return",
     ),
     "pageResultsAppBar": MessageLookupByLibrary.simpleMessage("Results"),
-    "pageResultsBodyConnectionGroupsAction": m4,
+    "pageResultsBodyConnectionGroupsAction": m8,
     "pageResultsBodyConnectionGroups_1_Connection_1_Country":
         MessageLookupByLibrary.simpleMessage("Netherlands"),
     "pageResultsBodyConnectionGroups_1_Connection_1_Parameters":
@@ -376,7 +389,7 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("@nyan_cat"),
     "pageResultsBodyConnectionGroups_2_UserSubscribers":
         MessageLookupByLibrary.simpleMessage("127 subscribers"),
-    "pageResultsBodyLiner": m5,
+    "pageResultsBodyLiner": m9,
     "pageResultsBodySearchFilterOptionsVariantDefault":
         MessageLookupByLibrary.simpleMessage("None"),
     "pageResultsBodySearchFilterOptions_1":
@@ -463,7 +476,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyHint": MessageLookupByLibrary.simpleMessage(
       "When using the platform, server connections are saved on the device in local storage. Storage can be exported and imported as a single file. Configurations can also be set up manually by entering target server details.",
     ),
-    "pageSavedBodyLiner": m6,
+    "pageSavedBodyLiner": m10,
     "pageSavedBodyListActionLeft": MessageLookupByLibrary.simpleMessage(
       "Select",
     ),
@@ -473,7 +486,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
       "Delete all",
     ),
-    "pageSavedBodyListActionRightActive": m7,
+    "pageSavedBodyListActionRightActive": m11,
     "pageSavedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
       "Working:  ",
     ),
@@ -573,7 +586,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowAccountEnteredBodyUserName": MessageLookupByLibrary.simpleMessage(
       "@nyan_cat",
     ),
-    "windowAccountEnteredBodyUserUsersNum": m8,
+    "windowAccountEnteredBodyUserUsersNum": m12,
     "windowAccountEnteredTitle": MessageLookupByLibrary.simpleMessage(
       "Account",
     ),
@@ -701,14 +714,14 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("Cancel"),
     "windowConfirmPublishedConnectionsDeleteActionRight":
         MessageLookupByLibrary.simpleMessage("Delete"),
-    "windowConfirmPublishedConnectionsDeleteBody": m9,
+    "windowConfirmPublishedConnectionsDeleteBody": m13,
     "windowConfirmPublishedConnectionsDeleteTitle":
         MessageLookupByLibrary.simpleMessage("Confirm"),
     "windowConfirmSavedConnectionsDeleteActionLeft":
         MessageLookupByLibrary.simpleMessage("Cancel"),
     "windowConfirmSavedConnectionsDeleteActionRight":
         MessageLookupByLibrary.simpleMessage("Delete"),
-    "windowConfirmSavedConnectionsDeleteBody": m10,
+    "windowConfirmSavedConnectionsDeleteBody": m14,
     "windowConfirmSavedConnectionsDeleteTitle":
         MessageLookupByLibrary.simpleMessage("Confirm"),
     "windowEnsureAccountDeleteActionLeft": MessageLookupByLibrary.simpleMessage(

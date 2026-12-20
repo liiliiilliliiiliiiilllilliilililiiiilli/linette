@@ -13,9 +13,62 @@
 	"pageWelcomeBodyBottomChangeLanguage": "更改语言",
 
 	"pageHomeAppBar": "Linette",
-	"pageHomeBodyTopNotConnected": "连接不安全",
-	"pageHomeBodyTopConnecting": "正在连接",
-	"pageHomeBodyTopConnected": "连接已激活",
+	"pageHomeBodyTopConnectionNotConnected": "连接不安全",
+	"pageHomeBodyTopConnectionConnecting": "正在连接",
+	"pageHomeBodyTopConnectionConnected": "连接已激活",
+	"pageHomeBodyTopParametersSeconds": "运行时间：{seconds}秒",
+	"@pageHomeBodyTopParametersSeconds": {
+		"placeholders": {
+			"seconds": {
+				"type": "int"
+			}
+		}
+	},
+
+	"pageHomeBodyTopParametersMinutes": "运行时间：{minutes}分{seconds}秒",
+	"@pageHomeBodyTopParametersMinutes": {
+		"placeholders": {
+			"minutes": {
+				"type": "int"
+			},
+			"seconds": {
+				"type": "int"
+			}
+		}
+	},
+
+	"pageHomeBodyTopParametersHours": "运行时间：{hours}时{minutes}分{seconds}秒",
+	"@pageHomeBodyTopParametersHours": {
+		"placeholders": {
+			"hours": {
+				"type": "int"
+			},
+			"minutes": {
+				"type": "int"
+			},
+			"seconds": {
+				"type": "int"
+			}
+		}
+	},
+
+	"pageHomeBodyTopParametersDays": "运行时间：{days}天{hours}时{minutes}分{seconds}秒",
+	"@pageHomeBodyTopParametersDays": {
+		"placeholders": {
+			"days": {
+				"type": "int"
+			},
+			"hours": {
+				"type": "int"
+			},
+			"minutes": {
+				"type": "int"
+			},
+			"seconds": {
+				"type": "int"
+			}
+		}
+	},
 	"pageHomeBodyCenterTapToConnect": "点击启动系统",
 	"pageHomeBodyCenterTapToDisconnect": "点击关闭系统",
 	"pageHomeBodyCenterGoNetherlands": "荷兰  |  tropic_rain",

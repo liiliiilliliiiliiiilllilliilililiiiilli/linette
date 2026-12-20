@@ -1,4 +1,4 @@
-// Home page - Body - Waves
+// Home page - Body - Background - Waves
 
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
