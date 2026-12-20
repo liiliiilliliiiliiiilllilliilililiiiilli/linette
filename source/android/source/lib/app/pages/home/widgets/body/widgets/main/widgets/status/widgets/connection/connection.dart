@@ -1,7 +1,6 @@
 // Home page - Body - Main - Status - Connection
 
 import 'dart:async';
-
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
@@ -93,7 +92,7 @@ class Connection extends HookConsumerWidget {
           switchOutCurve: Curves.easeIn,
           child: (isConnecting) ? (
             Row (
-              key: const ValueKey ('connecting'),
+              key: ValueKey (status),
               crossAxisAlignment: CrossAxisAlignment.center,
               mainAxisSize: MainAxisSize.min,
               children: [
@@ -124,7 +123,7 @@ class Connection extends HookConsumerWidget {
           ) : (
             Text (
               text,
-              key: ValueKey (text),
+              key: ValueKey (status),
               style: style
             )
           )

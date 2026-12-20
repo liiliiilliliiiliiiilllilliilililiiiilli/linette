@@ -1,7 +1,6 @@
 // Home page - Drawer
 
 import 'package:flutter/material.dart';
-import 'package:linette/app/modules/methods/methods.dart';
 import 'widgets/bottom/bottom.dart';
 import 'widgets/main/main.dart';
 import 'widgets/top/top.dart';
@@ -15,35 +14,20 @@ class DrawerComponent extends Drawer {
   });
 
 
-  @override build (BuildContext context) {
-
-    void onPopInvokedWithResult (bool didPop, Object? result) {
-
-      if (!didPop) {
-
-        context.methods.closeDrawer (context);
-
-      }
-
-    }
-
+  @override Widget build (BuildContext context) {
 
     return (
 
-      PopScope (
-        canPop: false,
-        onPopInvokedWithResult: onPopInvokedWithResult,
-        child: const Drawer (
-          shape: RoundedRectangleBorder (
-            borderRadius: BorderRadius.zero
-          ),
-          child: Column (
-            children: [
-              Top (),
-              Main (),
-              Bottom ()
-            ]
-          )
+      const Drawer (
+        shape: RoundedRectangleBorder (
+          borderRadius: BorderRadius.zero
+        ),
+        child: Column (
+          children: [
+            Top (),
+            Main (),
+            Bottom ()
+          ]
         )
       )
 
