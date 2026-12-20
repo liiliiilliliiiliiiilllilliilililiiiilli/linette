@@ -2,7 +2,9 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:flutter_svg/flutter_svg.dart';
+import 'package:linette/app/providers/connection/connection.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/fonts/fonts.dart';
 import 'package:linette/app/modules/icons/icons.dart';
@@ -11,14 +13,20 @@ import 'package:linette/app/hooks/periodicpulse/periodicpulse.dart';
 
 
 
-class TapHint extends HookWidget {
+class TapHint extends HookConsumerWidget {
 
   const TapHint ({
     super.key
   });
 
 
-  @override Widget build (BuildContext context) {
+  @override Widget build (BuildContext context, WidgetRef ref) {
+
+    final ConnectionStatus status = ref.watch (connectionProvider);
+
+
+    final bool isVisible = (status != ConnectionStatus.connecting);
+
 
     final AnimationController controller = useAnimationController (
       duration: const Duration (
@@ -74,40 +82,75 @@ class TapHint extends HookWidget {
     );
 
 
+    final String activeText = (status == ConnectionStatus.connected)
+      ? context.texts.pageHomeBodyCenterTapToDisconnect
+      : context.texts.pageHomeBodyCenterTapToConnect;
+
+
+    final ObjectRef <String> shownText = useRef (activeText);
+
+
+    if (isVisible) {
+
+      shownText.value = activeText;
+
+    }
+
+
+    final double opacity = isVisible
+      ? 1
+      : 0;
+
+
     return (
 
       Container (
         alignment: Alignment.center,
         height: 23,
-        child: ScaleTransition (
-          scale: scaleAnimation,
-          child: FadeTransition (
-            opacity: opacityAnimation,
-            child: Row (
-              crossAxisAlignment: CrossAxisAlignment.center,
-              mainAxisSize: MainAxisSize.min,
-              spacing: 8,
-              children: [
-                SvgPicture.asset (
-                  context.icons.hintTap,
-                  width: 17,
-                  height: 17,
-                  colorFilter: ColorFilter.mode (
-                    context.colors.tapHint,
-                    BlendMode.srcIn
-                  )
+        child: AnimatedOpacity (
+          duration: const Duration (
+            milliseconds: 300
+          ),
+          curve: Curves.easeInOut,
+          opacity: opacity,
+          child: ScaleTransition (
+            scale: scaleAnimation,
+            child: FadeTransition (
+              opacity: opacityAnimation,
+              child: AnimatedSwitcher (
+                duration: const Duration (
+                  milliseconds: 300
                 ),
-                Text (
-                  context.texts.pageHomeBodyCenterTapToConnect,
-                  style: TextStyle (
-                    fontFamily: context.fonts.archivo,
-                    fontWeight: FontWeight.w500,
-                    fontSize: 17.5,
-                    height: 1,
-                    color: context.colors.tapHint
-                  )
+                switchInCurve: Curves.easeOut,
+                switchOutCurve: Curves.easeIn,
+                child: Row (
+                  key: ValueKey (shownText.value),
+                  crossAxisAlignment: CrossAxisAlignment.center,
+                  mainAxisSize: MainAxisSize.min,
+                  spacing: 8,
+                  children: [
+                    SvgPicture.asset (
+                      context.icons.hintTap,
+                      width: 17,
+                      height: 17,
+                      colorFilter: ColorFilter.mode (
+                        context.colors.tapHint,
+                        BlendMode.srcIn
+                      )
+                    ),
+                    Text (
+                      shownText.value,
+                      style: TextStyle (
+                        fontFamily: context.fonts.archivo,
+                        fontWeight: FontWeight.w500,
+                        fontSize: 17.5,
+                        height: 1,
+                        color: context.colors.tapHint
+                      )
+                    )
+                  ]
                 )
-              ]
+              )
             )
           )
         )

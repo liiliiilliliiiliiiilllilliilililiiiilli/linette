@@ -13,7 +13,9 @@
 	"pageWelcomeBodyBottomChangeLanguage": "Изменить язык",
 
 	"pageHomeAppBar": "Linette",
-	"pageHomeBodyTop": "Соединение не защищено",
+	"pageHomeBodyTopNotConnected": "Соединение не защищено",
+	"pageHomeBodyTopConnecting": "Подключение",
+	"pageHomeBodyTopConnected": "Подключение активно",
 	"pageHomeBodyCenterTapToConnect": "Нажмите для запуска системы",
 	"pageHomeBodyCenterTapToDisconnect": "Нажмите для отключения системы",
 	"pageHomeBodyCenterGoNetherlands": "Нидерланды  |  tropic_rain",

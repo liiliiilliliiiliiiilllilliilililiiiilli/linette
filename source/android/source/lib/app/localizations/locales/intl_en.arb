@@ -13,7 +13,9 @@
 	"pageWelcomeBodyBottomChangeLanguage": "Change language",
 
 	"pageHomeAppBar": "Linette",
-	"pageHomeBodyTop": "Connection is not secured",
+	"pageHomeBodyTopNotConnected": "Connection is not secure",
+	"pageHomeBodyTopConnecting": "Connecting",
+	"pageHomeBodyTopConnected": "Connection is active",
 	"pageHomeBodyCenterTapToConnect": "Tap to start the system",
 	"pageHomeBodyCenterTapToDisconnect": "Tap to stop the system",
 	"pageHomeBodyCenterGoNetherlands": "Netherlands  |  tropic_rain",

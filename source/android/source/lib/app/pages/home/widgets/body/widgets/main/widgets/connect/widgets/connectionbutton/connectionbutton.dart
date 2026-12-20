@@ -1,5 +1,6 @@
 // Home page - Body - Main - Connect - Connection button
 
+import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
@@ -21,12 +22,84 @@ class ConnectionButton extends HookConsumerWidget {
 
   @override Widget build (BuildContext context, WidgetRef ref) {
 
+    final ConnectionStatus status = ref.watch (connectionProvider);
+
     final ConnectionNotifier connectionNotifier = ref.read (connectionProvider.notifier);
 
     final GlobalKey anchorKey = ref.read (connectionAnchorKeyProvider);
 
 
     final ValueNotifier <bool> isPressed = useState (false);
+
+
+    final bool isConnecting = (status == ConnectionStatus.connecting);
+
+
+    const Duration wavePeriod = Duration (milliseconds: 1010);  // Ритм волн: 1 / (speed * count) = 1 / (0.33 * 3)
+    const int minBlinks = 1;  // Минимум полных миганий
+    const double maxDarkness = 0.5;  // Насколько темнеет кнопка на пике
+
+
+    final AnimationController blinkController = useAnimationController (
+      duration: wavePeriod,
+      initialValue: 0
+    );
+
+
+    final ObjectRef <int> completedBlinks = useRef (0);
+
+
+    useEffect (() {
+
+      void onBlinkStatus (AnimationStatus state) {
+
+        if (state != AnimationStatus.completed) {
+
+          return;
+
+        }
+
+
+        completedBlinks.value++;
+
+
+        if (isConnecting || (completedBlinks.value < minBlinks)) {
+
+          blinkController.forward (
+            from: 0
+          );
+
+        }
+
+      }
+
+
+      blinkController.addStatusListener (onBlinkStatus);
+
+
+      if (isConnecting) {
+
+        completedBlinks.value = 0;
+
+
+        if (!blinkController.isAnimating) {
+
+          blinkController.forward (
+            from: 0
+          );
+
+        }
+
+      }
+
+
+      return () {
+
+        blinkController.removeStatusListener (onBlinkStatus);
+
+      };
+
+    }, [isConnecting, blinkController]);
 
 
     void onPress () {
@@ -126,6 +199,26 @@ class ConnectionButton extends HookConsumerWidget {
                                   )
                                 )
                               )
+                            )
+                          )
+                        ),
+                        Positioned.fill (
+                          child: IgnorePointer (
+                            child: AnimatedBuilder (
+                              animation: blinkController,
+                              builder: (BuildContext context, Widget? child) {
+                                final double darkness = (math.sin (math.pi * blinkController.value) * maxDarkness);
+                                return (
+                                  DecoratedBox (
+                                    decoration: BoxDecoration (
+                                      shape: BoxShape.circle,
+                                      color: context.colors.buttonConnectOverlay.withValues (
+                                        alpha: darkness
+                                      )
+                                    )
+                                  )
+                                );
+                              }
                             )
                           )
                         )

@@ -212,7 +212,11 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageHomeBodyCenterTapToDisconnect": MessageLookupByLibrary.simpleMessage(
       "点击关闭系统",
     ),
-    "pageHomeBodyTop": MessageLookupByLibrary.simpleMessage("连接未受保护"),
+    "pageHomeBodyTopConnected": MessageLookupByLibrary.simpleMessage("连接已激活"),
+    "pageHomeBodyTopConnecting": MessageLookupByLibrary.simpleMessage("正在连接"),
+    "pageHomeBodyTopNotConnected": MessageLookupByLibrary.simpleMessage(
+      "连接不安全",
+    ),
     "pageHomeDrawerBottom": MessageLookupByLibrary.simpleMessage("应用启动时启动系统"),
     "pageHomeDrawerCenterAccount": MessageLookupByLibrary.simpleMessage("账户"),
     "pageHomeDrawerCenterArsenal": MessageLookupByLibrary.simpleMessage("武器库"),

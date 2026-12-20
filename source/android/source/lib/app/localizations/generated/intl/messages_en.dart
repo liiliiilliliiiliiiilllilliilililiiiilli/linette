@@ -232,8 +232,14 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageHomeBodyCenterTapToDisconnect": MessageLookupByLibrary.simpleMessage(
       "Tap to stop the system",
     ),
-    "pageHomeBodyTop": MessageLookupByLibrary.simpleMessage(
-      "Connection is not secured",
+    "pageHomeBodyTopConnected": MessageLookupByLibrary.simpleMessage(
+      "Connection is active",
+    ),
+    "pageHomeBodyTopConnecting": MessageLookupByLibrary.simpleMessage(
+      "Connecting",
+    ),
+    "pageHomeBodyTopNotConnected": MessageLookupByLibrary.simpleMessage(
+      "Connection is not secure",
     ),
     "pageHomeDrawerBottom": MessageLookupByLibrary.simpleMessage(
       "Start the system on app launch",

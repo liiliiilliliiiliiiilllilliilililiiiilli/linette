@@ -234,7 +234,13 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageHomeBodyCenterTapToDisconnect": MessageLookupByLibrary.simpleMessage(
       "Нажмите для отключения системы",
     ),
-    "pageHomeBodyTop": MessageLookupByLibrary.simpleMessage(
+    "pageHomeBodyTopConnected": MessageLookupByLibrary.simpleMessage(
+      "Подключение активно",
+    ),
+    "pageHomeBodyTopConnecting": MessageLookupByLibrary.simpleMessage(
+      "Подключение",
+    ),
+    "pageHomeBodyTopNotConnected": MessageLookupByLibrary.simpleMessage(
       "Соединение не защищено",
     ),
     "pageHomeDrawerBottom": MessageLookupByLibrary.simpleMessage(

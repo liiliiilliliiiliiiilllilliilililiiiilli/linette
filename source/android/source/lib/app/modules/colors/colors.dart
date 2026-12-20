@@ -163,6 +163,7 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color buttonConnectBack;
   final Color buttonConnectBorder;
   final Color buttonConnectIcon;
+  final Color buttonConnectOverlay;
   final Color buttonConnectShadow;
   final Color buttonIconInside;
   final Color buttonIconOutside;
@@ -414,6 +415,7 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.buttonConnectBack,
     required this.buttonConnectBorder,
     required this.buttonConnectIcon,
+    required this.buttonConnectOverlay,
     required this.buttonConnectShadow,
     required this.buttonIconInside,
     required this.buttonIconOutside,
@@ -666,6 +668,7 @@ class AppColors extends ThemeExtension <AppColors> {
     buttonConnectBack: AppColorsPalette.green_10,
     buttonConnectBorder: AppColorsPalette.black,
     buttonConnectIcon: AppColorsPalette.grey_1,
+    buttonConnectOverlay: AppColorsPalette.black,
     buttonConnectShadow: AppColorsPalette.transparent_3_grey_1,
     buttonIconInside: AppColorsPalette.black,
     buttonIconOutside: AppColorsPalette.green_10,
@@ -917,6 +920,7 @@ class AppColors extends ThemeExtension <AppColors> {
     buttonConnectBack: AppColorsPalette.green_10,
     buttonConnectBorder: AppColorsPalette.black,
     buttonConnectIcon: AppColorsPalette.grey_1,
+    buttonConnectOverlay: AppColorsPalette.grey,
     buttonConnectShadow: AppColorsPalette.transparent_3_grey_1,
     buttonIconInside: AppColorsPalette.cream,
     buttonIconOutside: AppColorsPalette.black,
@@ -1169,6 +1173,7 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? buttonConnectBack,
     Color? buttonConnectBorder,
     Color? buttonConnectIcon,
+    Color? buttonConnectOverlay,
     Color? buttonConnectShadow,
     Color? buttonIconInside,
     Color? buttonIconOutside,
@@ -1422,6 +1427,7 @@ class AppColors extends ThemeExtension <AppColors> {
         buttonConnectBack: buttonConnectBack ?? this.buttonConnectBack,
         buttonConnectBorder: buttonConnectBorder ?? this.buttonConnectBorder,
         buttonConnectIcon: buttonConnectIcon ?? this.buttonConnectIcon,
+        buttonConnectOverlay: buttonConnectOverlay ?? this.buttonConnectOverlay,
         buttonConnectShadow: buttonConnectShadow ?? this.buttonConnectShadow,
         buttonIconInside: buttonIconInside ?? this.buttonIconInside,
         buttonIconOutside: buttonIconOutside ?? this.buttonIconOutside,
@@ -1688,6 +1694,7 @@ class AppColors extends ThemeExtension <AppColors> {
         buttonConnectBack: Color.lerp (buttonConnectBack, other.buttonConnectBack, t) ?? buttonConnectBack,
         buttonConnectBorder: Color.lerp (buttonConnectBorder, other.buttonConnectBorder, t) ?? buttonConnectBorder,
         buttonConnectIcon: Color.lerp (buttonConnectIcon, other.buttonConnectIcon, t) ?? buttonConnectIcon,
+        buttonConnectOverlay: Color.lerp (buttonConnectOverlay, other.buttonConnectOverlay, t) ?? buttonConnectOverlay,
         buttonConnectShadow: Color.lerp (buttonConnectShadow, other.buttonConnectShadow, t) ?? buttonConnectShadow,
         buttonIconInside: Color.lerp (buttonIconInside, other.buttonIconInside, t) ?? buttonIconInside,
         buttonIconOutside: Color.lerp (buttonIconOutside, other.buttonIconOutside, t) ?? buttonIconOutside,

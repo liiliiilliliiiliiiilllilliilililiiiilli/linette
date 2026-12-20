@@ -145,11 +145,31 @@ class Texts {
     return Intl.message('Linette', name: 'pageHomeAppBar', desc: '', args: []);
   }
 
-  /// `Connection is not secured`
-  String get pageHomeBodyTop {
+  /// `Connection is not secure`
+  String get pageHomeBodyTopNotConnected {
     return Intl.message(
-      'Connection is not secured',
-      name: 'pageHomeBodyTop',
+      'Connection is not secure',
+      name: 'pageHomeBodyTopNotConnected',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Connecting`
+  String get pageHomeBodyTopConnecting {
+    return Intl.message(
+      'Connecting',
+      name: 'pageHomeBodyTopConnecting',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Connection is active`
+  String get pageHomeBodyTopConnected {
+    return Intl.message(
+      'Connection is active',
+      name: 'pageHomeBodyTopConnected',
       desc: '',
       args: [],
     );

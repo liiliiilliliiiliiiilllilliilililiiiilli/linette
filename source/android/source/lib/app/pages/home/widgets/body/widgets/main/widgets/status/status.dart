@@ -1,33 +1,131 @@
 // Home page - Body - Main - Status
 
+import 'dart:async';
 import 'package:flutter/material.dart';
+import 'package:flutter_hooks/flutter_hooks.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:linette/app/providers/connection/connection.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/fonts/fonts.dart';
 import 'package:linette/app/modules/texts/texts.dart';
 
 
 
-class Status extends StatelessWidget {
+class Status extends HookConsumerWidget {
 
   const Status ({
     super.key
   });
 
 
-  @override Widget build (BuildContext context) {
+  @override Widget build (BuildContext context, WidgetRef ref) {
+
+    final ConnectionStatus status = ref.watch (connectionProvider);
+
+
+    final bool isConnecting = (status == ConnectionStatus.connecting);
+
+
+    const Duration switchDuration = Duration (milliseconds: 300);
+    const Duration stepDuration = Duration (milliseconds: 350);  // Шаг появления одной точки
+    const Duration dotDuration = Duration (milliseconds: 250);  // Плавность сдвига и раскрытия точки
+
+    const int dotCount = 3;
+
+
+    final ValueNotifier <int> step = useState (0);
+
+
+    useEffect (() {
+
+      if (!isConnecting) {
+
+        step.value = 0;
+
+        return null;
+
+      }
+
+
+      final Timer timer = Timer.periodic (stepDuration, (_) {
+
+        step.value = ((step.value + 1) % (dotCount + 1));
+
+      });
+
+
+      return timer.cancel;
+
+    }, [isConnecting]);
+
+
+    final String text = switch (status) {
+
+      ConnectionStatus.disconnected => context.texts.pageHomeBodyTopNotConnected,
+      ConnectionStatus.connecting => context.texts.pageHomeBodyTopConnecting,
+      ConnectionStatus.connected => context.texts.pageHomeBodyTopConnected
+
+    };
+
+
+    final TextStyle style = TextStyle (
+      fontFamily: context.fonts.archivo,
+      fontWeight: FontWeight.w600,
+      fontSize: 26,
+      color: context.colors.status
+    );
+
+
+    final int visibleDots = (step.value == dotCount)
+      ? 0
+      : (step.value + 1);
+
 
     return (
 
       Container (
         alignment: Alignment.center,
         height: 40,
-        child: Text (
-          context.texts.pageHomeBodyTop,
-          style: TextStyle (
-            fontFamily: context.fonts.archivo,
-            fontWeight: FontWeight.w600,
-            fontSize: 26,
-            color: context.colors.status
+        child: AnimatedSwitcher (
+          duration: switchDuration,
+          switchInCurve: Curves.easeOut,
+          switchOutCurve: Curves.easeIn,
+          child: isConnecting ? (
+            Row (
+              key: const ValueKey ('connecting'),
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.center,
+              children: [
+                Text (
+                  text,
+                  style: style
+                ),
+                for (int index = 0; index < dotCount; index++) (
+                  AnimatedSize (
+                    duration: dotDuration,
+                    curve: Curves.easeInOut,
+                    alignment: Alignment.centerLeft,
+                    child: (index < visibleDots) ? (
+                      Transform.translate (
+                        offset: const Offset (0, 3),
+                        child: Text (
+                          '.',
+                          style: style
+                        )
+                      )
+                    ) : (
+                      const SizedBox.shrink ()
+                    )
+                  )
+                )
+              ]
+            )
+          ) : (
+            Text (
+              text,
+              key: ValueKey (text),
+              style: style
+            )
           )
         )
       )

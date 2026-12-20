@@ -13,7 +13,9 @@
 	"pageWelcomeBodyBottomChangeLanguage": "更改语言",
 
 	"pageHomeAppBar": "Linette",
-	"pageHomeBodyTop": "连接未受保护",
+	"pageHomeBodyTopNotConnected": "连接不安全",
+	"pageHomeBodyTopConnecting": "正在连接",
+	"pageHomeBodyTopConnected": "连接已激活",
 	"pageHomeBodyCenterTapToConnect": "点击启动系统",
 	"pageHomeBodyCenterTapToDisconnect": "点击关闭系统",
 	"pageHomeBodyCenterGoNetherlands": "荷兰  |  tropic_rain",
