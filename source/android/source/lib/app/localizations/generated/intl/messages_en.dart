@@ -250,10 +250,13 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pageHomeBodyTopConnectionNotConnected":
         MessageLookupByLibrary.simpleMessage("Connection is not secure"),
-    "pageHomeBodyTopParametersDays": m2,
-    "pageHomeBodyTopParametersHours": m3,
-    "pageHomeBodyTopParametersMinutes": m4,
-    "pageHomeBodyTopParametersSeconds": m5,
+    "pageHomeBodyTopParametersIpAddress": MessageLookupByLibrary.simpleMessage(
+      "IP: 88.37.127.17",
+    ),
+    "pageHomeBodyTopParametersTimerDays": m2,
+    "pageHomeBodyTopParametersTimerHours": m3,
+    "pageHomeBodyTopParametersTimerMinutes": m4,
+    "pageHomeBodyTopParametersTimerSeconds": m5,
     "pageHomeDrawerBottom": MessageLookupByLibrary.simpleMessage(
       "Start the system on app launch",
     ),

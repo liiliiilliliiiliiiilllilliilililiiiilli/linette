@@ -4,10 +4,9 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
-import 'package:linette/app/modules/fonts/fonts.dart';
 import 'package:linette/app/providers/connection/connection.dart';
-import 'package:linette/app/modules/colors/colors.dart';
-import 'package:linette/app/modules/texts/texts.dart';
+import 'widgets/ipaddress/ipaddress.dart';
+import 'widgets/timer/timer.dart';
 
 
 
@@ -23,102 +22,157 @@ class Parameters extends HookConsumerWidget {
     final ConnectionStatus status = ref.watch (connectionProvider);
 
 
+    final ValueNotifier <int> index = useState (0);
+
+
+    final ObjectRef <Timer?> dwellTimer = useRef (null);
+
+    final ObjectRef <bool> active = useRef (false);
+
+
+    const Duration fadeDuration = Duration (milliseconds: 300);  // Плавность переходов
+    const Duration dwellDuration = Duration (milliseconds: 5000);  // Длительность остановки
+
+
     final bool isConnected = (status == ConnectionStatus.connected);
 
 
-    final ValueNotifier <int> seconds = useState (0);
+    final AnimationController fade = useAnimationController (
+      duration: fadeDuration,
+      initialValue: 1
+    );
 
 
-    // Секундомер:
+    void startDwell () {
 
-    useEffect (() {
+      dwellTimer.value?.cancel ();
 
-      if (!isConnected) {
+      dwellTimer.value = Timer (dwellDuration, () {
 
-        final Timer resetTimer = Timer (const Duration (milliseconds: 250), () {  // Задержка должна совпадать с animated opacity в status
+        fade.reverse ();
 
-          seconds.value = 0;
+      });
 
-        });
+    }
 
 
-        return () {
+    useOnAppLifecycleStateChange ((AppLifecycleState? previous, AppLifecycleState current) {
 
-          resetTimer.cancel ();
+      if (!active.value) {
 
-        };
+        return;
 
       }
 
 
-      seconds.value = 0;
+      if (current == AppLifecycleState.resumed) {
+
+        fade.stop ();
+
+        fade.value = 1;
+
+        startDwell ();
+
+      }
+
+      else {
+
+        dwellTimer.value?.cancel ();
+
+        fade.stop ();
+
+      }
+
+    });
 
 
-      final Timer timer = Timer.periodic (const Duration (seconds: 1), (_) {
+    useEffect (() {
 
-        seconds.value++;
+      active.value = isConnected;
 
-      });
+
+      if (!isConnected) {
+
+        dwellTimer.value?.cancel ();
+
+        fade.stop ();
+
+        fade.value = 1;
+
+
+        return null;
+
+      }
+
+
+      index.value = 0;
+
+
+      void onStatus (AnimationStatus state) {
+
+        if (state == AnimationStatus.dismissed) {
+
+          index.value = ((index.value + 1) % 2);
+
+          fade.forward ();
+
+        }
+
+        else if (state == AnimationStatus.completed) {
+
+          startDwell ();
+
+        }
+
+      }
+
+
+      fade.addStatusListener (onStatus);
+
+      fade.value = 1;
+
+      startDwell ();
 
 
       return () {
 
-        timer.cancel ();
+        dwellTimer.value?.cancel ();
+
+        fade.removeStatusListener (onStatus);
 
       };
 
     }, [isConnected]);
 
 
-    // Форматирование длительности:
-
-    final int totalSeconds = seconds.value;
-
-    final int days = (totalSeconds ~/ 86400);
-    final int hours = ((totalSeconds % 86400) ~/ 3600);
-    final int minutes = ((totalSeconds % 3600) ~/ 60);
-    final int secs = (totalSeconds % 60);
-
-
-    final String text;
-
-
-    if (days > 0) {
-
-      text = context.texts.pageHomeBodyTopParametersDays (days, hours, minutes, secs);
-
-    }
-
-    else if (hours > 0) {
-
-      text = context.texts.pageHomeBodyTopParametersHours (hours, minutes, secs);
-
-    }
-
-    else if (minutes > 0) {
-
-      text = context.texts.pageHomeBodyTopParametersMinutes (minutes, secs);
-
-    }
-
-    else {
-
-      text = context.texts.pageHomeBodyTopParametersSeconds (secs);
-
-    }
-
-
     return (
 
-      Text (
-        text,
-        style: TextStyle (
-          fontFamily: context.fonts.archivo,
-          fontWeight: FontWeight.w600,
-          fontSize: 18,
-          height: 1,
-          color: context.colors.statusParameters
-        )
+      AnimatedBuilder (
+        animation: fade,
+        builder: (BuildContext context, Widget? child) {
+          final double value = fade.value;
+          final double timerOpacity = (index.value == 0)
+            ? value
+            : 0;
+          final double addressOpacity = (index.value == 1)
+            ? value
+            : 0;
+          return (
+            Stack (
+              alignment: Alignment.center,
+              children: [
+                Opacity (
+                  opacity: timerOpacity,
+                  child: const TimerComponent ()
+                ),
+                Opacity (
+                  opacity: addressOpacity,
+                  child: const IpAddress ()
+                )
+              ]
+            )
+          );
+        }
       )
 
     );

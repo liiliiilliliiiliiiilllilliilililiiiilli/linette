@@ -230,10 +230,13 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pageHomeBodyTopConnectionNotConnected":
         MessageLookupByLibrary.simpleMessage("连接不安全"),
-    "pageHomeBodyTopParametersDays": m2,
-    "pageHomeBodyTopParametersHours": m3,
-    "pageHomeBodyTopParametersMinutes": m4,
-    "pageHomeBodyTopParametersSeconds": m5,
+    "pageHomeBodyTopParametersIpAddress": MessageLookupByLibrary.simpleMessage(
+      "IP：88.37.127.17",
+    ),
+    "pageHomeBodyTopParametersTimerDays": m2,
+    "pageHomeBodyTopParametersTimerHours": m3,
+    "pageHomeBodyTopParametersTimerMinutes": m4,
+    "pageHomeBodyTopParametersTimerSeconds": m5,
     "pageHomeDrawerBottom": MessageLookupByLibrary.simpleMessage("应用启动时启动系统"),
     "pageHomeDrawerCenterAccount": MessageLookupByLibrary.simpleMessage("账户"),
     "pageHomeDrawerCenterArsenal": MessageLookupByLibrary.simpleMessage("武器库"),

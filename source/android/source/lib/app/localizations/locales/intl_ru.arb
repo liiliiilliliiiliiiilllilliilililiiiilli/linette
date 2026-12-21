@@ -16,8 +16,8 @@
 	"pageHomeBodyTopConnectionNotConnected": "Соединение не защищено",
 	"pageHomeBodyTopConnectionConnecting": "Подключение",
 	"pageHomeBodyTopConnectionConnected": "Подключение активно",
-	"pageHomeBodyTopParametersSeconds": "Время работы: {seconds} сек",
-	"@pageHomeBodyTopParametersSeconds": {
+	"pageHomeBodyTopParametersTimerSeconds": "Время работы: {seconds} сек",
+	"@pageHomeBodyTopParametersTimerSeconds": {
 		"placeholders": {
 			"seconds": {
 				"type": "int"
@@ -25,8 +25,8 @@
 		}
 	},
 
-	"pageHomeBodyTopParametersMinutes": "Время работы: {minutes} мин {seconds} сек",
-	"@pageHomeBodyTopParametersMinutes": {
+	"pageHomeBodyTopParametersTimerMinutes": "Время работы: {minutes} мин {seconds} сек",
+	"@pageHomeBodyTopParametersTimerMinutes": {
 		"placeholders": {
 			"minutes": {
 				"type": "int"
@@ -37,8 +37,8 @@
 		}
 	},
 
-	"pageHomeBodyTopParametersHours": "Время работы: {hours} ч {minutes} мин {seconds} сек",
-	"@pageHomeBodyTopParametersHours": {
+	"pageHomeBodyTopParametersTimerHours": "Время работы: {hours} ч {minutes} мин {seconds} сек",
+	"@pageHomeBodyTopParametersTimerHours": {
 		"placeholders": {
 			"hours": {
 				"type": "int"
@@ -52,8 +52,8 @@
 		}
 	},
 
-	"pageHomeBodyTopParametersDays": "Время работы: {days} дн {hours} ч {minutes} мин {seconds} сек",
-	"@pageHomeBodyTopParametersDays": {
+	"pageHomeBodyTopParametersTimerDays": "Время работы: {days} дн {hours} ч {minutes} мин {seconds} сек",
+	"@pageHomeBodyTopParametersTimerDays": {
 		"placeholders": {
 			"days": {
 				"type": "int"
@@ -69,6 +69,7 @@
 			}
 		}
 	},
+	"pageHomeBodyTopParametersIpAddress": "IP: 88.37.127.17",
 	"pageHomeBodyCenterTapToConnect": "Нажмите для запуска системы",
 	"pageHomeBodyCenterTapToDisconnect": "Нажмите для отключения системы",
 	"pageHomeBodyCenterGoNetherlands": "Нидерланды  |  tropic_rain",

@@ -176,37 +176,41 @@ class Texts {
   }
 
   /// `Uptime: {seconds} sec`
-  String pageHomeBodyTopParametersSeconds(int seconds) {
+  String pageHomeBodyTopParametersTimerSeconds(int seconds) {
     return Intl.message(
       'Uptime: $seconds sec',
-      name: 'pageHomeBodyTopParametersSeconds',
+      name: 'pageHomeBodyTopParametersTimerSeconds',
       desc: '',
       args: [seconds],
     );
   }
 
   /// `Uptime: {minutes} min {seconds} sec`
-  String pageHomeBodyTopParametersMinutes(int minutes, int seconds) {
+  String pageHomeBodyTopParametersTimerMinutes(int minutes, int seconds) {
     return Intl.message(
       'Uptime: $minutes min $seconds sec',
-      name: 'pageHomeBodyTopParametersMinutes',
+      name: 'pageHomeBodyTopParametersTimerMinutes',
       desc: '',
       args: [minutes, seconds],
     );
   }
 
   /// `Uptime: {hours} h {minutes} min {seconds} sec`
-  String pageHomeBodyTopParametersHours(int hours, int minutes, int seconds) {
+  String pageHomeBodyTopParametersTimerHours(
+    int hours,
+    int minutes,
+    int seconds,
+  ) {
     return Intl.message(
       'Uptime: $hours h $minutes min $seconds sec',
-      name: 'pageHomeBodyTopParametersHours',
+      name: 'pageHomeBodyTopParametersTimerHours',
       desc: '',
       args: [hours, minutes, seconds],
     );
   }
 
   /// `Uptime: {days} d {hours} h {minutes} min {seconds} sec`
-  String pageHomeBodyTopParametersDays(
+  String pageHomeBodyTopParametersTimerDays(
     int days,
     int hours,
     int minutes,
@@ -214,9 +218,19 @@ class Texts {
   ) {
     return Intl.message(
       'Uptime: $days d $hours h $minutes min $seconds sec',
-      name: 'pageHomeBodyTopParametersDays',
+      name: 'pageHomeBodyTopParametersTimerDays',
       desc: '',
       args: [days, hours, minutes, seconds],
+    );
+  }
+
+  /// `IP: 88.37.127.17`
+  String get pageHomeBodyTopParametersIpAddress {
+    return Intl.message(
+      'IP: 88.37.127.17',
+      name: 'pageHomeBodyTopParametersIpAddress',
+      desc: '',
+      args: [],
     );
   }
 

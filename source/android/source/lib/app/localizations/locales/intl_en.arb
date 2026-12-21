@@ -16,8 +16,8 @@
 	"pageHomeBodyTopConnectionNotConnected": "Connection is not secure",
 	"pageHomeBodyTopConnectionConnecting": "Connecting",
 	"pageHomeBodyTopConnectionConnected": "Connection is active",
-	"pageHomeBodyTopParametersSeconds": "Uptime: {seconds} sec",
-	"@pageHomeBodyTopParametersSeconds": {
+	"pageHomeBodyTopParametersTimerSeconds": "Uptime: {seconds} sec",
+	"@pageHomeBodyTopParametersTimerSeconds": {
 		"placeholders": {
 			"seconds": {
 				"type": "int"
@@ -25,8 +25,8 @@
 		}
 	},
 
-	"pageHomeBodyTopParametersMinutes": "Uptime: {minutes} min {seconds} sec",
-	"@pageHomeBodyTopParametersMinutes": {
+	"pageHomeBodyTopParametersTimerMinutes": "Uptime: {minutes} min {seconds} sec",
+	"@pageHomeBodyTopParametersTimerMinutes": {
 		"placeholders": {
 			"minutes": {
 				"type": "int"
@@ -37,8 +37,8 @@
 		}
 	},
 
-	"pageHomeBodyTopParametersHours": "Uptime: {hours} h {minutes} min {seconds} sec",
-	"@pageHomeBodyTopParametersHours": {
+	"pageHomeBodyTopParametersTimerHours": "Uptime: {hours} h {minutes} min {seconds} sec",
+	"@pageHomeBodyTopParametersTimerHours": {
 		"placeholders": {
 			"hours": {
 				"type": "int"
@@ -52,8 +52,8 @@
 		}
 	},
 
-	"pageHomeBodyTopParametersDays": "Uptime: {days} d {hours} h {minutes} min {seconds} sec",
-	"@pageHomeBodyTopParametersDays": {
+	"pageHomeBodyTopParametersTimerDays": "Uptime: {days} d {hours} h {minutes} min {seconds} sec",
+	"@pageHomeBodyTopParametersTimerDays": {
 		"placeholders": {
 			"days": {
 				"type": "int"
@@ -69,6 +69,7 @@
 			}
 		}
 	},
+	"pageHomeBodyTopParametersIpAddress": "IP: 88.37.127.17",
 	"pageHomeBodyCenterTapToConnect": "Tap to start the system",
 	"pageHomeBodyCenterTapToDisconnect": "Tap to stop the system",
 	"pageHomeBodyCenterGoNetherlands": "Netherlands  |  tropic_rain",

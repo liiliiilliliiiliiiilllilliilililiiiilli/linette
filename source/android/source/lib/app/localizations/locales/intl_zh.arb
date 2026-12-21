@@ -16,8 +16,8 @@
 	"pageHomeBodyTopConnectionNotConnected": "连接不安全",
 	"pageHomeBodyTopConnectionConnecting": "正在连接",
 	"pageHomeBodyTopConnectionConnected": "连接已激活",
-	"pageHomeBodyTopParametersSeconds": "运行时间：{seconds}秒",
-	"@pageHomeBodyTopParametersSeconds": {
+	"pageHomeBodyTopParametersTimerSeconds": "运行时间：{seconds}秒",
+	"@pageHomeBodyTopParametersTimerSeconds": {
 		"placeholders": {
 			"seconds": {
 				"type": "int"
@@ -25,8 +25,8 @@
 		}
 	},
 
-	"pageHomeBodyTopParametersMinutes": "运行时间：{minutes}分{seconds}秒",
-	"@pageHomeBodyTopParametersMinutes": {
+	"pageHomeBodyTopParametersTimerMinutes": "运行时间：{minutes}分{seconds}秒",
+	"@pageHomeBodyTopParametersTimerMinutes": {
 		"placeholders": {
 			"minutes": {
 				"type": "int"
@@ -37,8 +37,8 @@
 		}
 	},
 
-	"pageHomeBodyTopParametersHours": "运行时间：{hours}时{minutes}分{seconds}秒",
-	"@pageHomeBodyTopParametersHours": {
+	"pageHomeBodyTopParametersTimerHours": "运行时间：{hours}时{minutes}分{seconds}秒",
+	"@pageHomeBodyTopParametersTimerHours": {
 		"placeholders": {
 			"hours": {
 				"type": "int"
@@ -52,8 +52,8 @@
 		}
 	},
 
-	"pageHomeBodyTopParametersDays": "运行时间：{days}天{hours}时{minutes}分{seconds}秒",
-	"@pageHomeBodyTopParametersDays": {
+	"pageHomeBodyTopParametersTimerDays": "运行时间：{days}天{hours}时{minutes}分{seconds}秒",
+	"@pageHomeBodyTopParametersTimerDays": {
 		"placeholders": {
 			"days": {
 				"type": "int"
@@ -69,6 +69,7 @@
 			}
 		}
 	},
+	"pageHomeBodyTopParametersIpAddress": "IP：88.37.127.17",
 	"pageHomeBodyCenterTapToConnect": "点击启动系统",
 	"pageHomeBodyCenterTapToDisconnect": "点击关闭系统",
 	"pageHomeBodyCenterGoNetherlands": "荷兰  |  tropic_rain",
