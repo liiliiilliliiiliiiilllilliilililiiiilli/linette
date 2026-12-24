@@ -158,18 +158,21 @@ class Parameters extends HookConsumerWidget {
             ? value
             : 0;
           return (
-            Stack (
-              alignment: Alignment.center,
-              children: [
-                Opacity (
-                  opacity: timerOpacity,
-                  child: const TimerComponent ()
-                ),
-                Opacity (
-                  opacity: addressOpacity,
-                  child: const IpAddress ()
-                )
-              ]
+            FittedBox (
+              fit: BoxFit.scaleDown,
+              child: Stack (
+                alignment: Alignment.center,
+                children: [
+                  Opacity (
+                    opacity: timerOpacity,
+                    child: const TimerComponent ()
+                  ),
+                  Opacity (
+                    opacity: addressOpacity,
+                    child: const IpAddress ()
+                  )
+                ]
+              )
             )
           );
         }

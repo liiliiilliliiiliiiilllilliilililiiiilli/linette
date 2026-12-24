@@ -130,7 +130,7 @@ class Bottom extends HookConsumerWidget {
               height: 80,
               padding: const EdgeInsets.symmetric (
                 horizontal: 25,
-                vertical: 16
+                vertical: 8
               ),
               decoration: BoxDecoration (
                 border: Border (
@@ -150,29 +150,41 @@ class Bottom extends HookConsumerWidget {
                   ),
                   transform: Matrix4.translationValues (0, translationYValue, 0),
                   child: Center (
-                    child: Text.rich (
-                      maxLines: 2,
-                      TextSpan (
-                        style: TextStyle (
-                          fontFamily: context.fonts.archivo,
-                          fontWeight: FontWeight.w400,
-                          fontSize: 15.75
-                        ),
-                        children: [
-                          TextSpan (
-                            text: context.texts.pageHomeBodyBottomBar_1,
-                            style: TextStyle (
-                              color: colorText_1
-                            )
-                          ),
-                          TextSpan (
-                            text: context.texts.pageHomeBodyBottomBar_2,
-                            style: TextStyle (
-                              color: context.colors.bottomBarText
+                    child: LayoutBuilder (
+                      builder: (BuildContext context, BoxConstraints constraints) {
+                        return (
+                          FittedBox (
+                            fit: BoxFit.scaleDown,
+                            child: SizedBox (
+                              width: constraints.maxWidth,
+                              child: Text.rich (
+                                maxLines: 2,
+                                TextSpan (
+                                  style: TextStyle (
+                                    fontFamily: context.fonts.archivo,
+                                    fontWeight: FontWeight.w400,
+                                    fontSize: 15.75
+                                  ),
+                                  children: [
+                                    TextSpan (
+                                      text: context.texts.pageHomeBodyBottomBar_1,
+                                      style: TextStyle (
+                                        color: colorText_1
+                                      )
+                                    ),
+                                    TextSpan (
+                                      text: context.texts.pageHomeBodyBottomBar_2,
+                                      style: TextStyle (
+                                        color: context.colors.bottomBarText
+                                      )
+                                    )
+                                  ]
+                                )
+                              )
                             )
                           )
-                        ]
-                      )
+                        );
+                      }
                     )
                   )
                 )

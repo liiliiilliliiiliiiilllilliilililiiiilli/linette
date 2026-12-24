@@ -86,45 +86,53 @@ class Connection extends HookConsumerWidget {
       Container (
         alignment: Alignment.center,
         height: 40,
-        child: AnimatedSwitcher (
-          duration: switchDuration,
-          switchInCurve: Curves.easeOut,
-          switchOutCurve: Curves.easeIn,
-          child: (isConnecting) ? (
-            Row (
-              key: ValueKey (status),
-              crossAxisAlignment: CrossAxisAlignment.center,
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Text (
-                  text,
-                  style: style
-                ),
-                for (int index = 0; index < dotCount; index++) (
-                  AnimatedSize (
-                    duration: dotDuration,
-                    curve: Curves.easeInOut,
-                    alignment: Alignment.centerLeft,
-                    child: (index < visibleDots) ? (
-                      Transform.translate (
-                        offset: const Offset (0, 3),
-                        child: Text (
-                          '.',
-                          style: style
+        child: Padding (
+          padding: const EdgeInsets.symmetric (
+            horizontal: 16
+          ),
+          child: FittedBox (
+            fit: BoxFit.scaleDown,
+            child: AnimatedSwitcher (
+              duration: switchDuration,
+              switchInCurve: Curves.easeOut,
+              switchOutCurve: Curves.easeIn,
+              child: (isConnecting) ? (
+                Row (
+                  key: ValueKey (status),
+                  crossAxisAlignment: CrossAxisAlignment.center,
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Text (
+                      text,
+                      style: style
+                    ),
+                    for (int index = 0; index < dotCount; index++) (
+                      AnimatedSize (
+                        duration: dotDuration,
+                        curve: Curves.easeInOut,
+                        alignment: Alignment.centerLeft,
+                        child: (index < visibleDots) ? (
+                          Transform.translate (
+                            offset: const Offset (0, 3),
+                            child: Text (
+                              '.',
+                              style: style
+                            )
+                          )
+                        ) : (
+                          const SizedBox.shrink ()
                         )
                       )
-                    ) : (
-                      const SizedBox.shrink ()
                     )
-                  )
+                  ]
                 )
-              ]
-            )
-          ) : (
-            Text (
-              text,
-              key: ValueKey (status),
-              style: style
+              ) : (
+                Text (
+                  text,
+                  key: ValueKey (status),
+                  style: style
+                )
+              )
             )
           )
         )

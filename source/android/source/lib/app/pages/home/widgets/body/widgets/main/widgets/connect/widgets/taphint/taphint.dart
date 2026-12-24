@@ -123,32 +123,35 @@ class TapHint extends HookConsumerWidget {
                 ),
                 switchInCurve: Curves.easeOut,
                 switchOutCurve: Curves.easeIn,
-                child: Row (
-                  key: ValueKey (shownText.value),
-                  crossAxisAlignment: CrossAxisAlignment.center,
-                  mainAxisSize: MainAxisSize.min,
-                  spacing: 8,
-                  children: [
-                    SvgPicture.asset (
-                      context.icons.hintTap,
-                      width: 17,
-                      height: 17,
-                      colorFilter: ColorFilter.mode (
-                        context.colors.tapHint,
-                        BlendMode.srcIn
+                child: FittedBox (
+                  fit: BoxFit.scaleDown,
+                  child: Row (
+                    key: ValueKey (shownText.value),
+                    crossAxisAlignment: CrossAxisAlignment.center,
+                    mainAxisSize: MainAxisSize.min,
+                    spacing: 8,
+                    children: [
+                      SvgPicture.asset (
+                        context.icons.hintTap,
+                        width: 17,
+                        height: 17,
+                        colorFilter: ColorFilter.mode (
+                          context.colors.tapHint,
+                          BlendMode.srcIn
+                        )
+                      ),
+                      Text (
+                        shownText.value,
+                        style: TextStyle (
+                          fontFamily: context.fonts.archivo,
+                          fontWeight: FontWeight.w500,
+                          fontSize: 17.5,
+                          height: 1,
+                          color: context.colors.tapHint
+                        )
                       )
-                    ),
-                    Text (
-                      shownText.value,
-                      style: TextStyle (
-                        fontFamily: context.fonts.archivo,
-                        fontWeight: FontWeight.w500,
-                        fontSize: 17.5,
-                        height: 1,
-                        color: context.colors.tapHint
-                      )
-                    )
-                  ]
+                    ]
+                  )
                 )
               )
             )

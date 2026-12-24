@@ -66,40 +66,43 @@ class ChooseConnectionButton extends HookConsumerWidget {
                 isPressed: isPressed,
                 child: Padding (
                   padding: const EdgeInsets.all (8),
-                  child: Row (
-                    crossAxisAlignment: CrossAxisAlignment.center,
-                    mainAxisSize: MainAxisSize.min,
-                    spacing: 8,
-                    children: [
-                      SvgPicture.asset (
-                        context.icons.buttonChooseConnectionLeft,
-                        width: 17,
-                        height: 17,
-                        colorFilter: ColorFilter.mode (
-                          context.colors.buttonChooseConnection,
-                          BlendMode.srcIn
+                  child: FittedBox (
+                    fit: BoxFit.scaleDown,
+                    child: Row (
+                      crossAxisAlignment: CrossAxisAlignment.center,
+                      mainAxisSize: MainAxisSize.min,
+                      spacing: 8,
+                      children: [
+                        SvgPicture.asset (
+                          context.icons.buttonChooseConnectionLeft,
+                          width: 17,
+                          height: 17,
+                          colorFilter: ColorFilter.mode (
+                            context.colors.buttonChooseConnection,
+                            BlendMode.srcIn
+                          )
+                        ),
+                        Text (
+                          context.texts.pageHomeBodyCenterGoNetherlands,
+                          style: TextStyle (
+                            fontFamily: context.fonts.archivo,
+                            fontWeight: FontWeight.w600,
+                            fontSize: 17.5,
+                            height: 1,
+                            color: context.colors.buttonChooseConnection
+                          )
+                        ),
+                        SvgPicture.asset (
+                          context.icons.buttonChooseConnectionRight,
+                          width: 15,
+                          height: 15,
+                          colorFilter: ColorFilter.mode (
+                            context.colors.buttonChooseConnection,
+                            BlendMode.srcIn
+                          )
                         )
-                      ),
-                      Text (
-                        context.texts.pageHomeBodyCenterGoNetherlands,
-                        style: TextStyle (
-                          fontFamily: context.fonts.archivo,
-                          fontWeight: FontWeight.w600,
-                          fontSize: 17.5,
-                          height: 1,
-                          color: context.colors.buttonChooseConnection
-                        )
-                      ),
-                      SvgPicture.asset (
-                        context.icons.buttonChooseConnectionRight,
-                        width: 15,
-                        height: 15,
-                        colorFilter: ColorFilter.mode (
-                          context.colors.buttonChooseConnection,
-                          BlendMode.srcIn
-                        )
-                      )
-                    ]
+                      ]
+                    )
                   )
                 )
               )
