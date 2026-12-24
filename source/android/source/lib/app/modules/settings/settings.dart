@@ -6,22 +6,28 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 
 enum SpamLetterType {
+
   collective,
   individual
+
 }
 
 
 
 enum SpamLetterTemplate {
+
   first,
   second
+
 }
 
 
 
 enum SpamLetterSendingMethod {
+
   synchronous,
   random
+
 }
 
 

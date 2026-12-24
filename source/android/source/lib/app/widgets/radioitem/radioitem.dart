@@ -67,6 +67,7 @@ class RadioItem extends HookWidget {
               spacing: 15,
               children: [
                 AnimatedContainer (
+                  key: ValueKey (context.colors),
                   duration: const Duration (
                     milliseconds: 150
                   ),
@@ -82,6 +83,7 @@ class RadioItem extends HookWidget {
                   child: Padding (
                     padding: const EdgeInsets.all (2.5),
                     child: AnimatedContainer (
+                      key: ValueKey (context.colors),
                       duration: const Duration (
                         milliseconds: 150
                       ),

@@ -270,6 +270,7 @@ class TextFieldComponent extends HookWidget {
           isPressed: shouldAnimateField,
           scaleRate: 0.99,
           child: Theme (
+            key: ValueKey (context.colors),
             data: Theme.of(context).copyWith(
               textSelectionTheme: TextSelectionThemeData (
                 cursorColor: context.colors.cursor,

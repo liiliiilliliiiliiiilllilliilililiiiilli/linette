@@ -134,6 +134,7 @@ class ChooseBox extends HookWidget {
             right: 8
           ),
           child: AnimatedContainer (
+            key: ValueKey (context.colors),
             duration: const Duration (
               milliseconds: 150
             ),
@@ -149,6 +150,7 @@ class ChooseBox extends HookWidget {
             child: Padding (
               padding: const EdgeInsets.all (2.5),
               child: AnimatedContainer (
+                key: ValueKey (context.colors),
                 duration: const Duration (
                   milliseconds: 150
                 ),

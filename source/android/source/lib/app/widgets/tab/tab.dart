@@ -65,6 +65,7 @@ class TabComponent extends HookWidget {
           child: Padding (
             padding: const EdgeInsets.all (4),
             child: AnimatedContainer (
+              key: ValueKey (context.colors),
               duration: const Duration (
                 milliseconds: 150
               ),
@@ -82,13 +83,14 @@ class TabComponent extends HookWidget {
                 color: colorBack
               ),
               child: TweenAnimationBuilder <Color?> (
-                tween: ColorTween (
-                  end: colorText
-                ),
+                key: ValueKey (context.colors),
                 duration: const Duration (
                   milliseconds: 150
                 ),
                 curve: Curves.easeInOutCubic,
+                tween: ColorTween (
+                  end: colorText
+                ),
                 builder: (BuildContext context, Color? color, Widget? child) {
                   return (
                     Text (

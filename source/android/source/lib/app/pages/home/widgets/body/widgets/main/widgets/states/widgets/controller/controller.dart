@@ -4,12 +4,14 @@ import 'dart:ui';
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:linette/app/providers/settings/settings.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/menus/controller/controller.dart';
 import 'package:linette/app/widgets/presser/presser.dart';
 import 'package:linette/app/widgets/presseranimator/presseranimator.dart';
 import 'widgets/dot/dot.dart';
+import 'widgets/dot/models/type/type.dart';
 
 
 
@@ -21,6 +23,13 @@ class Controller extends HookConsumerWidget {
 
 
   @override Widget build (BuildContext context, WidgetRef ref) {
+
+    final bool isBypassEnabled = ref.watch (settingsProvider.select ((s) => s.valueOrNull?.isBypassEnabled ?? false));
+    final bool isPlatformEnabled = ref.watch (settingsProvider.select ((s) => s.valueOrNull?.isPlatformEnabled ?? false));
+    final bool isExchangeEnabled = ref.watch (settingsProvider.select ((s) => s.valueOrNull?.isExchangeEnabled ?? false));
+    final bool isDecentralizationEnabled = ref.watch (settingsProvider.select ((s) => s.valueOrNull?.isDecentralizationEnabled ?? false));
+    final bool isSpamEnabled = ref.watch (settingsProvider.select ((s) => s.valueOrNull?.isSpamEnabled ?? false));
+
 
     final ValueNotifier <bool> isPressed = useState (false);
 
@@ -75,34 +84,24 @@ class Controller extends HookConsumerWidget {
                       spacing: 4,
                       children: [
                         Dot (
-                          isActive: true,
-                          colorBorder: context.colors.controllerIndicatorBypassBorder,
-                          colorBackActive: context.colors.controllerIndicatorBypassActiveBack,
-                          colorBackNotActive: context.colors.controllerIndicatorBypassNotActiveBack
+                          type: DotType.bypass,
+                          isActive: isBypassEnabled
                         ),
                         Dot (
-                          isActive: true,
-                          colorBorder: context.colors.controllerIndicatorPlatformBorder,
-                          colorBackActive: context.colors.controllerIndicatorPlatformActiveBack,
-                          colorBackNotActive: context.colors.controllerIndicatorPlatformNotActiveBack
+                          type: DotType.platform,
+                          isActive: isPlatformEnabled
                         ),
                         Dot (
-                          isActive: true,
-                          colorBorder: context.colors.controllerIndicatorExchangeBorder,
-                          colorBackActive: context.colors.controllerIndicatorExchangeActiveBack,
-                          colorBackNotActive: context.colors.controllerIndicatorExchangeNotActiveBack
+                          type: DotType.exchange,
+                          isActive: isExchangeEnabled
                         ),
                         Dot (
-                          isActive: true,
-                          colorBorder: context.colors.controllerIndicatorDecentralizationBorder,
-                          colorBackActive: context.colors.controllerIndicatorDecentralizationActiveBack,
-                          colorBackNotActive: context.colors.controllerIndicatorDecentralizationNotActiveBack
+                          type: DotType.decentralization,
+                          isActive: isDecentralizationEnabled
                         ),
                         Dot (
-                          isActive: true,
-                          colorBorder: context.colors.controllerIndicatorSpamBorder,
-                          colorBackActive: context.colors.controllerIndicatorSpamActiveBack,
-                          colorBackNotActive: context.colors.controllerIndicatorSpamNotActiveBack
+                          type: DotType.spam,
+                          isActive: isSpamEnabled
                         )
                       ]
                     )

@@ -29,8 +29,6 @@ class TimerComponent extends HookConsumerWidget {
     final bool isConnected = (status == ConnectionStatus.connected);
 
 
-    // Секундомер:
-
     useEffect (() {
 
       if (!isConnected) {
@@ -69,8 +67,6 @@ class TimerComponent extends HookConsumerWidget {
 
     }, [isConnected]);
 
-
-    // Форматирование длительности:
 
     final int days = (seconds.value ~/ 86400);
     final int hours = ((seconds.value % 86400) ~/ 3600);

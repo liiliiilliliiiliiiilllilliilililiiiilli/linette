@@ -7,9 +7,11 @@ import 'package:hooks_riverpod/hooks_riverpod.dart';
 
 
 enum ConnectionStatus {
+
   disconnected,
   connecting,
   connected
+
 }
 
 

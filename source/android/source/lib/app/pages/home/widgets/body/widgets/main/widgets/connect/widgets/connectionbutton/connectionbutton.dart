@@ -154,6 +154,7 @@ class ConnectionButton extends HookConsumerWidget {
                       clipBehavior: Clip.none,
                       children: [
                         AnimatedContainer (
+                          key: ValueKey (context.colors),
                           duration: const Duration (
                             milliseconds: 80
                           ),

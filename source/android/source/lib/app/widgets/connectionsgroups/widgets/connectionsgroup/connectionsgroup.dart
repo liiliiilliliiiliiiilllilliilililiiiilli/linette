@@ -13,112 +13,112 @@ import 'widgets/user/user.dart';
 
 class ConnectionsGroup extends HookWidget {
 
-	final String userAva;
-	final String userName;
-	final String userSubscribers;
-	final List <Connection> connections;
+  final String userAva;
+  final String userName;
+  final String userSubscribers;
+  final List <Connection> connections;
 
 
-	const ConnectionsGroup ({
-		super.key,
-		required this.userAva,
-		required this.userName,
-		required this.userSubscribers,
-		required this.connections
-	});
+  const ConnectionsGroup ({
+    super.key,
+    required this.userAva,
+    required this.userName,
+    required this.userSubscribers,
+    required this.connections
+  });
 
 
-	@override Widget build (BuildContext context) {
+  @override Widget build (BuildContext context) {
 
-		final ConnectionsGroupsChoose choose = ConnectionsGroupsChooseScope.of (context);
-
-
-		useListenable (choose);
+    final ConnectionsGroupsChoose choose = ConnectionsGroupsChooseScope.of (context);
 
 
-		final int initialConnectionsAmount = (connections.length == 4)
+    useListenable (choose);
+
+
+    final int initialConnectionsAmount = (connections.length == 4)
       ? 4
       : 3;
 
 
-		final ValueNotifier <int> connectionsAmountToShow = useState (initialConnectionsAmount);
+    final ValueNotifier <int> connectionsAmountToShow = useState (initialConnectionsAmount);
 
 
-		void onPressAction () {
+    void onPressAction () {
 
-			connectionsAmountToShow.value += ((connections.length - connectionsAmountToShow.value) == 4)
+      connectionsAmountToShow.value += ((connections.length - connectionsAmountToShow.value) == 4)
         ? 4
         : 3;
 
-		}
+    }
 
 
-		final List <Connection> visibleConnections = connections.take(connectionsAmountToShow.value).toList();
+    final List <Connection> visibleConnections = connections.take(connectionsAmountToShow.value).toList();
 
 
-		final ValueNotifier <double> delayedPaddingRight = useState (choose.isChoosing ? 0 : 16);
+    final ValueNotifier <double> delayedPaddingRight = useState (choose.isChoosing ? 0 : 16);
 
 
-		final ObjectRef <bool> paddingInitialized = useRef (false);
+    final ObjectRef <bool> paddingInitialized = useRef (false);
 
 
-		useEffect (() {
+    useEffect (() {
 
-			if (!paddingInitialized.value) {
+      if (!paddingInitialized.value) {
 
-				paddingInitialized.value = true;
-
-
-				return null;
-
-			}
+        paddingInitialized.value = true;
 
 
-			final Timer timer = Timer (const Duration (milliseconds: 150), () {
+        return null;
 
-				delayedPaddingRight.value = choose.isChoosing
+      }
+
+
+      final Timer timer = Timer (const Duration (milliseconds: 150), () {
+
+        delayedPaddingRight.value = choose.isChoosing
           ? 0
           : 16;
 
-			});
+      });
 
 
-			return () => timer.cancel ();
+      return () => timer.cancel ();
 
-		}, [choose.isChoosing]);
+    }, [choose.isChoosing]);
 
 
-		return (
+    return (
 
-			Column (
-				spacing: 12,
-				children: [
-					User (
-						ava: userAva,
-						name: userName,
-						subscribers: userSubscribers,
+      Column (
+        spacing: 12,
+        children: [
+          User (
+            ava: userAva,
+            name: userName,
+            subscribers: userSubscribers,
             groupIndex: ConnectionsGroupIndex.of (context),
             connectionCount: connections.length
-					),
-					AnimatedPadding (
-						duration: const Duration (
+          ),
+          AnimatedPadding (
+            duration: const Duration (
               milliseconds: 200
             ),
-						padding: EdgeInsets.only (
-							right: delayedPaddingRight.value
-						),
-						curve: Curves.easeOut,
-						child: AnimatedSize (
-							duration: const Duration (
+            padding: EdgeInsets.only (
+              right: delayedPaddingRight.value
+            ),
+            curve: Curves.easeOut,
+            child: AnimatedSize (
+              duration: const Duration (
                 milliseconds: 300
               ),
-							curve: Curves.easeInOutCubic,
-							alignment: Alignment.topCenter,
-							clipBehavior: Clip.hardEdge,
-							child: Column (
-								crossAxisAlignment: CrossAxisAlignment.end,
-								spacing: 8,
-								children: [
+              curve: Curves.easeInOutCubic,
+              alignment: Alignment.topCenter,
+              clipBehavior: Clip.hardEdge,
+              child: Column (
+                crossAxisAlignment: CrossAxisAlignment.end,
+                spacing: 8,
+                children: [
                   for (int index = 0; index < visibleConnections.length; index++) (
                     ConnectionsGroupsChooseTarget (
                       groupIndex: ConnectionsGroupIndex.of (context),
@@ -164,12 +164,12 @@ class ConnectionsGroup extends HookWidget {
                 ]
               )
             )
-					)
-				]
-			)
+          )
+        ]
+      )
 
-		);
+    );
 
-	}
+  }
 
 }
