@@ -51,9 +51,9 @@ class AppSettings {
   const AppSettings ({
     this.isBypassEnabled = true,
     this.isPlatformEnabled = true,
-    this.isExchangeEnabled = false,
-    this.isDecentralizationEnabled = false,
-    this.isSpamEnabled = false,
+    this.isExchangeEnabled = true,
+    this.isDecentralizationEnabled = true,
+    this.isSpamEnabled = true,
     this.doAutoStartOnLaunch = false,
     this.doAutoTogglePlatform = false,
     this.doAutoSaveUsedConnections = true,

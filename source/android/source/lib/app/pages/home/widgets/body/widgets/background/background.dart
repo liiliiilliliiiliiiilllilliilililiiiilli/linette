@@ -62,6 +62,9 @@ class Background extends HookConsumerWidget {
                 duration: duration,
                 child: Waves (
                   color: context.colors.noisePrimary,
+                  backgroundColor: context.colors.noiseBack,
+                  topDarkness: 0.8,
+                  topDarknessHeight: 0.375,
                   anchorKey: anchorKey,
                   surfaceKey: surfaceKey
                 )
