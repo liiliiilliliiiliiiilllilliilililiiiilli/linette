@@ -1,8 +1,11 @@
 // Home page - Body - Main - Status
 
+import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:linette/app/providers/connection/connection.dart';
+import 'package:linette/app/modules/fonts/fonts.dart';
+import 'package:linette/app/modules/texts/texts.dart';
 import 'widgets/connection/connection.dart';
 import 'widgets/parameters/parameters.dart';
 
@@ -25,32 +28,90 @@ class Status extends ConsumerWidget {
       : 0;
 
 
+    double measure (BuildContext context, String value, double fontSize) {
+
+      final TextPainter painter = TextPainter(
+        text: TextSpan (
+          text: value,
+          style: TextStyle (
+            fontFamily: context.fonts.archivo,
+            fontWeight: FontWeight.w600,
+            fontSize: fontSize
+          )
+        ),
+        textDirection: Directionality.of (context),
+        textScaler: MediaQuery.textScalerOf (context),
+        maxLines: 1
+      )..layout();
+
+
+      final double width = painter.width;
+
+
+      painter.dispose ();
+
+
+      return width;
+
+    }
+
+
     return (
 
-      Column (
-        children: [
-          const Connection (),
-          SizedBox (
-            height: 0,
-            child: OverflowBox (
-              alignment: Alignment.topCenter,
-              maxHeight: 50,
-              child: Padding (
-                padding: const EdgeInsets.only (
-                  top: 8
-                ),
-                child: AnimatedOpacity (
-                  duration: const Duration (
-                    milliseconds: 250
-                  ),
-                  curve: Curves.easeOut,
-                  opacity: opacity,
-                  child: const Parameters ()
-                )
-              )
+      LayoutBuilder (
+        builder: (BuildContext context, BoxConstraints constraints) {
+          final double available = (constraints.maxWidth - 32 - 8);
+          final double dotWidth = measure (context, '.', 26);
+          final double connectionNatural = math.max (
+            math.max (
+              measure (context, context.texts.pageHomeBodyTopConnectionNotConnected, 26),
+              measure (context, context.texts.pageHomeBodyTopConnectionConnected, 26)
+            ),
+            (measure (context, context.texts.pageHomeBodyTopConnectionConnecting, 26) + (3 * dotWidth))
+          );
+          final double parametersNatural = math.max (
+            measure (context, context.texts.pageHomeBodyTopParametersIpAddress, 18),
+            measure (context, context.texts.pageHomeBodyTopParametersTimerDays (99, 23, 59, 59), 18)
+          );
+          final double scale = math.min(
+            1.0,
+            math.min (
+              available / connectionNatural,
+              available / parametersNatural
             )
-          )
-        ]
+          ).clamp(0.2, 1);
+          return (
+            Column (
+              children: [
+                Connection (
+                  scale: scale
+                ),
+                SizedBox (
+                  height: 0,
+                  child: OverflowBox (
+                    alignment: Alignment.topCenter,
+                    maxHeight: 50 * scale,
+                    child: Padding (
+                      padding: EdgeInsets.only (
+                        top: 9 * scale
+                      ),
+                      child: AnimatedOpacity (
+                        duration: const Duration (
+                          milliseconds: 250
+                        ),
+                        curve: Curves.easeOut,
+                        opacity: opacity,
+                        child: Parameters (
+                          scale: scale
+                        )
+                      )
+                    )
+                  )
+                )
+              ]
+            )
+          );
+        }
       )
 
     );

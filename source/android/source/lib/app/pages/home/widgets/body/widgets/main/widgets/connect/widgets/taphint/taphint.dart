@@ -124,9 +124,9 @@ class TapHint extends HookConsumerWidget {
                 switchInCurve: Curves.easeOut,
                 switchOutCurve: Curves.easeIn,
                 child: FittedBox (
+                  key: ValueKey (shownText.value),
                   fit: BoxFit.scaleDown,
                   child: Row (
-                    key: ValueKey (shownText.value),
                     crossAxisAlignment: CrossAxisAlignment.center,
                     mainAxisSize: MainAxisSize.min,
                     spacing: 8,

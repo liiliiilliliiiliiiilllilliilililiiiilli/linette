@@ -12,8 +12,12 @@ import 'widgets/timer/timer.dart';
 
 class Parameters extends HookConsumerWidget {
 
+  final double scale;
+
+
   const Parameters ({
-    super.key
+    super.key,
+    required this.scale
   });
 
 
@@ -158,21 +162,22 @@ class Parameters extends HookConsumerWidget {
             ? value
             : 0;
           return (
-            FittedBox (
-              fit: BoxFit.scaleDown,
-              child: Stack (
-                alignment: Alignment.center,
-                children: [
-                  Opacity (
-                    opacity: timerOpacity,
-                    child: const TimerComponent ()
-                  ),
-                  Opacity (
-                    opacity: addressOpacity,
-                    child: const IpAddress ()
+            Stack (
+              alignment: Alignment.center,
+              children: [
+                Opacity (
+                  opacity: timerOpacity,
+                  child: TimerComponent (
+                    scale: scale
                   )
-                ]
-              )
+                ),
+                Opacity (
+                  opacity: addressOpacity,
+                  child: IpAddress (
+                    scale: scale
+                  )
+                )
+              ]
             )
           );
         }

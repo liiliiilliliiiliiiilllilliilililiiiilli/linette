@@ -35,34 +35,40 @@ class Connect extends ConsumerWidget {
 
     return (
 
-      Column (
-        children: [
-          AnimatedContainer (
-            duration: const Duration (
-              milliseconds: 300
+      FittedBox (
+        fit: BoxFit.scaleDown,
+        child: Column (
+          children: [
+            AnimatedContainer (
+              duration: const Duration (
+                milliseconds: 300
+              ),
+              curve: Curves.easeInOut,
+              transform: Matrix4.translationValues (
+                0,
+                isConnecting
+                  ? (hiddenHeight / 2)
+                  : 0,
+                0
+              ),
+              child: const FittedBox (
+                fit: BoxFit.scaleDown,
+                child: ConnectionButton ()
+              )
             ),
-            curve: Curves.easeInOut,
-            transform: Matrix4.translationValues (
-              0,
-              isConnecting
-                ? (hiddenHeight / 2)
-                : 0,
-              0
+            const SizedBox (
+              height: gapAfterButton
             ),
-            child: const ConnectionButton ()
-          ),
-          const SizedBox (
-            height: gapAfterButton
-          ),
-          const TapHint (),
-          const SizedBox (
-            height: gapAfterHint
-          ),
-          const ChooseConnectionButton (),
-          const SizedBox (
-            height: gapAfterChoose
-          )
-        ]
+            const TapHint (),
+            const SizedBox (
+              height: gapAfterHint
+            ),
+            const ChooseConnectionButton (),
+            const SizedBox (
+              height: gapAfterChoose
+            )
+          ]
+        )
       )
 
     );

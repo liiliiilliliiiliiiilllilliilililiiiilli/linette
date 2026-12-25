@@ -13,8 +13,12 @@ import 'package:linette/app/modules/texts/texts.dart';
 
 class TimerComponent extends HookConsumerWidget {
 
+  final double scale;
+
+
   const TimerComponent ({
-    super.key
+    super.key,
+    required this.scale
   });
 
 
@@ -109,7 +113,7 @@ class TimerComponent extends HookConsumerWidget {
         style: TextStyle (
           fontFamily: context.fonts.archivo,
           fontWeight: FontWeight.w600,
-          fontSize: 18,
+          fontSize: 18.5 * scale,
           height: 1,
           color: context.colors.statusParameters
         )

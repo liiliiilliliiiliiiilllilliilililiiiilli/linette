@@ -22,6 +22,8 @@ class Main extends StatelessWidget {
         child: Padding (
           padding: EdgeInsets.only (
             top: 28,
+            left: 16,
+            right: 16,
             bottom: 7
           ),
           child: Column (

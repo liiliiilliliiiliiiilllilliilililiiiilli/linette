@@ -13,8 +13,12 @@ import 'package:linette/app/providers/connection/connection.dart';
 
 class Connection extends HookConsumerWidget {
 
+  final double scale;
+
+
   const Connection ({
-    super.key
+    super.key,
+    required this.scale
   });
 
 
@@ -71,7 +75,7 @@ class Connection extends HookConsumerWidget {
     final TextStyle style = TextStyle (
       fontFamily: context.fonts.archivo,
       fontWeight: FontWeight.w600,
-      fontSize: 26,
+      fontSize: 26.75 * scale,
       color: context.colors.status
     );
 
@@ -85,53 +89,59 @@ class Connection extends HookConsumerWidget {
 
       Container (
         alignment: Alignment.center,
-        height: 40,
+        height: 40 * scale,
         child: Padding (
           padding: const EdgeInsets.symmetric (
-            horizontal: 16
+            horizontal: 8
           ),
-          child: FittedBox (
-            fit: BoxFit.scaleDown,
-            child: AnimatedSwitcher (
-              duration: switchDuration,
-              switchInCurve: Curves.easeOut,
-              switchOutCurve: Curves.easeIn,
-              child: (isConnecting) ? (
-                Row (
-                  key: ValueKey (status),
-                  crossAxisAlignment: CrossAxisAlignment.center,
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Text (
-                      text,
-                      style: style
-                    ),
-                    for (int index = 0; index < dotCount; index++) (
-                      AnimatedSize (
-                        duration: dotDuration,
-                        curve: Curves.easeInOut,
-                        alignment: Alignment.centerLeft,
-                        child: (index < visibleDots) ? (
-                          Transform.translate (
-                            offset: const Offset (0, 3),
-                            child: Text (
-                              '.',
-                              style: style
-                            )
+          child: AnimatedSwitcher (
+            duration: switchDuration,
+            switchInCurve: Curves.easeOut,
+            switchOutCurve: Curves.easeIn,
+            child: (isConnecting) ? (
+              Row (
+                key: ValueKey (status),
+                crossAxisAlignment: CrossAxisAlignment.center,
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Text (
+                    text,
+                    maxLines: 1,
+                    softWrap: false,
+                    textAlign: TextAlign.center,
+                    style: style
+                  ),
+                  for (int index = 0; index < dotCount; index++) (
+                    AnimatedSize (
+                      duration: dotDuration,
+                      curve: Curves.easeInOut,
+                      alignment: Alignment.centerLeft,
+                      child: (index < visibleDots) ? (
+                        Transform.translate (
+                          offset: const Offset (0, 3),
+                          child: Text (
+                            '.',
+                            maxLines: 1,
+                            softWrap: false,
+                            textAlign: TextAlign.center,
+                            style: style
                           )
-                        ) : (
-                          const SizedBox.shrink ()
                         )
+                      ) : (
+                        const SizedBox.shrink ()
                       )
                     )
-                  ]
-                )
-              ) : (
-                Text (
-                  text,
-                  key: ValueKey (status),
-                  style: style
-                )
+                  )
+                ]
+              )
+            ) : (
+              Text (
+                text,
+                key: ValueKey (status),
+                maxLines: 1,
+                softWrap: false,
+                textAlign: TextAlign.center,
+                style: style
               )
             )
           )

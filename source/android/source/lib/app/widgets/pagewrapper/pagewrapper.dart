@@ -29,7 +29,13 @@ class PageWrapper extends ConsumerWidget {
         absorbing: actionsFreezeState ?? false,
         child: ClipRect (
           child: KeyboardShift (
-            child: child
+            child: MediaQuery (
+              data: MediaQuery.of(context).removePadding(
+                removeLeft: true,
+                removeRight: true
+              ),
+              child: child
+            )
           )
         )
       )

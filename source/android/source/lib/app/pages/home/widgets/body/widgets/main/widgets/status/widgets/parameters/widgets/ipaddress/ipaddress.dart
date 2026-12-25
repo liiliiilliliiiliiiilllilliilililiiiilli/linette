@@ -9,8 +9,12 @@ import 'package:linette/app/modules/texts/texts.dart';
 
 class IpAddress extends StatelessWidget {
 
+  final double scale;
+
+
   const IpAddress ({
-    super.key
+    super.key,
+    required this.scale
   });
 
 
@@ -23,7 +27,7 @@ class IpAddress extends StatelessWidget {
         style: TextStyle (
           fontFamily: context.fonts.archivo,
           fontWeight: FontWeight.w600,
-          fontSize: 18,
+          fontSize: 18.5 * scale,
           height: 1,
           color: context.colors.statusParameters
         )

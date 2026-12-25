@@ -22,9 +22,9 @@ void main () async {
   await appMethods.preloadFramework ();
 
 
-  // Фиксация вертикальной ориентации:
+  // Настройка ориентации:
 
-  await appMethods.lockOrientation ();
+  await appMethods.setupOrientation ();
 
 
   // Запуск основной логики:

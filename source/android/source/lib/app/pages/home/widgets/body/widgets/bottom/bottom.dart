@@ -155,16 +155,19 @@ class Bottom extends HookConsumerWidget {
                         return (
                           FittedBox (
                             fit: BoxFit.scaleDown,
-                            child: SizedBox (
-                              width: constraints.maxWidth,
+                            child: ConstrainedBox (
+                              constraints: BoxConstraints (
+                                maxWidth: constraints.maxWidth
+                              ),
                               child: Text.rich (
                                 maxLines: 2,
+                                overflow: TextOverflow.ellipsis,
+                                style: TextStyle (
+                                  fontFamily: context.fonts.archivo,
+                                  fontWeight: FontWeight.w400,
+                                  fontSize: 15.75
+                                ),
                                 TextSpan (
-                                  style: TextStyle (
-                                    fontFamily: context.fonts.archivo,
-                                    fontWeight: FontWeight.w400,
-                                    fontSize: 15.75
-                                  ),
                                   children: [
                                     TextSpan (
                                       text: context.texts.pageHomeBodyBottomBar_1,

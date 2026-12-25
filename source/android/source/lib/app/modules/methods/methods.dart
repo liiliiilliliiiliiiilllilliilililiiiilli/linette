@@ -11,7 +11,6 @@ export 'extensions/getscreenwidth/getscreenwidth.dart';
 export 'extensions/holdsplashscreen/holdsplashscreen.dart';
 export 'extensions/iscurrentpageactive/iscurrentpageactive.dart';
 export 'extensions/isdraweropened/isdraweropened.dart';
-export 'extensions/lockorientation/lockorientation.dart';
 export 'extensions/navigateback/navigateback.dart';
 export 'extensions/navigatebackuntil/navigatebackuntil.dart';
 export 'extensions/navigatemaybeback/navigatemaybeback.dart';
@@ -23,6 +22,7 @@ export 'extensions/openwindow/openwindow.dart';
 export 'extensions/preloadframework/preloadframework.dart';
 export 'extensions/preloadimages/preloadimages.dart';
 export 'extensions/releasesplashscreen/releasesplashscreen.dart';
+export 'extensions/setuporientation/setuporientation.dart';
 export 'extensions/transittopage/transittopage.dart';
 
 
