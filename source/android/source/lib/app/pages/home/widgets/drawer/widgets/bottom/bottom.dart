@@ -136,6 +136,8 @@ class Bottom extends HookConsumerWidget {
                     child: Text (
                       context.texts.pageHomeDrawerBottom,
                       softWrap: true,
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
                       style: TextStyle (
                         fontFamily: context.fonts.archivo,
                         fontWeight: FontWeight.w600,

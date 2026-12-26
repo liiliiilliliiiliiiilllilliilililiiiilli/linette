@@ -16,8 +16,6 @@ class Water extends HookWidget {
   final double sharpness;
   final double blurSigma;
   final int resolution;
-  final double topDarkness;
-  final double topDarknessHeight;
   final Color primaryColor;
   final Color secondaryColor;
   final Color backgroundColor;
@@ -30,8 +28,6 @@ class Water extends HookWidget {
     required this.sharpness,
     required this.blurSigma,
     required this.resolution,
-    required this.topDarkness,
-    required this.topDarknessHeight,
     required this.primaryColor,
     required this.secondaryColor,
     required this.backgroundColor
@@ -65,61 +61,27 @@ class Water extends HookWidget {
 
       Container (
         color: backgroundColor,
-        child: Stack (
-          children: [
-            RepaintBoundary (
-              child: ImageFiltered (
-                imageFilter: ImageFilter.blur (
-                  sigmaX: blurSigma,
-                  sigmaY: blurSigma
-                ),
-                child: CustomPaint (
-                  size: Size.infinite,
-                  isComplex: true,
-                  willChange: true,
-                  painter: _WaterPainter (
-                    timeNotifier: timeNotifier,
-                    scale: scale,
-                    speed: speed,
-                    sharpness: sharpness,
-                    resolution: resolution,
-                    primaryColor: primaryColor,
-                    secondaryColor: secondaryColor
-                  )
-                )
-              )
+        child: RepaintBoundary (
+          child: ImageFiltered (
+            imageFilter: ImageFilter.blur (
+              sigmaX: blurSigma,
+              sigmaY: blurSigma
             ),
-            if (topDarkness > 0) (
-              Positioned.fill (
-                child: IgnorePointer (
-                  child: Container (
-                    decoration: BoxDecoration (
-                      gradient: LinearGradient (
-                        begin: Alignment.topCenter,
-                        end: Alignment.bottomCenter,
-                        stops: [
-                          0,
-                          topDarknessHeight * 0.5,
-                          topDarknessHeight
-                        ],
-                        colors: [
-                          backgroundColor.withValues (
-                            alpha: topDarkness
-                          ),
-                          backgroundColor.withValues (
-                            alpha: (topDarkness * 0.6)
-                          ),
-                          backgroundColor.withValues (
-                            alpha: 0
-                          )
-                        ]
-                      )
-                    )
-                  )
-                )
+            child: CustomPaint (
+              size: Size.infinite,
+              isComplex: true,
+              willChange: true,
+              painter: _WaterPainter (
+                timeNotifier: timeNotifier,
+                scale: scale,
+                speed: speed,
+                sharpness: sharpness,
+                resolution: resolution,
+                primaryColor: primaryColor,
+                secondaryColor: secondaryColor
               )
             )
-          ]
+          )
         )
       )
 

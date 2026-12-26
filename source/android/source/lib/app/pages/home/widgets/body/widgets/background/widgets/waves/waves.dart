@@ -10,14 +10,11 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 class Waves extends HookWidget {
 
   final Color color;
-  final Color backgroundColor;
   final double speed;
   final int count;
   final double strokeWidth;
   final double blurSigma;
   final double intensity;
-  final double topDarkness;
-  final double topDarknessHeight;
   final GlobalKey? anchorKey;
   final GlobalKey? surfaceKey;
 
@@ -25,14 +22,11 @@ class Waves extends HookWidget {
   const Waves ({
     super.key,
     required this.color,
-    required this.backgroundColor,
     this.speed = 0.33,
     this.count = 3,
     this.strokeWidth = 275,
     this.blurSigma = 200,
     this.intensity = 0.5,
-    this.topDarkness = 0.8,
-    this.topDarknessHeight = 0.375,
     this.anchorKey,
     this.surfaceKey
   });
@@ -63,58 +57,23 @@ class Waves extends HookWidget {
 
     return (
 
-      Stack (
-        fit: StackFit.expand,
-        children: [
-          RepaintBoundary (
-            child: CustomPaint (
-              size: Size.infinite,
-              isComplex: true,
-              willChange: true,
-              painter: _WavesPainter (
-                timeNotifier: timeNotifier,
-                color: color,
-                speed: speed,
-                count: count,
-                strokeWidth: strokeWidth,
-                blurSigma: blurSigma,
-                intensity: intensity,
-                anchorKey: anchorKey,
-                surfaceKey: surfaceKey
-              )
-            )
-          ),
-          if (topDarkness > 0) (  // Затемнение сверху
-            Positioned.fill (
-              child: IgnorePointer (
-                child: Container (
-                  decoration: BoxDecoration (
-                    gradient: LinearGradient (
-                      begin: Alignment.topCenter,
-                      end: Alignment.bottomCenter,
-                      stops: [
-                        0,
-                        topDarknessHeight * 0.5,
-                        topDarknessHeight
-                      ],
-                      colors: [
-                        backgroundColor.withValues (
-                          alpha: topDarkness
-                        ),
-                        backgroundColor.withValues (
-                          alpha: topDarkness * 0.6
-                        ),
-                        backgroundColor.withValues (
-                          alpha: 0
-                        )
-                      ]
-                    )
-                  )
-                )
-              )
-            )
+      RepaintBoundary (
+        child: CustomPaint (
+          size: Size.infinite,
+          isComplex: true,
+          willChange: true,
+          painter: _WavesPainter (
+            timeNotifier: timeNotifier,
+            color: color,
+            speed: speed,
+            count: count,
+            strokeWidth: strokeWidth,
+            blurSigma: blurSigma,
+            intensity: intensity,
+            anchorKey: anchorKey,
+            surfaceKey: surfaceKey
           )
-        ]
+        )
       )
 
     );

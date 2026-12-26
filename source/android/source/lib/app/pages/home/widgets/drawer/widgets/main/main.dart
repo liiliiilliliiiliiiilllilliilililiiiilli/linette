@@ -30,18 +30,32 @@ class Main extends StatelessWidget {
             vertical: 12
           ),
           color: context.colors.drawerBack,
-          child: const Column (
-            spacing: 10,
-            children: [
-              LanguageOption (),
-              FeedbackOption (),
-              Separator (),
-              ArsenalOption (),
-              NetOption (),
-              Separator (),
-              AccountOption (),
-              WalletOption ()
-            ]
+          child: LayoutBuilder (
+            builder: (BuildContext context, BoxConstraints constraints) {
+              return (
+                SingleChildScrollView (
+                  child: ConstrainedBox (
+                    constraints: BoxConstraints (
+                      minHeight: constraints.maxHeight
+                    ),
+                    child: const Column (
+                      mainAxisSize: MainAxisSize.min,
+                      spacing: 10,
+                      children: [
+                        LanguageOption (),
+                        FeedbackOption (),
+                        Separator (),
+                        ArsenalOption (),
+                        NetOption (),
+                        Separator (),
+                        AccountOption (),
+                        WalletOption ()
+                      ]
+                    )
+                  )
+                )
+              );
+            }
           )
         )
       )

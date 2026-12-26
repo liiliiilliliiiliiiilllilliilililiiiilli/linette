@@ -1,5 +1,6 @@
 // Drawer option global widget
 
+import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
@@ -59,6 +60,34 @@ class DrawerOption extends HookWidget {
     }
 
 
+    double measure (BuildContext context, String value, double fontSize) {
+
+      final TextPainter painter = TextPainter(
+        text: TextSpan (
+          text: value,
+          style: TextStyle (
+            fontFamily: context.fonts.archivo,
+            fontWeight: FontWeight.w500,
+            fontSize: fontSize
+          )
+        ),
+        textDirection: Directionality.of (context),
+        textScaler: MediaQuery.textScalerOf (context),
+        maxLines: 1
+      )..layout();
+
+
+      final double width = painter.width;
+
+
+      painter.dispose ();
+
+
+      return width;
+
+    }
+
+
     return (
 
       Presser (
@@ -90,38 +119,60 @@ class DrawerOption extends HookWidget {
                   const SizedBox (
                     width: 12
                   ),
-                  Text (
-                    text,
-                    style: TextStyle (
-                      fontFamily: context.fonts.archivo,
-                      fontWeight: FontWeight.w500,
-                      fontSize: 17.5,
-                      color: context.colors.drawerOptionText
-                    )
-                  ),
-                  Flexible (
-                    child: Container ()
-                  ),
-                  if (textRight case final textRight?) (
-                    Text (
-                      textRight,
-                      style: TextStyle (
-                        fontFamily: context.fonts.archivo,
-                        fontWeight: FontWeight.w500,
-                        fontSize: 17.5,
-                        color: context.colors.drawerOptionTextValue
-                      )
-                    )
-                  )
-                  else (
-                    SvgPicture.asset (
-                      context.icons.drawerOptionRight,
-                      width: 14,
-                      height: 14,
-                      colorFilter: ColorFilter.mode (
-                        context.colors.drawerOptionIconRight,
-                        BlendMode.srcIn
-                      )
+                  Expanded (
+                    child: LayoutBuilder (
+                      builder: (BuildContext context, BoxConstraints constraints) {
+                        final double rightWidth = (textRight != null)
+                          ? measure (context, textRight!, 17.5)
+                          : 14;
+                        return (
+                          Row (
+                            children: [
+                              ConstrainedBox (
+                                constraints: BoxConstraints (
+                                  maxWidth: math.max (0, constraints.maxWidth - rightWidth)
+                                ),
+                                child: Text (
+                                  text,
+                                  maxLines: 1,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: TextStyle (
+                                    fontFamily: context.fonts.archivo,
+                                    fontWeight: FontWeight.w500,
+                                    fontSize: 17.5,
+                                    color: context.colors.drawerOptionText
+                                  )
+                                )
+                              ),
+                              Flexible (
+                                child: Container ()
+                              ),
+                              if (textRight case final textRight?) (
+                                Text (
+                                  textRight,
+                                  style: TextStyle (
+                                    fontFamily: context.fonts.archivo,
+                                    fontWeight: FontWeight.w500,
+                                    fontSize: 17.5,
+                                    color: context.colors.drawerOptionTextValue
+                                  )
+                                )
+                              )
+                              else (
+                                SvgPicture.asset (
+                                  context.icons.drawerOptionRight,
+                                  width: 14,
+                                  height: 14,
+                                  colorFilter: ColorFilter.mode (
+                                    context.colors.drawerOptionIconRight,
+                                    BlendMode.srcIn
+                                  )
+                                )
+                              )
+                            ]
+                          )
+                        );
+                      }
                     )
                   )
                 ]

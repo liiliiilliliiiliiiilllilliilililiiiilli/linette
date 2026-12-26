@@ -16,8 +16,6 @@ class Noise extends HookWidget {
   final double sharpness;
   final double blurSigma;
   final int resolution;
-  final double topDarkness;
-  final double topDarknessHeight;
   final Color primaryColor;
   final Color secondaryColor;
   final Color backgroundColor;
@@ -30,8 +28,6 @@ class Noise extends HookWidget {
     required this.sharpness,
     required this.blurSigma,
     required this.resolution,
-    required this.topDarkness,
-    required this.topDarknessHeight,
     required this.primaryColor,
     required this.secondaryColor,
     required this.backgroundColor
@@ -75,62 +71,28 @@ class Noise extends HookWidget {
 
       Container (
         color: backgroundColor,
-        child: Stack (
-          children: [
-            RepaintBoundary (  // Шум Перлина
-              child: ImageFiltered (
-                imageFilter: ImageFilter.blur (
-                  sigmaX: blurSigma,
-                  sigmaY: blurSigma
-                ),
-                child: CustomPaint (
-                  size: Size.infinite,
-                  isComplex: true,
-                  willChange: true,
-                  painter: _NoisePainter (
-                    timeNotifier: timeNotifier,
-                    spaceOffset: spaceOffset,
-                    primaryColor: primaryColor,
-                    secondaryColor: secondaryColor,
-                    scale: scale,
-                    sharpness: sharpness,
-                    resolution: resolution,
-                    speed: speed
-                  )
-                )
-              )
+        child: RepaintBoundary (
+          child: ImageFiltered (
+            imageFilter: ImageFilter.blur (
+              sigmaX: blurSigma,
+              sigmaY: blurSigma
             ),
-            if (topDarkness > 0) (  // Затемнение сверху
-              Positioned.fill (
-                child: IgnorePointer (
-                  child: Container (
-                    decoration: BoxDecoration (
-                      gradient: LinearGradient (
-                        begin: Alignment.topCenter,
-                        end: Alignment.bottomCenter,
-                        stops: [
-                          0,
-                          topDarknessHeight * 0.5,
-                          topDarknessHeight
-                        ],
-                        colors: [
-                          backgroundColor.withValues (
-                            alpha: topDarkness
-                          ),
-                          backgroundColor.withValues (
-                            alpha: topDarkness * 0.6
-                          ),
-                          backgroundColor.withValues (
-                            alpha: 0
-                          )
-                        ]
-                      )
-                    )
-                  )
-                )
+            child: CustomPaint (
+              size: Size.infinite,
+              isComplex: true,
+              willChange: true,
+              painter: _NoisePainter (
+                timeNotifier: timeNotifier,
+                spaceOffset: spaceOffset,
+                primaryColor: primaryColor,
+                secondaryColor: secondaryColor,
+                scale: scale,
+                sharpness: sharpness,
+                resolution: resolution,
+                speed: speed
               )
             )
-          ]
+          )
         )
       )
 
@@ -304,12 +266,10 @@ class _NoisePainter extends CustomPainter {
         final double u = cellXY [k++];
         final double v = cellXY [k++];
 
-
         final int b0 = cellBase [b++];
         final int b1 = cellBase [b++];
         final int b2 = cellBase [b++];
         final int b3 = cellBase [b++];
-
 
         final int aaa = _Noise.p [b0 + zi];
         final int aba = _Noise.p [b1 + zi];
@@ -319,7 +279,6 @@ class _NoisePainter extends CustomPainter {
         final int bba = _Noise.p [b3 + zi];
         final int bab = _Noise.p [b2 + zi + 1];
         final int bbb = _Noise.p [b3 + zi + 1];
-
 
         final double x1 = _Noise.lerp (_Noise.grad (aaa, xf, yf, zf), _Noise.grad (baa, xf - 1, yf, zf), u);
         final double x2 = _Noise.lerp (_Noise.grad (aba, xf, yf - 1, zf), _Noise.grad (bba, xf - 1, yf - 1, zf), u);

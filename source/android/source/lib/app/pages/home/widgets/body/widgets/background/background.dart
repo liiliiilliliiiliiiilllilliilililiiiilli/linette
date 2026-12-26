@@ -32,6 +32,10 @@ class Background extends HookConsumerWidget {
     final GlobalKey surfaceKey = useMemoized (() => GlobalKey (debugLabel: 'backgroundSurface'));
 
 
+    const double topDarkness = 0.8;
+    const double topDarknessHeight = 0.375;
+
+
     return (
 
       ClipRect (
@@ -50,8 +54,6 @@ class Background extends HookConsumerWidget {
                   sharpness: 2,
                   blurSigma: 32,
                   resolution: 50,
-                  topDarkness: 0.8,
-                  topDarknessHeight: 0.375,
                   primaryColor: context.colors.noisePrimary,
                   secondaryColor: context.colors.noiseSecondary,
                   backgroundColor: context.colors.noiseBack
@@ -62,9 +64,6 @@ class Background extends HookConsumerWidget {
                 duration: duration,
                 child: Waves (
                   color: context.colors.noisePrimary,
-                  backgroundColor: context.colors.noiseBack,
-                  topDarkness: 0.8,
-                  topDarknessHeight: 0.375,
                   anchorKey: anchorKey,
                   surfaceKey: surfaceKey
                 )
@@ -78,11 +77,39 @@ class Background extends HookConsumerWidget {
                   sharpness: 1.6,
                   blurSigma: 32,
                   resolution: 25,
-                  topDarkness: 0.8,
-                  topDarknessHeight: 0.375,
                   primaryColor: context.colors.noisePrimary,
                   secondaryColor: context.colors.noiseSecondary,
                   backgroundColor: context.colors.noiseBack
+                )
+              ),
+              if (topDarkness > 0) (  // Верхнее затемнение у эффектов
+                Positioned.fill (
+                  child: IgnorePointer (
+                    child: Container (
+                      decoration: BoxDecoration (
+                        gradient: LinearGradient (
+                          begin: Alignment.topCenter,
+                          end: Alignment.bottomCenter,
+                          stops: const [
+                            0,
+                            topDarknessHeight * 0.5,
+                            topDarknessHeight
+                          ],
+                          colors: [
+                            context.colors.noiseBack.withValues (
+                              alpha: topDarkness
+                            ),
+                            context.colors.noiseBack.withValues (
+                              alpha: topDarkness * 0.6
+                            ),
+                            context.colors.noiseBack.withValues (
+                              alpha: 0
+                            )
+                          ]
+                        )
+                      )
+                    )
+                  )
                 )
               )
             ]
