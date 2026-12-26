@@ -79,6 +79,7 @@ class BottomComponent extends HookConsumerWidget {
 
       (actionLeft != null) ? (
         Row (
+          spacing: 8,
           children: [
             Expanded (
               child: IgnorePointer (

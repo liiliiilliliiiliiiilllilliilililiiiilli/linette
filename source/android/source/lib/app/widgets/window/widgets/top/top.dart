@@ -24,6 +24,7 @@ class TopComponent extends StatelessWidget {
         padding: const EdgeInsets.only (
           top: 14,
           left: 20,
+          right: 20,
           bottom: 14 - 2
         ),
         decoration: BoxDecoration (

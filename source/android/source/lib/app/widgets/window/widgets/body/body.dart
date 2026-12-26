@@ -84,7 +84,21 @@ class BodyComponent extends StatelessWidget {
           child: main ()
         )
       ) : (
-        main ()
+        Flexible (
+          child: ScrollConfiguration (
+            behavior: ScrollConfiguration.of(context).copyWith(
+              overscroll: false
+            ),
+            child: CustomScrollView (
+              shrinkWrap: true,
+              slivers: [
+                SliverToBoxAdapter (
+                  child: main ()
+                )
+              ]
+            )
+          )
+        )
       )
 
     );

@@ -1,5 +1,6 @@
 // Window global widget
 
+import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/methods/methods.dart';
@@ -36,6 +37,23 @@ class Window extends StatelessWidget {
 
   @override Widget build (BuildContext context) {
 
+    final Size screen = MediaQuery.sizeOf (context);
+
+
+    const double screenEdgesPadding = 12;
+
+
+    final double effectiveWidth = math.min (
+      width,
+      math.max (0, screen.width - screenEdgesPadding * 2)
+    );
+
+    final double effectiveMaxHeight = math.min (
+      500,
+      math.max (0, screen.height - screenEdgesPadding * 2)
+    );
+
+
     return (
 
       WindowWrapper (
@@ -63,11 +81,11 @@ class Window extends StatelessWidget {
                   child: ClipRRect (
                     borderRadius: BorderRadius.circular (8),
                     child: ConstrainedBox (
-                      constraints: const BoxConstraints (
-                        maxHeight: 500
+                      constraints: BoxConstraints (
+                        maxHeight: effectiveMaxHeight
                       ),
                       child: Container (
-                        width: width,
+                        width: effectiveWidth,
                         color: context.colors.windowBodyBack,
                         child: Column (
                           mainAxisAlignment: MainAxisAlignment.spaceBetween,
