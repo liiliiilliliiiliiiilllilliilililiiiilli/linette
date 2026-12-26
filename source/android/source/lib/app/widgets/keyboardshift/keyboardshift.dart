@@ -98,14 +98,14 @@ class KeyboardShift extends HookWidget {
       final double fieldHeight = renderObject.size.height;
 
 
-      initialFieldBottomY.value = (globalOffset.dy - shiftController.value) + fieldHeight;
+      initialFieldBottomY.value = ((globalOffset.dy - shiftController.value) + fieldHeight);
 
     }
 
 
     void updateShift ({required bool smooth}) {
 
-      final double keyboardHeight = MediaQuery.viewInsetsOf (context).bottom;
+      final double keyboardHeight = MediaQuery.viewInsetsOf(context).bottom;
 
 
       if (keyboardHeight <= 0) {
@@ -134,11 +134,11 @@ class KeyboardShift extends HookWidget {
       }
 
 
-      final double screenHeight = MediaQuery.sizeOf (context).height;
-      final double visibleHeight = screenHeight - keyboardHeight;
+      final double screenHeight = MediaQuery.sizeOf(context).height;
+      final double visibleHeight = (screenHeight - keyboardHeight);
 
       final double clampedThreshold = bottomThreshold.clamp (0, 1);
-      final double maxAllowedBottomY = visibleHeight * (1 - clampedThreshold);
+      final double maxAllowedBottomY = (visibleHeight * (1 - clampedThreshold));
 
 
       double nextShift = 0;
@@ -146,7 +146,8 @@ class KeyboardShift extends HookWidget {
 
       if (savedBottomY > maxAllowedBottomY) {
 
-        nextShift = maxAllowedBottomY - savedBottomY;
+        nextShift = (maxAllowedBottomY - savedBottomY);
+
 
         if (nextShift < -keyboardHeight) {
 

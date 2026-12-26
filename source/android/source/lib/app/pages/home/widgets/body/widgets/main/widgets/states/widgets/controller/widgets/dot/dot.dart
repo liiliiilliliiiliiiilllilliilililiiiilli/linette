@@ -71,10 +71,7 @@ class Dot extends StatelessWidget {
     }
 
 
-    final Color colorBack;
-
-
-    colorBack = isActive
+    final Color colorBack = isActive
       ? colorBackActive
       : colorBackNotActive;
 

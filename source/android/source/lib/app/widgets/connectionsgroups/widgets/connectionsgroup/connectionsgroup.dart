@@ -104,10 +104,10 @@ class ConnectionsGroup extends HookWidget {
             duration: const Duration (
               milliseconds: 200
             ),
+            curve: Curves.easeOut,
             padding: EdgeInsets.only (
               right: delayedPaddingRight.value
             ),
-            curve: Curves.easeOut,
             child: AnimatedSize (
               duration: const Duration (
                 milliseconds: 300

@@ -75,6 +75,8 @@ class Water extends HookWidget {
                 ),
                 child: CustomPaint (
                   size: Size.infinite,
+                  isComplex: true,
+                  willChange: true,
                   painter: _WaterPainter (
                     timeNotifier: timeNotifier,
                     scale: scale,
@@ -159,8 +161,8 @@ class _WaterPainter extends CustomPainter {
 
 
   static final List <_Swell> _swells = [
-    _Swell (1.00, 0.32, 2.1, 0.90, 1.00, 0.07),
-    _Swell (-0.38, 1.00, 2.7, -0.72, 0.85, -0.11),
+    _Swell (1, 0.32, 2.1, 0.90, 1, 0.07),
+    _Swell (-0.38, 1, 2.7, -0.72, 0.85, -0.11),
     _Swell (0.82, -0.66, 3.9, 1.24, 0.55, 0.13),
     _Swell (-0.92, -0.28, 5.4, -1.05, 0.35, -0.09)
   ];
@@ -180,6 +182,25 @@ class _WaterPainter extends CustomPainter {
   });
 
 
+  Size? _cachedSize;
+
+  int _cols = 0;
+  int _rows = 0;
+
+  double _cellSize = 0;
+
+  Float64List? _nxValues;
+  Float64List? _nyValues;
+
+  List <Float64List>? _sinX;
+  List <Float64List>? _cosX;
+  List <Float64List>? _sinY;
+  List <Float64List>? _cosY;
+
+
+  final Paint _paint = Paint()..style = PaintingStyle.fill;
+
+
   _WaterPainter ({
     required this.timeNotifier,
     required this.scale,
@@ -191,6 +212,49 @@ class _WaterPainter extends CustomPainter {
   }) : super (repaint: timeNotifier);
 
 
+  void _buildCache (Size size) {
+
+    _cellSize = (math.sqrt (size.width * size.height) / resolution);
+
+    _cols = (size.width / _cellSize).ceil();
+    _rows = (size.height / _cellSize).ceil();
+
+
+    final double step = (scale * math.sqrt (size.height / size.width));
+
+
+    _nxValues = Float64List (_cols);
+    _nyValues = Float64List (_rows);
+
+
+    for (int i = 0; i < _cols; i++) {
+
+      _nxValues! [i] = (i * step);
+
+    }
+
+
+    for (int i = 0; i < _rows; i++) {
+
+      _nyValues! [i] = (i * step);
+
+    }
+
+
+    final int count = _swells.length;
+
+
+    _sinX = List.generate (count, (_) => Float64List (_cols));
+    _cosX = List.generate (count, (_) => Float64List (_cols));
+    _sinY = List.generate (count, (_) => Float64List (_rows));
+    _cosY = List.generate (count, (_) => Float64List (_rows));
+
+
+    _cachedSize = size;
+
+  }
+
+
   @override void paint (Canvas canvas, Size size) {
 
     if (size.isEmpty) {
@@ -200,36 +264,29 @@ class _WaterPainter extends CustomPainter {
     }
 
 
-    final double time = (timeNotifier.value * speed);
+    if (_cachedSize != size) {
 
-    final double cellWidth = (size.width / resolution);
-    final double cellHeight = (size.height / resolution);
-
-    final double aspect = (size.height / size.width);
-
-    final double stepX = scale;
-    final double stepY = (scale * aspect);
-
-    final int count = _swells.length;
-
-
-    final Float64List nxValues = Float64List (resolution);
-    final Float64List nyValues = Float64List (resolution);
-
-
-    for (int i = 0; i < resolution; i++) {
-
-      nxValues [i] = (i * stepX);
-      nyValues [i] = (i * stepY);
+      _buildCache (size);
 
     }
 
 
-    final Float64List rdxValues = Float64List (count);
-    final Float64List rdyValues = Float64List (count);
-    final Float64List phaseValues = Float64List (count);
-    final Float64List freqValues = Float64List (count);
-    final Float64List ampValues = Float64List (count);
+    final Float64List nxValues = _nxValues!;
+    final Float64List nyValues = _nyValues!;
+
+    final List <Float64List> sinXAll = _sinX!;
+    final List <Float64List> cosXAll = _cosX!;
+    final List <Float64List> sinYAll = _sinY!;
+    final List <Float64List> cosYAll = _cosY!;
+
+    final double cellSize = _cellSize;
+
+    final double side = (cellSize + 2);
+
+
+    final double time = (timeNotifier.value * speed);
+
+    final int count = _swells.length;
 
 
     for (int index = 0; index < count; index++) {
@@ -241,38 +298,54 @@ class _WaterPainter extends CustomPainter {
       final double cosA = math.cos (angle);
       final double sinA = math.sin (angle);
 
+      final double rdx = (swell.dx * cosA - swell.dy * sinA);
+      final double rdy = (swell.dx * sinA + swell.dy * cosA);
 
-      rdxValues [index] = (swell.dx * cosA - swell.dy * sinA);
-      rdyValues [index] = (swell.dx * sinA + swell.dy * cosA);
+      final double phase = (time * swell.speed);
+      final double freq = swell.frequency;
 
-      phaseValues [index] = (time * swell.speed);
-      freqValues [index] = swell.frequency;
-      ampValues [index] = swell.amplitude;
+
+      final Float64List sinX = sinXAll [index];
+      final Float64List cosX = cosXAll [index];
+      final Float64List sinY = sinYAll [index];
+      final Float64List cosY = cosYAll [index];
+
+
+      for (int i = 0; i < _cols; i++) {
+
+        final double ax = (freq * rdx * nxValues [i] + phase);
+
+        sinX [i] = math.sin (ax);
+        cosX [i] = math.cos (ax);
+
+      }
+
+
+      for (int i = 0; i < _rows; i++) {
+
+        final double ay = (freq * rdy * nyValues [i]);
+
+        sinY [i] = math.sin (ay);
+        cosY [i] = math.cos (ay);
+
+      }
 
     }
 
 
-    final Paint paint = Paint ()..style = PaintingStyle.fill;
+    for (int y = 0; y < _rows; y++) {
+
+      final double top = (y * cellSize - 1);
 
 
-    for (int y = 0; y < resolution; y++) {
-
-      final double top = (y * cellHeight - 1);
-      final double height = (cellHeight + 2);
-
-      final double ny = nyValues [y];
-
-
-      for (int x = 0; x < resolution; x++) {
-
-        final double nx = nxValues [x];
+      for (int x = 0; x < _cols; x++) {
 
         double sum = 0;
 
 
         for (int index = 0; index < count; index++) {
 
-          sum += (ampValues [index] * math.sin (freqValues [index] * (rdxValues [index] * nx + rdyValues [index] * ny) + phaseValues [index]));
+          sum += (_swells [index].amplitude * (sinXAll [index] [x] * cosYAll [index] [y] + cosXAll [index] [x] * sinYAll [index] [y]));
 
         }
 
@@ -282,17 +355,17 @@ class _WaterPainter extends CustomPainter {
         final int colorIndex = (normalized * 255).clamp(0, 255).round();
 
 
-        paint.color = _palette [colorIndex];
+        _paint.color = _palette [colorIndex];
 
 
         canvas.drawRect (
           Rect.fromLTWH (
-            (x * cellWidth - 1),
+            (x * cellSize - 1),
             top,
-            (cellWidth + 2),
-            height
+            side,
+            side
           ),
-          paint
+          _paint
         );
 
       }

@@ -59,7 +59,7 @@ class Noise extends HookWidget {
 
       final Ticker ticker = vsync.createTicker ((elapsed) {
 
-        timeNotifier.value = elapsed.inMilliseconds / 1000;
+        timeNotifier.value = (elapsed.inMilliseconds / 1000);
 
       });
 
@@ -85,6 +85,8 @@ class Noise extends HookWidget {
                 ),
                 child: CustomPaint (
                   size: Size.infinite,
+                  isComplex: true,
+                  willChange: true,
                   painter: _NoisePainter (
                     timeNotifier: timeNotifier,
                     spaceOffset: spaceOffset,
@@ -154,13 +156,25 @@ class _NoisePainter extends CustomPainter {
 
   late final List <Color> _palette = List.generate (256, (i) {
 
-    final double t = i / 255;
+    final double t = (i / 255);
     final double sharpT = math.pow(t, sharpness).toDouble();
 
 
     return Color.lerp(secondaryColor, primaryColor, sharpT)!;
 
   });
+
+
+  Size? _cachedSize;
+
+  int _cols = 0;
+  int _rows = 0;
+
+  double _cellSize = 0;
+  Float64List? _cellXY;
+  Int32List? _cellBase;
+
+  final Paint _paint = Paint()..style = PaintingStyle.fill;
 
 
   _NoisePainter ({
@@ -175,6 +189,72 @@ class _NoisePainter extends CustomPainter {
   }) : super (repaint: timeNotifier);
 
 
+  void _buildCache (Size size) {
+
+    _cellSize = (math.sqrt (size.width * size.height) / resolution);
+
+    _cols = (size.width / _cellSize).ceil();
+    _rows = (size.height / _cellSize).ceil();
+
+
+    final double step = (scale * math.sqrt (size.height / size.width));
+
+    final int n = (_cols * _rows);
+
+
+    _cellXY = Float64List (n * 4);
+    _cellBase = Int32List (n * 4);
+
+
+    int k = 0;
+    int b = 0;
+
+
+    for (int y = 0; y < _rows; y++) {
+
+      final double ny = ((y * step) + spaceOffset.dy);
+
+      final int yFloor = ny.floor ();
+      final int yi = (yFloor & 255);
+      final double yf = (ny - yFloor);
+      final double v = _Noise.fade (yf);
+
+
+      for (int x = 0; x < _cols; x++) {
+
+        final double nx = ((x * step) + spaceOffset.dx);
+
+        final int xFloor = nx.floor ();
+        final int xi = (xFloor & 255);
+        final double xf = (nx - xFloor);
+        final double u = _Noise.fade (xf);
+
+
+        _cellXY! [k++] = xf;
+        _cellXY! [k++] = yf;
+        _cellXY! [k++] = u;
+        _cellXY! [k++] = v;
+
+
+        final int pXi = _Noise.p [xi];
+        final int pXi1 = _Noise.p [xi + 1];
+
+
+        _cellBase! [b++] = _Noise.p [pXi + yi];
+        _cellBase! [b++] = _Noise.p [pXi + yi + 1];
+        _cellBase! [b++] = _Noise.p [pXi1 + yi];
+        _cellBase! [b++] = _Noise.p [pXi1 + yi + 1];
+
+      }
+
+    }
+
+
+    _cachedSize = size;
+
+  }
+
+
   @override void paint (Canvas canvas, Size size) {
 
     if (size.isEmpty) {
@@ -184,40 +264,88 @@ class _NoisePainter extends CustomPainter {
     }
 
 
-    final double time = timeNotifier.value * speed;
-    final double cellWidth = size.width / resolution;
-    final double cellHeight = size.height / resolution;
+    if (_cachedSize != size) {
 
-    final double aspectRatio = size.height / size.width;
-    final double stepX = scale;
-    final double stepY = scale * aspectRatio;
+      _buildCache (size);
 
-    final Paint paint = Paint()..style = PaintingStyle.fill;
+    }
 
-    for (int y = 0; y < resolution; y++) {
 
-      final double ny = (y * stepY) + spaceOffset.dy;
+    final Float64List cellXY = _cellXY!;
+    final Int32List cellBase = _cellBase!;
+    final double cellSize = _cellSize;
 
-      final double top = y * cellHeight - 1;
-      final double height = cellHeight + 2;
+    final double side = (cellSize + 2);
 
-      for (int x = 0; x < resolution; x++) {
 
-        final double nx = (x * stepX) + spaceOffset.dx;
+    final double time = (timeNotifier.value * speed);
 
-        final double noise = _Noise.noise3D (nx, ny, time);
+
+    final int zFloor = time.floor ();
+    final int zi = (zFloor & 255);
+    final double zf = (time - zFloor);
+    final double zf1 = (zf - 1);
+    final double w = _Noise.fade (zf);
+
+
+    int k = 0;
+    int b = 0;
+
+
+    for (int y = 0; y < _rows; y++) {
+
+      final double top = (y * cellSize - 1);
+
+
+      for (int x = 0; x < _cols; x++) {
+
+        final double xf = cellXY [k++];
+        final double yf = cellXY [k++];
+        final double u = cellXY [k++];
+        final double v = cellXY [k++];
+
+
+        final int b0 = cellBase [b++];
+        final int b1 = cellBase [b++];
+        final int b2 = cellBase [b++];
+        final int b3 = cellBase [b++];
+
+
+        final int aaa = _Noise.p [b0 + zi];
+        final int aba = _Noise.p [b1 + zi];
+        final int aab = _Noise.p [b0 + zi + 1];
+        final int abb = _Noise.p [b1 + zi + 1];
+        final int baa = _Noise.p [b2 + zi];
+        final int bba = _Noise.p [b3 + zi];
+        final int bab = _Noise.p [b2 + zi + 1];
+        final int bbb = _Noise.p [b3 + zi + 1];
+
+
+        final double x1 = _Noise.lerp (_Noise.grad (aaa, xf, yf, zf), _Noise.grad (baa, xf - 1, yf, zf), u);
+        final double x2 = _Noise.lerp (_Noise.grad (aba, xf, yf - 1, zf), _Noise.grad (bba, xf - 1, yf - 1, zf), u);
+        final double y1 = _Noise.lerp (x1, x2, v);
+
+        final double x3 = _Noise.lerp (_Noise.grad (aab, xf, yf, zf1), _Noise.grad (bab, xf - 1, yf, zf1), u);
+        final double x4 = _Noise.lerp (_Noise.grad (abb, xf, yf - 1, zf1), _Noise.grad (bbb, xf - 1, yf - 1, zf1), u);
+        final double y2 = _Noise.lerp (x3, x4, v);
+
+
+        final double noise = ((_Noise.lerp (y1, y2, w) + 1) / 2);
+
         final int colorIndex = (noise * 255).clamp(0, 255).round();
 
-        paint.color = _palette [colorIndex];
+
+        _paint.color = _palette [colorIndex];
+
 
         canvas.drawRect (
           Rect.fromLTWH (
-            x * cellWidth - 1,
+            x * cellSize - 1,
             top,
-            cellWidth + 2,
-            height
+            side,
+            side
           ),
-          paint
+          _paint
         );
 
       }
@@ -269,60 +397,12 @@ class _Noise {
 
   static double grad (int hash, double x, double y, double z) {
 
-    final int h = hash & 15;
+    final int h = (hash & 15);
     final double u = (h < 8) ? x : y;
     final double v = (h < 4) ? y : (((h == 12) || (h == 14)) ? x : z);
 
 
     return ((((h & 1) == 0) ? u : -u) + (((h & 2) == 0) ? v : -v));
-
-  }
-
-  static double noise3D (double x, double y, double z) {
-
-    final int xFloor = x.floor ();
-    final int yFloor = y.floor ();
-    final int zFloor = z.floor ();
-
-    final int xi = xFloor & 255;
-    final int yi = yFloor & 255;
-    final int zi = zFloor & 255;
-
-    final double xf = x - xFloor;
-    final double yf = y - yFloor;
-    final double zf = z - zFloor;
-
-    final double u = fade (xf);
-    final double v = fade (yf);
-    final double w = fade (zf);
-
-    final int pXi = p [xi];
-    final int pXi1 = p [xi + 1];
-
-    final int pXiy = p [pXi + yi];
-    final int pXiy1 = p [pXi + yi + 1];
-    final int pXi1y = p [pXi1 + yi];
-    final int pXi1y1 = p [pXi1 + yi + 1];
-
-    final int aaa = p [pXiy + zi];
-    final int aba = p [pXiy1 + zi];
-    final int aab = p [pXiy + zi + 1];
-    final int abb = p [pXiy1 + zi + 1];
-    final int baa = p [pXi1y + zi];
-    final int bba = p [pXi1y1 + zi];
-    final int bab = p [pXi1y + zi + 1];
-    final int bbb = p [pXi1y1 + zi + 1];
-
-    final double x1 = lerp (grad (aaa, xf, yf, zf), grad (baa, xf - 1, yf, zf), u);
-    final double x2 = lerp (grad (aba, xf, yf - 1, zf), grad (bba, xf - 1, yf - 1, zf), u);
-    final double y1 = lerp (x1, x2, v);
-
-    final double x3 = lerp (grad (aab, xf, yf, zf - 1), grad (bab, xf - 1, yf, zf - 1), u);
-    final double x4 = lerp (grad (abb, xf, yf - 1, zf - 1), grad (bbb, xf - 1, yf - 1, zf - 1), u);
-    final double y2 = lerp (x3, x4, v);
-
-
-    return ((lerp (y1, y2, w) + 1) / 2);
 
   }
 

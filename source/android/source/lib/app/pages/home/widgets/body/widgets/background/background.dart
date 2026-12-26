@@ -48,7 +48,7 @@ class Background extends HookConsumerWidget {
                   scale: 0.03 * 0.75,
                   speed: 0.2 * 8 * 0.33,
                   sharpness: 2,
-                  blurSigma: 40,
+                  blurSigma: 32,
                   resolution: 50,
                   topDarkness: 0.8,
                   topDarknessHeight: 0.375,
@@ -76,7 +76,7 @@ class Background extends HookConsumerWidget {
                   scale: 0.08,
                   speed: 2.5,
                   sharpness: 1.6,
-                  blurSigma: 40,
+                  blurSigma: 32,
                   resolution: 25,
                   topDarkness: 0.8,
                   topDarknessHeight: 0.375,
@@ -141,9 +141,9 @@ class _Layer extends HookWidget {
       TickerMode (
         enabled: isTicking.value,
         child: AnimatedOpacity (
-          opacity: opacity,
           duration: duration,
           curve: Curves.easeInOut,
+          opacity: opacity,
           onEnd: () {
             if (!isActive) {
               isTicking.value = false;

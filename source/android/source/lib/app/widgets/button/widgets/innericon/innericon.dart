@@ -33,9 +33,9 @@ class InnerIconComponent extends StatelessWidget {
         offset: icon.offset,
         child: (isAnimated) ? (
           AnimatedRotation (
-            turns: icon.angle / 360,
             duration: duration,
             curve: curve,
+            turns: icon.angle / 360,
             child: SvgPicture.asset (
               icon.asset,
               width: icon.size,

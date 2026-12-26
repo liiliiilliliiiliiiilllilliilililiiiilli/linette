@@ -140,34 +140,79 @@ class TitleComponent extends HookConsumerWidget {
     }, [isConnecting, animationController, intensityController, loadingController, pulseController]);
 
 
+    final String titleText = context.texts.pageHomeAppBar;
+
+    final Color textColor = context.colors.appBarTitleText;
+
+    final Color shadowColor = context.colors.appBarTitleShadow;
+
+
+    final TextStyle titleStyle = TextStyle (
+      fontFamily: context.fonts.fredoka,
+      fontWeight: FontWeight.w600,
+      fontSize: 25,
+      color: textColor
+    );
+
+
+    final TextPainter measure = TextPainter (
+      text: TextSpan (
+        text: titleText,
+        style: titleStyle
+      ),
+      textDirection: Directionality.of (context),
+      textScaler: MediaQuery.textScalerOf (context),
+      maxLines: 1
+    )..layout();
+
+
+    final double textWidth = measure.width;
+
+
+    measure.dispose ();
+
+
+    final Listenable glowListenable = useMemoized (() {
+
+      return Listenable.merge ([
+        animationController,
+        intensityController
+      ]);
+
+    }, [animationController, intensityController]);
+
+
+    final Listenable underlineListenable = useMemoized (() {
+
+      return Listenable.merge ([
+        loadingController,
+        pulseController
+      ]);
+
+    }, [loadingController, pulseController]);
+
+
     return (
 
-      IntrinsicWidth (
+      SizedBox (
+        width: textWidth,
         child: Transform.translate (
           offset: const Offset (0, -2.75 / 1.5 + 0.25),
           child: Column (
             mainAxisSize: MainAxisSize.min,
             children: [
               AnimatedBuilder (
-                animation: Listenable.merge ([
-                  animationController,
-                  intensityController
-                ]),
+                animation: glowListenable,
                 child: Text (
-                  context.texts.pageHomeAppBar,
-                  style: TextStyle (
-                    fontFamily: context.fonts.fredoka,
-                    fontWeight: FontWeight.w600,
-                    fontSize: 25,
-                    color: context.colors.appBarTitleText
-                  )
+                  titleText,
+                  style: titleStyle
                 ),
                 builder: (BuildContext context, Widget? child) {
                   final double transformValue = ((common * (1 - animationController.value) * 2.5 * speed / periodicity) - 0.5);
                   final double intensity = Curves.easeInOut.transform (intensityController.value);
-                  final Color shadowColor = Color.lerp (
-                    context.colors.appBarTitleText,
-                    context.colors.appBarTitleShadow,
+                  final Color lerpedShadow = Color.lerp (
+                    textColor,
+                    shadowColor,
                     intensity
                   )!;
                   return (
@@ -184,9 +229,9 @@ class TitleComponent extends HookConsumerWidget {
                               (transformValue + glowWidth).clamp(0, 1)
                             ],
                             colors: [
-                              context.colors.appBarTitleText,
-                              shadowColor,
-                              context.colors.appBarTitleText
+                              textColor,
+                              lerpedShadow,
+                              textColor
                             ]
                           ).createShader(bounds)
                         );
@@ -198,65 +243,136 @@ class TitleComponent extends HookConsumerWidget {
               ),
               Transform.translate (
                 offset: const Offset (0, -0.5),
-                child: AnimatedBuilder (
-                  animation: Listenable.merge ([
-                    loadingController,
-                    pulseController
-                  ]),
-                  builder: (BuildContext context, Widget? child) {
-                    final double position = (loadingController.value * (1 + 2 * pulseMaxHalfWidth) - pulseMaxHalfWidth);
-                    final double pulse = ((1 - math.cos (pulseController.value * 2 * math.pi)) / 2);
-                    final double currentHalfWidth = (pulseMinHalfWidth + (pulseMaxHalfWidth - pulseMinHalfWidth) * pulse);
-                    final double left = (position - currentHalfWidth).clamp(0, 1);
-                    final double right = (position + currentHalfWidth).clamp(0, 1);
-                    return SizedBox (
-                      height: 2.75,
-                      width: double.infinity,
-                      child: ClipRRect (
-                        borderRadius: BorderRadius.circular (100),
-                        child: Stack (
-                          fit: StackFit.expand,
-                          children: [
-                            ColoredBox (
-                              color: context.colors.appBarTitleUnderline
-                            ),
-                            if (right > left) (
-                              DecoratedBox (
-                                decoration: BoxDecoration (
-                                  gradient: LinearGradient (
-                                    begin: Alignment.centerLeft,
-                                    end: Alignment.centerRight,
-                                    stops: [
-                                      0,
-                                      left,
-                                      left,
-                                      right,
-                                      right,
-                                      1
-                                    ],
-                                    colors: [
-                                      Colors.transparent,
-                                      Colors.transparent,
-                                      context.colors.appBarTitleUnderlinePulse,
-                                      context.colors.appBarTitleUnderlinePulse,
-                                      Colors.transparent,
-                                      Colors.transparent
-                                    ]
-                                  )
-                                )
-                              )
-                            )
-                          ]
-                        )
-                      )
-                    );
-                  }
+                child: SizedBox (
+                  height: 2.75,
+                  width: double.infinity,
+                  child: CustomPaint (
+                    isComplex: true,
+                    willChange: true,
+                    painter: _UnderlinePainter (
+                      repaint: underlineListenable,
+                      loadingController: loadingController,
+                      pulseController: pulseController,
+                      baseColor: context.colors.appBarTitleUnderline,
+                      pulseColor: context.colors.appBarTitleUnderlinePulse,
+                      maxHalfWidth: pulseMaxHalfWidth,
+                      minHalfWidth: pulseMinHalfWidth
+                    )
+                  )
                 )
               )
             ]
           )
         )
       )
+
+    );
+
+  }
+
+}
+
+
+
+class _UnderlinePainter extends CustomPainter {
+
+  final AnimationController loadingController;
+  final AnimationController pulseController;
+  final Color baseColor;
+  final Color pulseColor;
+  final double maxHalfWidth;
+  final double minHalfWidth;
+
+
+  final Paint _basePaint = Paint ();
+
+  final Paint _pulsePaint = Paint ();
+
+
+  _UnderlinePainter ({
+    required Listenable repaint,
+    required this.loadingController,
+    required this.pulseController,
+    required this.baseColor,
+    required this.pulseColor,
+    required this.maxHalfWidth,
+    required this.minHalfWidth
+  }) : super (repaint: repaint);
+
+
+  @override void paint (Canvas canvas, Size size) {
+
+    final Rect rect = (Offset.zero & size);
+
+    final RRect pill = RRect.fromRectAndRadius (rect, const Radius.circular (100));
+
+
+    _basePaint.color = baseColor;
+
+
+    canvas.drawRRect (pill, _basePaint);
+
+
+    final double position = (loadingController.value * (1 + 2 * maxHalfWidth) - maxHalfWidth);
+
+    final double pulse = ((1 - math.cos (pulseController.value * 2 * math.pi)) / 2);
+
+    final double currentHalfWidth = (minHalfWidth + (maxHalfWidth - minHalfWidth) * pulse);
+
+    final double left = (position - currentHalfWidth).clamp(0, 1);
+    final double right = (position + currentHalfWidth).clamp(0, 1);
+
+
+    if (right > left) {
+
+      final LinearGradient gradient = LinearGradient (
+        begin: Alignment.centerLeft,
+        end: Alignment.centerRight,
+        stops: [
+          0,
+          left,
+          left,
+          right,
+          right,
+          1
+        ],
+        colors: [
+          Colors.transparent,
+          Colors.transparent,
+          pulseColor,
+          pulseColor,
+          Colors.transparent,
+          Colors.transparent
+        ]
+      );
+
+
+      _pulsePaint.shader = gradient.createShader (rect);
+
+
+      canvas.save ();
+
+      canvas.clipRRect (pill);
+
+      canvas.drawRect (rect, _pulsePaint);
+
+      canvas.restore ();
+
+    }
+
+  }
+
+
+  @override bool shouldRepaint (covariant _UnderlinePainter oldDelegate) {
+
+    return (
+
+      (oldDelegate.loadingController != loadingController) ||
+      (oldDelegate.pulseController != pulseController) ||
+      (oldDelegate.baseColor != baseColor) ||
+      (oldDelegate.pulseColor != pulseColor) ||
+      (oldDelegate.maxHalfWidth != maxHalfWidth) ||
+      (oldDelegate.minHalfWidth != minHalfWidth)
 
     );
 

@@ -36,9 +36,9 @@ class ConnectionsGroupsChoose extends ChangeNotifier {
   });
 
 
-  int totalCount = 0;  // Всего соединений во всех группах
+  int totalCount = 0;
 
-  int get deletionCount => _isChoosing  // Сколько пойдет под удаление
+  int get deletionCount => _isChoosing
     ? _chosen.length
     : totalCount;
 
@@ -67,6 +67,7 @@ class ConnectionsGroupsChoose extends ChangeNotifier {
       return false;
 
     }
+
 
     for (int i = 0; i < connectionCount; i++) {
 
@@ -166,6 +167,7 @@ class ConnectionsGroupsChoose extends ChangeNotifier {
       }
 
     }
+
 
     notifyListeners ();
 

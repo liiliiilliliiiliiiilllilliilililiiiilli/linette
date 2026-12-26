@@ -163,24 +163,24 @@ class MenuPositionDelegate extends SingleChildLayoutDelegate {
 
   @override Offset getPositionForChild (Size size, Size childSize) {
 
-    final double minX = safePadding.left + screenMargin;
+    final double minX = (safePadding.left + screenMargin);
     final double maxX = (size.width - safePadding.right - screenMargin - childSize.width).clamp(minX, double.infinity);
 
-    final double minY = safePadding.top + screenMargin;
+    final double minY = (safePadding.top + screenMargin);
     final double maxY = (size.height - safePadding.bottom - screenMargin - childSize.height).clamp(minY, double.infinity);
 
 
     // Расчет позиции:
 
-    final Offset targetPoint = targetOffset + targetAnchor.alongSize (targetSize);
+    final Offset targetPoint = (targetOffset + targetAnchor.alongSize (targetSize));
     final Offset followerPoint = followerAnchor.alongSize (childSize);
-    Offset position = targetPoint - followerPoint + offset;
+    Offset position = (targetPoint - followerPoint + offset);
 
 
     // Автоматический переворот по вертикали, если меню не помещается снизу / сверху:
 
-    final bool overflowsBottom = position.dy > maxY;
-    final bool overflowsTop = position.dy < minY;
+    final bool overflowsBottom = (position.dy > maxY);
+    final bool overflowsTop = (position.dy < minY);
 
 
     if (overflowsBottom || overflowsTop) {
@@ -189,9 +189,9 @@ class MenuPositionDelegate extends SingleChildLayoutDelegate {
       final Alignment flippedFollowerAnchor = Alignment (followerAnchor.x, -followerAnchor.y);
       final Offset flippedOffset = Offset (offset.dx, -offset.dy);
 
-      final Offset flippedTargetPoint = targetOffset + flippedTargetAnchor.alongSize (targetSize);
+      final Offset flippedTargetPoint = (targetOffset + flippedTargetAnchor.alongSize (targetSize));
       final Offset flippedFollowerPoint = flippedFollowerAnchor.alongSize (childSize);
-      final Offset flippedPosition = flippedTargetPoint - flippedFollowerPoint + flippedOffset;
+      final Offset flippedPosition = (flippedTargetPoint - flippedFollowerPoint + flippedOffset);
 
 
       // Применение перевернутой позици только если она лучше вписывается в экран:

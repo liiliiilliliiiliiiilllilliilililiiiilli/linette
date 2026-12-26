@@ -270,9 +270,9 @@ class App extends HookConsumerWidget {
                           IgnorePointer (
                             ignoring: !veil,
                             child: AnimatedOpacity (
-                              opacity: opacity,
                               duration: localeVeilDuration,
                               curve: Curves.easeOut,
+                              opacity: opacity,
                               child: ColoredBox (
                                 color: appColors.veil
                               )

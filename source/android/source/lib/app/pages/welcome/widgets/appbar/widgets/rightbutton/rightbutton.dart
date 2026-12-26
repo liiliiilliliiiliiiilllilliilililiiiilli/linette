@@ -63,7 +63,6 @@ class RightButton extends ConsumerWidget {
 
           break;
 
-
         case AppTheme.darkGreenValentine:
 
           context.methods.changeTheme (ref, AppThemeBrightness.lightGreen);
@@ -75,7 +74,6 @@ class RightButton extends ConsumerWidget {
           context.methods.changeTheme (ref, AppThemeBrightness.darkGreen);
 
           break;
-
 
         case AppTheme.darkGreenEaster:
 

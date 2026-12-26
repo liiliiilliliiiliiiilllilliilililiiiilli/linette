@@ -22,7 +22,7 @@ void main () async {
   await appMethods.preloadFramework ();
 
 
-  // Настройка ориентации:
+  // Настройка ориентации экрана:
 
   await appMethods.setupOrientation ();
 

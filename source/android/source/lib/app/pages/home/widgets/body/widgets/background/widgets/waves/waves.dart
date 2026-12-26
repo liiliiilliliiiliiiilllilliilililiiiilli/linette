@@ -29,7 +29,7 @@ class Waves extends HookWidget {
     this.speed = 0.33,
     this.count = 3,
     this.strokeWidth = 275,
-    this.blurSigma = 250,
+    this.blurSigma = 200,
     this.intensity = 0.5,
     this.topDarkness = 0.8,
     this.topDarknessHeight = 0.375,
@@ -69,6 +69,8 @@ class Waves extends HookWidget {
           RepaintBoundary (
             child: CustomPaint (
               size: Size.infinite,
+              isComplex: true,
+              willChange: true,
               painter: _WavesPainter (
                 timeNotifier: timeNotifier,
                 color: color,

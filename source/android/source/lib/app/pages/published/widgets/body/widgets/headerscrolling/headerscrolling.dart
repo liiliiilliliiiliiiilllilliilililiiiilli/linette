@@ -63,7 +63,7 @@ class HeaderScrolling extends ConsumerWidget {
         children: [
           ConnectionsGraphBlock (
             title: context.texts.pagePublishedBodyConnectionsGraphBlockTitle,
-            graph: const [4.2, 3.8, 4.0, 3.3, 3.5, 2.8, 3.0, 2.3, 2.5, 1.9]
+            graph: const [4.2, 3.8, 4, 3.3, 3.5, 2.8, 3, 2.3, 2.5, 1.9]
           ),
           const SizedBox (
             height: 32

@@ -54,7 +54,7 @@ extension TransitToPageExtension on AppMethods {
 
                   if (value < 0.5) {
 
-                    final double progress = value * 2;
+                    final double progress = (value * 2);
                     final double curveValue = Curves.easeInOut.transform (progress);
 
                     return (
@@ -72,7 +72,7 @@ extension TransitToPageExtension on AppMethods {
 
                   else {
 
-                    final double progress = (value - 0.5) * 2;
+                    final double progress = ((value - 0.5) * 2);
                     final double curveValue = Curves.easeInOut.transform (progress);
 
                     return (

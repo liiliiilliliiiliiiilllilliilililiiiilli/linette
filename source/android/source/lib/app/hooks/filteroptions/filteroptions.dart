@@ -190,12 +190,13 @@ UseFilterOptionsResult useFilterOptions (List <FilterOptionSpec> specs) {
         specs[i].title,
         isActive: controller.isActive (i),
         menu: ChooseMenu ([
-          for (int j = 0; j < specs[i].choices.length; j++)
+          for (int j = 0; j < specs[i].choices.length; j++) (
             Choice (
               specs[i].choices[j],
               onPress: () => handleChoice (i, j),
               isChosen: controller.choice (i) == j
             )
+          )
         ])
       )
 

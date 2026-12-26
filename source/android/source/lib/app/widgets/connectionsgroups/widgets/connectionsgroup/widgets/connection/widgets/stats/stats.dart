@@ -29,26 +29,26 @@ class Stats extends StatelessWidget {
 
   @override Widget build (BuildContext context) {
 
-    final Color color_1;
+    final Color color;
 
 
     switch (firstParameterQuality) {
 
       case Quality.good:
 
-        color_1 = context.colors.connectionStatsGood;
+        color = context.colors.connectionStatsGood;
 
         break;
 
       case Quality.medium:
 
-        color_1 = context.colors.connectionStatsMedium;
+        color = context.colors.connectionStatsMedium;
 
         break;
 
       case Quality.bad:
 
-        color_1 = context.colors.connectionStatsBad;
+        color = context.colors.connectionStatsBad;
 
         break;
 
@@ -68,7 +68,7 @@ class Stats extends StatelessWidget {
                   fontFamily: context.fonts.archivo,
                   fontWeight: FontWeight.w600,
                   fontSize: 12.5,
-                  color: color_1
+                  color: color
                 )
               ),
               Text (
