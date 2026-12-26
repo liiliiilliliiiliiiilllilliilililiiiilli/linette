@@ -18,10 +18,7 @@ class Connect extends ConsumerWidget {
 
   @override Widget build (BuildContext context, WidgetRef ref) {
 
-    final ConnectionStatus status = ref.watch (connectionProvider);
-
-
-    final bool isConnecting = (status == ConnectionStatus.connecting);
+    final bool isConnecting = ref.watch (connectionProvider.select ((s) => (s == ConnectionStatus.connecting)));
 
 
     const double gapAfterButton = 10;
@@ -51,10 +48,7 @@ class Connect extends ConsumerWidget {
                   : 0,
                 0
               ),
-              child: const FittedBox (
-                fit: BoxFit.scaleDown,
-                child: ConnectionButton ()
-              )
+              child: const ConnectionButton ()
             ),
             const SizedBox (
               height: gapAfterButton

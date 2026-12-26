@@ -18,22 +18,35 @@ class Main extends StatelessWidget {
 
     return (
 
-      const Expanded (
-        child: Padding (
-          padding: EdgeInsets.only (
-            top: 28,
-            left: 16,
-            right: 16,
-            bottom: 7
-          ),
-          child: Column (
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-            children: [
-              Status (),
-              Connect (),
-              States ()
-            ]
-          )
+      Expanded (
+        child: LayoutBuilder (
+          builder: (BuildContext context, BoxConstraints constraints) {
+            return (
+              SingleChildScrollView (
+                child: ConstrainedBox (
+                  constraints: BoxConstraints (
+                    minHeight: constraints.maxHeight
+                  ),
+                  child: const Padding (
+                    padding: EdgeInsets.only (
+                      left: 16,
+                      right: 16,
+                      bottom: 7
+                    ),
+                    child: Column (
+                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        Status (),
+                        Connect (),
+                        States ()
+                      ]
+                    )
+                  )
+                )
+              )
+            );
+          }
         )
       )
 

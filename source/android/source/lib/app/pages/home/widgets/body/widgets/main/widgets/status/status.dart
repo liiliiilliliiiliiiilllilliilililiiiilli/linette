@@ -20,12 +20,7 @@ class Status extends ConsumerWidget {
 
   @override Widget build (BuildContext context, WidgetRef ref) {
 
-    final ConnectionStatus status = ref.watch (connectionProvider);
-
-
-    final double opacity = (status == ConnectionStatus.connected)
-      ? 1
-      : 0;
+    final bool isConnected = ref.watch (connectionProvider.select ((s) => (s == ConnectionStatus.connected)));
 
 
     double measure (BuildContext context, String value, double fontSize) {
@@ -56,23 +51,33 @@ class Status extends ConsumerWidget {
     }
 
 
+    final double dotWidth = measure (context, '.', 26);
+
+
+    final double connectionNatural = math.max (
+      math.max (
+        measure (context, context.texts.pageHomeBodyTopConnectionNotConnected, 26),
+        measure (context, context.texts.pageHomeBodyTopConnectionConnected, 26)
+      ),
+      (measure (context, context.texts.pageHomeBodyTopConnectionConnecting, 26) + (3 * dotWidth))
+    );
+
+    final double parametersNatural = math.max (
+      measure (context, context.texts.pageHomeBodyTopParametersIpAddress, 18),
+      measure (context, context.texts.pageHomeBodyTopParametersTimerDays (99, 23, 59, 59), 18)
+    );
+
+
+    final double opacity = isConnected
+      ? 1
+      : 0;
+
+
     return (
 
       LayoutBuilder (
         builder: (BuildContext context, BoxConstraints constraints) {
           final double available = (constraints.maxWidth - 32 - 8);
-          final double dotWidth = measure (context, '.', 26);
-          final double connectionNatural = math.max (
-            math.max (
-              measure (context, context.texts.pageHomeBodyTopConnectionNotConnected, 26),
-              measure (context, context.texts.pageHomeBodyTopConnectionConnected, 26)
-            ),
-            (measure (context, context.texts.pageHomeBodyTopConnectionConnecting, 26) + (3 * dotWidth))
-          );
-          final double parametersNatural = math.max (
-            measure (context, context.texts.pageHomeBodyTopParametersIpAddress, 18),
-            measure (context, context.texts.pageHomeBodyTopParametersTimerDays (99, 23, 59, 59), 18)
-          );
           final double scale = math.min(
             1.0,
             math.min (
@@ -83,6 +88,9 @@ class Status extends ConsumerWidget {
           return (
             Column (
               children: [
+                SizedBox (
+                  height: 28 * scale
+                ),
                 Connection (
                   scale: scale
                 ),

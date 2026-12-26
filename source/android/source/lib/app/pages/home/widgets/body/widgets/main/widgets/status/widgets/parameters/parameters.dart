@@ -23,7 +23,7 @@ class Parameters extends HookConsumerWidget {
 
   @override Widget build (BuildContext context, WidgetRef ref) {
 
-    final ConnectionStatus status = ref.watch (connectionProvider);
+    final bool isConnected = ref.watch (connectionProvider.select ((s) => (s == ConnectionStatus.connected)));
 
 
     final ValueNotifier <int> index = useState (0);
@@ -36,9 +36,6 @@ class Parameters extends HookConsumerWidget {
 
     const Duration fadeDuration = Duration (milliseconds: 300);  // Плавность переходов
     const Duration dwellDuration = Duration (milliseconds: 5000);  // Длительность остановки
-
-
-    final bool isConnected = (status == ConnectionStatus.connected);
 
 
     final AnimationController fade = useAnimationController (
@@ -149,6 +146,15 @@ class Parameters extends HookConsumerWidget {
     }, [isConnected]);
 
 
+    final Widget timerChild = TimerComponent (
+      scale: scale
+    );
+
+    final Widget addressChild = IpAddress (
+      scale: scale
+    );
+
+
     return (
 
       AnimatedBuilder (
@@ -167,15 +173,11 @@ class Parameters extends HookConsumerWidget {
               children: [
                 Opacity (
                   opacity: timerOpacity,
-                  child: TimerComponent (
-                    scale: scale
-                  )
+                  child: timerChild
                 ),
                 Opacity (
                   opacity: addressOpacity,
-                  child: IpAddress (
-                    scale: scale
-                  )
+                  child: addressChild
                 )
               ]
             )

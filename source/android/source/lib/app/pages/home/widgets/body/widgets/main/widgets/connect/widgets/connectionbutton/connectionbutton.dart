@@ -152,50 +152,54 @@ class ConnectionButton extends HookConsumerWidget {
                   child: Stack (
                     clipBehavior: Clip.none,
                     children: [
-                      AnimatedContainer (
-                        key: ValueKey (context.colors),
-                        duration: const Duration (
-                          milliseconds: 80
-                        ),
-                        decoration: BoxDecoration (
-                          shape: BoxShape.circle,
-                          boxShadow: [
-                            BoxShadow (
-                              blurRadius: blurRadius,
-                              spreadRadius: spreadRadius,
-                              offset: offset,
-                              color: context.colors.buttonConnectShadow
-                            )
-                          ]
+                      RepaintBoundary (
+                        child: AnimatedContainer (
+                          key: ValueKey (context.colors),
+                          duration: const Duration (
+                            milliseconds: 80
+                          ),
+                          decoration: BoxDecoration (
+                            shape: BoxShape.circle,
+                            boxShadow: [
+                              BoxShadow (
+                                blurRadius: blurRadius,
+                                spreadRadius: spreadRadius,
+                                offset: offset,
+                                color: context.colors.buttonConnectShadow
+                              )
+                            ]
+                          )
                         )
                       ),
-                      AnimatedContainer (
-                        duration: const Duration (
-                          milliseconds: 80
-                        ),
-                        decoration: const BoxDecoration (
-                          shape: BoxShape.circle
-                        ),
-                        child: ClipOval (
-                          child: Container (
-                            padding: const EdgeInsets.all (32),
-                            decoration: BoxDecoration (
-                              shape: BoxShape.circle,
-                              border: Border.all (
-                                width: 4,
-                                color: context.colors.buttonConnectBorder
+                      RepaintBoundary (
+                        child: AnimatedContainer (
+                          duration: const Duration (
+                            milliseconds: 80
+                          ),
+                          decoration: const BoxDecoration (
+                            shape: BoxShape.circle
+                          ),
+                          child: ClipOval (
+                            child: Container (
+                              padding: const EdgeInsets.all (32),
+                              decoration: BoxDecoration (
+                                shape: BoxShape.circle,
+                                border: Border.all (
+                                  width: 4,
+                                  color: context.colors.buttonConnectBorder
+                                ),
+                                color: context.colors.buttonConnectBack
                               ),
-                              color: context.colors.buttonConnectBack
-                            ),
-                            child: Padding (
-                              padding: const EdgeInsets.all (1.75),
-                              child: SvgPicture.asset (
-                                context.icons.buttonConnect,
-                                width: 256,
-                                height: 256,
-                                colorFilter: ColorFilter.mode (
-                                  context.colors.buttonConnectIcon,
-                                  BlendMode.srcIn
+                              child: Padding (
+                                padding: const EdgeInsets.all (1.75),
+                                child: SvgPicture.asset (
+                                  context.icons.buttonConnect,
+                                  width: 256,
+                                  height: 256,
+                                  colorFilter: ColorFilter.mode (
+                                    context.colors.buttonConnectIcon,
+                                    BlendMode.srcIn
+                                  )
                                 )
                               )
                             )
@@ -206,16 +210,18 @@ class ConnectionButton extends HookConsumerWidget {
                         child: IgnorePointer (
                           child: AnimatedBuilder (
                             animation: blinkController,
+                            child: DecoratedBox (
+                              decoration: BoxDecoration (
+                                shape: BoxShape.circle,
+                                color: context.colors.buttonConnectOverlay
+                              )
+                            ),
                             builder: (BuildContext context, Widget? child) {
                               final double darkness = (math.sin (math.pi * blinkController.value) * maxDarkness);
                               return (
-                                DecoratedBox (
-                                  decoration: BoxDecoration (
-                                    shape: BoxShape.circle,
-                                    color: context.colors.buttonConnectOverlay.withValues (
-                                      alpha: darkness
-                                    )
-                                  )
+                                Opacity (
+                                  opacity: darkness,
+                                  child: child
                                 )
                               );
                             }

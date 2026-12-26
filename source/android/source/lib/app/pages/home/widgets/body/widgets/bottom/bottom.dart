@@ -149,45 +149,48 @@ class Bottom extends HookConsumerWidget {
                     milliseconds: 80
                   ),
                   transform: Matrix4.translationValues (0, translationYValue, 0),
-                  child: Center (
-                    child: LayoutBuilder (
-                      builder: (BuildContext context, BoxConstraints constraints) {
-                        return (
-                          FittedBox (
-                            fit: BoxFit.scaleDown,
-                            child: ConstrainedBox (
-                              constraints: BoxConstraints (
-                                maxWidth: constraints.maxWidth
-                              ),
-                              child: Text.rich (
-                                maxLines: 2,
-                                overflow: TextOverflow.ellipsis,
-                                style: TextStyle (
-                                  fontFamily: context.fonts.archivo,
-                                  fontWeight: FontWeight.w400,
-                                  fontSize: 15.75
+                  child: Transform.translate (
+                    offset: const Offset (0, 1),
+                    child: Center (
+                      child: LayoutBuilder (
+                        builder: (BuildContext context, BoxConstraints constraints) {
+                          return (
+                            FittedBox (
+                              fit: BoxFit.scaleDown,
+                              child: ConstrainedBox (
+                                constraints: BoxConstraints (
+                                  maxWidth: constraints.maxWidth
                                 ),
-                                TextSpan (
-                                  children: [
-                                    TextSpan (
-                                      text: context.texts.pageHomeBodyBottomBar_1,
-                                      style: TextStyle (
-                                        color: colorText_1
+                                child: Text.rich (
+                                  maxLines: 2,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: TextStyle (
+                                    fontFamily: context.fonts.archivo,
+                                    fontWeight: FontWeight.w400,
+                                    fontSize: 15.75
+                                  ),
+                                  TextSpan (
+                                    children: [
+                                      TextSpan (
+                                        text: context.texts.pageHomeBodyBottomBar_1,
+                                        style: TextStyle (
+                                          color: colorText_1
+                                        )
+                                      ),
+                                      TextSpan (
+                                        text: context.texts.pageHomeBodyBottomBar_2,
+                                        style: TextStyle (
+                                          color: context.colors.bottomBarText
+                                        )
                                       )
-                                    ),
-                                    TextSpan (
-                                      text: context.texts.pageHomeBodyBottomBar_2,
-                                      style: TextStyle (
-                                        color: context.colors.bottomBarText
-                                      )
-                                    )
-                                  ]
+                                    ]
+                                  )
                                 )
                               )
                             )
-                          )
-                        );
-                      }
+                          );
+                        }
+                      )
                     )
                   )
                 )
