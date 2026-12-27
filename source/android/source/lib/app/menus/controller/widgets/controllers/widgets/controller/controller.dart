@@ -46,8 +46,10 @@ class Controller extends HookWidget {
                 isPressed: isPressed,
                 scaleRate: 0.975,
                 child: Padding (
-                  padding: const EdgeInsets.symmetric (
-                    vertical: 8
+                  padding: const EdgeInsets.only (
+                    top: 8,
+                    right: 12,
+                    bottom: 8
                   ),
                   child: Row (
                     spacing: 12,
@@ -61,12 +63,17 @@ class Controller extends HookWidget {
                           BlendMode.srcIn
                         )
                       ),
-                      Text (
-                        text,
-                        style: TextStyle (
-                          fontWeight: FontWeight.w500,
-                          fontSize: 15.5,
-                          color: context.colors.windowBodyText
+                      Flexible (
+                        child: Text (
+                          text,
+                          maxLines: 1,
+                          softWrap: false,
+                          overflow: TextOverflow.ellipsis,
+                          style: TextStyle (
+                            fontWeight: FontWeight.w500,
+                            fontSize: 15.5,
+                            color: context.colors.windowBodyText
+                          )
                         )
                       )
                     ]

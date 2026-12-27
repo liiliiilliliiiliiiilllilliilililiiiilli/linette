@@ -59,13 +59,18 @@ class Choice extends HookWidget {
                     )
                   )
                 ),
-                Text (
-                  text,
-                  style: TextStyle (
-                    fontWeight: FontWeight.w500,
-                    fontSize: 15.5,
-                    height: 1,
-                    color: color
+                Flexible (
+                  child: Text (
+                    text,
+                    maxLines: 1,
+                    softWrap: false,
+                    overflow: TextOverflow.ellipsis,
+                    style: TextStyle (
+                      fontWeight: FontWeight.w500,
+                      fontSize: 15.5,
+                      height: 1,
+                      color: color
+                    )
                   )
                 )
               ]
