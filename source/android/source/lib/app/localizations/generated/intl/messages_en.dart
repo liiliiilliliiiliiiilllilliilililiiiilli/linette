@@ -82,52 +82,52 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pageControlAppBar": MessageLookupByLibrary.simpleMessage("Control panel"),
     "pageControlBodyArsenalBlocksDecentralizationStata_1_Name":
-        MessageLookupByLibrary.simpleMessage("Participants: "),
+        MessageLookupByLibrary.simpleMessage("Participants:"),
     "pageControlBodyArsenalBlocksDecentralizationStata_1_Value":
         MessageLookupByLibrary.simpleMessage("14k"),
     "pageControlBodyArsenalBlocksDecentralizationStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("Stability: "),
+        MessageLookupByLibrary.simpleMessage("Stability:"),
     "pageControlBodyArsenalBlocksDecentralizationStata_2_Value":
         MessageLookupByLibrary.simpleMessage("71%"),
     "pageControlBodyArsenalBlocksDecentralizationTitle":
         MessageLookupByLibrary.simpleMessage("Decentralization"),
     "pageControlBodyArsenalBlocksExchangeStata_1_Name":
-        MessageLookupByLibrary.simpleMessage("Participants: "),
+        MessageLookupByLibrary.simpleMessage("Participants:"),
     "pageControlBodyArsenalBlocksExchangeStata_1_Value":
         MessageLookupByLibrary.simpleMessage("371k"),
     "pageControlBodyArsenalBlocksExchangeStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("Stability: "),
+        MessageLookupByLibrary.simpleMessage("Stability:"),
     "pageControlBodyArsenalBlocksExchangeStata_2_Value":
         MessageLookupByLibrary.simpleMessage("83%"),
     "pageControlBodyArsenalBlocksExchangeTitle":
         MessageLookupByLibrary.simpleMessage("Data Exchange"),
     "pageControlBodyArsenalBlocksSpamStata_1_Name":
-        MessageLookupByLibrary.simpleMessage("Participants: "),
+        MessageLookupByLibrary.simpleMessage("Participants:"),
     "pageControlBodyArsenalBlocksSpamStata_1_Value":
         MessageLookupByLibrary.simpleMessage("50.3k"),
     "pageControlBodyArsenalBlocksSpamStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("Total attacks: "),
+        MessageLookupByLibrary.simpleMessage("Total attacks:"),
     "pageControlBodyArsenalBlocksSpamStata_2_Value":
         MessageLookupByLibrary.simpleMessage("448"),
     "pageControlBodyArsenalBlocksSpamTitle":
         MessageLookupByLibrary.simpleMessage("RKN Spam"),
     "pageControlBodyConnectionsBlocksPublishedStata_1_Name":
-        MessageLookupByLibrary.simpleMessage("Working: "),
+        MessageLookupByLibrary.simpleMessage("Working:"),
     "pageControlBodyConnectionsBlocksPublishedStata_1_Value":
         MessageLookupByLibrary.simpleMessage("47%"),
     "pageControlBodyConnectionsBlocksPublishedStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("Subscribers: "),
+        MessageLookupByLibrary.simpleMessage("Subscribers:"),
     "pageControlBodyConnectionsBlocksPublishedStata_2_Value":
         MessageLookupByLibrary.simpleMessage("127"),
     "pageControlBodyConnectionsBlocksPublishedTitle":
         MessageLookupByLibrary.simpleMessage("Published connections"),
     "pageControlBodyConnectionsBlocksPublishedValue": m0,
     "pageControlBodyConnectionsBlocksSavedStata_1_Name":
-        MessageLookupByLibrary.simpleMessage("Working: "),
+        MessageLookupByLibrary.simpleMessage("Working:"),
     "pageControlBodyConnectionsBlocksSavedStata_1_Value":
         MessageLookupByLibrary.simpleMessage("76%"),
     "pageControlBodyConnectionsBlocksSavedStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("Updated: "),
+        MessageLookupByLibrary.simpleMessage("Updated:"),
     "pageControlBodyConnectionsBlocksSavedStata_2_Value":
         MessageLookupByLibrary.simpleMessage("3d ago"),
     "pageControlBodyConnectionsBlocksSavedTitle":
@@ -168,17 +168,8 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageControlBodySearchFilterOptions_4_Variant_3":
         MessageLookupByLibrary.simpleMessage("< 25₽"),
     "pageControlBodySearchHint": MessageLookupByLibrary.simpleMessage("Search"),
-    "pageControlBodySortingTipsAction": MessageLookupByLibrary.simpleMessage(
+    "pageControlBodyTipAction": MessageLookupByLibrary.simpleMessage(
       "Platform feature is disabled.\nChange",
-    ),
-    "pageControlBodySortingTipsTips_1": MessageLookupByLibrary.simpleMessage(
-      "Top by quality",
-    ),
-    "pageControlBodySortingTipsTips_2": MessageLookupByLibrary.simpleMessage(
-      "Top by price",
-    ),
-    "pageControlBodySortingTipsTips_3": MessageLookupByLibrary.simpleMessage(
-      "Top by balance",
     ),
     "pageControlFloatingActionButton": MessageLookupByLibrary.simpleMessage(
       "Publish",
@@ -190,11 +181,11 @@ class MessageLookup extends MessageLookupByLibrary {
       "Decentralization feature settings",
     ),
     "pageDecentralizationBodyArsenalGraphBlockStata_1_Name":
-        MessageLookupByLibrary.simpleMessage("Participants:  "),
+        MessageLookupByLibrary.simpleMessage("Participants:"),
     "pageDecentralizationBodyArsenalGraphBlockStata_1_Value":
         MessageLookupByLibrary.simpleMessage("14k"),
     "pageDecentralizationBodyArsenalGraphBlockStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("Network stability:  "),
+        MessageLookupByLibrary.simpleMessage("Network stability:"),
     "pageDecentralizationBodyArsenalGraphBlockStata_2_Value":
         MessageLookupByLibrary.simpleMessage("71%"),
     "pageDecentralizationBodyArsenalGraphBlockTitle":
@@ -207,11 +198,11 @@ class MessageLookup extends MessageLookupByLibrary {
       "Exchange feature settings",
     ),
     "pageExchangeBodyArsenalGraphBlockStata_1_Name":
-        MessageLookupByLibrary.simpleMessage("Participants:  "),
+        MessageLookupByLibrary.simpleMessage("Participants:"),
     "pageExchangeBodyArsenalGraphBlockStata_1_Value":
         MessageLookupByLibrary.simpleMessage("371k"),
     "pageExchangeBodyArsenalGraphBlockStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("Peer stability:  "),
+        MessageLookupByLibrary.simpleMessage("Peer stability:"),
     "pageExchangeBodyArsenalGraphBlockStata_2_Value":
         MessageLookupByLibrary.simpleMessage("83%"),
     "pageExchangeBodyArsenalGraphBlockTitle":
@@ -519,19 +510,19 @@ class MessageLookup extends MessageLookupByLibrary {
       "Spam feature settings",
     ),
     "pageSpamBodyArsenalGraphBlockStata_1_Name":
-        MessageLookupByLibrary.simpleMessage("Participants:  "),
+        MessageLookupByLibrary.simpleMessage("Participants:"),
     "pageSpamBodyArsenalGraphBlockStata_1_Value":
         MessageLookupByLibrary.simpleMessage("50.3k"),
     "pageSpamBodyArsenalGraphBlockStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("Previous wave:  "),
+        MessageLookupByLibrary.simpleMessage("Previous wave:"),
     "pageSpamBodyArsenalGraphBlockStata_2_Value":
         MessageLookupByLibrary.simpleMessage("12:00"),
     "pageSpamBodyArsenalGraphBlockStata_3_Name":
-        MessageLookupByLibrary.simpleMessage("Next wave:  "),
+        MessageLookupByLibrary.simpleMessage("Next wave:"),
     "pageSpamBodyArsenalGraphBlockStata_3_Value":
         MessageLookupByLibrary.simpleMessage("21:00"),
     "pageSpamBodyArsenalGraphBlockStata_4_Name":
-        MessageLookupByLibrary.simpleMessage("Committed spam attacks:  "),
+        MessageLookupByLibrary.simpleMessage("Committed spam attacks:"),
     "pageSpamBodyArsenalGraphBlockStata_4_Value":
         MessageLookupByLibrary.simpleMessage("448"),
     "pageSpamBodyArsenalGraphBlockTitle": MessageLookupByLibrary.simpleMessage(

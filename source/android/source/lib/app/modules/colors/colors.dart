@@ -259,11 +259,6 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color radioButtonBorderNotChosen;
   final Color selection;
   final Color selectionHandle;
-  final Color sortingTipLeftBack;
-  final Color sortingTipLeftBorder;
-  final Color sortingTipLeftIcon;
-  final Color sortingTipRightIcon;
-  final Color sortingTipText;
   final Color stataName;
   final Color states;
   final Color statsValueBad;
@@ -512,11 +507,6 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.radioButtonBorderNotChosen,
     required this.selection,
     required this.selectionHandle,
-    required this.sortingTipLeftBack,
-    required this.sortingTipLeftBorder,
-    required this.sortingTipLeftIcon,
-    required this.sortingTipRightIcon,
-    required this.sortingTipText,
     required this.stataName,
     required this.states,
     required this.statsValueBad,
@@ -766,11 +756,6 @@ class AppColors extends ThemeExtension <AppColors> {
     radioButtonBorderNotChosen: AppColorsPalette.transparent_1_grey_2,
     selection: AppColorsPalette.transparent_2_green_1,
     selectionHandle: AppColorsPalette.green_10,
-    sortingTipLeftBack: AppColorsPalette.grey_3,
-    sortingTipLeftBorder: AppColorsPalette.grey_11,
-    sortingTipLeftIcon: AppColorsPalette.cream,
-    sortingTipRightIcon: AppColorsPalette.cream,
-    sortingTipText: AppColorsPalette.cream,
     stataName: AppColorsPalette.cream,
     states: AppColorsPalette.grey,
     statsValueBad: AppColorsPalette.red_4,
@@ -1019,11 +1004,6 @@ class AppColors extends ThemeExtension <AppColors> {
     radioButtonBorderNotChosen: AppColorsPalette.transparent_1_grey_2,
     selection: AppColorsPalette.transparent_2_green_1,
     selectionHandle: AppColorsPalette.green_10,
-    sortingTipLeftBack: AppColorsPalette.white,
-    sortingTipLeftBorder: AppColorsPalette.grey,
-    sortingTipLeftIcon: AppColorsPalette.black,
-    sortingTipRightIcon: AppColorsPalette.black,
-    sortingTipText: AppColorsPalette.black,
     stataName: AppColorsPalette.black,
     states: AppColorsPalette.black,
     statsValueBad: AppColorsPalette.red_4,
@@ -1273,11 +1253,6 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? radioButtonBorderNotChosen,
     Color? selection,
     Color? selectionHandle,
-    Color? sortingTipLeftBack,
-    Color? sortingTipLeftBorder,
-    Color? sortingTipLeftIcon,
-    Color? sortingTipRightIcon,
-    Color? sortingTipText,
     Color? stataName,
     Color? states,
     Color? statsValueBad,
@@ -1528,11 +1503,6 @@ class AppColors extends ThemeExtension <AppColors> {
         radioButtonBorderNotChosen: radioButtonBorderNotChosen ?? this.radioButtonBorderNotChosen,
         selection: selection ?? this.selection,
         selectionHandle: selectionHandle ?? this.selectionHandle,
-        sortingTipLeftBack: sortingTipLeftBack ?? this.sortingTipLeftBack,
-        sortingTipLeftBorder: sortingTipLeftBorder ?? this.sortingTipLeftBorder,
-        sortingTipLeftIcon: sortingTipLeftIcon ?? this.sortingTipLeftIcon,
-        sortingTipRightIcon: sortingTipRightIcon ?? this.sortingTipRightIcon,
-        sortingTipText: sortingTipText ?? this.sortingTipText,
         stataName: stataName ?? this.stataName,
         states: states ?? this.states,
         statsValueBad: statsValueBad ?? this.statsValueBad,
@@ -1796,11 +1766,6 @@ class AppColors extends ThemeExtension <AppColors> {
         radioButtonBorderNotChosen: Color.lerp (radioButtonBorderNotChosen, other.radioButtonBorderNotChosen, t) ?? radioButtonBorderNotChosen,
         selection: Color.lerp (selection, other.selection, t) ?? selection,
         selectionHandle: Color.lerp (selectionHandle, other.selectionHandle, t) ?? selectionHandle,
-        sortingTipLeftBack: Color.lerp (sortingTipLeftBack, other.sortingTipLeftBack, t) ?? sortingTipLeftBack,
-        sortingTipLeftBorder: Color.lerp (sortingTipLeftBorder, other.sortingTipLeftBorder, t) ?? sortingTipLeftBorder,
-        sortingTipLeftIcon: Color.lerp (sortingTipLeftIcon, other.sortingTipLeftIcon, t) ?? sortingTipLeftIcon,
-        sortingTipRightIcon: Color.lerp (sortingTipRightIcon, other.sortingTipRightIcon, t) ?? sortingTipRightIcon,
-        sortingTipText: Color.lerp (sortingTipText, other.sortingTipText, t) ?? sortingTipText,
         stataName: Color.lerp (stataName, other.stataName, t) ?? stataName,
         states: Color.lerp (states, other.states, t) ?? states,
         statsValueBad: Color.lerp (statsValueBad, other.statsValueBad, t) ?? statsValueBad,

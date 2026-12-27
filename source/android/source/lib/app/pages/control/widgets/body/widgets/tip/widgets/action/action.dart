@@ -1,4 +1,4 @@
-// Control page - Body - Sorting tips - Action
+// Control page - Body - Tip - Action
 
 import 'package:flutter/material.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
@@ -65,7 +65,7 @@ class ActionComponent extends ConsumerWidget {
         child: Transform.translate (
           offset: const Offset ((15.5 + 8) / 2, 0),
           child: TextButtonComponent (
-            context.texts.pageControlBodySortingTipsAction,
+            context.texts.pageControlBodyTipAction,
             onPress: onPress,
             icons: TextButtonIcons (
               right: TextButtonIcon (

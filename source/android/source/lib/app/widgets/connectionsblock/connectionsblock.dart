@@ -122,6 +122,7 @@ class ConnectionsBlock extends HookWidget {
             ),
             child: Row (
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              spacing: 32,
               children: [
                 Flexible (
                   child: Column (
@@ -140,6 +141,8 @@ class ConnectionsBlock extends HookWidget {
                         )
                       ),
                       Row (
+                        mainAxisSize: MainAxisSize.min,
+                        spacing: 4,
                         children: [
                           Flexible (
                             child: Text (
@@ -166,6 +169,8 @@ class ConnectionsBlock extends HookWidget {
                         ]
                       ),
                       Row (
+                        mainAxisSize: MainAxisSize.min,
+                        spacing: 4,
                         children: [
                           Flexible (
                             child: Text (

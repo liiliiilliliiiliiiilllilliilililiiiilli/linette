@@ -1,4 +1,4 @@
-// Control page - Body - Sorting tips
+// Control page - Body - Tip
 
 import 'package:flutter/material.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
@@ -7,9 +7,9 @@ import 'widgets/action/action.dart';
 
 
 
-class SortingTips extends ConsumerWidget {
+class Tip extends ConsumerWidget {
 
-  const SortingTips ({
+  const Tip ({
     super.key
   });
 

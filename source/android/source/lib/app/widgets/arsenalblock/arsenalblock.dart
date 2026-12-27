@@ -130,64 +130,80 @@ class ArsenalBlock extends HookWidget {
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 spacing: 16,
                 children: [
-                  Column (
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    spacing: 8,
-                    children: [
-                      Text (
-                        title,
-                        style: TextStyle (
-                          fontWeight: FontWeight.w600,
-                          fontSize: 14,
-                          height: 1,
-                          color: context.colors.arsenalBlockTitle
+                  Flexible (
+                    child: Column (
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      spacing: 8,
+                      children: [
+                        Text (
+                          title,
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: TextStyle (
+                            fontWeight: FontWeight.w600,
+                            fontSize: 14,
+                            height: 1,
+                            color: context.colors.arsenalBlockTitle
+                          )
+                        ),
+                        Row (
+                          mainAxisSize: MainAxisSize.min,
+                          spacing: 4,
+                          children: [
+                            Flexible (
+                              child: Text (
+                                stataFirst.name,
+                                maxLines: 1,
+                                overflow: TextOverflow.ellipsis,
+                                style: TextStyle (
+                                  fontWeight: FontWeight.w400,
+                                  fontSize: 13,
+                                  height: 1,
+                                  color: context.colors.arsenalBlockStata
+                                )
+                              )
+                            ),
+                            Text (
+                              stataFirst.value,
+                              style: TextStyle (
+                                fontWeight: FontWeight.w500,
+                                fontSize: 13,
+                                height: 1,
+                                color: context.colors.arsenalBlockStata
+                              )
+                            )
+                          ]
+                        ),
+                        Row (
+                          mainAxisSize: MainAxisSize.min,
+                          spacing: 4,
+                          children: [
+                            Flexible (
+                              child: Text (
+                                stataSecond.name,
+                                maxLines: 1,
+                                overflow: TextOverflow.ellipsis,
+                                style: TextStyle (
+                                  fontWeight: FontWeight.w400,
+                                  fontSize: 13,
+                                  height: 1,
+                                  color: context.colors.arsenalBlockStata
+                                )
+                              )
+                            ),
+                            Text (
+                              stataSecond.value,
+                              style: TextStyle (
+                                fontWeight: FontWeight.w500,
+                                fontSize: 13,
+                                height: 1,
+                                color: context.colors.arsenalBlockStata
+                              )
+                            )
+                          ]
                         )
-                      ),
-                      Row (
-                        children: [
-                          Text (
-                            stataFirst.name,
-                            style: TextStyle (
-                              fontWeight: FontWeight.w400,
-                              fontSize: 13,
-                              height: 1,
-                              color: context.colors.arsenalBlockStata
-                            )
-                          ),
-                          Text (
-                            stataFirst.value,
-                            style: TextStyle (
-                              fontWeight: FontWeight.w500,
-                              fontSize: 13,
-                              height: 1,
-                              color: context.colors.arsenalBlockStata
-                            )
-                          )
-                        ]
-                      ),
-                      Row (
-                        children: [
-                          Text (
-                            stataSecond.name,
-                            style: TextStyle (
-                              fontWeight: FontWeight.w400,
-                              fontSize: 13,
-                              height: 1,
-                              color: context.colors.arsenalBlockStata
-                            )
-                          ),
-                          Text (
-                            stataSecond.value,
-                            style: TextStyle (
-                              fontWeight: FontWeight.w500,
-                              fontSize: 13,
-                              height: 1,
-                              color: context.colors.arsenalBlockStata
-                            )
-                          )
-                        ]
-                      )
-                    ]
+                      ]
+                    )
                   ),
                   if (visibleGraph case final visibleGraph?) (
                     Expanded (

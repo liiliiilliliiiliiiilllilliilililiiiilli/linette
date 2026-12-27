@@ -83,52 +83,52 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pageControlAppBar": MessageLookupByLibrary.simpleMessage("Управление"),
     "pageControlBodyArsenalBlocksDecentralizationStata_1_Name":
-        MessageLookupByLibrary.simpleMessage("Участники: "),
+        MessageLookupByLibrary.simpleMessage("Участники:"),
     "pageControlBodyArsenalBlocksDecentralizationStata_1_Value":
         MessageLookupByLibrary.simpleMessage("14k"),
     "pageControlBodyArsenalBlocksDecentralizationStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("Стабильность: "),
+        MessageLookupByLibrary.simpleMessage("Стабильность:"),
     "pageControlBodyArsenalBlocksDecentralizationStata_2_Value":
         MessageLookupByLibrary.simpleMessage("71%"),
     "pageControlBodyArsenalBlocksDecentralizationTitle":
         MessageLookupByLibrary.simpleMessage("Децентрализация"),
     "pageControlBodyArsenalBlocksExchangeStata_1_Name":
-        MessageLookupByLibrary.simpleMessage("Участники: "),
+        MessageLookupByLibrary.simpleMessage("Участники:"),
     "pageControlBodyArsenalBlocksExchangeStata_1_Value":
         MessageLookupByLibrary.simpleMessage("371k"),
     "pageControlBodyArsenalBlocksExchangeStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("Стабильность: "),
+        MessageLookupByLibrary.simpleMessage("Стабильность:"),
     "pageControlBodyArsenalBlocksExchangeStata_2_Value":
         MessageLookupByLibrary.simpleMessage("83%"),
     "pageControlBodyArsenalBlocksExchangeTitle":
         MessageLookupByLibrary.simpleMessage("Обмен данными"),
     "pageControlBodyArsenalBlocksSpamStata_1_Name":
-        MessageLookupByLibrary.simpleMessage("Участники: "),
+        MessageLookupByLibrary.simpleMessage("Участники:"),
     "pageControlBodyArsenalBlocksSpamStata_1_Value":
         MessageLookupByLibrary.simpleMessage("50.3k"),
     "pageControlBodyArsenalBlocksSpamStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("Всего атак: "),
+        MessageLookupByLibrary.simpleMessage("Всего атак:"),
     "pageControlBodyArsenalBlocksSpamStata_2_Value":
         MessageLookupByLibrary.simpleMessage("448"),
     "pageControlBodyArsenalBlocksSpamTitle":
         MessageLookupByLibrary.simpleMessage("Спам в РКН"),
     "pageControlBodyConnectionsBlocksPublishedStata_1_Name":
-        MessageLookupByLibrary.simpleMessage("Рабочие: "),
+        MessageLookupByLibrary.simpleMessage("Рабочие:"),
     "pageControlBodyConnectionsBlocksPublishedStata_1_Value":
         MessageLookupByLibrary.simpleMessage("47%"),
     "pageControlBodyConnectionsBlocksPublishedStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("Абоненты: "),
+        MessageLookupByLibrary.simpleMessage("Абоненты:"),
     "pageControlBodyConnectionsBlocksPublishedStata_2_Value":
         MessageLookupByLibrary.simpleMessage("127"),
     "pageControlBodyConnectionsBlocksPublishedTitle":
         MessageLookupByLibrary.simpleMessage("Опубликованные подключения"),
     "pageControlBodyConnectionsBlocksPublishedValue": m0,
     "pageControlBodyConnectionsBlocksSavedStata_1_Name":
-        MessageLookupByLibrary.simpleMessage("Рабочие: "),
+        MessageLookupByLibrary.simpleMessage("Рабочие:"),
     "pageControlBodyConnectionsBlocksSavedStata_1_Value":
         MessageLookupByLibrary.simpleMessage("76%"),
     "pageControlBodyConnectionsBlocksSavedStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("Обновлено: "),
+        MessageLookupByLibrary.simpleMessage("Обновлено:"),
     "pageControlBodyConnectionsBlocksSavedStata_2_Value":
         MessageLookupByLibrary.simpleMessage("3д назад"),
     "pageControlBodyConnectionsBlocksSavedTitle":
@@ -169,17 +169,8 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageControlBodySearchFilterOptions_4_Variant_3":
         MessageLookupByLibrary.simpleMessage("< 25₽"),
     "pageControlBodySearchHint": MessageLookupByLibrary.simpleMessage("Поиск"),
-    "pageControlBodySortingTipsAction": MessageLookupByLibrary.simpleMessage(
+    "pageControlBodyTipAction": MessageLookupByLibrary.simpleMessage(
       "Функция платформы отключена.\nИзменить",
-    ),
-    "pageControlBodySortingTipsTips_1": MessageLookupByLibrary.simpleMessage(
-      "Топ по качеству",
-    ),
-    "pageControlBodySortingTipsTips_2": MessageLookupByLibrary.simpleMessage(
-      "Топ по цене",
-    ),
-    "pageControlBodySortingTipsTips_3": MessageLookupByLibrary.simpleMessage(
-      "Топ по балансу",
     ),
     "pageControlFloatingActionButton": MessageLookupByLibrary.simpleMessage(
       "Опубликовать",
@@ -191,11 +182,11 @@ class MessageLookup extends MessageLookupByLibrary {
       "Настройки функции децентрализации",
     ),
     "pageDecentralizationBodyArsenalGraphBlockStata_1_Name":
-        MessageLookupByLibrary.simpleMessage("Участники:  "),
+        MessageLookupByLibrary.simpleMessage("Участники:"),
     "pageDecentralizationBodyArsenalGraphBlockStata_1_Value":
         MessageLookupByLibrary.simpleMessage("14k"),
     "pageDecentralizationBodyArsenalGraphBlockStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("Стабильность сети:  "),
+        MessageLookupByLibrary.simpleMessage("Стабильность сети:"),
     "pageDecentralizationBodyArsenalGraphBlockStata_2_Value":
         MessageLookupByLibrary.simpleMessage("71%"),
     "pageDecentralizationBodyArsenalGraphBlockTitle":
@@ -208,11 +199,11 @@ class MessageLookup extends MessageLookupByLibrary {
       "Настройки функции обмена",
     ),
     "pageExchangeBodyArsenalGraphBlockStata_1_Name":
-        MessageLookupByLibrary.simpleMessage("Участники:  "),
+        MessageLookupByLibrary.simpleMessage("Участники:"),
     "pageExchangeBodyArsenalGraphBlockStata_1_Value":
         MessageLookupByLibrary.simpleMessage("371k"),
     "pageExchangeBodyArsenalGraphBlockStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("Стабильность пиров:  "),
+        MessageLookupByLibrary.simpleMessage("Стабильность пиров:"),
     "pageExchangeBodyArsenalGraphBlockStata_2_Value":
         MessageLookupByLibrary.simpleMessage("83%"),
     "pageExchangeBodyArsenalGraphBlockTitle":
@@ -524,19 +515,19 @@ class MessageLookup extends MessageLookupByLibrary {
       "Настройки функции спама",
     ),
     "pageSpamBodyArsenalGraphBlockStata_1_Name":
-        MessageLookupByLibrary.simpleMessage("Участники:  "),
+        MessageLookupByLibrary.simpleMessage("Участники:"),
     "pageSpamBodyArsenalGraphBlockStata_1_Value":
         MessageLookupByLibrary.simpleMessage("50.3k"),
     "pageSpamBodyArsenalGraphBlockStata_2_Name":
-        MessageLookupByLibrary.simpleMessage("Предыдущая волна:  "),
+        MessageLookupByLibrary.simpleMessage("Предыдущая волна:"),
     "pageSpamBodyArsenalGraphBlockStata_2_Value":
         MessageLookupByLibrary.simpleMessage("12:00"),
     "pageSpamBodyArsenalGraphBlockStata_3_Name":
-        MessageLookupByLibrary.simpleMessage("Следующая волна:  "),
+        MessageLookupByLibrary.simpleMessage("Следующая волна:"),
     "pageSpamBodyArsenalGraphBlockStata_3_Value":
         MessageLookupByLibrary.simpleMessage("21:00"),
     "pageSpamBodyArsenalGraphBlockStata_4_Name":
-        MessageLookupByLibrary.simpleMessage("Совершено спам-атак:  "),
+        MessageLookupByLibrary.simpleMessage("Совершено спам-атак:"),
     "pageSpamBodyArsenalGraphBlockStata_4_Value":
         MessageLookupByLibrary.simpleMessage("448"),
     "pageSpamBodyArsenalGraphBlockTitle": MessageLookupByLibrary.simpleMessage(

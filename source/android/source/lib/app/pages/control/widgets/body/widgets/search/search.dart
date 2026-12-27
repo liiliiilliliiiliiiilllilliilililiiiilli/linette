@@ -12,8 +12,12 @@ import 'package:linette/app/widgets/linertextfield/linertextfield.dart';
 
 class Search extends HookConsumerWidget {
 
+  final double? maxWidth;
+
+
   const Search ({
-    super.key
+    super.key,
+    this.maxWidth
   });
 
 
@@ -77,6 +81,7 @@ class Search extends HookConsumerWidget {
         onActiveChanged: filters.onActiveChanged,
         iconFirstOnPress: filters.iconFirstOnPress,
         iconSecondOnPress: iconSecondOnPress,
+        maxWidth: maxWidth,
         filterOptions: filters.filterOptions
       )
 

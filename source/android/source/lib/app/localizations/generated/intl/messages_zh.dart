@@ -154,17 +154,8 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageControlBodySearchFilterOptions_4_Variant_3":
         MessageLookupByLibrary.simpleMessage("< 25₽"),
     "pageControlBodySearchHint": MessageLookupByLibrary.simpleMessage("搜索"),
-    "pageControlBodySortingTipsAction": MessageLookupByLibrary.simpleMessage(
+    "pageControlBodyTipAction": MessageLookupByLibrary.simpleMessage(
       "平台功能已禁用。\n更改",
-    ),
-    "pageControlBodySortingTipsTips_1": MessageLookupByLibrary.simpleMessage(
-      "质量最优",
-    ),
-    "pageControlBodySortingTipsTips_2": MessageLookupByLibrary.simpleMessage(
-      "价格最低",
-    ),
-    "pageControlBodySortingTipsTips_3": MessageLookupByLibrary.simpleMessage(
-      "性价比最高",
     ),
     "pageControlFloatingActionButton": MessageLookupByLibrary.simpleMessage(
       "发布",

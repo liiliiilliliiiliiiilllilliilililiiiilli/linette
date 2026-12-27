@@ -7,7 +7,7 @@ import 'package:linette/app/widgets/swiper/swiper.dart';
 import 'widgets/arsenalblocks/arsenalblocks.dart';
 import 'widgets/connectionsblocks/connectionsblocks.dart';
 import 'widgets/search/search.dart';
-import 'widgets/sortingtips/sortingtips.dart';
+import 'widgets/tip/tip.dart';
 
 
 
@@ -25,6 +25,9 @@ class BodyComponent extends StatelessWidget {
       context.methods.navigateBack (context);
 
     }
+
+
+    const double maxBlocksWidth = 560;
 
 
     return (
@@ -45,41 +48,57 @@ class BodyComponent extends StatelessWidget {
                     constraints: BoxConstraints (
                       minHeight: constraints.maxHeight
                     ),
-                    child: const Column (
+                    child: Column (
                       mainAxisSize: MainAxisSize.min,
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       children: [
                         Column (
                           mainAxisSize: MainAxisSize.min,
                           children: [
-                            Padding (
-                              padding: EdgeInsets.symmetric (
-                                horizontal: 12
-                              ),
-                              child: ArsenalBlocks ()
+                            Center (
+                              child: ConstrainedBox (
+                                constraints: const BoxConstraints (
+                                  maxWidth: maxBlocksWidth
+                                ),
+                                child: const Padding (
+                                  padding: EdgeInsets.symmetric (
+                                    horizontal: 12
+                                  ),
+                                  child: ArsenalBlocks ()
+                                )
+                              )
                             ),
-                            SizedBox (
+                            const SizedBox (
                               height: 16 * 2
                             ),
-                            Search (),
-                            SizedBox (
+                            const Search (
+                              maxWidth: maxBlocksWidth
+                            ),
+                            const SizedBox (
                               height: 16 * 1.5
                             ),
-                            Padding (
-                              padding: EdgeInsets.symmetric (
-                                horizontal: 12
-                              ),
-                              child: ConnectionsBlocks ()
+                            Center (
+                              child: ConstrainedBox (
+                                constraints: const BoxConstraints (
+                                  maxWidth: maxBlocksWidth
+                                ),
+                                child: const Padding (
+                                  padding: EdgeInsets.symmetric (
+                                    horizontal: 12
+                                  ),
+                                  child: ConnectionsBlocks ()
+                                )
+                              )
                             )
                           ]
                         ),
-                        Padding (
+                        const Padding (
                           padding: EdgeInsets.symmetric (
                             horizontal: 12
                           ),
-                          child: SortingTips ()
+                          child: Tip ()
                         ),
-                        SizedBox.shrink ()
+                        const SizedBox.shrink ()
                       ]
                     )
                   )

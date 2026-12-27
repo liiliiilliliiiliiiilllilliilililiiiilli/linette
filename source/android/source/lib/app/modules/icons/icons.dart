@@ -47,7 +47,6 @@ class AppIconsPalette {
   static const String location = 'assets/images/icons/common/location.svg';
   static const String magicWand = 'assets/images/icons/common/magic_wand.svg';
   static const String magnifier = 'assets/images/icons/common/magnifier.svg';
-  static const String medal = 'assets/images/icons/common/medal.svg';
   static const String menu = 'assets/images/icons/common/menu.svg';
   static const String moon = 'assets/images/icons/common/moon.svg';
   static const String navigateArrow = 'assets/images/icons/common/navigate_arrow.svg';
@@ -56,9 +55,7 @@ class AppIconsPalette {
   static const String oliveBranch = 'assets/images/icons/common/olive_branch.svg';
   static const String pencil = 'assets/images/icons/common/pencil.svg';
   static const String plus = 'assets/images/icons/common/plus.svg';
-  static const String priceTag = 'assets/images/icons/common/price_tag.svg';
   static const String pumpkin = 'assets/images/icons/common/pumpkin.svg';
-  static const String scales = 'assets/images/icons/common/scales.svg';
   static const String snowGlobe = 'assets/images/icons/common/snow_globe.svg';
   static const String snowflake = 'assets/images/icons/common/snowflake.svg';
   static const String stars = 'assets/images/icons/common/stars.svg';
@@ -109,7 +106,6 @@ class AppIconsPalette {
     location,
     magicWand,
     magnifier,
-    medal,
     menu,
     moon,
     navigateArrow,
@@ -118,9 +114,7 @@ class AppIconsPalette {
     oliveBranch,
     pencil,
     plus,
-    priceTag,
     pumpkin,
-    scales,
     snowGlobe,
     snowflake,
     stars,
@@ -178,9 +172,6 @@ class AppIcons extends ThemeExtension <AppIcons> {
   final String menuControllerControllerLeft;
   final String textFieldActionFilter;
   final String textFieldActionSearch;
-  final String tipControlBalance;
-  final String tipControlPrice;
-  final String tipControlQuality;
   final String windowBodyAccountDataAvaChangerEdit;
   final String windowBodyAccountNameEdit;
   final String windowBodyActionChoice;
@@ -230,9 +221,6 @@ class AppIcons extends ThemeExtension <AppIcons> {
     required this.menuControllerControllerLeft,
     required this.textFieldActionFilter,
     required this.textFieldActionSearch,
-    required this.tipControlBalance,
-    required this.tipControlPrice,
-    required this.tipControlQuality,
     required this.windowBodyAccountDataAvaChangerEdit,
     required this.windowBodyAccountNameEdit,
     required this.windowBodyActionChoice,
@@ -283,9 +271,6 @@ class AppIcons extends ThemeExtension <AppIcons> {
     menuControllerControllerLeft: AppIconsPalette.info,
     textFieldActionFilter: AppIconsPalette.filter,
     textFieldActionSearch: AppIconsPalette.magnifier,
-    tipControlBalance: AppIconsPalette.scales,
-    tipControlPrice: AppIconsPalette.priceTag,
-    tipControlQuality: AppIconsPalette.medal,
     windowBodyAccountDataAvaChangerEdit: AppIconsPalette.pencil,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -335,9 +320,6 @@ class AppIcons extends ThemeExtension <AppIcons> {
     menuControllerControllerLeft: AppIconsPalette.info,
     textFieldActionFilter: AppIconsPalette.filter,
     textFieldActionSearch: AppIconsPalette.magnifier,
-    tipControlBalance: AppIconsPalette.scales,
-    tipControlPrice: AppIconsPalette.priceTag,
-    tipControlQuality: AppIconsPalette.medal,
     windowBodyAccountDataAvaChangerEdit: AppIconsPalette.pencil,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -387,9 +369,6 @@ class AppIcons extends ThemeExtension <AppIcons> {
     menuControllerControllerLeft: AppIconsPalette.info,
     textFieldActionFilter: AppIconsPalette.filter,
     textFieldActionSearch: AppIconsPalette.magnifier,
-    tipControlBalance: AppIconsPalette.scales,
-    tipControlPrice: AppIconsPalette.priceTag,
-    tipControlQuality: AppIconsPalette.medal,
     windowBodyAccountDataAvaChangerEdit: AppIconsPalette.pencil,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -439,9 +418,6 @@ class AppIcons extends ThemeExtension <AppIcons> {
     menuControllerControllerLeft: AppIconsPalette.info,
     textFieldActionFilter: AppIconsPalette.filter,
     textFieldActionSearch: AppIconsPalette.magnifier,
-    tipControlBalance: AppIconsPalette.scales,
-    tipControlPrice: AppIconsPalette.priceTag,
-    tipControlQuality: AppIconsPalette.medal,
     windowBodyAccountDataAvaChangerEdit: AppIconsPalette.pencil,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -491,9 +467,6 @@ class AppIcons extends ThemeExtension <AppIcons> {
     menuControllerControllerLeft: AppIconsPalette.info,
     textFieldActionFilter: AppIconsPalette.filter,
     textFieldActionSearch: AppIconsPalette.magnifier,
-    tipControlBalance: AppIconsPalette.scales,
-    tipControlPrice: AppIconsPalette.priceTag,
-    tipControlQuality: AppIconsPalette.medal,
     windowBodyAccountDataAvaChangerEdit: AppIconsPalette.pencil,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -543,9 +516,6 @@ class AppIcons extends ThemeExtension <AppIcons> {
     menuControllerControllerLeft: AppIconsPalette.info,
     textFieldActionFilter: AppIconsPalette.filter,
     textFieldActionSearch: AppIconsPalette.magnifier,
-    tipControlBalance: AppIconsPalette.scales,
-    tipControlPrice: AppIconsPalette.priceTag,
-    tipControlQuality: AppIconsPalette.medal,
     windowBodyAccountDataAvaChangerEdit: AppIconsPalette.pencil,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -595,9 +565,6 @@ class AppIcons extends ThemeExtension <AppIcons> {
     menuControllerControllerLeft: AppIconsPalette.info,
     textFieldActionFilter: AppIconsPalette.filter,
     textFieldActionSearch: AppIconsPalette.magnifier,
-    tipControlBalance: AppIconsPalette.scales,
-    tipControlPrice: AppIconsPalette.priceTag,
-    tipControlQuality: AppIconsPalette.medal,
     windowBodyAccountDataAvaChangerEdit: AppIconsPalette.pencil,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -647,9 +614,6 @@ class AppIcons extends ThemeExtension <AppIcons> {
     menuControllerControllerLeft: AppIconsPalette.info,
     textFieldActionFilter: AppIconsPalette.filter,
     textFieldActionSearch: AppIconsPalette.magnifier,
-    tipControlBalance: AppIconsPalette.scales,
-    tipControlPrice: AppIconsPalette.priceTag,
-    tipControlQuality: AppIconsPalette.medal,
     windowBodyAccountDataAvaChangerEdit: AppIconsPalette.pencil,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -699,9 +663,6 @@ class AppIcons extends ThemeExtension <AppIcons> {
     menuControllerControllerLeft: AppIconsPalette.info,
     textFieldActionFilter: AppIconsPalette.filter,
     textFieldActionSearch: AppIconsPalette.magnifier,
-    tipControlBalance: AppIconsPalette.scales,
-    tipControlPrice: AppIconsPalette.priceTag,
-    tipControlQuality: AppIconsPalette.medal,
     windowBodyAccountDataAvaChangerEdit: AppIconsPalette.pencil,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -751,9 +712,6 @@ class AppIcons extends ThemeExtension <AppIcons> {
     menuControllerControllerLeft: AppIconsPalette.info,
     textFieldActionFilter: AppIconsPalette.filter,
     textFieldActionSearch: AppIconsPalette.magnifier,
-    tipControlBalance: AppIconsPalette.scales,
-    tipControlPrice: AppIconsPalette.priceTag,
-    tipControlQuality: AppIconsPalette.medal,
     windowBodyAccountDataAvaChangerEdit: AppIconsPalette.pencil,
     windowBodyAccountNameEdit: AppIconsPalette.pencil,
     windowBodyActionChoice: AppIconsPalette.unwrapTriangle,
@@ -804,9 +762,6 @@ class AppIcons extends ThemeExtension <AppIcons> {
     String? menuControllerControllerLeft,
     String? textFieldActionFilter,
     String? textFieldActionSearch,
-    String? tipControlBalance,
-    String? tipControlPrice,
-    String? tipControlQuality,
     String? windowBodyAccountDataAvaChangerEdit,
     String? windowBodyAccountNameEdit,
     String? windowBodyActionChoice,
@@ -858,9 +813,6 @@ class AppIcons extends ThemeExtension <AppIcons> {
         menuControllerControllerLeft: menuControllerControllerLeft ?? this.menuControllerControllerLeft,
         textFieldActionFilter: textFieldActionFilter ?? this.textFieldActionFilter,
         textFieldActionSearch: textFieldActionSearch ?? this.textFieldActionSearch,
-        tipControlBalance: tipControlBalance ?? this.tipControlBalance,
-        tipControlPrice: tipControlPrice ?? this.tipControlPrice,
-        tipControlQuality: tipControlQuality ?? this.tipControlQuality,
         windowBodyAccountDataAvaChangerEdit: windowBodyAccountDataAvaChangerEdit ?? this.windowBodyAccountDataAvaChangerEdit,
         windowBodyAccountNameEdit: windowBodyAccountNameEdit ?? this.windowBodyAccountNameEdit,
         windowBodyActionChoice: windowBodyActionChoice ?? this.windowBodyActionChoice,

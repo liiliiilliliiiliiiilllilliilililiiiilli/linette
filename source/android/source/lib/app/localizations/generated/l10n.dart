@@ -414,10 +414,10 @@ class Texts {
     );
   }
 
-  /// `Participants: `
+  /// `Participants:`
   String get pageControlBodyArsenalBlocksExchangeStata_1_Name {
     return Intl.message(
-      'Participants: ',
+      'Participants:',
       name: 'pageControlBodyArsenalBlocksExchangeStata_1_Name',
       desc: '',
       args: [],
@@ -434,10 +434,10 @@ class Texts {
     );
   }
 
-  /// `Stability: `
+  /// `Stability:`
   String get pageControlBodyArsenalBlocksExchangeStata_2_Name {
     return Intl.message(
-      'Stability: ',
+      'Stability:',
       name: 'pageControlBodyArsenalBlocksExchangeStata_2_Name',
       desc: '',
       args: [],
@@ -464,10 +464,10 @@ class Texts {
     );
   }
 
-  /// `Participants: `
+  /// `Participants:`
   String get pageControlBodyArsenalBlocksDecentralizationStata_1_Name {
     return Intl.message(
-      'Participants: ',
+      'Participants:',
       name: 'pageControlBodyArsenalBlocksDecentralizationStata_1_Name',
       desc: '',
       args: [],
@@ -484,10 +484,10 @@ class Texts {
     );
   }
 
-  /// `Stability: `
+  /// `Stability:`
   String get pageControlBodyArsenalBlocksDecentralizationStata_2_Name {
     return Intl.message(
-      'Stability: ',
+      'Stability:',
       name: 'pageControlBodyArsenalBlocksDecentralizationStata_2_Name',
       desc: '',
       args: [],
@@ -514,10 +514,10 @@ class Texts {
     );
   }
 
-  /// `Participants: `
+  /// `Participants:`
   String get pageControlBodyArsenalBlocksSpamStata_1_Name {
     return Intl.message(
-      'Participants: ',
+      'Participants:',
       name: 'pageControlBodyArsenalBlocksSpamStata_1_Name',
       desc: '',
       args: [],
@@ -534,10 +534,10 @@ class Texts {
     );
   }
 
-  /// `Total attacks: `
+  /// `Total attacks:`
   String get pageControlBodyArsenalBlocksSpamStata_2_Name {
     return Intl.message(
-      'Total attacks: ',
+      'Total attacks:',
       name: 'pageControlBodyArsenalBlocksSpamStata_2_Name',
       desc: '',
       args: [],
@@ -564,10 +564,10 @@ class Texts {
     );
   }
 
-  /// `Working: `
+  /// `Working:`
   String get pageControlBodyConnectionsBlocksSavedStata_1_Name {
     return Intl.message(
-      'Working: ',
+      'Working:',
       name: 'pageControlBodyConnectionsBlocksSavedStata_1_Name',
       desc: '',
       args: [],
@@ -584,10 +584,10 @@ class Texts {
     );
   }
 
-  /// `Updated: `
+  /// `Updated:`
   String get pageControlBodyConnectionsBlocksSavedStata_2_Name {
     return Intl.message(
-      'Updated: ',
+      'Updated:',
       name: 'pageControlBodyConnectionsBlocksSavedStata_2_Name',
       desc: '',
       args: [],
@@ -624,10 +624,10 @@ class Texts {
     );
   }
 
-  /// `Working: `
+  /// `Working:`
   String get pageControlBodyConnectionsBlocksPublishedStata_1_Name {
     return Intl.message(
-      'Working: ',
+      'Working:',
       name: 'pageControlBodyConnectionsBlocksPublishedStata_1_Name',
       desc: '',
       args: [],
@@ -644,10 +644,10 @@ class Texts {
     );
   }
 
-  /// `Subscribers: `
+  /// `Subscribers:`
   String get pageControlBodyConnectionsBlocksPublishedStata_2_Name {
     return Intl.message(
-      'Subscribers: ',
+      'Subscribers:',
       name: 'pageControlBodyConnectionsBlocksPublishedStata_2_Name',
       desc: '',
       args: [],
@@ -854,41 +854,11 @@ class Texts {
     );
   }
 
-  /// `Top by quality`
-  String get pageControlBodySortingTipsTips_1 {
-    return Intl.message(
-      'Top by quality',
-      name: 'pageControlBodySortingTipsTips_1',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Top by price`
-  String get pageControlBodySortingTipsTips_2 {
-    return Intl.message(
-      'Top by price',
-      name: 'pageControlBodySortingTipsTips_2',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `Top by balance`
-  String get pageControlBodySortingTipsTips_3 {
-    return Intl.message(
-      'Top by balance',
-      name: 'pageControlBodySortingTipsTips_3',
-      desc: '',
-      args: [],
-    );
-  }
-
   /// `Platform feature is disabled.\nChange`
-  String get pageControlBodySortingTipsAction {
+  String get pageControlBodyTipAction {
     return Intl.message(
       'Platform feature is disabled.\nChange',
-      name: 'pageControlBodySortingTipsAction',
+      name: 'pageControlBodyTipAction',
       desc: '',
       args: [],
     );
@@ -1995,10 +1965,10 @@ class Texts {
     );
   }
 
-  /// `Participants:  `
+  /// `Participants:`
   String get pageExchangeBodyArsenalGraphBlockStata_1_Name {
     return Intl.message(
-      'Participants:  ',
+      'Participants:',
       name: 'pageExchangeBodyArsenalGraphBlockStata_1_Name',
       desc: '',
       args: [],
@@ -2015,10 +1985,10 @@ class Texts {
     );
   }
 
-  /// `Peer stability:  `
+  /// `Peer stability:`
   String get pageExchangeBodyArsenalGraphBlockStata_2_Name {
     return Intl.message(
-      'Peer stability:  ',
+      'Peer stability:',
       name: 'pageExchangeBodyArsenalGraphBlockStata_2_Name',
       desc: '',
       args: [],
@@ -2075,10 +2045,10 @@ class Texts {
     );
   }
 
-  /// `Participants:  `
+  /// `Participants:`
   String get pageDecentralizationBodyArsenalGraphBlockStata_1_Name {
     return Intl.message(
-      'Participants:  ',
+      'Participants:',
       name: 'pageDecentralizationBodyArsenalGraphBlockStata_1_Name',
       desc: '',
       args: [],
@@ -2095,10 +2065,10 @@ class Texts {
     );
   }
 
-  /// `Network stability:  `
+  /// `Network stability:`
   String get pageDecentralizationBodyArsenalGraphBlockStata_2_Name {
     return Intl.message(
-      'Network stability:  ',
+      'Network stability:',
       name: 'pageDecentralizationBodyArsenalGraphBlockStata_2_Name',
       desc: '',
       args: [],
@@ -2150,10 +2120,10 @@ class Texts {
     );
   }
 
-  /// `Participants:  `
+  /// `Participants:`
   String get pageSpamBodyArsenalGraphBlockStata_1_Name {
     return Intl.message(
-      'Participants:  ',
+      'Participants:',
       name: 'pageSpamBodyArsenalGraphBlockStata_1_Name',
       desc: '',
       args: [],
@@ -2170,10 +2140,10 @@ class Texts {
     );
   }
 
-  /// `Previous wave:  `
+  /// `Previous wave:`
   String get pageSpamBodyArsenalGraphBlockStata_2_Name {
     return Intl.message(
-      'Previous wave:  ',
+      'Previous wave:',
       name: 'pageSpamBodyArsenalGraphBlockStata_2_Name',
       desc: '',
       args: [],
@@ -2190,10 +2160,10 @@ class Texts {
     );
   }
 
-  /// `Next wave:  `
+  /// `Next wave:`
   String get pageSpamBodyArsenalGraphBlockStata_3_Name {
     return Intl.message(
-      'Next wave:  ',
+      'Next wave:',
       name: 'pageSpamBodyArsenalGraphBlockStata_3_Name',
       desc: '',
       args: [],
@@ -2210,10 +2180,10 @@ class Texts {
     );
   }
 
-  /// `Committed spam attacks:  `
+  /// `Committed spam attacks:`
   String get pageSpamBodyArsenalGraphBlockStata_4_Name {
     return Intl.message(
-      'Committed spam attacks:  ',
+      'Committed spam attacks:',
       name: 'pageSpamBodyArsenalGraphBlockStata_4_Name',
       desc: '',
       args: [],

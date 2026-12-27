@@ -37,6 +37,7 @@ class Stata extends StatelessWidget {
     return (
 
       Row (
+        spacing: 7,
         children: [
           Text (
             name,

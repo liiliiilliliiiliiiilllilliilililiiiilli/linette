@@ -21,6 +21,7 @@ class LinerTextField extends HookWidget {
   final void Function ()? iconFirstOnPress;
   final void Function ()? iconSecondOnPress;
   final void Function (bool isActive)? onActiveChanged;
+  final double? maxWidth;
   final FilterOptions filterOptions;
 
 
@@ -33,6 +34,7 @@ class LinerTextField extends HookWidget {
     this.iconFirstOnPress,
     this.iconSecondOnPress,
     this.onActiveChanged,
+    this.maxWidth,
     required this.filterOptions
   });
 
@@ -345,31 +347,38 @@ class LinerTextField extends HookWidget {
                   color: context.colors.line
                 )
               ),
-              Padding (
-                padding: const EdgeInsets.symmetric (
-                  horizontal: 8 * 4
-                ),
-                child: Container (
-                  padding: const EdgeInsets.symmetric (
-                    horizontal: 6
+              Center (
+                child: ConstrainedBox (
+                  constraints: BoxConstraints (
+                    maxWidth: (maxWidth ?? double.infinity)
                   ),
-                  color: context.colors.bodyBack,
-                  child: TextFieldComponent (
-                    hint,
-                    focusNode: focusNode,
-                    iconFirst: TextFieldIcon (
-                      context.icons.textFieldActionFilter,
-                      isActive: isIconFirstActive,
-                      onPress: iconFirstOnPress
+                  child: Padding (
+                    padding: const EdgeInsets.symmetric (
+                      horizontal: 8 * 4
                     ),
-                    isIconFirstVisible: isIconFirstVisible,
-                    iconSecond: TextFieldIcon (
-                      context.icons.textFieldActionSearch,
-                      size: 15,
-                      onPress: onIconSecondPress
-                    ),
-                    paddingHorizontal: 13.25,
-                    paddingVertical: 13.25
+                    child: Container (
+                      padding: const EdgeInsets.symmetric (
+                        horizontal: 6
+                      ),
+                      color: context.colors.bodyBack,
+                      child: TextFieldComponent (
+                        hint,
+                        focusNode: focusNode,
+                        iconFirst: TextFieldIcon (
+                          context.icons.textFieldActionFilter,
+                          isActive: isIconFirstActive,
+                          onPress: iconFirstOnPress
+                        ),
+                        isIconFirstVisible: isIconFirstVisible,
+                        iconSecond: TextFieldIcon (
+                          context.icons.textFieldActionSearch,
+                          size: 15,
+                          onPress: onIconSecondPress
+                        ),
+                        paddingHorizontal: 13.25,
+                        paddingVertical: 13.25
+                      )
+                    )
                   )
                 )
               )

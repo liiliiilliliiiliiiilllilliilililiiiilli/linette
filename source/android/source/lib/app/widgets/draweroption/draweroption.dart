@@ -122,9 +122,10 @@ class DrawerOption extends HookWidget {
                   Expanded (
                     child: LayoutBuilder (
                       builder: (BuildContext context, BoxConstraints constraints) {
+                        const double gap = 12;
                         final double rightWidth = (textRight != null)
-                          ? measure (context, textRight!, 17.5)
-                          : 14;
+                          ? (measure (context, textRight!, 17.5) + gap)
+                          : (14 + gap);
                         return (
                           Row (
                             children: [
