@@ -4,7 +4,6 @@ import 'package:flutter/material.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:linette/app/providers/settings/settings.dart';
 import 'widgets/action/action.dart';
-import 'widgets/tips/tips.dart';
 
 
 
@@ -23,7 +22,7 @@ class SortingTips extends ConsumerWidget {
     return (
 
       (isPlatformEnabled) ? (
-        const Tips ()
+        const SizedBox.shrink ()
       ) : (
         const ActionComponent ()
       )

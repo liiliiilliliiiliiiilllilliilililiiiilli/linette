@@ -37,36 +37,55 @@ class BodyComponent extends StatelessWidget {
             bottom: 40 + 16
           ),
           color: context.colors.bodyBack,
-          child: const Column (
-            children: [
-              Padding (
-                padding: EdgeInsets.symmetric (
-                  horizontal: 12
-                ),
-                child: ArsenalBlocks ()
-              ),
-              SizedBox (
-                height: 16 * 2
-              ),
-              Search (),
-              SizedBox (
-                height: 16 * 1.5
-              ),
-              Padding (
-                padding: EdgeInsets.symmetric (
-                  horizontal: 12
-                ),
-                child: ConnectionsBlocks ()
-              ),
-              Spacer (),
-              Padding (
-                padding: EdgeInsets.symmetric (
-                  horizontal: 12
-                ),
-                child: SortingTips ()
-              ),
-              Spacer ()
-            ]
+          child: LayoutBuilder (
+            builder: (BuildContext context, BoxConstraints constraints) {
+              return (
+                SingleChildScrollView (
+                  child: ConstrainedBox (
+                    constraints: BoxConstraints (
+                      minHeight: constraints.maxHeight
+                    ),
+                    child: const Column (
+                      mainAxisSize: MainAxisSize.min,
+                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                      children: [
+                        Column (
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            Padding (
+                              padding: EdgeInsets.symmetric (
+                                horizontal: 12
+                              ),
+                              child: ArsenalBlocks ()
+                            ),
+                            SizedBox (
+                              height: 16 * 2
+                            ),
+                            Search (),
+                            SizedBox (
+                              height: 16 * 1.5
+                            ),
+                            Padding (
+                              padding: EdgeInsets.symmetric (
+                                horizontal: 12
+                              ),
+                              child: ConnectionsBlocks ()
+                            )
+                          ]
+                        ),
+                        Padding (
+                          padding: EdgeInsets.symmetric (
+                            horizontal: 12
+                          ),
+                          child: SortingTips ()
+                        ),
+                        SizedBox.shrink ()
+                      ]
+                    )
+                  )
+                )
+              );
+            }
           )
         )
       )

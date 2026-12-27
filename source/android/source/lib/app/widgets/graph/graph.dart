@@ -1,5 +1,6 @@
 // Graph global widget
 
+import 'dart:math' as math;
 import 'package:flutter/material.dart';
 
 
@@ -17,6 +18,8 @@ class Graph extends StatelessWidget {
   final double strokeWidth;
   final double dotRadius;
   final double dotBorderWidth;
+  final int minPoints;
+  final double pointSpacing;
 
 
   const Graph (
@@ -31,7 +34,9 @@ class Graph extends StatelessWidget {
     required this.colorDotBorderOutside,
     this.strokeWidth = 2,
     this.dotRadius = 2.5,
-    this.dotBorderWidth = 1.5
+    this.dotBorderWidth = 1.5,
+    this.minPoints = 3,
+    this.pointSpacing = 14
   });
 
 
@@ -42,18 +47,32 @@ class Graph extends StatelessWidget {
       SizedBox (
         width: width,
         height: height,
-        child: CustomPaint (
-          painter: _GraphPainter (
-            values: values,
-            colorLine: colorLine,
-            colorLineDrop: colorLineDrop,
-            colorDotBack: colorDotBack,
-            colorDotBorderInside: colorDotBorderInside,
-            colorDotBorderOutside: colorDotBorderOutside,
-            strokeWidth: strokeWidth,
-            dotRadius: dotRadius,
-            dotBorderWidth: dotBorderWidth
-          )
+        child: LayoutBuilder (
+          builder: (BuildContext context, BoxConstraints constraints) {
+            final int fit = (constraints.maxWidth / pointSpacing).floor();
+            final int maxPoints = math.min (
+              values.length,
+              math.max (minPoints, fit)
+            );
+            final List <double> visible = (values.length > maxPoints)
+              ? values.sublist (values.length - maxPoints)
+              : values;
+            return (
+              CustomPaint (
+                painter: _GraphPainter (
+                  values: visible,
+                  colorLine: colorLine,
+                  colorLineDrop: colorLineDrop,
+                  colorDotBack: colorDotBack,
+                  colorDotBorderInside: colorDotBorderInside,
+                  colorDotBorderOutside: colorDotBorderOutside,
+                  strokeWidth: strokeWidth,
+                  dotRadius: dotRadius,
+                  dotBorderWidth: dotBorderWidth
+                )
+              )
+            );
+          }
         )
       )
 
