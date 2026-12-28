@@ -28,6 +28,9 @@ class BodyComponent extends ConsumerWidget {
 
   @override Widget build (BuildContext context, WidgetRef ref) {
 
+    const double maxContentWidth = 560;
+
+
     void onSwipeLeft () {
 
       context.methods.navigateBack (context);
@@ -79,50 +82,85 @@ class BodyComponent extends ConsumerWidget {
             bottom: 40 + 16
           ),
           color: context.colors.bodyBack,
-          child: Column (
-            children: [
-              ArsenalGraphBlock (
-                type: ArsenalGraphBlockType.spam,
-                title: context.texts.pageSpamBodyArsenalGraphBlockTitle,
-                graph: const [1.8, 2.4, 3.2, 4.1, 3.7, 4.5, 3.9, 3.2, 3.6, 2.9]
-              ),
-              const SizedBox (
-                height: 32
-              ),
-              Hint (context.texts.pageSpamBodyHint),
-              const SizedBox (
-                height: 16
-              ),
-              ActionComponent (
-                context.texts.pageSpamBodyAction,
-                onPress: onPressAction
-              ),
-              const SizedBox (
-                height: 16
-              ),
-              Stats ([
-                Stata (
-                  name: context.texts.pageSpamBodyArsenalGraphBlockStata_1_Name,
-                  value: context.texts.pageSpamBodyArsenalGraphBlockStata_1_Value,
-                  valueQuality: StataQuality.neutral
-                ),
-                Stata (
-                  name: context.texts.pageSpamBodyArsenalGraphBlockStata_2_Name,
-                  value: context.texts.pageSpamBodyArsenalGraphBlockStata_2_Value,
-                  valueQuality: StataQuality.neutral
-                ),
-                Stata (
-                  name: context.texts.pageSpamBodyArsenalGraphBlockStata_3_Name,
-                  value: context.texts.pageSpamBodyArsenalGraphBlockStata_3_Value,
-                  valueQuality: StataQuality.neutral
-                ),
-                Stata (
-                  name: context.texts.pageSpamBodyArsenalGraphBlockStata_4_Name,
-                  value: context.texts.pageSpamBodyArsenalGraphBlockStata_4_Value,
-                  valueQuality: StataQuality.neutral
+          child: LayoutBuilder (
+            builder: (BuildContext context, BoxConstraints constraints) {
+              return (
+                SingleChildScrollView (
+                  child: ConstrainedBox (
+                    constraints: BoxConstraints (
+                      minHeight: constraints.maxHeight
+                    ),
+                    child: Column (
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        Center (
+                          child: ConstrainedBox (
+                            constraints: const BoxConstraints (
+                              maxWidth: maxContentWidth
+                            ),
+                            child: ArsenalGraphBlock (
+                              type: ArsenalGraphBlockType.spam,
+                              title: context.texts.pageSpamBodyArsenalGraphBlockTitle,
+                              graph: const [1.8, 2.4, 3.2, 4.1, 3.7, 4.5, 3.9, 3.2, 3.6, 2.9]
+                            )
+                          )
+                        ),
+                        const SizedBox (
+                          height: 32
+                        ),
+                        Hint (context.texts.pageSpamBodyHint),
+                        const SizedBox (
+                          height: 16
+                        ),
+                        Center (
+                          child: ConstrainedBox (
+                            constraints: const BoxConstraints (
+                              maxWidth: maxContentWidth
+                            ),
+                            child: ActionComponent (
+                              context.texts.pageSpamBodyAction,
+                              onPress: onPressAction
+                            )
+                          )
+                        ),
+                        const SizedBox (
+                          height: 16
+                        ),
+                        Center (
+                          child: ConstrainedBox (
+                            constraints: const BoxConstraints (
+                              maxWidth: maxContentWidth
+                            ),
+                            child: Stats ([
+                              Stata (
+                                name: context.texts.pageSpamBodyArsenalGraphBlockStata_1_Name,
+                                value: context.texts.pageSpamBodyArsenalGraphBlockStata_1_Value,
+                                valueQuality: StataQuality.neutral
+                              ),
+                              Stata (
+                                name: context.texts.pageSpamBodyArsenalGraphBlockStata_2_Name,
+                                value: context.texts.pageSpamBodyArsenalGraphBlockStata_2_Value,
+                                valueQuality: StataQuality.neutral
+                              ),
+                              Stata (
+                                name: context.texts.pageSpamBodyArsenalGraphBlockStata_3_Name,
+                                value: context.texts.pageSpamBodyArsenalGraphBlockStata_3_Value,
+                                valueQuality: StataQuality.neutral
+                              ),
+                              Stata (
+                                name: context.texts.pageSpamBodyArsenalGraphBlockStata_4_Name,
+                                value: context.texts.pageSpamBodyArsenalGraphBlockStata_4_Value,
+                                valueQuality: StataQuality.neutral
+                              )
+                            ])
+                          )
+                        )
+                      ]
+                    )
+                  )
                 )
-              ])
-            ]
+              );
+            }
           )
         )
       )

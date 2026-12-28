@@ -106,6 +106,8 @@ class ArsenalGraphBlock extends StatelessWidget {
             children: [
               Text (
                 title,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
                 style: TextStyle (
                   fontWeight: FontWeight.w600,
                   fontSize: 14,
@@ -128,7 +130,8 @@ class ArsenalGraphBlock extends StatelessWidget {
                           colorDotBorderInside: colorGraphDotBorderInside,
                           colorDotBorderOutside: colorGraphDotBorderOutside,
                           strokeWidth: 2.5,
-                          dotRadius: 3.5
+                          dotRadius: 3.5,
+                          pointSpacing: 24
                         )
                       );
                     }

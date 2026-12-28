@@ -68,6 +68,23 @@ class TextButtonComponent extends HookWidget {
     };
 
 
+    final Widget textWidget = Container (
+      alignment: Alignment.centerLeft,
+      child: Text (
+        text,
+        textAlign: TextAlign.left,
+        maxLines: 1,
+        overflow: TextOverflow.ellipsis,
+        style: TextStyle (
+          fontFamily: context.fonts.archivo,
+          fontWeight: FontWeight.w600,
+          fontSize: 16,
+          color: color
+        )
+      )
+    );
+
+
     return (
 
       Presser (
@@ -102,21 +119,12 @@ class TextButtonComponent extends HookWidget {
                     )
                   ]
                 ],
-                Container (
-                  alignment: Alignment.center,
-                  child: Text (
-                    text,
-                    textAlign: TextAlign.center,
-                    style: TextStyle (
-                      fontFamily: context.fonts.archivo,
-                      fontWeight: FontWeight.w600,
-                      fontSize: 16,
-                      color: color
-                    )
+                (isExpanded) ? (
+                  Expanded (
+                    child: textWidget
                   )
-                ),
-                if (isExpanded) (
-                  const Spacer ()
+                ) : (
+                  textWidget
                 ),
                 if (icons case final icons?) ... [
                   if (icons.right case final iconsRight?) ... [

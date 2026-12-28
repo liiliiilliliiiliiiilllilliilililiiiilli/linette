@@ -39,13 +39,17 @@ class Stata extends StatelessWidget {
       Row (
         spacing: 7,
         children: [
-          Text (
-            name,
-            style: TextStyle (
-              fontFamily: context.fonts.archivo,
-              fontWeight: FontWeight.w500,
-              fontSize: 15.5,
-              color: context.colors.stataName
+          Flexible (
+            child: Text (
+              name,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: TextStyle (
+                fontFamily: context.fonts.archivo,
+                fontWeight: FontWeight.w500,
+                fontSize: 15.5,
+                color: context.colors.stataName
+              )
             )
           ),
           Text (
