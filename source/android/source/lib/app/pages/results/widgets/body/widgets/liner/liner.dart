@@ -16,11 +16,15 @@ class LinerComponent extends StatelessWidget {
 
   @override Widget build (BuildContext context) {
 
+    const double maxContentWidth = 560;
+
+
     return (
 
       Liner (
         context.texts.pageResultsBodyLiner (5),
-        colorBack: context.colors.bodyBack
+        colorBack: context.colors.bodyBack,
+        maxWidth: maxContentWidth
       )
 
     );

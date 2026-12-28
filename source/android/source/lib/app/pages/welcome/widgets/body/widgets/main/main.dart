@@ -27,6 +27,9 @@ class Main extends HookWidget {
     final ObjectRef <bool> isUserScrolling = useRef (false);
 
 
+    const double maxContentWidth = 560;
+
+
     const int count = 3;
 
 
@@ -109,81 +112,88 @@ class Main extends HookWidget {
 
     return (
 
-      SizedBox (
-        height: 280,
-        child: Column (
-          children: [
-            Expanded (
-              child: Stack (
-                children: [
-                  NotificationListener <ScrollNotification> (
-                    onNotification: onNotification,
-                    child: PageView.builder (
-                      controller: controller,
-                      onPageChanged: (int index) {
-                        page.value = index % count;
-                      },
-                      itemBuilder: (BuildContext context, int index) {
-                        return (
-                          CardComponent (
-                            frames: frames [index % count],
-                            caption: captions [index % count]
+      Center (
+        child: ConstrainedBox (
+          constraints: const BoxConstraints (
+            maxWidth: maxContentWidth
+          ),
+          child: SizedBox (
+            height: 280,
+            child: Column (
+              children: [
+                Expanded (
+                  child: Stack (
+                    children: [
+                      NotificationListener <ScrollNotification> (
+                        onNotification: onNotification,
+                        child: PageView.builder (
+                          controller: controller,
+                          onPageChanged: (int index) {
+                            page.value = index % count;
+                          },
+                          itemBuilder: (BuildContext context, int index) {
+                            return (
+                              CardComponent (
+                                frames: frames [index % count],
+                                caption: captions [index % count]
+                              )
+                            );
+                          }
+                        )
+                      ),
+                      Positioned (
+                        width: 14,
+                        top: 0,
+                        left: 0,
+                        bottom: 0,
+                        child: IgnorePointer (
+                          child: Container (
+                            decoration: BoxDecoration (
+                              gradient: LinearGradient (
+                                begin: Alignment.centerLeft,
+                                end: Alignment.centerRight,
+                                colors: [
+                                  context.colors.bodyBackPrime,
+                                  context.colors.bodyBackPrime.withAlpha (0)
+                                ]
+                              )
+                            )
                           )
-                        );
-                      }
-                    )
-                  ),
-                  Positioned (
-                    width: 14,
-                    top: 0,
-                    left: 0,
-                    bottom: 0,
-                    child: IgnorePointer (
-                      child: Container (
-                        decoration: BoxDecoration (
-                          gradient: LinearGradient (
-                            begin: Alignment.centerLeft,
-                            end: Alignment.centerRight,
-                            colors: [
-                              context.colors.bodyBackPrime,
-                              context.colors.bodyBackPrime.withAlpha (0)
-                            ]
+                        )
+                      ),
+                      Positioned (
+                        width: 14,
+                        top: 0,
+                        right: 0,
+                        bottom: 0,
+                        child: IgnorePointer (
+                          child: Container (
+                            decoration: BoxDecoration (
+                              gradient: LinearGradient (
+                                begin: Alignment.centerRight,
+                                end: Alignment.centerLeft,
+                                colors: [
+                                  context.colors.bodyBackPrime,
+                                  context.colors.bodyBackPrime.withAlpha (0)
+                                ]
+                              )
+                            )
                           )
                         )
                       )
-                    )
-                  ),
-                  Positioned (
-                    width: 14,
-                    top: 0,
-                    right: 0,
-                    bottom: 0,
-                    child: IgnorePointer (
-                      child: Container (
-                        decoration: BoxDecoration (
-                          gradient: LinearGradient (
-                            begin: Alignment.centerRight,
-                            end: Alignment.centerLeft,
-                            colors: [
-                              context.colors.bodyBackPrime,
-                              context.colors.bodyBackPrime.withAlpha (0)
-                            ]
-                          )
-                        )
-                      )
-                    )
+                    ]
                   )
-                ]
-              )
-            ),
-            const SizedBox (
-              height: 16
-            ),
-            DotsComponent (
-              count: count,
-              page: page.value
+                ),
+                const SizedBox (
+                  height: 16
+                ),
+                DotsComponent (
+                  count: count,
+                  page: page.value
+                )
+              ]
             )
-          ]
+          )
         )
       )
 

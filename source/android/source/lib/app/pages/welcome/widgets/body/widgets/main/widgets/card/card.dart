@@ -54,6 +54,8 @@ class CardComponent extends HookWidget {
           ),
           Text (
             caption,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
             textAlign: TextAlign.center,
             style: TextStyle (
               fontFamily: context.fonts.archivo,

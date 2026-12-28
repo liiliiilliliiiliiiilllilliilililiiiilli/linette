@@ -73,7 +73,8 @@ class ConnectionsGraphBlock extends StatelessWidget {
                           colorDotBorderInside: context.colors.connectionsGraphBlockGraphDotBorderInside,
                           colorDotBorderOutside: context.colors.connectionsGraphBlockGraphDotBorderOutside,
                           strokeWidth: 2.5,
-                          dotRadius: 3.5
+                          dotRadius: 3.5,
+                          pointSpacing: 24
                         )
                       );
                     }

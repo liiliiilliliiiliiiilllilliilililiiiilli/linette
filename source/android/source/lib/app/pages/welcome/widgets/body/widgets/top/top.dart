@@ -44,6 +44,8 @@ class Top extends HookWidget {
       Column (
         children: [
           Text.rich (
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
             TextSpan (
               style: TextStyle (
                 fontFamily: context.fonts.fredoka,
@@ -115,6 +117,8 @@ class Top extends HookWidget {
             height: 31,
             child: Text (
               context.texts.pageWelcomeBodyTopSubtitle,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
               style: TextStyle (
                 fontFamily: context.fonts.archivo,
                 fontWeight: FontWeight.w500,

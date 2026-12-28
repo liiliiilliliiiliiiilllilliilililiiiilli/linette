@@ -17,6 +17,9 @@ class SearchComponent extends HookWidget {
 
   @override Widget build (BuildContext context) {
 
+    const double maxContentWidth = 560;
+
+
     final UseFilterOptionsResult filters = useFilterOptions ([
       FilterOptionSpec (
         title: context.texts.pageResultsBodySearchFilterOptions_1,
@@ -73,6 +76,7 @@ class SearchComponent extends HookWidget {
         onActiveChanged: filters.onActiveChanged,
         iconFirstOnPress: filters.iconFirstOnPress,
         iconSecondOnPress: iconSecondOnPress,
+        maxWidth: maxContentWidth,
         filterOptions: filters.filterOptions
       )
 
