@@ -24,6 +24,9 @@ class HeaderScrolling extends ConsumerWidget {
 
   @override Widget build (BuildContext context, WidgetRef ref) {
 
+    const double maxContentWidth = 560;
+
+
     void onPressAction () async {
 
       final BuildContext contextRoot = Navigator.of(context, rootNavigator: true).context;
@@ -67,29 +70,43 @@ class HeaderScrolling extends ConsumerWidget {
           const SizedBox (
             height: 16
           ),
-          Stats ([
-            Stata (
-              name: context.texts.pageSavedBodyStats_1_Name,
-              value: context.texts.pageSavedBodyStats_1_Value,
-              valueQuality: StataQuality.good
-            ),
-            Stata (
-              name: context.texts.pageSavedBodyStats_2_Name,
-              value: context.texts.pageSavedBodyStats_2_Value,
-              valueQuality: StataQuality.medium
-            ),
-            Stata (
-              name: context.texts.pageSavedBodyStats_3_Name,
-              value: context.texts.pageSavedBodyStats_3_Value,
-              valueQuality: StataQuality.good
+          Center (
+            child: ConstrainedBox (
+              constraints: const BoxConstraints (
+                maxWidth: maxContentWidth
+              ),
+              child: Stats ([
+                Stata (
+                  name: context.texts.pageSavedBodyStats_1_Name,
+                  value: context.texts.pageSavedBodyStats_1_Value,
+                  valueQuality: StataQuality.good
+                ),
+                Stata (
+                  name: context.texts.pageSavedBodyStats_2_Name,
+                  value: context.texts.pageSavedBodyStats_2_Value,
+                  valueQuality: StataQuality.medium
+                ),
+                Stata (
+                  name: context.texts.pageSavedBodyStats_3_Name,
+                  value: context.texts.pageSavedBodyStats_3_Value,
+                  valueQuality: StataQuality.good
+                )
+              ])
             )
-          ]),
+          ),
           const SizedBox (
             height: 16
           ),
-          ActionComponent (
-            context.texts.pageSavedBodyAction,
-            onPress: onPressAction
+          Center (
+            child: ConstrainedBox (
+              constraints: const BoxConstraints (
+                maxWidth: maxContentWidth
+              ),
+              child: ActionComponent (
+                context.texts.pageSavedBodyAction,
+                onPress: onPressAction
+              )
+            )
           ),
           const SizedBox (
             height: 32

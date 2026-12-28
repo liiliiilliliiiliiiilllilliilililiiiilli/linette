@@ -38,6 +38,8 @@ class ConnectionsGroupOwn extends HookWidget {
 
     const double shadowHeight = 14;
 
+    const double maxContentWidth = 560;
+
 
     final ConnectionsGroupsChoose choose = useConnectionsGroupsChoose (
       connections.length,
@@ -161,60 +163,67 @@ class ConnectionsGroupOwn extends HookWidget {
                       horizontal: 8
                     ),
                     sliver: SliverToBoxAdapter (
-                      child: AnimatedSize (
-                        duration: const Duration (
-                          milliseconds: 300
-                        ),
-                        curve: Curves.easeInOutCubic,
-                        alignment: Alignment.topCenter,
-                        clipBehavior: Clip.hardEdge,
-                        child: Column (
-                          crossAxisAlignment: CrossAxisAlignment.end,
-                          spacing: 8,
-                          children: [
-                            for (int index = 0; index < visibleConnections.length; index++) (
-                              ConnectionsGroupsChooseTarget (
-                                groupIndex: 0,
-                                connectionIndex: index,
-                                child: (index < initialConnectionsAmount) ? (
-                                  visibleConnections [index]
-                                ) : (
-                                  TweenAnimationBuilder <double> (
-                                    key: ValueKey (index),
-                                    duration: const Duration (
-                                      milliseconds: 350
+                      child: Center (
+                        child: ConstrainedBox (
+                          constraints: const BoxConstraints (
+                            maxWidth: maxContentWidth
+                          ),
+                          child: AnimatedSize (
+                            duration: const Duration (
+                              milliseconds: 300
+                            ),
+                            curve: Curves.easeInOutCubic,
+                            alignment: Alignment.topCenter,
+                            clipBehavior: Clip.hardEdge,
+                            child: Column (
+                              crossAxisAlignment: CrossAxisAlignment.end,
+                              spacing: 8,
+                              children: [
+                                for (int index = 0; index < visibleConnections.length; index++) (
+                                  ConnectionsGroupsChooseTarget (
+                                    groupIndex: 0,
+                                    connectionIndex: index,
+                                    child: (index < initialConnectionsAmount) ? (
+                                      visibleConnections [index]
+                                    ) : (
+                                      TweenAnimationBuilder <double> (
+                                        key: ValueKey (index),
+                                        duration: const Duration (
+                                          milliseconds: 350
+                                        ),
+                                        tween: Tween (
+                                          begin: 0,
+                                          end: 1
+                                        ),
+                                        curve: Curves.easeOut,
+                                        builder: (BuildContext context, double value, Widget? child) {
+                                          return (
+                                            Opacity (
+                                              opacity: value,
+                                              child: child
+                                            )
+                                          );
+                                        },
+                                        child: visibleConnections [index]
+                                      )
+                                    )
+                                  )
+                                ),
+                                if (connections.length > connectionsAmountToShow.value) (
+                                  Padding (
+                                    key: const ValueKey ('action'),
+                                    padding: const EdgeInsets.only (
+                                      right: 16
                                     ),
-                                    tween: Tween (
-                                      begin: 0,
-                                      end: 1
-                                    ),
-                                    curve: Curves.easeOut,
-                                    builder: (BuildContext context, double value, Widget? child) {
-                                      return (
-                                        Opacity (
-                                          opacity: value,
-                                          child: child
-                                        )
-                                      );
-                                    },
-                                    child: visibleConnections [index]
+                                    child: ActionComponent (
+                                      context.texts.pagePublishedBodyListActionRightActive (connections.length - connectionsAmountToShow.value),
+                                      onPress: onPressAction
+                                    )
                                   )
                                 )
-                              )
-                            ),
-                            if (connections.length > connectionsAmountToShow.value) (
-                              Padding (
-                                key: const ValueKey ('action'),
-                                padding: const EdgeInsets.only (
-                                  right: 16
-                                ),
-                                child: ActionComponent (
-                                  context.texts.pagePublishedBodyListActionRightActive (connections.length - connectionsAmountToShow.value),
-                                  onPress: onPressAction
-                                )
-                              )
+                              ]
                             )
-                          ]
+                          )
                         )
                       )
                     )

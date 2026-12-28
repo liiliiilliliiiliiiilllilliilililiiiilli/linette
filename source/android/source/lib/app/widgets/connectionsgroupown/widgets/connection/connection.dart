@@ -190,11 +190,14 @@ class Connection extends HookConsumerWidget {
                     color: context.colors.connectionBack
                   ),
                   child: Row (
+                    spacing: 8,
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
-                      Credentials (
-                        flag: flag,
-                        name: country
+                      Expanded (
+                        child: Credentials (
+                          flag: flag,
+                          name: country
+                        )
                       ),
                       Stats (
                         parameters: parameters,

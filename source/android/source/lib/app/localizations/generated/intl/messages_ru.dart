@@ -313,31 +313,31 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pagePublishedBodyListActionRightActive": m7,
     "pagePublishedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
-      "Рабочие:  ",
+      "Рабочие:",
     ),
     "pagePublishedBodyStats_1_Value": MessageLookupByLibrary.simpleMessage(
       "8 из 17 (47%)",
     ),
     "pagePublishedBodyStats_2_Name": MessageLookupByLibrary.simpleMessage(
-      "Онлайн:  ",
+      "Онлайн:",
     ),
     "pagePublishedBodyStats_2_Value": MessageLookupByLibrary.simpleMessage(
       "15 из 17 (88%)",
     ),
     "pagePublishedBodyStats_3_Name": MessageLookupByLibrary.simpleMessage(
-      "Доступность в регионах:  ",
+      "Доступность в регионах:",
     ),
     "pagePublishedBodyStats_3_Value": MessageLookupByLibrary.simpleMessage(
       "191 из 298 (64%)",
     ),
     "pagePublishedBodyStats_4_Name": MessageLookupByLibrary.simpleMessage(
-      "Абоненты:  ",
+      "Абоненты:",
     ),
     "pagePublishedBodyStats_4_Value": MessageLookupByLibrary.simpleMessage(
       "127",
     ),
     "pagePublishedBodyStats_5_Name": MessageLookupByLibrary.simpleMessage(
-      "Последнее обновление:  ",
+      "Последнее обновление:",
     ),
     "pagePublishedBodyStats_5_Value": MessageLookupByLibrary.simpleMessage(
       "3д назад",
@@ -487,19 +487,19 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pageSavedBodyListActionRightActive": m11,
     "pageSavedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
-      "Рабочие:  ",
+      "Рабочие:",
     ),
     "pageSavedBodyStats_1_Value": MessageLookupByLibrary.simpleMessage(
       "32 из 42 (76%)",
     ),
     "pageSavedBodyStats_2_Name": MessageLookupByLibrary.simpleMessage(
-      "Онлайн:  ",
+      "Онлайн:",
     ),
     "pageSavedBodyStats_2_Value": MessageLookupByLibrary.simpleMessage(
       "21 из 42 (50%)",
     ),
     "pageSavedBodyStats_3_Name": MessageLookupByLibrary.simpleMessage(
-      "Последнее обновление:  ",
+      "Последнее обновление:",
     ),
     "pageSavedBodyStats_3_Value": MessageLookupByLibrary.simpleMessage(
       "3д назад",

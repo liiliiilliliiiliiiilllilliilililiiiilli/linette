@@ -35,6 +35,8 @@ class ConnectionsGroups extends HookWidget {
 
     const double shadowHeight = 14;
 
+    const double maxContentWidth = 560;
+
 
     final int totalCount = groups.fold <int> (0, (int sum, ConnectionsGroup group) {
 
@@ -117,15 +119,22 @@ class ConnectionsGroups extends HookWidget {
                       delegate: SliverChildBuilderDelegate (
                         (BuildContext context, int index) {
                           return (
-                            Padding (
-                              padding: EdgeInsets.only (
-                                bottom: index == (groups.length - 1)
-                                  ? 0
-                                  : 16
-                              ),
-                              child: ConnectionsGroupIndex (
-                                groupIndex: index,
-                                child: groups [index]
+                            Center (
+                              child: ConstrainedBox (
+                                constraints: const BoxConstraints (
+                                  maxWidth: maxContentWidth
+                                ),
+                                child: Padding (
+                                  padding: EdgeInsets.only (
+                                    bottom: index == (groups.length - 1)
+                                      ? 0
+                                      : 16
+                                  ),
+                                  child: ConnectionsGroupIndex (
+                                    groupIndex: index,
+                                    child: groups [index]
+                                  )
+                                )
                               )
                             )
                           );

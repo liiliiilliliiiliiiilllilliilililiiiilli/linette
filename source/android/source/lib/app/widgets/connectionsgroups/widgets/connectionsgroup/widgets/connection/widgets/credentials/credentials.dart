@@ -27,7 +27,9 @@ class Credentials extends StatelessWidget {
         spacing: 16,
         children: [
           Flag (flag),
-          Name (name)
+          Flexible (
+            child: Name (name)
+          )
         ]
       )
 

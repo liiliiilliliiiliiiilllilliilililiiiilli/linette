@@ -18,6 +18,9 @@ class HeaderPinned extends StatelessWidget {
 
   @override Widget build (BuildContext context) {
 
+    const double maxContentWidth = 560;
+
+
     return (
 
       Column (
@@ -25,13 +28,21 @@ class HeaderPinned extends StatelessWidget {
         children: [
           Liner (
             context.texts.pageSavedBodyLiner (5),
-            colorBack: context.colors.bodyBack
+            colorBack: context.colors.bodyBack,
+            maxWidth: maxContentWidth
           ),
           const SizedBox (
             height: 8 * 2
           ),
-          const ListActions (
-            type: ListActionsType.saved
+          Center (
+            child: ConstrainedBox (
+              constraints: const BoxConstraints (
+                maxWidth: maxContentWidth
+              ),
+              child: const ListActions (
+                type: ListActionsType.saved
+              )
+            )
           )
         ]
       )

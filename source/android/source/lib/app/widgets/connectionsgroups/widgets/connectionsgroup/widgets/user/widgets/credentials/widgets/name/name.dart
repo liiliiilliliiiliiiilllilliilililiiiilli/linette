@@ -23,6 +23,8 @@ class Name extends StatelessWidget {
 
       Text (
         name,
+        maxLines: 1,
+        overflow: TextOverflow.ellipsis,
         style: TextStyle (
           fontFamily: context.fonts.archivo,
           fontWeight: FontWeight.w600,

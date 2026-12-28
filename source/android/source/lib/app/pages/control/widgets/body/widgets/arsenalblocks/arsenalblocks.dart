@@ -22,6 +22,9 @@ class ArsenalBlocks extends ConsumerWidget {
 
   @override Widget build (BuildContext context, WidgetRef ref) {
 
+    const double stackThreshold = 340;
+
+
     onPressExchange () {
 
       context.methods.freeze (ref);
@@ -47,9 +50,6 @@ class ArsenalBlocks extends ConsumerWidget {
       context.methods.navigateTo (context, SpamPage.address);
 
     }
-
-
-    const double stackThreshold = 340;
 
 
     const List <double> exchangeGraph = [2.7, 2.9, 2.6, 2.8, 3, 2.7, 2.9, 2.8, 2.6, 2.9];

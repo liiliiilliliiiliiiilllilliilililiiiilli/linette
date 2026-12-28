@@ -167,10 +167,13 @@ class User extends HookConsumerWidget {
                   ),
                   child: Row (
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    spacing: 8,
                     children: [
-                      Credentials (
-                        ava: ava,
-                        name: name
+                      Flexible (
+                        child: Credentials (
+                          ava: ava,
+                          name: name
+                        )
                       ),
                       Stats (
                         subscribers: subscribers,

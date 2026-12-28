@@ -20,14 +20,14 @@ class BodyComponent extends StatelessWidget {
 
   @override Widget build (BuildContext context) {
 
+    const double maxBlocksWidth = 560;
+
+
     void onSwipeLeft () {
 
       context.methods.navigateBack (context);
 
     }
-
-
-    const double maxBlocksWidth = 560;
 
 
     return (

@@ -308,31 +308,31 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pagePublishedBodyListActionRightActive": m7,
     "pagePublishedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
-      "Working:  ",
+      "Working:",
     ),
     "pagePublishedBodyStats_1_Value": MessageLookupByLibrary.simpleMessage(
       "8 of 17 (47%)",
     ),
     "pagePublishedBodyStats_2_Name": MessageLookupByLibrary.simpleMessage(
-      "Online:  ",
+      "Online:",
     ),
     "pagePublishedBodyStats_2_Value": MessageLookupByLibrary.simpleMessage(
       "15 of 17 (88%)",
     ),
     "pagePublishedBodyStats_3_Name": MessageLookupByLibrary.simpleMessage(
-      "Regional availability:  ",
+      "Regional availability:",
     ),
     "pagePublishedBodyStats_3_Value": MessageLookupByLibrary.simpleMessage(
       "191 of 298 (64%)",
     ),
     "pagePublishedBodyStats_4_Name": MessageLookupByLibrary.simpleMessage(
-      "Subscribers:  ",
+      "Subscribers:",
     ),
     "pagePublishedBodyStats_4_Value": MessageLookupByLibrary.simpleMessage(
       "127",
     ),
     "pagePublishedBodyStats_5_Name": MessageLookupByLibrary.simpleMessage(
-      "Last update:  ",
+      "Last update:",
     ),
     "pagePublishedBodyStats_5_Value": MessageLookupByLibrary.simpleMessage(
       "3d ago",
@@ -482,19 +482,19 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pageSavedBodyListActionRightActive": m11,
     "pageSavedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
-      "Working:  ",
+      "Working:",
     ),
     "pageSavedBodyStats_1_Value": MessageLookupByLibrary.simpleMessage(
       "32 of 42 (76%)",
     ),
     "pageSavedBodyStats_2_Name": MessageLookupByLibrary.simpleMessage(
-      "Online:  ",
+      "Online:",
     ),
     "pageSavedBodyStats_2_Value": MessageLookupByLibrary.simpleMessage(
       "21 of 42 (50%)",
     ),
     "pageSavedBodyStats_3_Name": MessageLookupByLibrary.simpleMessage(
-      "Last update:  ",
+      "Last update:",
     ),
     "pageSavedBodyStats_3_Value": MessageLookupByLibrary.simpleMessage(
       "3d ago",

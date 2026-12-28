@@ -24,6 +24,9 @@ class HeaderScrolling extends ConsumerWidget {
 
   @override Widget build (BuildContext context, WidgetRef ref) {
 
+    const double maxContentWidth = 560;
+
+
     void onPressAction () async {
 
       final BuildContext contextRoot = Navigator.of(context, rootNavigator: true).context;
@@ -61,9 +64,16 @@ class HeaderScrolling extends ConsumerWidget {
       Column (
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          ConnectionsGraphBlock (
-            title: context.texts.pagePublishedBodyConnectionsGraphBlockTitle,
-            graph: const [4.2, 3.8, 4, 3.3, 3.5, 2.8, 3, 2.3, 2.5, 1.9]
+          Center (
+            child: ConstrainedBox (
+              constraints: const BoxConstraints (
+                maxWidth: maxContentWidth
+              ),
+              child: ConnectionsGraphBlock (
+                title: context.texts.pagePublishedBodyConnectionsGraphBlockTitle,
+                graph: const [4.2, 3.8, 4, 3.3, 3.5, 2.8, 3, 2.3, 2.5, 1.9]
+              )
+            )
           ),
           const SizedBox (
             height: 32
@@ -72,39 +82,53 @@ class HeaderScrolling extends ConsumerWidget {
           const SizedBox (
             height: 16
           ),
-          Stats ([
-            Stata (
-              name: context.texts.pagePublishedBodyStats_1_Name,
-              value: context.texts.pagePublishedBodyStats_1_Value,
-              valueQuality: StataQuality.medium
-            ),
-            Stata (
-              name: context.texts.pagePublishedBodyStats_2_Name,
-              value: context.texts.pagePublishedBodyStats_2_Value,
-              valueQuality: StataQuality.good
-            ),
-            Stata (
-              name: context.texts.pagePublishedBodyStats_3_Name,
-              value: context.texts.pagePublishedBodyStats_3_Value,
-              valueQuality: StataQuality.good
-            ),
-            Stata (
-              name: context.texts.pagePublishedBodyStats_5_Name,
-              value: context.texts.pagePublishedBodyStats_5_Value,
-              valueQuality: StataQuality.good
-            ),
-            Stata (
-              name: context.texts.pagePublishedBodyStats_4_Name,
-              value: context.texts.pagePublishedBodyStats_4_Value,
-              valueQuality: StataQuality.neutral
+          Center (
+            child: ConstrainedBox (
+              constraints: const BoxConstraints (
+                maxWidth: maxContentWidth
+              ),
+              child: Stats ([
+                Stata (
+                  name: context.texts.pagePublishedBodyStats_1_Name,
+                  value: context.texts.pagePublishedBodyStats_1_Value,
+                  valueQuality: StataQuality.medium
+                ),
+                Stata (
+                  name: context.texts.pagePublishedBodyStats_2_Name,
+                  value: context.texts.pagePublishedBodyStats_2_Value,
+                  valueQuality: StataQuality.good
+                ),
+                Stata (
+                  name: context.texts.pagePublishedBodyStats_3_Name,
+                  value: context.texts.pagePublishedBodyStats_3_Value,
+                  valueQuality: StataQuality.good
+                ),
+                Stata (
+                  name: context.texts.pagePublishedBodyStats_5_Name,
+                  value: context.texts.pagePublishedBodyStats_5_Value,
+                  valueQuality: StataQuality.good
+                ),
+                Stata (
+                  name: context.texts.pagePublishedBodyStats_4_Name,
+                  value: context.texts.pagePublishedBodyStats_4_Value,
+                  valueQuality: StataQuality.neutral
+                )
+              ])
             )
-          ]),
+          ),
           const SizedBox (
             height: 16
           ),
-          ActionComponent (
-            context.texts.pagePublishedBodyAction,
-            onPress: onPressAction
+          Center (
+            child: ConstrainedBox (
+              constraints: const BoxConstraints (
+                maxWidth: maxContentWidth
+              ),
+              child: ActionComponent (
+                context.texts.pagePublishedBodyAction,
+                onPress: onPressAction
+              )
+            )
           ),
           const SizedBox (
             height: 32

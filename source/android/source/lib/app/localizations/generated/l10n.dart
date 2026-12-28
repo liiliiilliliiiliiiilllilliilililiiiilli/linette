@@ -1311,10 +1311,10 @@ class Texts {
     );
   }
 
-  /// `Working:  `
+  /// `Working:`
   String get pageSavedBodyStats_1_Name {
     return Intl.message(
-      'Working:  ',
+      'Working:',
       name: 'pageSavedBodyStats_1_Name',
       desc: '',
       args: [],
@@ -1331,10 +1331,10 @@ class Texts {
     );
   }
 
-  /// `Online:  `
+  /// `Online:`
   String get pageSavedBodyStats_2_Name {
     return Intl.message(
-      'Online:  ',
+      'Online:',
       name: 'pageSavedBodyStats_2_Name',
       desc: '',
       args: [],
@@ -1351,10 +1351,10 @@ class Texts {
     );
   }
 
-  /// `Last update:  `
+  /// `Last update:`
   String get pageSavedBodyStats_3_Name {
     return Intl.message(
-      'Last update:  ',
+      'Last update:',
       name: 'pageSavedBodyStats_3_Name',
       desc: '',
       args: [],
@@ -1673,10 +1673,10 @@ class Texts {
     );
   }
 
-  /// `Working:  `
+  /// `Working:`
   String get pagePublishedBodyStats_1_Name {
     return Intl.message(
-      'Working:  ',
+      'Working:',
       name: 'pagePublishedBodyStats_1_Name',
       desc: '',
       args: [],
@@ -1693,10 +1693,10 @@ class Texts {
     );
   }
 
-  /// `Online:  `
+  /// `Online:`
   String get pagePublishedBodyStats_2_Name {
     return Intl.message(
-      'Online:  ',
+      'Online:',
       name: 'pagePublishedBodyStats_2_Name',
       desc: '',
       args: [],
@@ -1713,10 +1713,10 @@ class Texts {
     );
   }
 
-  /// `Regional availability:  `
+  /// `Regional availability:`
   String get pagePublishedBodyStats_3_Name {
     return Intl.message(
-      'Regional availability:  ',
+      'Regional availability:',
       name: 'pagePublishedBodyStats_3_Name',
       desc: '',
       args: [],
@@ -1733,10 +1733,10 @@ class Texts {
     );
   }
 
-  /// `Subscribers:  `
+  /// `Subscribers:`
   String get pagePublishedBodyStats_4_Name {
     return Intl.message(
-      'Subscribers:  ',
+      'Subscribers:',
       name: 'pagePublishedBodyStats_4_Name',
       desc: '',
       args: [],
@@ -1753,10 +1753,10 @@ class Texts {
     );
   }
 
-  /// `Last update:  `
+  /// `Last update:`
   String get pagePublishedBodyStats_5_Name {
     return Intl.message(
-      'Last update:  ',
+      'Last update:',
       name: 'pagePublishedBodyStats_5_Name',
       desc: '',
       args: [],
