@@ -39,6 +39,10 @@ class Top extends HookWidget {
     }, [animationController]);
 
 
+    final Color colorText = context.colors.bodyTitleText;
+    final Color colorShadow = context.colors.bodyTitleShadow;
+
+
     return (
 
       Column (
@@ -62,44 +66,46 @@ class Top extends HookWidget {
                 ),
                 WidgetSpan (
                   alignment: PlaceholderAlignment.middle,
-                  child: AnimatedBuilder (
-                    animation: animationController,
-                    child: Text (
-                      context.texts.pageWelcomeBodyTopTitle,
-                      style: TextStyle (
-                        fontFamily: context.fonts.fredoka,
-                        fontWeight: FontWeight.w600,
-                        fontSize: 41,
-                        color: context.colors.bodyTitleText
-                      )
-                    ),
-                    builder: (BuildContext context, Widget? child) {
-                      final double transformValue = ((common * (1 - animationController.value) * 2.5 * speed / periodicity) - 0.5);
-                      return (
-                        ShaderMask (
-                          blendMode: BlendMode.srcIn,
-                          shaderCallback: (bounds) {
-                            return (
-                              LinearGradient(
-                                begin: const Alignment (1, 0),
-                                end: const Alignment (-1, 0),
-                                stops: [
-                                  (transformValue - glowWidth).clamp(0, 1),
-                                  transformValue.clamp (0, 1),
-                                  (transformValue + glowWidth).clamp(0, 1)
-                                ],
-                                colors: [
-                                  context.colors.bodyTitleText,
-                                  context.colors.bodyTitleShadow,
-                                  context.colors.bodyTitleText
-                                ]
-                              ).createShader(bounds)
-                            );
-                          },
-                          child: child
+                  child: RepaintBoundary (
+                    child: AnimatedBuilder (
+                      animation: animationController,
+                      child: Text (
+                        context.texts.pageWelcomeBodyTopTitle,
+                        style: TextStyle (
+                          fontFamily: context.fonts.fredoka,
+                          fontWeight: FontWeight.w600,
+                          fontSize: 41,
+                          color: colorText
                         )
-                      );
-                    }
+                      ),
+                      builder: (BuildContext context, Widget? child) {
+                        final double transformValue = ((common * (1 - animationController.value) * 2.5 * speed / periodicity) - 0.5);
+                        return (
+                          ShaderMask (
+                            blendMode: BlendMode.srcIn,
+                            shaderCallback: (bounds) {
+                              return (
+                                LinearGradient(
+                                  begin: const Alignment (1, 0),
+                                  end: const Alignment (-1, 0),
+                                  stops: [
+                                    (transformValue - glowWidth).clamp(0, 1),
+                                    transformValue.clamp (0, 1),
+                                    (transformValue + glowWidth).clamp(0, 1)
+                                  ],
+                                  colors: [
+                                    colorText,
+                                    colorShadow,
+                                    colorText
+                                  ]
+                                ).createShader(bounds)
+                              );
+                            },
+                            child: child
+                          )
+                        );
+                      }
+                    )
                   )
                 ),
                 TextSpan (

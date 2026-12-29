@@ -135,7 +135,8 @@ class Main extends HookWidget {
                             return (
                               CardComponent (
                                 frames: frames [index % count],
-                                caption: captions [index % count]
+                                caption: captions [index % count],
+                                isActive: (index % count) == page.value
                               )
                             );
                           }
