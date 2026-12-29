@@ -594,10 +594,10 @@ class Texts {
     );
   }
 
-  /// `3d ago`
+  /// `3 d ago`
   String get pageControlBodyConnectionsBlocksSavedStata_2_Value {
     return Intl.message(
-      '3d ago',
+      '3 d ago',
       name: 'pageControlBodyConnectionsBlocksSavedStata_2_Value',
       desc: '',
       args: [],
@@ -744,30 +744,30 @@ class Texts {
     );
   }
 
-  /// `< 100ms`
+  /// `< 100 ms`
   String get pageControlBodySearchFilterOptions_2_Variant_1 {
     return Intl.message(
-      '< 100ms',
+      '< 100 ms',
       name: 'pageControlBodySearchFilterOptions_2_Variant_1',
       desc: '',
       args: [],
     );
   }
 
-  /// `< 500ms`
+  /// `< 500 ms`
   String get pageControlBodySearchFilterOptions_2_Variant_2 {
     return Intl.message(
-      '< 500ms',
+      '< 500 ms',
       name: 'pageControlBodySearchFilterOptions_2_Variant_2',
       desc: '',
       args: [],
     );
   }
 
-  /// `< 2500ms`
+  /// `< 2500 ms`
   String get pageControlBodySearchFilterOptions_2_Variant_3 {
     return Intl.message(
-      '< 2500ms',
+      '< 2500 ms',
       name: 'pageControlBodySearchFilterOptions_2_Variant_3',
       desc: '',
       args: [],
@@ -784,30 +784,30 @@ class Texts {
     );
   }
 
-  /// `< 1h`
+  /// `< 1 h`
   String get pageControlBodySearchFilterOptions_3_Variant_1 {
     return Intl.message(
-      '< 1h',
+      '< 1 h',
       name: 'pageControlBodySearchFilterOptions_3_Variant_1',
       desc: '',
       args: [],
     );
   }
 
-  /// `< 24h`
+  /// `< 24 h`
   String get pageControlBodySearchFilterOptions_3_Variant_2 {
     return Intl.message(
-      '< 24h',
+      '< 24 h',
       name: 'pageControlBodySearchFilterOptions_3_Variant_2',
       desc: '',
       args: [],
     );
   }
 
-  /// `< 96h`
+  /// `< 96 h`
   String get pageControlBodySearchFilterOptions_3_Variant_3 {
     return Intl.message(
-      '< 96h',
+      '< 96 h',
       name: 'pageControlBodySearchFilterOptions_3_Variant_3',
       desc: '',
       args: [],
@@ -824,30 +824,30 @@ class Texts {
     );
   }
 
-  /// `< 5₽`
+  /// `< 5 ₽`
   String get pageControlBodySearchFilterOptions_4_Variant_1 {
     return Intl.message(
-      '< 5₽',
+      '< 5 ₽',
       name: 'pageControlBodySearchFilterOptions_4_Variant_1',
       desc: '',
       args: [],
     );
   }
 
-  /// `< 15₽`
+  /// `< 15 ₽`
   String get pageControlBodySearchFilterOptions_4_Variant_2 {
     return Intl.message(
-      '< 15₽',
+      '< 15 ₽',
       name: 'pageControlBodySearchFilterOptions_4_Variant_2',
       desc: '',
       args: [],
     );
   }
 
-  /// `< 25₽`
+  /// `< 25 ₽`
   String get pageControlBodySearchFilterOptions_4_Variant_3 {
     return Intl.message(
-      '< 25₽',
+      '< 25 ₽',
       name: 'pageControlBodySearchFilterOptions_4_Variant_3',
       desc: '',
       args: [],
@@ -954,30 +954,30 @@ class Texts {
     );
   }
 
-  /// `< 100ms`
+  /// `< 100 ms`
   String get pageResultsBodySearchFilterOptions_2_Variant_1 {
     return Intl.message(
-      '< 100ms',
+      '< 100 ms',
       name: 'pageResultsBodySearchFilterOptions_2_Variant_1',
       desc: '',
       args: [],
     );
   }
 
-  /// `< 500ms`
+  /// `< 500 ms`
   String get pageResultsBodySearchFilterOptions_2_Variant_2 {
     return Intl.message(
-      '< 500ms',
+      '< 500 ms',
       name: 'pageResultsBodySearchFilterOptions_2_Variant_2',
       desc: '',
       args: [],
     );
   }
 
-  /// `< 2500ms`
+  /// `< 2500 ms`
   String get pageResultsBodySearchFilterOptions_2_Variant_3 {
     return Intl.message(
-      '< 2500ms',
+      '< 2500 ms',
       name: 'pageResultsBodySearchFilterOptions_2_Variant_3',
       desc: '',
       args: [],
@@ -994,30 +994,30 @@ class Texts {
     );
   }
 
-  /// `< 1h`
+  /// `< 1 h`
   String get pageResultsBodySearchFilterOptions_3_Variant_1 {
     return Intl.message(
-      '< 1h',
+      '< 1 h',
       name: 'pageResultsBodySearchFilterOptions_3_Variant_1',
       desc: '',
       args: [],
     );
   }
 
-  /// `< 24h`
+  /// `< 24 h`
   String get pageResultsBodySearchFilterOptions_3_Variant_2 {
     return Intl.message(
-      '< 24h',
+      '< 24 h',
       name: 'pageResultsBodySearchFilterOptions_3_Variant_2',
       desc: '',
       args: [],
     );
   }
 
-  /// `< 96h`
+  /// `< 96 h`
   String get pageResultsBodySearchFilterOptions_3_Variant_3 {
     return Intl.message(
-      '< 96h',
+      '< 96 h',
       name: 'pageResultsBodySearchFilterOptions_3_Variant_3',
       desc: '',
       args: [],
@@ -1034,30 +1034,30 @@ class Texts {
     );
   }
 
-  /// `< 5₽`
+  /// `< 5 ₽`
   String get pageResultsBodySearchFilterOptions_4_Variant_1 {
     return Intl.message(
-      '< 5₽',
+      '< 5 ₽',
       name: 'pageResultsBodySearchFilterOptions_4_Variant_1',
       desc: '',
       args: [],
     );
   }
 
-  /// `< 15₽`
+  /// `< 15 ₽`
   String get pageResultsBodySearchFilterOptions_4_Variant_2 {
     return Intl.message(
-      '< 15₽',
+      '< 15 ₽',
       name: 'pageResultsBodySearchFilterOptions_4_Variant_2',
       desc: '',
       args: [],
     );
   }
 
-  /// `< 25₽`
+  /// `< 25 ₽`
   String get pageResultsBodySearchFilterOptions_4_Variant_3 {
     return Intl.message(
-      '< 25₽',
+      '< 25 ₽',
       name: 'pageResultsBodySearchFilterOptions_4_Variant_3',
       desc: '',
       args: [],
@@ -1116,20 +1116,20 @@ class Texts {
     );
   }
 
-  /// `14ms / ~5h`
+  /// `14 ms / ~5 h`
   String get pageResultsBodyConnectionGroups_1_Connection_1_Parameters {
     return Intl.message(
-      '14ms / ~5h',
+      '14 ms / ~5 h',
       name: 'pageResultsBodyConnectionGroups_1_Connection_1_Parameters',
       desc: '',
       args: [],
     );
   }
 
-  /// `3 ads / 29₽`
+  /// `3 ads / 29 ₽`
   String get pageResultsBodyConnectionGroups_1_Connection_1_Price {
     return Intl.message(
-      '3 ads / 29₽',
+      '3 ads / 29 ₽',
       name: 'pageResultsBodyConnectionGroups_1_Connection_1_Price',
       desc: '',
       args: [],
@@ -1146,20 +1146,20 @@ class Texts {
     );
   }
 
-  /// `128ms / ~3h`
+  /// `128 ms / ~3 h`
   String get pageResultsBodyConnectionGroups_1_Connection_2_Parameters {
     return Intl.message(
-      '128ms / ~3h',
+      '128 ms / ~3 h',
       name: 'pageResultsBodyConnectionGroups_1_Connection_2_Parameters',
       desc: '',
       args: [],
     );
   }
 
-  /// `1 ad / 15₽`
+  /// `1 ad / 15 ₽`
   String get pageResultsBodyConnectionGroups_1_Connection_2_Price {
     return Intl.message(
-      '1 ad / 15₽',
+      '1 ad / 15 ₽',
       name: 'pageResultsBodyConnectionGroups_1_Connection_2_Price',
       desc: '',
       args: [],
@@ -1176,10 +1176,10 @@ class Texts {
     );
   }
 
-  /// `209ms / 4min`
+  /// `209 ms / 4 min`
   String get pageResultsBodyConnectionGroups_1_Connection_3_Parameters {
     return Intl.message(
-      '209ms / 4min',
+      '209 ms / 4 min',
       name: 'pageResultsBodyConnectionGroups_1_Connection_3_Parameters',
       desc: '',
       args: [],
@@ -1226,20 +1226,20 @@ class Texts {
     );
   }
 
-  /// `25ms / ~2h`
+  /// `25 ms / ~2 h`
   String get pageResultsBodyConnectionGroups_2_Connection_1_Parameters {
     return Intl.message(
-      '25ms / ~2h',
+      '25 ms / ~2 h',
       name: 'pageResultsBodyConnectionGroups_2_Connection_1_Parameters',
       desc: '',
       args: [],
     );
   }
 
-  /// `2 ads / 25₽`
+  /// `2 ads / 25 ₽`
   String get pageResultsBodyConnectionGroups_2_Connection_1_Price {
     return Intl.message(
-      '2 ads / 25₽',
+      '2 ads / 25 ₽',
       name: 'pageResultsBodyConnectionGroups_2_Connection_1_Price',
       desc: '',
       args: [],
@@ -1256,20 +1256,20 @@ class Texts {
     );
   }
 
-  /// `101ms / ~3h`
+  /// `101 ms / ~3 h`
   String get pageResultsBodyConnectionGroups_2_Connection_2_Parameters {
     return Intl.message(
-      '101ms / ~3h',
+      '101 ms / ~3 h',
       name: 'pageResultsBodyConnectionGroups_2_Connection_2_Parameters',
       desc: '',
       args: [],
     );
   }
 
-  /// `1 ad / 15₽`
+  /// `1 ad / 15 ₽`
   String get pageResultsBodyConnectionGroups_2_Connection_2_Price {
     return Intl.message(
-      '1 ad / 15₽',
+      '1 ad / 15 ₽',
       name: 'pageResultsBodyConnectionGroups_2_Connection_2_Price',
       desc: '',
       args: [],
@@ -1361,10 +1361,10 @@ class Texts {
     );
   }
 
-  /// `3d ago`
+  /// `3 d ago`
   String get pageSavedBodyStats_3_Value {
     return Intl.message(
-      '3d ago',
+      '3 d ago',
       name: 'pageSavedBodyStats_3_Value',
       desc: '',
       args: [],
@@ -1463,20 +1463,20 @@ class Texts {
     );
   }
 
-  /// `14ms / ~5h`
+  /// `14 ms / ~5 h`
   String get pageSavedBodyConnectionGroups_1_Connection_1_Parameters {
     return Intl.message(
-      '14ms / ~5h',
+      '14 ms / ~5 h',
       name: 'pageSavedBodyConnectionGroups_1_Connection_1_Parameters',
       desc: '',
       args: [],
     );
   }
 
-  /// `3 ads / 29₽`
+  /// `3 ads / 29 ₽`
   String get pageSavedBodyConnectionGroups_1_Connection_1_Price {
     return Intl.message(
-      '3 ads / 29₽',
+      '3 ads / 29 ₽',
       name: 'pageSavedBodyConnectionGroups_1_Connection_1_Price',
       desc: '',
       args: [],
@@ -1493,20 +1493,20 @@ class Texts {
     );
   }
 
-  /// `128ms / ~3h`
+  /// `128 ms / ~3 h`
   String get pageSavedBodyConnectionGroups_1_Connection_2_Parameters {
     return Intl.message(
-      '128ms / ~3h',
+      '128 ms / ~3 h',
       name: 'pageSavedBodyConnectionGroups_1_Connection_2_Parameters',
       desc: '',
       args: [],
     );
   }
 
-  /// `1 ad / 15₽`
+  /// `1 ad / 15 ₽`
   String get pageSavedBodyConnectionGroups_1_Connection_2_Price {
     return Intl.message(
-      '1 ad / 15₽',
+      '1 ad / 15 ₽',
       name: 'pageSavedBodyConnectionGroups_1_Connection_2_Price',
       desc: '',
       args: [],
@@ -1523,10 +1523,10 @@ class Texts {
     );
   }
 
-  /// `209ms / 4min`
+  /// `209 ms / 4 min`
   String get pageSavedBodyConnectionGroups_1_Connection_3_Parameters {
     return Intl.message(
-      '209ms / 4min',
+      '209 ms / 4 min',
       name: 'pageSavedBodyConnectionGroups_1_Connection_3_Parameters',
       desc: '',
       args: [],
@@ -1573,20 +1573,20 @@ class Texts {
     );
   }
 
-  /// `25ms / ~2h`
+  /// `25 ms / ~2 h`
   String get pageSavedBodyConnectionGroups_2_Connection_1_Parameters {
     return Intl.message(
-      '25ms / ~2h',
+      '25 ms / ~2 h',
       name: 'pageSavedBodyConnectionGroups_2_Connection_1_Parameters',
       desc: '',
       args: [],
     );
   }
 
-  /// `2 ads / 25₽`
+  /// `2 ads / 25 ₽`
   String get pageSavedBodyConnectionGroups_2_Connection_1_Price {
     return Intl.message(
-      '2 ads / 25₽',
+      '2 ads / 25 ₽',
       name: 'pageSavedBodyConnectionGroups_2_Connection_1_Price',
       desc: '',
       args: [],
@@ -1603,20 +1603,20 @@ class Texts {
     );
   }
 
-  /// `101ms / ~3h`
+  /// `101 ms / ~3 h`
   String get pageSavedBodyConnectionGroups_2_Connection_2_Parameters {
     return Intl.message(
-      '101ms / ~3h',
+      '101 ms / ~3 h',
       name: 'pageSavedBodyConnectionGroups_2_Connection_2_Parameters',
       desc: '',
       args: [],
     );
   }
 
-  /// `1 ad / 15₽`
+  /// `1 ad / 15 ₽`
   String get pageSavedBodyConnectionGroups_2_Connection_2_Price {
     return Intl.message(
-      '1 ad / 15₽',
+      '1 ad / 15 ₽',
       name: 'pageSavedBodyConnectionGroups_2_Connection_2_Price',
       desc: '',
       args: [],
@@ -1763,10 +1763,10 @@ class Texts {
     );
   }
 
-  /// `3d ago`
+  /// `3 d ago`
   String get pagePublishedBodyStats_5_Value {
     return Intl.message(
-      '3d ago',
+      '3 d ago',
       name: 'pagePublishedBodyStats_5_Value',
       desc: '',
       args: [],
@@ -1845,20 +1845,20 @@ class Texts {
     );
   }
 
-  /// `14ms / ~5h`
+  /// `14 ms / ~5 h`
   String get pagePublishedBodyConnectionsGroupOwnConnection_1_Parameters {
     return Intl.message(
-      '14ms / ~5h',
+      '14 ms / ~5 h',
       name: 'pagePublishedBodyConnectionsGroupOwnConnection_1_Parameters',
       desc: '',
       args: [],
     );
   }
 
-  /// `3 ads / 29₽`
+  /// `3 ads / 29 ₽`
   String get pagePublishedBodyConnectionsGroupOwnConnection_1_Price {
     return Intl.message(
-      '3 ads / 29₽',
+      '3 ads / 29 ₽',
       name: 'pagePublishedBodyConnectionsGroupOwnConnection_1_Price',
       desc: '',
       args: [],
@@ -1875,20 +1875,20 @@ class Texts {
     );
   }
 
-  /// `128ms / ~3h`
+  /// `128 ms / ~3 h`
   String get pagePublishedBodyConnectionsGroupOwnConnection_2_Parameters {
     return Intl.message(
-      '128ms / ~3h',
+      '128 ms / ~3 h',
       name: 'pagePublishedBodyConnectionsGroupOwnConnection_2_Parameters',
       desc: '',
       args: [],
     );
   }
 
-  /// `1 ad / 15₽`
+  /// `1 ad / 15 ₽`
   String get pagePublishedBodyConnectionsGroupOwnConnection_2_Price {
     return Intl.message(
-      '1 ad / 15₽',
+      '1 ad / 15 ₽',
       name: 'pagePublishedBodyConnectionsGroupOwnConnection_2_Price',
       desc: '',
       args: [],
@@ -1905,10 +1905,10 @@ class Texts {
     );
   }
 
-  /// `209ms / 4min`
+  /// `209 ms / 4 min`
   String get pagePublishedBodyConnectionsGroupOwnConnection_3_Parameters {
     return Intl.message(
-      '209ms / 4min',
+      '209 ms / 4 min',
       name: 'pagePublishedBodyConnectionsGroupOwnConnection_3_Parameters',
       desc: '',
       args: [],
@@ -1922,6 +1922,16 @@ class Texts {
       name: 'pagePublishedBodyConnectionsGroupOwnConnection_3_Price',
       desc: '',
       args: [],
+    );
+  }
+
+  /// `More ({num})`
+  String pagePublishedBodyConnectionsGroupOwnAction(int num) {
+    return Intl.message(
+      'More ($num)',
+      name: 'pagePublishedBodyConnectionsGroupOwnAction',
+      desc: '',
+      args: [num],
     );
   }
 
@@ -2575,30 +2585,30 @@ class Texts {
     );
   }
 
-  /// `1 / day`
+  /// `1 / d`
   String get windowPublicationBodyAction_2_1_1 {
     return Intl.message(
-      '1 / day',
+      '1 / d',
       name: 'windowPublicationBodyAction_2_1_1',
       desc: '',
       args: [],
     );
   }
 
-  /// `2 / day`
+  /// `2 / d`
   String get windowPublicationBodyAction_2_1_2 {
     return Intl.message(
-      '2 / day',
+      '2 / d',
       name: 'windowPublicationBodyAction_2_1_2',
       desc: '',
       args: [],
     );
   }
 
-  /// `3 / day`
+  /// `3 / d`
   String get windowPublicationBodyAction_2_1_3 {
     return Intl.message(
-      '3 / day',
+      '3 / d',
       name: 'windowPublicationBodyAction_2_1_3',
       desc: '',
       args: [],
@@ -2615,30 +2625,30 @@ class Texts {
     );
   }
 
-  /// `10₽ / day`
+  /// `10 ₽ / d`
   String get windowPublicationBodyAction_2_2_1 {
     return Intl.message(
-      '10₽ / day',
+      '10 ₽ / d',
       name: 'windowPublicationBodyAction_2_2_1',
       desc: '',
       args: [],
     );
   }
 
-  /// `25₽ / day`
+  /// `25 ₽ / d`
   String get windowPublicationBodyAction_2_2_2 {
     return Intl.message(
-      '25₽ / day',
+      '25 ₽ / d',
       name: 'windowPublicationBodyAction_2_2_2',
       desc: '',
       args: [],
     );
   }
 
-  /// `50₽ / day`
+  /// `50 ₽ / d`
   String get windowPublicationBodyAction_2_2_3 {
     return Intl.message(
-      '50₽ / day',
+      '50 ₽ / d',
       name: 'windowPublicationBodyAction_2_2_3',
       desc: '',
       args: [],
@@ -3195,10 +3205,10 @@ class Texts {
     );
   }
 
-  /// `Megafon`
+  /// `MegaFon`
   String get windowNetBodyParametersBlock_1_Parameter_3_Value {
     return Intl.message(
-      'Megafon',
+      'MegaFon',
       name: 'windowNetBodyParametersBlock_1_Parameter_3_Value',
       desc: '',
       args: [],
@@ -3685,10 +3695,10 @@ class Texts {
     );
   }
 
-  /// `10ms`
+  /// `10 ms`
   String get windowNetBodyParametersBlock_6_Parameter_1_Value {
     return Intl.message(
-      '10ms',
+      '10 ms',
       name: 'windowNetBodyParametersBlock_6_Parameter_1_Value',
       desc: '',
       args: [],
@@ -3972,10 +3982,10 @@ class Texts {
     );
   }
 
-  /// `💵 150₽`
+  /// `💵 150 ₽`
   String get windowWalletBalanceTableTopLeftAmount {
     return Intl.message(
-      '💵 150₽',
+      '💵 150 ₽',
       name: 'windowWalletBalanceTableTopLeftAmount',
       desc: '',
       args: [],
@@ -4012,10 +4022,10 @@ class Texts {
     );
   }
 
-  /// `⏳ ~3 days`
+  /// `⏳ ~3 d`
   String get windowWalletBalanceTableBottomAmount {
     return Intl.message(
-      '⏳ ~3 days',
+      '⏳ ~3 d',
       name: 'windowWalletBalanceTableBottomAmount',
       desc: '',
       args: [],
@@ -4062,10 +4072,10 @@ class Texts {
     );
   }
 
-  /// `💵 7558₽`
+  /// `💵 7558 ₽`
   String get windowWalletIncomeTableTopLeftAmount {
     return Intl.message(
-      '💵 7558₽',
+      '💵 7558 ₽',
       name: 'windowWalletIncomeTableTopLeftAmount',
       desc: '',
       args: [],
@@ -4082,10 +4092,10 @@ class Texts {
     );
   }
 
-  /// `💵 ~109₽`
+  /// `💵 ~109 ₽`
   String get windowWalletIncomeTableTopRightAmount {
     return Intl.message(
-      '💵 ~109₽',
+      '💵 ~109 ₽',
       name: 'windowWalletIncomeTableTopRightAmount',
       desc: '',
       args: [],

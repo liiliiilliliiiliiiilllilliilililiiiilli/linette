@@ -24,7 +24,6 @@
 			}
 		}
 	},
-
 	"pageHomeBodyTopParametersTimerMinutes": "Время работы: {minutes} мин {seconds} сек",
 	"@pageHomeBodyTopParametersTimerMinutes": {
 		"placeholders": {
@@ -36,7 +35,6 @@
 			}
 		}
 	},
-
 	"pageHomeBodyTopParametersTimerHours": "Время работы: {hours} ч {minutes} мин {seconds} сек",
 	"@pageHomeBodyTopParametersTimerHours": {
 		"placeholders": {
@@ -51,7 +49,6 @@
 			}
 		}
 	},
-
 	"pageHomeBodyTopParametersTimerDays": "Время работы: {days} дн {hours} ч {minutes} мин {seconds} сек",
 	"@pageHomeBodyTopParametersTimerDays": {
 		"placeholders": {
@@ -107,7 +104,7 @@
 	"pageControlBodyConnectionsBlocksSavedStata_1_Name": "Рабочие:",
 	"pageControlBodyConnectionsBlocksSavedStata_1_Value": "76%",
 	"pageControlBodyConnectionsBlocksSavedStata_2_Name": "Обновлено:",
-	"pageControlBodyConnectionsBlocksSavedStata_2_Value": "3д назад",
+	"pageControlBodyConnectionsBlocksSavedStata_2_Value": "3 дн назад",
 	"pageControlBodyConnectionsBlocksSavedValue": "{num}",
 	"@pageControlBodyConnectionsBlocksSavedValue": {
 		"placeholders": {
@@ -136,17 +133,17 @@
 	"pageControlBodySearchFilterOptions_1_Variant_2": "Финляндия",
 	"pageControlBodySearchFilterOptions_1_Variant_3": "Германия",
 	"pageControlBodySearchFilterOptions_2": "Пинг",
-	"pageControlBodySearchFilterOptions_2_Variant_1": "< 100мс",
-	"pageControlBodySearchFilterOptions_2_Variant_2": "< 500мс",
-	"pageControlBodySearchFilterOptions_2_Variant_3": "< 2500мс",
+	"pageControlBodySearchFilterOptions_2_Variant_1": "< 100 мс",
+	"pageControlBodySearchFilterOptions_2_Variant_2": "< 500 мс",
+	"pageControlBodySearchFilterOptions_2_Variant_3": "< 2500 мс",
 	"pageControlBodySearchFilterOptions_3": "Аптайм",
-	"pageControlBodySearchFilterOptions_3_Variant_1": "< 1ч",
-	"pageControlBodySearchFilterOptions_3_Variant_2": "< 24ч",
-	"pageControlBodySearchFilterOptions_3_Variant_3": "< 96ч",
+	"pageControlBodySearchFilterOptions_3_Variant_1": "< 1 ч",
+	"pageControlBodySearchFilterOptions_3_Variant_2": "< 24 ч",
+	"pageControlBodySearchFilterOptions_3_Variant_3": "< 96 ч",
 	"pageControlBodySearchFilterOptions_4": "Цена",
-	"pageControlBodySearchFilterOptions_4_Variant_1": "< 5₽",
-	"pageControlBodySearchFilterOptions_4_Variant_2": "< 15₽",
-	"pageControlBodySearchFilterOptions_4_Variant_3": "< 25₽",
+	"pageControlBodySearchFilterOptions_4_Variant_1": "< 5 ₽",
+	"pageControlBodySearchFilterOptions_4_Variant_2": "< 15 ₽",
+	"pageControlBodySearchFilterOptions_4_Variant_3": "< 25 ₽",
 	"pageControlBodyTipAction": "Функция платформы отключена.\nИзменить",
 	"pageControlFloatingActionButton": "Опубликовать",
 
@@ -158,18 +155,18 @@
 	"pageResultsBodySearchFilterOptions_1_Variant_2": "Финляндия",
 	"pageResultsBodySearchFilterOptions_1_Variant_3": "Германия",
 	"pageResultsBodySearchFilterOptions_2": "Пинг",
-	"pageResultsBodySearchFilterOptions_2_Variant_1": "< 100мс",
-	"pageResultsBodySearchFilterOptions_2_Variant_2": "< 500мс",
-	"pageResultsBodySearchFilterOptions_2_Variant_3": "< 2500мс",
+	"pageResultsBodySearchFilterOptions_2_Variant_1": "< 100 мс",
+	"pageResultsBodySearchFilterOptions_2_Variant_2": "< 500 мс",
+	"pageResultsBodySearchFilterOptions_2_Variant_3": "< 2500 мс",
 	"pageResultsBodySearchFilterOptions_3": "Аптайм",
-	"pageResultsBodySearchFilterOptions_3_Variant_1": "< 1ч",
-	"pageResultsBodySearchFilterOptions_3_Variant_2": "< 24ч",
-	"pageResultsBodySearchFilterOptions_3_Variant_3": "< 96ч",
+	"pageResultsBodySearchFilterOptions_3_Variant_1": "< 1 ч",
+	"pageResultsBodySearchFilterOptions_3_Variant_2": "< 24 ч",
+	"pageResultsBodySearchFilterOptions_3_Variant_3": "< 96 ч",
 	"pageResultsBodySearchFilterOptions_4": "Цена",
-	"pageResultsBodySearchFilterOptions_4_Variant_1": "< 5₽",
-	"pageResultsBodySearchFilterOptions_4_Variant_2": "< 15₽",
-	"pageResultsBodySearchFilterOptions_4_Variant_3": "< 25₽",
-	"pageResultsBodyLiner": "{num, plural, one{{num} сервер онлайн} few{{num} сервера онлайн} many{{num} серверов онлайн} other{{num} сервера онлайн}}",
+	"pageResultsBodySearchFilterOptions_4_Variant_1": "< 5 ₽",
+	"pageResultsBodySearchFilterOptions_4_Variant_2": "< 15 ₽",
+	"pageResultsBodySearchFilterOptions_4_Variant_3": "< 25 ₽",
+	"pageResultsBodyLiner": "{num, plural, one{{num} сервер онлайн} few{{num} сервера онлайн} many{{num} серверов онлайн} other{{num} серверов онлайн}}",
 	"@pageResultsBodyLiner": {
 		"placeholders": {
 			"num": {
@@ -188,22 +185,22 @@
 	"pageResultsBodyConnectionGroups_1_UserName": "@fenix_go",
 	"pageResultsBodyConnectionGroups_1_UserSubscribers": "75 абонентов",
 	"pageResultsBodyConnectionGroups_1_Connection_1_Country": "Нидерланды",
-	"pageResultsBodyConnectionGroups_1_Connection_1_Parameters": "14мс / ~5ч",
-	"pageResultsBodyConnectionGroups_1_Connection_1_Price": "3 рекламы / 29₽",
+	"pageResultsBodyConnectionGroups_1_Connection_1_Parameters": "14 мс / ~5 ч",
+	"pageResultsBodyConnectionGroups_1_Connection_1_Price": "3 рекламы / 29 ₽",
 	"pageResultsBodyConnectionGroups_1_Connection_2_Country": "Финляндия",
-	"pageResultsBodyConnectionGroups_1_Connection_2_Parameters": "128мс / ~3ч",
-	"pageResultsBodyConnectionGroups_1_Connection_2_Price": "1 реклама / 15₽",
+	"pageResultsBodyConnectionGroups_1_Connection_2_Parameters": "128 мс / ~3 ч",
+	"pageResultsBodyConnectionGroups_1_Connection_2_Price": "1 реклама / 15 ₽",
 	"pageResultsBodyConnectionGroups_1_Connection_3_Country": "Германия",
-	"pageResultsBodyConnectionGroups_1_Connection_3_Parameters": "209мс / 4мин",
+	"pageResultsBodyConnectionGroups_1_Connection_3_Parameters": "209 мс / 4 мин",
 	"pageResultsBodyConnectionGroups_1_Connection_3_Price": "бесплатно",
 	"pageResultsBodyConnectionGroups_2_UserName": "@nyan_cat",
 	"pageResultsBodyConnectionGroups_2_UserSubscribers": "127 абонентов",
 	"pageResultsBodyConnectionGroups_2_Connection_1_Country": "Германия",
-	"pageResultsBodyConnectionGroups_2_Connection_1_Parameters": "25мс / ~2ч",
-	"pageResultsBodyConnectionGroups_2_Connection_1_Price": "2 рекламы / 25₽",
+	"pageResultsBodyConnectionGroups_2_Connection_1_Parameters": "25 мс / ~2 ч",
+	"pageResultsBodyConnectionGroups_2_Connection_1_Price": "2 рекламы / 25 ₽",
 	"pageResultsBodyConnectionGroups_2_Connection_2_Country": "Германия",
-	"pageResultsBodyConnectionGroups_2_Connection_2_Parameters": "101мс / ~3ч",
-	"pageResultsBodyConnectionGroups_2_Connection_2_Price": "1 реклама / 15₽",
+	"pageResultsBodyConnectionGroups_2_Connection_2_Parameters": "101 мс / ~3 ч",
+	"pageResultsBodyConnectionGroups_2_Connection_2_Price": "1 реклама / 15 ₽",
 	"pageResultsFloatingActionButton_1": "Наверх",
 	"pageResultsFloatingActionButton_2": "Вернуться",
 
@@ -214,9 +211,9 @@
 	"pageSavedBodyStats_2_Name": "Онлайн:",
 	"pageSavedBodyStats_2_Value": "21 из 42 (50%)",
 	"pageSavedBodyStats_3_Name": "Последнее обновление:",
-	"pageSavedBodyStats_3_Value": "3д назад",
+	"pageSavedBodyStats_3_Value": "3 дн назад",
 	"pageSavedBodyAction": "Настройки обхода и подключений",
-	"pageSavedBodyLiner": "{num, plural, one{{num} сервер} few{{num} сервера} many{{num} серверов} other{{num} сервера}}",
+	"pageSavedBodyLiner": "{num, plural, one{{num} сервер} few{{num} сервера} many{{num} серверов} other{{num} серверов}}",
 	"@pageSavedBodyLiner": {
 		"placeholders": {
 			"num": {
@@ -238,22 +235,22 @@
 	"pageSavedBodyConnectionGroups_1_UserName": "@fenix_go",
 	"pageSavedBodyConnectionGroups_1_UserSubscribers": "75 абонентов",
 	"pageSavedBodyConnectionGroups_1_Connection_1_Country": "Нидерланды",
-	"pageSavedBodyConnectionGroups_1_Connection_1_Parameters": "14мс / ~5ч",
-	"pageSavedBodyConnectionGroups_1_Connection_1_Price": "3 рекламы / 29₽",
+	"pageSavedBodyConnectionGroups_1_Connection_1_Parameters": "14 мс / ~5 ч",
+	"pageSavedBodyConnectionGroups_1_Connection_1_Price": "3 рекламы / 29 ₽",
 	"pageSavedBodyConnectionGroups_1_Connection_2_Country": "Финляндия",
-	"pageSavedBodyConnectionGroups_1_Connection_2_Parameters": "128мс / ~3ч",
-	"pageSavedBodyConnectionGroups_1_Connection_2_Price": "1 реклама / 15₽",
+	"pageSavedBodyConnectionGroups_1_Connection_2_Parameters": "128 мс / ~3 ч",
+	"pageSavedBodyConnectionGroups_1_Connection_2_Price": "1 реклама / 15 ₽",
 	"pageSavedBodyConnectionGroups_1_Connection_3_Country": "Германия",
-	"pageSavedBodyConnectionGroups_1_Connection_3_Parameters": "209мс / 4мин",
+	"pageSavedBodyConnectionGroups_1_Connection_3_Parameters": "209 мс / 4 мин",
 	"pageSavedBodyConnectionGroups_1_Connection_3_Price": "бесплатно",
 	"pageSavedBodyConnectionGroups_2_UserName": "@nyan_cat",
 	"pageSavedBodyConnectionGroups_2_UserSubscribers": "127 абонентов",
 	"pageSavedBodyConnectionGroups_2_Connection_1_Country": "Германия",
-	"pageSavedBodyConnectionGroups_2_Connection_1_Parameters": "25мс / ~2ч",
-	"pageSavedBodyConnectionGroups_2_Connection_1_Price": "2 рекламы / 25₽",
+	"pageSavedBodyConnectionGroups_2_Connection_1_Parameters": "25 мс / ~2 ч",
+	"pageSavedBodyConnectionGroups_2_Connection_1_Price": "2 рекламы / 25 ₽",
 	"pageSavedBodyConnectionGroups_2_Connection_2_Country": "Германия",
-	"pageSavedBodyConnectionGroups_2_Connection_2_Parameters": "101мс / ~3ч",
-	"pageSavedBodyConnectionGroups_2_Connection_2_Price": "1 реклама / 15₽",
+	"pageSavedBodyConnectionGroups_2_Connection_2_Parameters": "101 мс / ~3 ч",
+	"pageSavedBodyConnectionGroups_2_Connection_2_Price": "1 реклама / 15 ₽",
 	"pageSavedFloatingActionButton_1": "Наверх",
 	"pageSavedFloatingActionButton_2": "Вернуться",
 
@@ -269,9 +266,9 @@
 	"pagePublishedBodyStats_4_Name": "Абоненты:",
 	"pagePublishedBodyStats_4_Value": "127",
 	"pagePublishedBodyStats_5_Name": "Последнее обновление:",
-	"pagePublishedBodyStats_5_Value": "3д назад",
+	"pagePublishedBodyStats_5_Value": "3 дн назад",
 	"pagePublishedBodyAction": "Доход от публикаций",
-	"pagePublishedBodyLiner": "{num, plural, one{{num} сервер} few{{num} сервера} many{{num} серверов} other{{num} сервера}}",
+	"pagePublishedBodyLiner": "{num, plural, one{{num} сервер} few{{num} сервера} many{{num} серверов} other{{num} серверов}}",
 	"@pagePublishedBodyLiner": {
 		"placeholders": {
 			"num": {
@@ -291,14 +288,22 @@
 		}
 	},
 	"pagePublishedBodyConnectionsGroupOwnConnection_1_Country": "Нидерланды",
-	"pagePublishedBodyConnectionsGroupOwnConnection_1_Parameters": "14мс / ~5ч",
-	"pagePublishedBodyConnectionsGroupOwnConnection_1_Price": "3 рекламы / 29₽",
+	"pagePublishedBodyConnectionsGroupOwnConnection_1_Parameters": "14 мс / ~5 ч",
+	"pagePublishedBodyConnectionsGroupOwnConnection_1_Price": "3 рекламы / 29 ₽",
 	"pagePublishedBodyConnectionsGroupOwnConnection_2_Country": "Финляндия",
-	"pagePublishedBodyConnectionsGroupOwnConnection_2_Parameters": "128мс / ~3ч",
-	"pagePublishedBodyConnectionsGroupOwnConnection_2_Price": "1 реклама / 15₽",
+	"pagePublishedBodyConnectionsGroupOwnConnection_2_Parameters": "128 мс / ~3 ч",
+	"pagePublishedBodyConnectionsGroupOwnConnection_2_Price": "1 реклама / 15 ₽",
 	"pagePublishedBodyConnectionsGroupOwnConnection_3_Country": "Германия",
-	"pagePublishedBodyConnectionsGroupOwnConnection_3_Parameters": "209мс / 4мин",
+	"pagePublishedBodyConnectionsGroupOwnConnection_3_Parameters": "209 мс / 4 мин",
 	"pagePublishedBodyConnectionsGroupOwnConnection_3_Price": "бесплатно",
+	"pagePublishedBodyConnectionsGroupOwnAction": "Больше ({num})",
+	"@pagePublishedBodyConnectionsGroupOwnAction": {
+		"placeholders": {
+			"num": {
+				"type": "int"
+			}
+		}
+	},
 	"pagePublishedFloatingActionButton_1": "Наверх",
 	"pagePublishedFloatingActionButton_2": "Вернуться",
 
@@ -389,13 +394,13 @@
 	"windowPublicationBodyTextFieldHint": "Ключ",
 	"windowPublicationBodyTitle_2": "Цена",
 	"windowPublicationBodyAction_2_1": "Реклама",
-	"windowPublicationBodyAction_2_1_1": "1 / день",
-	"windowPublicationBodyAction_2_1_2": "2 / день",
-	"windowPublicationBodyAction_2_1_3": "3 / день",
+	"windowPublicationBodyAction_2_1_1": "1 / дн",
+	"windowPublicationBodyAction_2_1_2": "2 / дн",
+	"windowPublicationBodyAction_2_1_3": "3 / дн",
 	"windowPublicationBodyAction_2_2": "Средства",
-	"windowPublicationBodyAction_2_2_1": "10₽ / день",
-	"windowPublicationBodyAction_2_2_2": "25₽ / день",
-	"windowPublicationBodyAction_2_2_3": "50₽ / день",
+	"windowPublicationBodyAction_2_2_1": "10 ₽ / дн",
+	"windowPublicationBodyAction_2_2_2": "25 ₽ / дн",
+	"windowPublicationBodyAction_2_2_3": "50 ₽ / дн",
 	"windowPublicationActionLeft": "Отмена",
 	"windowPublicationActionRight": "Опубликовать",
 
@@ -456,7 +461,7 @@
 	"windowNetBodyParametersBlock_1_Parameter_2_Stata": "Мобильная сеть:",
 	"windowNetBodyParametersBlock_1_Parameter_2_Value": "4G",
 	"windowNetBodyParametersBlock_1_Parameter_3_Stata": "Оператор связи:",
-	"windowNetBodyParametersBlock_1_Parameter_3_Value": "Megafon",
+	"windowNetBodyParametersBlock_1_Parameter_3_Value": "MegaFon",
 	"windowNetBodyParametersBlock_1_Parameter_4_Stata": "Выход в интернет:",
 	"windowNetBodyParametersBlock_1_Parameter_4_Value": "Есть доступ",
 	"windowNetBodyParametersBlock_2_Title": "Параметры Wi-Fi сети",
@@ -505,7 +510,7 @@
 	"windowNetBodyParametersBlock_5_Parameter_5_Value": "VPN",
 	"windowNetBodyParametersBlock_6_Title": "Метрики качества сети",
 	"windowNetBodyParametersBlock_6_Parameter_1_Stata": "Пинг:",
-	"windowNetBodyParametersBlock_6_Parameter_1_Value": "10мс",
+	"windowNetBodyParametersBlock_6_Parameter_1_Value": "10 мс",
 	"windowNetBodyParametersBlock_6_Parameter_2_Stata": "Потеря пакетов:",
 	"windowNetBodyParametersBlock_6_Parameter_2_Value": "5%",
 	"windowNetBodyParametersBlock_6_Parameter_3_Stata": "MTU:",
@@ -522,7 +527,7 @@
 
 	"windowAccountEnteredTitle": "Аккаунт",
 	"windowAccountEnteredBodyUserName": "@nyan_cat",
-	"windowAccountEnteredBodyUserUsersNum": "{num, plural, one{{num} абонент} few{{num} абонента} many{{num} абонентов} other{{num} абонента}}",
+	"windowAccountEnteredBodyUserUsersNum": "{num, plural, one{{num} абонент} few{{num} абонента} many{{num} абонентов} other{{num} абонентов}}",
 	"@windowAccountEnteredBodyUserUsersNum": {
 		"placeholders": {
 			"num": {
@@ -545,18 +550,18 @@
 
 	"windowWalletTitle": "Кошелек",
 	"windowWalletBalanceTitle": "Баланс",
-	"windowWalletBalanceTableTopLeftAmount": "💵 150₽",
+	"windowWalletBalanceTableTopLeftAmount": "💵 150 ₽",
 	"windowWalletBalanceTableTopLeftDescription": "Средства",
 	"windowWalletBalanceTableTopRightAmount": "📢 3",
 	"windowWalletBalanceTableTopRightDescription": "Реклама",
-	"windowWalletBalanceTableBottomAmount": "⏳ ~3 дня",
+	"windowWalletBalanceTableBottomAmount": "⏳ ~3 дн",
 	"windowWalletBalanceTableBottomDescription": "Время использования",
 	"windowWalletBalanceActionAccumulate": "Накопить рекламу",
 	"windowWalletBalanceActionTopUp": "Пополнить счет",
 	"windowWalletIncomeTitle": "Доход",
-	"windowWalletIncomeTableTopLeftAmount": "💵 7558₽",
+	"windowWalletIncomeTableTopLeftAmount": "💵 7558 ₽",
 	"windowWalletIncomeTableTopLeftDescription": "Накоплено",
-	"windowWalletIncomeTableTopRightAmount": "💵 ~109₽",
+	"windowWalletIncomeTableTopRightAmount": "💵 ~109 ₽",
 	"windowWalletIncomeTableTopRightDescription": "В день",
 	"windowWalletIncomeActionWithdraw": "Вывести средства",
 	"windowWalletAction": "Готово",

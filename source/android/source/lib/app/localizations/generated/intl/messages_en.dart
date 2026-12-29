@@ -34,28 +34,30 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m5(seconds) => "Uptime: ${seconds} sec";
 
-  static String m6(num) =>
+  static String m6(num) => "More (${num})";
+
+  static String m7(num) =>
       "${Intl.plural(num, one: '${num} server', other: '${num} servers')}";
 
-  static String m7(num) => "Delete (${num})";
+  static String m8(num) => "Delete (${num})";
 
-  static String m8(num) => "More (${num})";
-
-  static String m9(num) =>
-      "${Intl.plural(num, one: '${num} server online', other: '${num} servers online')}";
+  static String m9(num) => "More (${num})";
 
   static String m10(num) =>
+      "${Intl.plural(num, one: '${num} server online', other: '${num} servers online')}";
+
+  static String m11(num) =>
       "${Intl.plural(num, one: '${num} server', other: '${num} servers')}";
 
-  static String m11(num) => "Delete (${num})";
-
-  static String m12(num) =>
-      "${Intl.plural(num, one: '${num} subscriber', other: '${num} subscribers')}";
+  static String m12(num) => "Delete (${num})";
 
   static String m13(num) =>
-      "Multiple connections (${num}) will be deleted from public access.";
+      "${Intl.plural(num, one: '${num} subscriber', other: '${num} subscribers')}";
 
   static String m14(num) =>
+      "Multiple connections (${num}) will be deleted from public access.";
+
+  static String m15(num) =>
       "Multiple connections (${num}) will be deleted from storage.";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
@@ -129,7 +131,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageControlBodyConnectionsBlocksSavedStata_2_Name":
         MessageLookupByLibrary.simpleMessage("Updated:"),
     "pageControlBodyConnectionsBlocksSavedStata_2_Value":
-        MessageLookupByLibrary.simpleMessage("3d ago"),
+        MessageLookupByLibrary.simpleMessage("3 d ago"),
     "pageControlBodyConnectionsBlocksSavedTitle":
         MessageLookupByLibrary.simpleMessage("Saved connections"),
     "pageControlBodyConnectionsBlocksSavedValue": m1,
@@ -146,27 +148,27 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageControlBodySearchFilterOptions_2":
         MessageLookupByLibrary.simpleMessage("Ping"),
     "pageControlBodySearchFilterOptions_2_Variant_1":
-        MessageLookupByLibrary.simpleMessage("< 100ms"),
+        MessageLookupByLibrary.simpleMessage("< 100 ms"),
     "pageControlBodySearchFilterOptions_2_Variant_2":
-        MessageLookupByLibrary.simpleMessage("< 500ms"),
+        MessageLookupByLibrary.simpleMessage("< 500 ms"),
     "pageControlBodySearchFilterOptions_2_Variant_3":
-        MessageLookupByLibrary.simpleMessage("< 2500ms"),
+        MessageLookupByLibrary.simpleMessage("< 2500 ms"),
     "pageControlBodySearchFilterOptions_3":
         MessageLookupByLibrary.simpleMessage("Uptime"),
     "pageControlBodySearchFilterOptions_3_Variant_1":
-        MessageLookupByLibrary.simpleMessage("< 1h"),
+        MessageLookupByLibrary.simpleMessage("< 1 h"),
     "pageControlBodySearchFilterOptions_3_Variant_2":
-        MessageLookupByLibrary.simpleMessage("< 24h"),
+        MessageLookupByLibrary.simpleMessage("< 24 h"),
     "pageControlBodySearchFilterOptions_3_Variant_3":
-        MessageLookupByLibrary.simpleMessage("< 96h"),
+        MessageLookupByLibrary.simpleMessage("< 96 h"),
     "pageControlBodySearchFilterOptions_4":
         MessageLookupByLibrary.simpleMessage("Price"),
     "pageControlBodySearchFilterOptions_4_Variant_1":
-        MessageLookupByLibrary.simpleMessage("< 5₽"),
+        MessageLookupByLibrary.simpleMessage("< 5 ₽"),
     "pageControlBodySearchFilterOptions_4_Variant_2":
-        MessageLookupByLibrary.simpleMessage("< 15₽"),
+        MessageLookupByLibrary.simpleMessage("< 15 ₽"),
     "pageControlBodySearchFilterOptions_4_Variant_3":
-        MessageLookupByLibrary.simpleMessage("< 25₽"),
+        MessageLookupByLibrary.simpleMessage("< 25 ₽"),
     "pageControlBodySearchHint": MessageLookupByLibrary.simpleMessage("Search"),
     "pageControlBodyTipAction": MessageLookupByLibrary.simpleMessage(
       "Platform feature is disabled.\nChange",
@@ -276,28 +278,29 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pagePublishedBodyConnectionsGraphBlockTitle":
         MessageLookupByLibrary.simpleMessage("Usage activity"),
+    "pagePublishedBodyConnectionsGroupOwnAction": m6,
     "pagePublishedBodyConnectionsGroupOwnConnection_1_Country":
         MessageLookupByLibrary.simpleMessage("Netherlands"),
     "pagePublishedBodyConnectionsGroupOwnConnection_1_Parameters":
-        MessageLookupByLibrary.simpleMessage("14ms / ~5h"),
+        MessageLookupByLibrary.simpleMessage("14 ms / ~5 h"),
     "pagePublishedBodyConnectionsGroupOwnConnection_1_Price":
-        MessageLookupByLibrary.simpleMessage("3 ads / 29₽"),
+        MessageLookupByLibrary.simpleMessage("3 ads / 29 ₽"),
     "pagePublishedBodyConnectionsGroupOwnConnection_2_Country":
         MessageLookupByLibrary.simpleMessage("Finland"),
     "pagePublishedBodyConnectionsGroupOwnConnection_2_Parameters":
-        MessageLookupByLibrary.simpleMessage("128ms / ~3h"),
+        MessageLookupByLibrary.simpleMessage("128 ms / ~3 h"),
     "pagePublishedBodyConnectionsGroupOwnConnection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 ad / 15₽"),
+        MessageLookupByLibrary.simpleMessage("1 ad / 15 ₽"),
     "pagePublishedBodyConnectionsGroupOwnConnection_3_Country":
         MessageLookupByLibrary.simpleMessage("Germany"),
     "pagePublishedBodyConnectionsGroupOwnConnection_3_Parameters":
-        MessageLookupByLibrary.simpleMessage("209ms / 4min"),
+        MessageLookupByLibrary.simpleMessage("209 ms / 4 min"),
     "pagePublishedBodyConnectionsGroupOwnConnection_3_Price":
         MessageLookupByLibrary.simpleMessage("free"),
     "pagePublishedBodyHint": MessageLookupByLibrary.simpleMessage(
       "Published connections become available to all platform users. Their usage is affected by regional availability, price, and connection stability.",
     ),
-    "pagePublishedBodyLiner": m6,
+    "pagePublishedBodyLiner": m7,
     "pagePublishedBodyListActionLeft": MessageLookupByLibrary.simpleMessage(
       "Select",
     ),
@@ -306,7 +309,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
       "Delete all",
     ),
-    "pagePublishedBodyListActionRightActive": m7,
+    "pagePublishedBodyListActionRightActive": m8,
     "pagePublishedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
       "Working:",
     ),
@@ -335,7 +338,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Last update:",
     ),
     "pagePublishedBodyStats_5_Value": MessageLookupByLibrary.simpleMessage(
-      "3d ago",
+      "3 d ago",
     ),
     "pagePublishedFloatingActionButton_1": MessageLookupByLibrary.simpleMessage(
       "Top",
@@ -344,23 +347,23 @@ class MessageLookup extends MessageLookupByLibrary {
       "Return",
     ),
     "pageResultsAppBar": MessageLookupByLibrary.simpleMessage("Results"),
-    "pageResultsBodyConnectionGroupsAction": m8,
+    "pageResultsBodyConnectionGroupsAction": m9,
     "pageResultsBodyConnectionGroups_1_Connection_1_Country":
         MessageLookupByLibrary.simpleMessage("Netherlands"),
     "pageResultsBodyConnectionGroups_1_Connection_1_Parameters":
-        MessageLookupByLibrary.simpleMessage("14ms / ~5h"),
+        MessageLookupByLibrary.simpleMessage("14 ms / ~5 h"),
     "pageResultsBodyConnectionGroups_1_Connection_1_Price":
-        MessageLookupByLibrary.simpleMessage("3 ads / 29₽"),
+        MessageLookupByLibrary.simpleMessage("3 ads / 29 ₽"),
     "pageResultsBodyConnectionGroups_1_Connection_2_Country":
         MessageLookupByLibrary.simpleMessage("Finland"),
     "pageResultsBodyConnectionGroups_1_Connection_2_Parameters":
-        MessageLookupByLibrary.simpleMessage("128ms / ~3h"),
+        MessageLookupByLibrary.simpleMessage("128 ms / ~3 h"),
     "pageResultsBodyConnectionGroups_1_Connection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 ad / 15₽"),
+        MessageLookupByLibrary.simpleMessage("1 ad / 15 ₽"),
     "pageResultsBodyConnectionGroups_1_Connection_3_Country":
         MessageLookupByLibrary.simpleMessage("Germany"),
     "pageResultsBodyConnectionGroups_1_Connection_3_Parameters":
-        MessageLookupByLibrary.simpleMessage("209ms / 4min"),
+        MessageLookupByLibrary.simpleMessage("209 ms / 4 min"),
     "pageResultsBodyConnectionGroups_1_Connection_3_Price":
         MessageLookupByLibrary.simpleMessage("free"),
     "pageResultsBodyConnectionGroups_1_UserName":
@@ -370,20 +373,20 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageResultsBodyConnectionGroups_2_Connection_1_Country":
         MessageLookupByLibrary.simpleMessage("Germany"),
     "pageResultsBodyConnectionGroups_2_Connection_1_Parameters":
-        MessageLookupByLibrary.simpleMessage("25ms / ~2h"),
+        MessageLookupByLibrary.simpleMessage("25 ms / ~2 h"),
     "pageResultsBodyConnectionGroups_2_Connection_1_Price":
-        MessageLookupByLibrary.simpleMessage("2 ads / 25₽"),
+        MessageLookupByLibrary.simpleMessage("2 ads / 25 ₽"),
     "pageResultsBodyConnectionGroups_2_Connection_2_Country":
         MessageLookupByLibrary.simpleMessage("Germany"),
     "pageResultsBodyConnectionGroups_2_Connection_2_Parameters":
-        MessageLookupByLibrary.simpleMessage("101ms / ~3h"),
+        MessageLookupByLibrary.simpleMessage("101 ms / ~3 h"),
     "pageResultsBodyConnectionGroups_2_Connection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 ad / 15₽"),
+        MessageLookupByLibrary.simpleMessage("1 ad / 15 ₽"),
     "pageResultsBodyConnectionGroups_2_UserName":
         MessageLookupByLibrary.simpleMessage("@nyan_cat"),
     "pageResultsBodyConnectionGroups_2_UserSubscribers":
         MessageLookupByLibrary.simpleMessage("127 subscribers"),
-    "pageResultsBodyLiner": m9,
+    "pageResultsBodyLiner": m10,
     "pageResultsBodySearchFilterOptionsVariantDefault":
         MessageLookupByLibrary.simpleMessage("None"),
     "pageResultsBodySearchFilterOptions_1":
@@ -397,27 +400,27 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageResultsBodySearchFilterOptions_2":
         MessageLookupByLibrary.simpleMessage("Ping"),
     "pageResultsBodySearchFilterOptions_2_Variant_1":
-        MessageLookupByLibrary.simpleMessage("< 100ms"),
+        MessageLookupByLibrary.simpleMessage("< 100 ms"),
     "pageResultsBodySearchFilterOptions_2_Variant_2":
-        MessageLookupByLibrary.simpleMessage("< 500ms"),
+        MessageLookupByLibrary.simpleMessage("< 500 ms"),
     "pageResultsBodySearchFilterOptions_2_Variant_3":
-        MessageLookupByLibrary.simpleMessage("< 2500ms"),
+        MessageLookupByLibrary.simpleMessage("< 2500 ms"),
     "pageResultsBodySearchFilterOptions_3":
         MessageLookupByLibrary.simpleMessage("Uptime"),
     "pageResultsBodySearchFilterOptions_3_Variant_1":
-        MessageLookupByLibrary.simpleMessage("< 1h"),
+        MessageLookupByLibrary.simpleMessage("< 1 h"),
     "pageResultsBodySearchFilterOptions_3_Variant_2":
-        MessageLookupByLibrary.simpleMessage("< 24h"),
+        MessageLookupByLibrary.simpleMessage("< 24 h"),
     "pageResultsBodySearchFilterOptions_3_Variant_3":
-        MessageLookupByLibrary.simpleMessage("< 96h"),
+        MessageLookupByLibrary.simpleMessage("< 96 h"),
     "pageResultsBodySearchFilterOptions_4":
         MessageLookupByLibrary.simpleMessage("Price"),
     "pageResultsBodySearchFilterOptions_4_Variant_1":
-        MessageLookupByLibrary.simpleMessage("< 5₽"),
+        MessageLookupByLibrary.simpleMessage("< 5 ₽"),
     "pageResultsBodySearchFilterOptions_4_Variant_2":
-        MessageLookupByLibrary.simpleMessage("< 15₽"),
+        MessageLookupByLibrary.simpleMessage("< 15 ₽"),
     "pageResultsBodySearchFilterOptions_4_Variant_3":
-        MessageLookupByLibrary.simpleMessage("< 25₽"),
+        MessageLookupByLibrary.simpleMessage("< 25 ₽"),
     "pageResultsBodySearchHint": MessageLookupByLibrary.simpleMessage("Search"),
     "pageResultsFloatingActionButton_1": MessageLookupByLibrary.simpleMessage(
       "Top",
@@ -432,19 +435,19 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyConnectionGroups_1_Connection_1_Country":
         MessageLookupByLibrary.simpleMessage("Netherlands"),
     "pageSavedBodyConnectionGroups_1_Connection_1_Parameters":
-        MessageLookupByLibrary.simpleMessage("14ms / ~5h"),
+        MessageLookupByLibrary.simpleMessage("14 ms / ~5 h"),
     "pageSavedBodyConnectionGroups_1_Connection_1_Price":
-        MessageLookupByLibrary.simpleMessage("3 ads / 29₽"),
+        MessageLookupByLibrary.simpleMessage("3 ads / 29 ₽"),
     "pageSavedBodyConnectionGroups_1_Connection_2_Country":
         MessageLookupByLibrary.simpleMessage("Finland"),
     "pageSavedBodyConnectionGroups_1_Connection_2_Parameters":
-        MessageLookupByLibrary.simpleMessage("128ms / ~3h"),
+        MessageLookupByLibrary.simpleMessage("128 ms / ~3 h"),
     "pageSavedBodyConnectionGroups_1_Connection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 ad / 15₽"),
+        MessageLookupByLibrary.simpleMessage("1 ad / 15 ₽"),
     "pageSavedBodyConnectionGroups_1_Connection_3_Country":
         MessageLookupByLibrary.simpleMessage("Germany"),
     "pageSavedBodyConnectionGroups_1_Connection_3_Parameters":
-        MessageLookupByLibrary.simpleMessage("209ms / 4min"),
+        MessageLookupByLibrary.simpleMessage("209 ms / 4 min"),
     "pageSavedBodyConnectionGroups_1_Connection_3_Price":
         MessageLookupByLibrary.simpleMessage("free"),
     "pageSavedBodyConnectionGroups_1_UserName":
@@ -454,15 +457,15 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyConnectionGroups_2_Connection_1_Country":
         MessageLookupByLibrary.simpleMessage("Germany"),
     "pageSavedBodyConnectionGroups_2_Connection_1_Parameters":
-        MessageLookupByLibrary.simpleMessage("25ms / ~2h"),
+        MessageLookupByLibrary.simpleMessage("25 ms / ~2 h"),
     "pageSavedBodyConnectionGroups_2_Connection_1_Price":
-        MessageLookupByLibrary.simpleMessage("2 ads / 25₽"),
+        MessageLookupByLibrary.simpleMessage("2 ads / 25 ₽"),
     "pageSavedBodyConnectionGroups_2_Connection_2_Country":
         MessageLookupByLibrary.simpleMessage("Germany"),
     "pageSavedBodyConnectionGroups_2_Connection_2_Parameters":
-        MessageLookupByLibrary.simpleMessage("101ms / ~3h"),
+        MessageLookupByLibrary.simpleMessage("101 ms / ~3 h"),
     "pageSavedBodyConnectionGroups_2_Connection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 ad / 15₽"),
+        MessageLookupByLibrary.simpleMessage("1 ad / 15 ₽"),
     "pageSavedBodyConnectionGroups_2_UserName":
         MessageLookupByLibrary.simpleMessage("@nyan_cat"),
     "pageSavedBodyConnectionGroups_2_UserSubscribers":
@@ -470,7 +473,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyHint": MessageLookupByLibrary.simpleMessage(
       "When using the platform, server connections are saved on the device in local storage. Storage can be exported and imported as a single file. Configurations can also be set up manually by entering target server details.",
     ),
-    "pageSavedBodyLiner": m10,
+    "pageSavedBodyLiner": m11,
     "pageSavedBodyListActionLeft": MessageLookupByLibrary.simpleMessage(
       "Select",
     ),
@@ -480,7 +483,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
       "Delete all",
     ),
-    "pageSavedBodyListActionRightActive": m11,
+    "pageSavedBodyListActionRightActive": m12,
     "pageSavedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
       "Working:",
     ),
@@ -497,7 +500,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Last update:",
     ),
     "pageSavedBodyStats_3_Value": MessageLookupByLibrary.simpleMessage(
-      "3d ago",
+      "3 d ago",
     ),
     "pageSavedFloatingActionButton_1": MessageLookupByLibrary.simpleMessage(
       "Top",
@@ -580,7 +583,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowAccountEnteredBodyUserName": MessageLookupByLibrary.simpleMessage(
       "@nyan_cat",
     ),
-    "windowAccountEnteredBodyUserUsersNum": m12,
+    "windowAccountEnteredBodyUserUsersNum": m13,
     "windowAccountEnteredTitle": MessageLookupByLibrary.simpleMessage(
       "Account",
     ),
@@ -708,14 +711,14 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("Cancel"),
     "windowConfirmPublishedConnectionsDeleteActionRight":
         MessageLookupByLibrary.simpleMessage("Delete"),
-    "windowConfirmPublishedConnectionsDeleteBody": m13,
+    "windowConfirmPublishedConnectionsDeleteBody": m14,
     "windowConfirmPublishedConnectionsDeleteTitle":
         MessageLookupByLibrary.simpleMessage("Confirm"),
     "windowConfirmSavedConnectionsDeleteActionLeft":
         MessageLookupByLibrary.simpleMessage("Cancel"),
     "windowConfirmSavedConnectionsDeleteActionRight":
         MessageLookupByLibrary.simpleMessage("Delete"),
-    "windowConfirmSavedConnectionsDeleteBody": m14,
+    "windowConfirmSavedConnectionsDeleteBody": m15,
     "windowConfirmSavedConnectionsDeleteTitle":
         MessageLookupByLibrary.simpleMessage("Confirm"),
     "windowEnsureAccountDeleteActionLeft": MessageLookupByLibrary.simpleMessage(
@@ -780,7 +783,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNetBodyParametersBlock_1_Parameter_3_Stata":
         MessageLookupByLibrary.simpleMessage("Telecom operator:"),
     "windowNetBodyParametersBlock_1_Parameter_3_Value":
-        MessageLookupByLibrary.simpleMessage("Megafon"),
+        MessageLookupByLibrary.simpleMessage("MegaFon"),
     "windowNetBodyParametersBlock_1_Parameter_4_Stata":
         MessageLookupByLibrary.simpleMessage("Internet access:"),
     "windowNetBodyParametersBlock_1_Parameter_4_Value":
@@ -878,7 +881,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNetBodyParametersBlock_6_Parameter_1_Stata":
         MessageLookupByLibrary.simpleMessage("Ping:"),
     "windowNetBodyParametersBlock_6_Parameter_1_Value":
-        MessageLookupByLibrary.simpleMessage("10ms"),
+        MessageLookupByLibrary.simpleMessage("10 ms"),
     "windowNetBodyParametersBlock_6_Parameter_2_Stata":
         MessageLookupByLibrary.simpleMessage("Packet loss:"),
     "windowNetBodyParametersBlock_6_Parameter_2_Value":
@@ -926,25 +929,25 @@ class MessageLookup extends MessageLookupByLibrary {
       "Ads",
     ),
     "windowPublicationBodyAction_2_1_1": MessageLookupByLibrary.simpleMessage(
-      "1 / day",
+      "1 / d",
     ),
     "windowPublicationBodyAction_2_1_2": MessageLookupByLibrary.simpleMessage(
-      "2 / day",
+      "2 / d",
     ),
     "windowPublicationBodyAction_2_1_3": MessageLookupByLibrary.simpleMessage(
-      "3 / day",
+      "3 / d",
     ),
     "windowPublicationBodyAction_2_2": MessageLookupByLibrary.simpleMessage(
       "Funds",
     ),
     "windowPublicationBodyAction_2_2_1": MessageLookupByLibrary.simpleMessage(
-      "10₽ / day",
+      "10 ₽ / d",
     ),
     "windowPublicationBodyAction_2_2_2": MessageLookupByLibrary.simpleMessage(
-      "25₽ / day",
+      "25 ₽ / d",
     ),
     "windowPublicationBodyAction_2_2_3": MessageLookupByLibrary.simpleMessage(
-      "50₽ / day",
+      "50 ₽ / d",
     ),
     "windowPublicationBodyTextFieldHint": MessageLookupByLibrary.simpleMessage(
       "Key",
@@ -966,11 +969,11 @@ class MessageLookup extends MessageLookupByLibrary {
       "Top up",
     ),
     "windowWalletBalanceTableBottomAmount":
-        MessageLookupByLibrary.simpleMessage("⏳ ~3 days"),
+        MessageLookupByLibrary.simpleMessage("⏳ ~3 d"),
     "windowWalletBalanceTableBottomDescription":
         MessageLookupByLibrary.simpleMessage("Usage time"),
     "windowWalletBalanceTableTopLeftAmount":
-        MessageLookupByLibrary.simpleMessage("💵 150₽"),
+        MessageLookupByLibrary.simpleMessage("💵 150 ₽"),
     "windowWalletBalanceTableTopLeftDescription":
         MessageLookupByLibrary.simpleMessage("Funds"),
     "windowWalletBalanceTableTopRightAmount":
@@ -982,11 +985,11 @@ class MessageLookup extends MessageLookupByLibrary {
       "Withdraw",
     ),
     "windowWalletIncomeTableTopLeftAmount":
-        MessageLookupByLibrary.simpleMessage("💵 7558₽"),
+        MessageLookupByLibrary.simpleMessage("💵 7558 ₽"),
     "windowWalletIncomeTableTopLeftDescription":
         MessageLookupByLibrary.simpleMessage("Accumulated"),
     "windowWalletIncomeTableTopRightAmount":
-        MessageLookupByLibrary.simpleMessage("💵 ~109₽"),
+        MessageLookupByLibrary.simpleMessage("💵 ~109 ₽"),
     "windowWalletIncomeTableTopRightDescription":
         MessageLookupByLibrary.simpleMessage("Per day"),
     "windowWalletIncomeTitle": MessageLookupByLibrary.simpleMessage("Income"),

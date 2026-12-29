@@ -35,28 +35,30 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m5(seconds) => "Время работы: ${seconds} сек";
 
-  static String m6(num) =>
-      "${Intl.plural(num, one: '${num} сервер', few: '${num} сервера', many: '${num} серверов', other: '${num} сервера')}";
+  static String m6(num) => "Больше (${num})";
 
-  static String m7(num) => "Удалить (${num})";
+  static String m7(num) =>
+      "${Intl.plural(num, one: '${num} сервер', few: '${num} сервера', many: '${num} серверов', other: '${num} серверов')}";
 
-  static String m8(num) => "Больше (${num})";
+  static String m8(num) => "Удалить (${num})";
 
-  static String m9(num) =>
-      "${Intl.plural(num, one: '${num} сервер онлайн', few: '${num} сервера онлайн', many: '${num} серверов онлайн', other: '${num} сервера онлайн')}";
+  static String m9(num) => "Больше (${num})";
 
   static String m10(num) =>
-      "${Intl.plural(num, one: '${num} сервер', few: '${num} сервера', many: '${num} серверов', other: '${num} сервера')}";
+      "${Intl.plural(num, one: '${num} сервер онлайн', few: '${num} сервера онлайн', many: '${num} серверов онлайн', other: '${num} серверов онлайн')}";
 
-  static String m11(num) => "Удалить (${num})";
+  static String m11(num) =>
+      "${Intl.plural(num, one: '${num} сервер', few: '${num} сервера', many: '${num} серверов', other: '${num} серверов')}";
 
-  static String m12(num) =>
-      "${Intl.plural(num, one: '${num} абонент', few: '${num} абонента', many: '${num} абонентов', other: '${num} абонента')}";
+  static String m12(num) => "Удалить (${num})";
 
   static String m13(num) =>
-      "Из публичного доступа будет удалено множество подключений (${num}).";
+      "${Intl.plural(num, one: '${num} абонент', few: '${num} абонента', many: '${num} абонентов', other: '${num} абонентов')}";
 
   static String m14(num) =>
+      "Из публичного доступа будет удалено множество подключений (${num}).";
+
+  static String m15(num) =>
       "Из хранилища будет удалено множество подключений (${num}).";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
@@ -130,7 +132,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageControlBodyConnectionsBlocksSavedStata_2_Name":
         MessageLookupByLibrary.simpleMessage("Обновлено:"),
     "pageControlBodyConnectionsBlocksSavedStata_2_Value":
-        MessageLookupByLibrary.simpleMessage("3д назад"),
+        MessageLookupByLibrary.simpleMessage("3 дн назад"),
     "pageControlBodyConnectionsBlocksSavedTitle":
         MessageLookupByLibrary.simpleMessage("Сохраненные подключения"),
     "pageControlBodyConnectionsBlocksSavedValue": m1,
@@ -147,27 +149,27 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageControlBodySearchFilterOptions_2":
         MessageLookupByLibrary.simpleMessage("Пинг"),
     "pageControlBodySearchFilterOptions_2_Variant_1":
-        MessageLookupByLibrary.simpleMessage("< 100мс"),
+        MessageLookupByLibrary.simpleMessage("< 100 мс"),
     "pageControlBodySearchFilterOptions_2_Variant_2":
-        MessageLookupByLibrary.simpleMessage("< 500мс"),
+        MessageLookupByLibrary.simpleMessage("< 500 мс"),
     "pageControlBodySearchFilterOptions_2_Variant_3":
-        MessageLookupByLibrary.simpleMessage("< 2500мс"),
+        MessageLookupByLibrary.simpleMessage("< 2500 мс"),
     "pageControlBodySearchFilterOptions_3":
         MessageLookupByLibrary.simpleMessage("Аптайм"),
     "pageControlBodySearchFilterOptions_3_Variant_1":
-        MessageLookupByLibrary.simpleMessage("< 1ч"),
+        MessageLookupByLibrary.simpleMessage("< 1 ч"),
     "pageControlBodySearchFilterOptions_3_Variant_2":
-        MessageLookupByLibrary.simpleMessage("< 24ч"),
+        MessageLookupByLibrary.simpleMessage("< 24 ч"),
     "pageControlBodySearchFilterOptions_3_Variant_3":
-        MessageLookupByLibrary.simpleMessage("< 96ч"),
+        MessageLookupByLibrary.simpleMessage("< 96 ч"),
     "pageControlBodySearchFilterOptions_4":
         MessageLookupByLibrary.simpleMessage("Цена"),
     "pageControlBodySearchFilterOptions_4_Variant_1":
-        MessageLookupByLibrary.simpleMessage("< 5₽"),
+        MessageLookupByLibrary.simpleMessage("< 5 ₽"),
     "pageControlBodySearchFilterOptions_4_Variant_2":
-        MessageLookupByLibrary.simpleMessage("< 15₽"),
+        MessageLookupByLibrary.simpleMessage("< 15 ₽"),
     "pageControlBodySearchFilterOptions_4_Variant_3":
-        MessageLookupByLibrary.simpleMessage("< 25₽"),
+        MessageLookupByLibrary.simpleMessage("< 25 ₽"),
     "pageControlBodySearchHint": MessageLookupByLibrary.simpleMessage("Поиск"),
     "pageControlBodyTipAction": MessageLookupByLibrary.simpleMessage(
       "Функция платформы отключена.\nИзменить",
@@ -281,28 +283,29 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pagePublishedBodyConnectionsGraphBlockTitle":
         MessageLookupByLibrary.simpleMessage("Активность использования"),
+    "pagePublishedBodyConnectionsGroupOwnAction": m6,
     "pagePublishedBodyConnectionsGroupOwnConnection_1_Country":
         MessageLookupByLibrary.simpleMessage("Нидерланды"),
     "pagePublishedBodyConnectionsGroupOwnConnection_1_Parameters":
-        MessageLookupByLibrary.simpleMessage("14мс / ~5ч"),
+        MessageLookupByLibrary.simpleMessage("14 мс / ~5 ч"),
     "pagePublishedBodyConnectionsGroupOwnConnection_1_Price":
-        MessageLookupByLibrary.simpleMessage("3 рекламы / 29₽"),
+        MessageLookupByLibrary.simpleMessage("3 рекламы / 29 ₽"),
     "pagePublishedBodyConnectionsGroupOwnConnection_2_Country":
         MessageLookupByLibrary.simpleMessage("Финляндия"),
     "pagePublishedBodyConnectionsGroupOwnConnection_2_Parameters":
-        MessageLookupByLibrary.simpleMessage("128мс / ~3ч"),
+        MessageLookupByLibrary.simpleMessage("128 мс / ~3 ч"),
     "pagePublishedBodyConnectionsGroupOwnConnection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 реклама / 15₽"),
+        MessageLookupByLibrary.simpleMessage("1 реклама / 15 ₽"),
     "pagePublishedBodyConnectionsGroupOwnConnection_3_Country":
         MessageLookupByLibrary.simpleMessage("Германия"),
     "pagePublishedBodyConnectionsGroupOwnConnection_3_Parameters":
-        MessageLookupByLibrary.simpleMessage("209мс / 4мин"),
+        MessageLookupByLibrary.simpleMessage("209 мс / 4 мин"),
     "pagePublishedBodyConnectionsGroupOwnConnection_3_Price":
         MessageLookupByLibrary.simpleMessage("бесплатно"),
     "pagePublishedBodyHint": MessageLookupByLibrary.simpleMessage(
       "Опубликованные подключения становятся доступны всем пользователям платформы. На активность их использования влияет работоспособность в регионах, цена и стабильность подключения.",
     ),
-    "pagePublishedBodyLiner": m6,
+    "pagePublishedBodyLiner": m7,
     "pagePublishedBodyListActionLeft": MessageLookupByLibrary.simpleMessage(
       "Выбрать",
     ),
@@ -311,7 +314,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
       "Удалить все",
     ),
-    "pagePublishedBodyListActionRightActive": m7,
+    "pagePublishedBodyListActionRightActive": m8,
     "pagePublishedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
       "Рабочие:",
     ),
@@ -340,7 +343,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Последнее обновление:",
     ),
     "pagePublishedBodyStats_5_Value": MessageLookupByLibrary.simpleMessage(
-      "3д назад",
+      "3 дн назад",
     ),
     "pagePublishedFloatingActionButton_1": MessageLookupByLibrary.simpleMessage(
       "Наверх",
@@ -349,23 +352,23 @@ class MessageLookup extends MessageLookupByLibrary {
       "Вернуться",
     ),
     "pageResultsAppBar": MessageLookupByLibrary.simpleMessage("Результаты"),
-    "pageResultsBodyConnectionGroupsAction": m8,
+    "pageResultsBodyConnectionGroupsAction": m9,
     "pageResultsBodyConnectionGroups_1_Connection_1_Country":
         MessageLookupByLibrary.simpleMessage("Нидерланды"),
     "pageResultsBodyConnectionGroups_1_Connection_1_Parameters":
-        MessageLookupByLibrary.simpleMessage("14мс / ~5ч"),
+        MessageLookupByLibrary.simpleMessage("14 мс / ~5 ч"),
     "pageResultsBodyConnectionGroups_1_Connection_1_Price":
-        MessageLookupByLibrary.simpleMessage("3 рекламы / 29₽"),
+        MessageLookupByLibrary.simpleMessage("3 рекламы / 29 ₽"),
     "pageResultsBodyConnectionGroups_1_Connection_2_Country":
         MessageLookupByLibrary.simpleMessage("Финляндия"),
     "pageResultsBodyConnectionGroups_1_Connection_2_Parameters":
-        MessageLookupByLibrary.simpleMessage("128мс / ~3ч"),
+        MessageLookupByLibrary.simpleMessage("128 мс / ~3 ч"),
     "pageResultsBodyConnectionGroups_1_Connection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 реклама / 15₽"),
+        MessageLookupByLibrary.simpleMessage("1 реклама / 15 ₽"),
     "pageResultsBodyConnectionGroups_1_Connection_3_Country":
         MessageLookupByLibrary.simpleMessage("Германия"),
     "pageResultsBodyConnectionGroups_1_Connection_3_Parameters":
-        MessageLookupByLibrary.simpleMessage("209мс / 4мин"),
+        MessageLookupByLibrary.simpleMessage("209 мс / 4 мин"),
     "pageResultsBodyConnectionGroups_1_Connection_3_Price":
         MessageLookupByLibrary.simpleMessage("бесплатно"),
     "pageResultsBodyConnectionGroups_1_UserName":
@@ -375,20 +378,20 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageResultsBodyConnectionGroups_2_Connection_1_Country":
         MessageLookupByLibrary.simpleMessage("Германия"),
     "pageResultsBodyConnectionGroups_2_Connection_1_Parameters":
-        MessageLookupByLibrary.simpleMessage("25мс / ~2ч"),
+        MessageLookupByLibrary.simpleMessage("25 мс / ~2 ч"),
     "pageResultsBodyConnectionGroups_2_Connection_1_Price":
-        MessageLookupByLibrary.simpleMessage("2 рекламы / 25₽"),
+        MessageLookupByLibrary.simpleMessage("2 рекламы / 25 ₽"),
     "pageResultsBodyConnectionGroups_2_Connection_2_Country":
         MessageLookupByLibrary.simpleMessage("Германия"),
     "pageResultsBodyConnectionGroups_2_Connection_2_Parameters":
-        MessageLookupByLibrary.simpleMessage("101мс / ~3ч"),
+        MessageLookupByLibrary.simpleMessage("101 мс / ~3 ч"),
     "pageResultsBodyConnectionGroups_2_Connection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 реклама / 15₽"),
+        MessageLookupByLibrary.simpleMessage("1 реклама / 15 ₽"),
     "pageResultsBodyConnectionGroups_2_UserName":
         MessageLookupByLibrary.simpleMessage("@nyan_cat"),
     "pageResultsBodyConnectionGroups_2_UserSubscribers":
         MessageLookupByLibrary.simpleMessage("127 абонентов"),
-    "pageResultsBodyLiner": m9,
+    "pageResultsBodyLiner": m10,
     "pageResultsBodySearchFilterOptionsVariantDefault":
         MessageLookupByLibrary.simpleMessage("Нет"),
     "pageResultsBodySearchFilterOptions_1":
@@ -402,27 +405,27 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageResultsBodySearchFilterOptions_2":
         MessageLookupByLibrary.simpleMessage("Пинг"),
     "pageResultsBodySearchFilterOptions_2_Variant_1":
-        MessageLookupByLibrary.simpleMessage("< 100мс"),
+        MessageLookupByLibrary.simpleMessage("< 100 мс"),
     "pageResultsBodySearchFilterOptions_2_Variant_2":
-        MessageLookupByLibrary.simpleMessage("< 500мс"),
+        MessageLookupByLibrary.simpleMessage("< 500 мс"),
     "pageResultsBodySearchFilterOptions_2_Variant_3":
-        MessageLookupByLibrary.simpleMessage("< 2500мс"),
+        MessageLookupByLibrary.simpleMessage("< 2500 мс"),
     "pageResultsBodySearchFilterOptions_3":
         MessageLookupByLibrary.simpleMessage("Аптайм"),
     "pageResultsBodySearchFilterOptions_3_Variant_1":
-        MessageLookupByLibrary.simpleMessage("< 1ч"),
+        MessageLookupByLibrary.simpleMessage("< 1 ч"),
     "pageResultsBodySearchFilterOptions_3_Variant_2":
-        MessageLookupByLibrary.simpleMessage("< 24ч"),
+        MessageLookupByLibrary.simpleMessage("< 24 ч"),
     "pageResultsBodySearchFilterOptions_3_Variant_3":
-        MessageLookupByLibrary.simpleMessage("< 96ч"),
+        MessageLookupByLibrary.simpleMessage("< 96 ч"),
     "pageResultsBodySearchFilterOptions_4":
         MessageLookupByLibrary.simpleMessage("Цена"),
     "pageResultsBodySearchFilterOptions_4_Variant_1":
-        MessageLookupByLibrary.simpleMessage("< 5₽"),
+        MessageLookupByLibrary.simpleMessage("< 5 ₽"),
     "pageResultsBodySearchFilterOptions_4_Variant_2":
-        MessageLookupByLibrary.simpleMessage("< 15₽"),
+        MessageLookupByLibrary.simpleMessage("< 15 ₽"),
     "pageResultsBodySearchFilterOptions_4_Variant_3":
-        MessageLookupByLibrary.simpleMessage("< 25₽"),
+        MessageLookupByLibrary.simpleMessage("< 25 ₽"),
     "pageResultsBodySearchHint": MessageLookupByLibrary.simpleMessage("Поиск"),
     "pageResultsFloatingActionButton_1": MessageLookupByLibrary.simpleMessage(
       "Наверх",
@@ -437,19 +440,19 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyConnectionGroups_1_Connection_1_Country":
         MessageLookupByLibrary.simpleMessage("Нидерланды"),
     "pageSavedBodyConnectionGroups_1_Connection_1_Parameters":
-        MessageLookupByLibrary.simpleMessage("14мс / ~5ч"),
+        MessageLookupByLibrary.simpleMessage("14 мс / ~5 ч"),
     "pageSavedBodyConnectionGroups_1_Connection_1_Price":
-        MessageLookupByLibrary.simpleMessage("3 рекламы / 29₽"),
+        MessageLookupByLibrary.simpleMessage("3 рекламы / 29 ₽"),
     "pageSavedBodyConnectionGroups_1_Connection_2_Country":
         MessageLookupByLibrary.simpleMessage("Финляндия"),
     "pageSavedBodyConnectionGroups_1_Connection_2_Parameters":
-        MessageLookupByLibrary.simpleMessage("128мс / ~3ч"),
+        MessageLookupByLibrary.simpleMessage("128 мс / ~3 ч"),
     "pageSavedBodyConnectionGroups_1_Connection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 реклама / 15₽"),
+        MessageLookupByLibrary.simpleMessage("1 реклама / 15 ₽"),
     "pageSavedBodyConnectionGroups_1_Connection_3_Country":
         MessageLookupByLibrary.simpleMessage("Германия"),
     "pageSavedBodyConnectionGroups_1_Connection_3_Parameters":
-        MessageLookupByLibrary.simpleMessage("209мс / 4мин"),
+        MessageLookupByLibrary.simpleMessage("209 мс / 4 мин"),
     "pageSavedBodyConnectionGroups_1_Connection_3_Price":
         MessageLookupByLibrary.simpleMessage("бесплатно"),
     "pageSavedBodyConnectionGroups_1_UserName":
@@ -459,15 +462,15 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyConnectionGroups_2_Connection_1_Country":
         MessageLookupByLibrary.simpleMessage("Германия"),
     "pageSavedBodyConnectionGroups_2_Connection_1_Parameters":
-        MessageLookupByLibrary.simpleMessage("25мс / ~2ч"),
+        MessageLookupByLibrary.simpleMessage("25 мс / ~2 ч"),
     "pageSavedBodyConnectionGroups_2_Connection_1_Price":
-        MessageLookupByLibrary.simpleMessage("2 рекламы / 25₽"),
+        MessageLookupByLibrary.simpleMessage("2 рекламы / 25 ₽"),
     "pageSavedBodyConnectionGroups_2_Connection_2_Country":
         MessageLookupByLibrary.simpleMessage("Германия"),
     "pageSavedBodyConnectionGroups_2_Connection_2_Parameters":
-        MessageLookupByLibrary.simpleMessage("101мс / ~3ч"),
+        MessageLookupByLibrary.simpleMessage("101 мс / ~3 ч"),
     "pageSavedBodyConnectionGroups_2_Connection_2_Price":
-        MessageLookupByLibrary.simpleMessage("1 реклама / 15₽"),
+        MessageLookupByLibrary.simpleMessage("1 реклама / 15 ₽"),
     "pageSavedBodyConnectionGroups_2_UserName":
         MessageLookupByLibrary.simpleMessage("@nyan_cat"),
     "pageSavedBodyConnectionGroups_2_UserSubscribers":
@@ -475,7 +478,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyHint": MessageLookupByLibrary.simpleMessage(
       "При использовании платформы подключения к серверам сохраняются на устройстве в локальном хранилище. Хранилище можно экспортировать и импортировать единым файлом. Также конфигурации можно устанавливать вручную путем ввода данных целевых серверов.",
     ),
-    "pageSavedBodyLiner": m10,
+    "pageSavedBodyLiner": m11,
     "pageSavedBodyListActionLeft": MessageLookupByLibrary.simpleMessage(
       "Выбрать",
     ),
@@ -485,7 +488,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
       "Удалить все",
     ),
-    "pageSavedBodyListActionRightActive": m11,
+    "pageSavedBodyListActionRightActive": m12,
     "pageSavedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
       "Рабочие:",
     ),
@@ -502,7 +505,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Последнее обновление:",
     ),
     "pageSavedBodyStats_3_Value": MessageLookupByLibrary.simpleMessage(
-      "3д назад",
+      "3 дн назад",
     ),
     "pageSavedFloatingActionButton_1": MessageLookupByLibrary.simpleMessage(
       "Наверх",
@@ -585,7 +588,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowAccountEnteredBodyUserName": MessageLookupByLibrary.simpleMessage(
       "@nyan_cat",
     ),
-    "windowAccountEnteredBodyUserUsersNum": m12,
+    "windowAccountEnteredBodyUserUsersNum": m13,
     "windowAccountEnteredTitle": MessageLookupByLibrary.simpleMessage(
       "Аккаунт",
     ),
@@ -721,14 +724,14 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("Отмена"),
     "windowConfirmPublishedConnectionsDeleteActionRight":
         MessageLookupByLibrary.simpleMessage("Удалить"),
-    "windowConfirmPublishedConnectionsDeleteBody": m13,
+    "windowConfirmPublishedConnectionsDeleteBody": m14,
     "windowConfirmPublishedConnectionsDeleteTitle":
         MessageLookupByLibrary.simpleMessage("Подтвердите"),
     "windowConfirmSavedConnectionsDeleteActionLeft":
         MessageLookupByLibrary.simpleMessage("Отмена"),
     "windowConfirmSavedConnectionsDeleteActionRight":
         MessageLookupByLibrary.simpleMessage("Удалить"),
-    "windowConfirmSavedConnectionsDeleteBody": m14,
+    "windowConfirmSavedConnectionsDeleteBody": m15,
     "windowConfirmSavedConnectionsDeleteTitle":
         MessageLookupByLibrary.simpleMessage("Подтвердите"),
     "windowEnsureAccountDeleteActionLeft": MessageLookupByLibrary.simpleMessage(
@@ -797,7 +800,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNetBodyParametersBlock_1_Parameter_3_Stata":
         MessageLookupByLibrary.simpleMessage("Оператор связи:"),
     "windowNetBodyParametersBlock_1_Parameter_3_Value":
-        MessageLookupByLibrary.simpleMessage("Megafon"),
+        MessageLookupByLibrary.simpleMessage("MegaFon"),
     "windowNetBodyParametersBlock_1_Parameter_4_Stata":
         MessageLookupByLibrary.simpleMessage("Выход в интернет:"),
     "windowNetBodyParametersBlock_1_Parameter_4_Value":
@@ -895,7 +898,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNetBodyParametersBlock_6_Parameter_1_Stata":
         MessageLookupByLibrary.simpleMessage("Пинг:"),
     "windowNetBodyParametersBlock_6_Parameter_1_Value":
-        MessageLookupByLibrary.simpleMessage("10мс"),
+        MessageLookupByLibrary.simpleMessage("10 мс"),
     "windowNetBodyParametersBlock_6_Parameter_2_Stata":
         MessageLookupByLibrary.simpleMessage("Потеря пакетов:"),
     "windowNetBodyParametersBlock_6_Parameter_2_Value":
@@ -941,25 +944,25 @@ class MessageLookup extends MessageLookupByLibrary {
       "Реклама",
     ),
     "windowPublicationBodyAction_2_1_1": MessageLookupByLibrary.simpleMessage(
-      "1 / день",
+      "1 / дн",
     ),
     "windowPublicationBodyAction_2_1_2": MessageLookupByLibrary.simpleMessage(
-      "2 / день",
+      "2 / дн",
     ),
     "windowPublicationBodyAction_2_1_3": MessageLookupByLibrary.simpleMessage(
-      "3 / день",
+      "3 / дн",
     ),
     "windowPublicationBodyAction_2_2": MessageLookupByLibrary.simpleMessage(
       "Средства",
     ),
     "windowPublicationBodyAction_2_2_1": MessageLookupByLibrary.simpleMessage(
-      "10₽ / день",
+      "10 ₽ / дн",
     ),
     "windowPublicationBodyAction_2_2_2": MessageLookupByLibrary.simpleMessage(
-      "25₽ / день",
+      "25 ₽ / дн",
     ),
     "windowPublicationBodyAction_2_2_3": MessageLookupByLibrary.simpleMessage(
-      "50₽ / день",
+      "50 ₽ / дн",
     ),
     "windowPublicationBodyTextFieldHint": MessageLookupByLibrary.simpleMessage(
       "Ключ",
@@ -981,11 +984,11 @@ class MessageLookup extends MessageLookupByLibrary {
       "Пополнить счет",
     ),
     "windowWalletBalanceTableBottomAmount":
-        MessageLookupByLibrary.simpleMessage("⏳ ~3 дня"),
+        MessageLookupByLibrary.simpleMessage("⏳ ~3 дн"),
     "windowWalletBalanceTableBottomDescription":
         MessageLookupByLibrary.simpleMessage("Время использования"),
     "windowWalletBalanceTableTopLeftAmount":
-        MessageLookupByLibrary.simpleMessage("💵 150₽"),
+        MessageLookupByLibrary.simpleMessage("💵 150 ₽"),
     "windowWalletBalanceTableTopLeftDescription":
         MessageLookupByLibrary.simpleMessage("Средства"),
     "windowWalletBalanceTableTopRightAmount":
@@ -997,11 +1000,11 @@ class MessageLookup extends MessageLookupByLibrary {
       "Вывести средства",
     ),
     "windowWalletIncomeTableTopLeftAmount":
-        MessageLookupByLibrary.simpleMessage("💵 7558₽"),
+        MessageLookupByLibrary.simpleMessage("💵 7558 ₽"),
     "windowWalletIncomeTableTopLeftDescription":
         MessageLookupByLibrary.simpleMessage("Накоплено"),
     "windowWalletIncomeTableTopRightAmount":
-        MessageLookupByLibrary.simpleMessage("💵 ~109₽"),
+        MessageLookupByLibrary.simpleMessage("💵 ~109 ₽"),
     "windowWalletIncomeTableTopRightDescription":
         MessageLookupByLibrary.simpleMessage("В день"),
     "windowWalletIncomeTitle": MessageLookupByLibrary.simpleMessage("Доход"),

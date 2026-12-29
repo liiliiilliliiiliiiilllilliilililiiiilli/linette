@@ -29,7 +29,6 @@ class BottomComponent extends HookConsumerWidget {
   @override Widget build (BuildContext context, WidgetRef ref) {
 
     final ValueNotifier <bool> isPressed_1 = useState (false);
-
     final ValueNotifier <bool> isPressed_2 = useState (false);
 
 
@@ -100,9 +99,11 @@ class BottomComponent extends HookConsumerWidget {
                       child: Text (
                         actionLeft!.text,
                         maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
                         style: TextStyle (
                           fontWeight: FontWeight.w400,
                           fontSize: 15.5,
+                          height: 1.2,
                           color: actionLeftColor
                         )
                       )
@@ -130,9 +131,11 @@ class BottomComponent extends HookConsumerWidget {
                       child: Text (
                         actionRight.text,
                         maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
                         style: TextStyle (
                           fontWeight: FontWeight.w400,
                           fontSize: 15.5,
+                          height: 1.2,
                           color: actionRightColor
                         )
                       )
@@ -162,9 +165,11 @@ class BottomComponent extends HookConsumerWidget {
                 child: Text (
                   actionRight.text,
                   maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
                   style: TextStyle (
                     fontWeight: FontWeight.w400,
                     fontSize: 15.5,
+                    height: 1.2,
                     color: actionRightColor
                   )
                 )

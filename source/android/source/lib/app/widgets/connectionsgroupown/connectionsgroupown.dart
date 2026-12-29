@@ -216,7 +216,7 @@ class ConnectionsGroupOwn extends HookWidget {
                                       right: 16
                                     ),
                                     child: ActionComponent (
-                                      context.texts.pagePublishedBodyListActionRightActive (connections.length - connectionsAmountToShow.value),
+                                      context.texts.pagePublishedBodyConnectionsGroupOwnAction (connections.length - connectionsAmountToShow.value),
                                       onPress: onPressAction
                                     )
                                   )
