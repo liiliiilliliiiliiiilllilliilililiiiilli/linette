@@ -68,20 +68,39 @@ class TextButtonComponent extends HookWidget {
     };
 
 
-    final Widget textWidget = Container (
-      alignment: Alignment.centerLeft,
-      child: Text (
-        text,
-        textAlign: TextAlign.left,
-        maxLines: 1,
-        overflow: TextOverflow.ellipsis,
-        style: TextStyle (
-          fontFamily: context.fonts.archivo,
-          fontWeight: FontWeight.w600,
-          fontSize: 16,
-          color: color
+    final List <String> lines = text.split ('\n');
+
+
+    final CrossAxisAlignment crossAlign = isExpanded
+      ? CrossAxisAlignment.start
+      : CrossAxisAlignment.center;
+
+
+    final TextAlign textAlign = isExpanded
+      ? TextAlign.left
+      : TextAlign.center;
+
+
+    final Widget textWidget = Column (
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: crossAlign,
+      children: [
+        for (final String line in lines) (
+          Text (
+            line,
+            textAlign: textAlign,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+            style: TextStyle (
+              fontFamily: context.fonts.archivo,
+              fontWeight: FontWeight.w600,
+              fontSize: 16,
+              color: color,
+              height: 0
+            )
+          )
         )
-      )
+      ]
     );
 
 
@@ -95,57 +114,71 @@ class TextButtonComponent extends HookWidget {
           child: PresserAnimator (
             isPressed: isPressed,
             scaleRate: scaleRate,
-            child: Row (
-              crossAxisAlignment: CrossAxisAlignment.center,
-              mainAxisSize: mainAxisSize,
-              spacing: 8,
-              children: [
-                if (icons case final icons?) ... [
-                  if (icons.left case final iconsLeft?) ... [
-                    Transform.translate (
-                      offset: iconsLeft.offset,
-                      child: Transform.rotate (
-                        angle: iconsLeft.angle * math.pi / 180,
-                        child: SvgPicture.asset (
-                          iconsLeft.asset,
-                          width: iconsLeft.size,
-                          height: iconsLeft.size,
-                          colorFilter: ColorFilter.mode (
-                            color,
-                            BlendMode.srcIn
-                          )
-                        )
-                      )
-                    )
-                  ]
-                ],
-                (isExpanded) ? (
-                  Expanded (
+            child: LayoutBuilder (
+              builder: (BuildContext context, BoxConstraints constraints) {
+                final Widget textChild;
+                if (isExpanded) {
+                  textChild = Expanded (
                     child: textWidget
-                  )
-                ) : (
-                  textWidget
-                ),
-                if (icons case final icons?) ... [
-                  if (icons.right case final iconsRight?) ... [
-                    Transform.translate (
-                      offset: iconsRight.offset,
-                      child: Transform.rotate (
-                        angle: iconsRight.angle * math.pi / 180,
-                        child: SvgPicture.asset (
-                          iconsRight.asset,
-                          width: iconsRight.size,
-                          height: iconsRight.size,
-                          colorFilter: ColorFilter.mode (
-                            color,
-                            BlendMode.srcIn
+                  );
+                }
+                else if (constraints.maxWidth.isFinite) {
+                  textChild = Flexible (
+                    child: textWidget
+                  );
+                }
+                else {
+                  textChild = textWidget;
+                }
+                return (
+                  Row (
+                    crossAxisAlignment: CrossAxisAlignment.center,
+                    mainAxisSize: mainAxisSize,
+                    spacing: 8,
+                    children: [
+                      if (icons case final icons?) ... [
+                        if (icons.left case final iconsLeft?) ... [
+                          Transform.translate (
+                            offset: iconsLeft.offset,
+                            child: Transform.rotate (
+                              angle: iconsLeft.angle * math.pi / 180,
+                              child: SvgPicture.asset (
+                                iconsLeft.asset,
+                                width: iconsLeft.size,
+                                height: iconsLeft.size,
+                                colorFilter: ColorFilter.mode (
+                                  color,
+                                  BlendMode.srcIn
+                                )
+                              )
+                            )
                           )
-                        )
-                      )
-                    )
-                  ]
-                ]
-              ]
+                        ]
+                      ],
+                      textChild,
+                      if (icons case final icons?) ... [
+                        if (icons.right case final iconsRight?) ... [
+                          Transform.translate (
+                            offset: iconsRight.offset,
+                            child: Transform.rotate (
+                              angle: iconsRight.angle * math.pi / 180,
+                              child: SvgPicture.asset (
+                                iconsRight.asset,
+                                width: iconsRight.size,
+                                height: iconsRight.size,
+                                colorFilter: ColorFilter.mode (
+                                  color,
+                                  BlendMode.srcIn
+                                )
+                              )
+                            )
+                          )
+                        ]
+                      ]
+                    ]
+                  )
+                );
+              }
             )
           )
         )

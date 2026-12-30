@@ -165,6 +165,16 @@ class Texts {
     );
   }
 
+  /// `Autoconnecting`
+  String get pageHomeBodyTopConnectionAutoConnecting {
+    return Intl.message(
+      'Autoconnecting',
+      name: 'pageHomeBodyTopConnectionAutoConnecting',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Connection is active`
   String get pageHomeBodyTopConnectionConnected {
     return Intl.message(

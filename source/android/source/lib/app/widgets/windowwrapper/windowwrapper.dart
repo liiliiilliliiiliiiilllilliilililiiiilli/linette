@@ -23,7 +23,7 @@ class WindowWrapper extends ConsumerWidget {
 
     final bool? actionsFreezeState = ref.watch(actionsFreezeProvider).valueOrNull;
 
-    final bool transitioning = ref.watch(localeTransitionProvider);
+    final bool transitioning = ref.watch (localeTransitionProvider);
 
 
     return (

@@ -27,7 +27,7 @@ class Connection extends HookConsumerWidget {
     final ConnectionStatus status = ref.watch (connectionProvider);
 
 
-    final bool isConnecting = (status == ConnectionStatus.connecting);
+    final bool isConnecting = ((status == ConnectionStatus.connecting) || (status == ConnectionStatus.autoConnecting));
 
 
     const Duration switchDuration = Duration (milliseconds: 300);
@@ -45,6 +45,7 @@ class Connection extends HookConsumerWidget {
       if (!isConnecting) {
 
         step.value = 0;
+
 
         return null;
 
@@ -67,6 +68,7 @@ class Connection extends HookConsumerWidget {
 
       ConnectionStatus.disconnected => context.texts.pageHomeBodyTopConnectionNotConnected,
       ConnectionStatus.connecting => context.texts.pageHomeBodyTopConnectionConnecting,
+      ConnectionStatus.autoConnecting => context.texts.pageHomeBodyTopConnectionAutoConnecting,
       ConnectionStatus.connected => context.texts.pageHomeBodyTopConnectionConnected
 
     };

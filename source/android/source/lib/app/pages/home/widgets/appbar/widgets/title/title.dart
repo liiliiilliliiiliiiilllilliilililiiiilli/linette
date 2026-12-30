@@ -23,6 +23,9 @@ class TitleComponent extends HookConsumerWidget {
     final ConnectionStatus status = ref.watch (connectionProvider);
 
 
+    final bool isConnecting = ((status == ConnectionStatus.connecting) || (status == ConnectionStatus.autoConnecting));
+
+
     const double common = 7.5;
     const double speed = 1.25;
     const double periodicity = 1.5;
@@ -59,7 +62,6 @@ class TitleComponent extends HookConsumerWidget {
 
 
     final ObjectRef <int> completedRuns = useRef (0);
-    final bool isConnecting = (status == ConnectionStatus.connecting);
 
 
     useEffect (() {

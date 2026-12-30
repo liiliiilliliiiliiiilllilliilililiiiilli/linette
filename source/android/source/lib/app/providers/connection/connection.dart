@@ -10,6 +10,7 @@ enum ConnectionStatus {
 
   disconnected,
   connecting,
+  autoConnecting,
   connected
 
 }
@@ -50,7 +51,7 @@ class ConnectionNotifier extends Notifier <ConnectionStatus> {
   }
 
 
-  void connect () {
+  void connect ({bool autoStart = false}) {
 
     if (state != ConnectionStatus.disconnected) {
 
@@ -62,7 +63,9 @@ class ConnectionNotifier extends Notifier <ConnectionStatus> {
     _cancel ();
 
 
-    state = ConnectionStatus.connecting;
+    state = (autoStart)
+      ? ConnectionStatus.autoConnecting
+      : ConnectionStatus.connecting;
 
 
     _timer = Timer (_connectingDuration, () {
@@ -127,7 +130,7 @@ class ConnectionNotifier extends Notifier <ConnectionStatus> {
 
       _timer = Timer (_autoStartDelay, () {
 
-        connect ();
+        connect (autoStart: true);
 
       });
 

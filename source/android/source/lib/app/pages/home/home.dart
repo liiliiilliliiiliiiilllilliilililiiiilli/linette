@@ -71,7 +71,7 @@ class HomePage extends HookConsumerWidget {
       }
 
 
-      if (status == ConnectionStatus.connecting) {
+      if ((status == ConnectionStatus.connecting) || (status == ConnectionStatus.autoConnecting)) {
 
         lastExitBackMs.value = 0;
 

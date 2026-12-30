@@ -60,7 +60,7 @@ class Background extends HookConsumerWidget {
                 )
               ),
               _Layer (
-                isActive: status == ConnectionStatus.connecting,
+                isActive: (status == ConnectionStatus.connecting) || (status == ConnectionStatus.autoConnecting),
                 duration: duration,
                 child: Waves (
                   color: context.colors.noisePrimary,

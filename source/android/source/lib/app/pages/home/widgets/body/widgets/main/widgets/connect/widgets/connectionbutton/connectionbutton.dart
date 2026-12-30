@@ -32,7 +32,7 @@ class ConnectionButton extends HookConsumerWidget {
     final ValueNotifier <bool> isPressed = useState (false);
 
 
-    final bool isConnecting = (status == ConnectionStatus.connecting);
+    final bool isConnecting = ((status == ConnectionStatus.connecting) || (status == ConnectionStatus.autoConnecting));
 
 
     const Duration wavePeriod = Duration (milliseconds: 1010);  // Ритм волн: 1 / (speed * count) = 1 / (0.33 * 3)

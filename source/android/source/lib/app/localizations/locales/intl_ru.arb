@@ -15,6 +15,7 @@
 	"pageHomeAppBar": "Linette",
 	"pageHomeBodyTopConnectionNotConnected": "Соединение не защищено",
 	"pageHomeBodyTopConnectionConnecting": "Подключение",
+	"pageHomeBodyTopConnectionAutoConnecting": "Автоподключение",
 	"pageHomeBodyTopConnectionConnected": "Подключение активно",
 	"pageHomeBodyTopParametersTimerSeconds": "Время работы: {seconds} сек",
 	"@pageHomeBodyTopParametersTimerSeconds": {

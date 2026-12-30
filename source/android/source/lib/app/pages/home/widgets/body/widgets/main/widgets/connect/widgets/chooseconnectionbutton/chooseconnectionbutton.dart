@@ -25,7 +25,7 @@ class ChooseConnectionButton extends HookConsumerWidget {
 
   @override Widget build (BuildContext context, WidgetRef ref) {
 
-    final bool isVisible = ref.watch (connectionProvider.select ((s) => (s != ConnectionStatus.connecting)));
+    final bool isVisible = ref.watch (connectionProvider.select ((s) => ((s != ConnectionStatus.connecting) && (s != ConnectionStatus.autoConnecting))));
 
 
     final ValueNotifier <bool> isPressed = useState (false);

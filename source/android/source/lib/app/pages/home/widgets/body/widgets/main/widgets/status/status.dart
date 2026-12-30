@@ -59,7 +59,10 @@ class Status extends ConsumerWidget {
         measure (context, context.texts.pageHomeBodyTopConnectionNotConnected, 26),
         measure (context, context.texts.pageHomeBodyTopConnectionConnected, 26)
       ),
-      (measure (context, context.texts.pageHomeBodyTopConnectionConnecting, 26) + (3 * dotWidth))
+      math.max (
+        (measure (context, context.texts.pageHomeBodyTopConnectionConnecting, 26) + (3 * dotWidth)),
+        (measure (context, context.texts.pageHomeBodyTopConnectionAutoConnecting, 26) + (3 * dotWidth))
+      )
     );
 
     final double parametersNatural = math.max (

@@ -25,7 +25,7 @@ class TapHint extends HookConsumerWidget {
     final ConnectionStatus status = ref.watch (connectionProvider);
 
 
-    final bool isVisible = (status != ConnectionStatus.connecting);
+    final bool isVisible = ((status != ConnectionStatus.connecting) && (status != ConnectionStatus.autoConnecting));
 
 
     final AnimationController controller = useAnimationController (

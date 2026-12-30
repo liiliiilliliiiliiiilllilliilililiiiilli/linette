@@ -15,6 +15,7 @@
 	"pageHomeAppBar": "Linette",
 	"pageHomeBodyTopConnectionNotConnected": "连接不安全",
 	"pageHomeBodyTopConnectionConnecting": "正在连接",
+	"pageHomeBodyTopConnectionAutoConnecting": "自动连接",
 	"pageHomeBodyTopConnectionConnected": "连接已激活",
 	"pageHomeBodyTopParametersTimerSeconds": "运行时间：{seconds}秒",
 	"@pageHomeBodyTopParametersTimerSeconds": {

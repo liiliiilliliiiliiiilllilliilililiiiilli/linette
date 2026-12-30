@@ -15,6 +15,7 @@
 	"pageHomeAppBar": "Linette",
 	"pageHomeBodyTopConnectionNotConnected": "Connection is not secure",
 	"pageHomeBodyTopConnectionConnecting": "Connecting",
+	"pageHomeBodyTopConnectionAutoConnecting": "Autoconnecting",
 	"pageHomeBodyTopConnectionConnected": "Connection is active",
 	"pageHomeBodyTopParametersTimerSeconds": "Uptime: {seconds} sec",
 	"@pageHomeBodyTopParametersTimerSeconds": {

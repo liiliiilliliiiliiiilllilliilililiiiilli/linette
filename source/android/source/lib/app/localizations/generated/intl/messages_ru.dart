@@ -238,6 +238,8 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageHomeBodyCenterTapToDisconnect": MessageLookupByLibrary.simpleMessage(
       "Нажмите для отключения системы",
     ),
+    "pageHomeBodyTopConnectionAutoConnecting":
+        MessageLookupByLibrary.simpleMessage("Автоподключение"),
     "pageHomeBodyTopConnectionConnected": MessageLookupByLibrary.simpleMessage(
       "Подключение активно",
     ),

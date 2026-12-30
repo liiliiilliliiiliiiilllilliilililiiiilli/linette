@@ -18,7 +18,7 @@ class Connect extends ConsumerWidget {
 
   @override Widget build (BuildContext context, WidgetRef ref) {
 
-    final bool isConnecting = ref.watch (connectionProvider.select ((s) => (s == ConnectionStatus.connecting)));
+    final bool isConnecting = ref.watch (connectionProvider.select ((s) => ((s == ConnectionStatus.connecting) || (s == ConnectionStatus.autoConnecting))));
 
 
     const double gapAfterButton = 10;

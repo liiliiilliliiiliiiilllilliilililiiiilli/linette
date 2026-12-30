@@ -215,6 +215,8 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageHomeBodyCenterTapToDisconnect": MessageLookupByLibrary.simpleMessage(
       "点击关闭系统",
     ),
+    "pageHomeBodyTopConnectionAutoConnecting":
+        MessageLookupByLibrary.simpleMessage("自动连接"),
     "pageHomeBodyTopConnectionConnected": MessageLookupByLibrary.simpleMessage(
       "连接已激活",
     ),
