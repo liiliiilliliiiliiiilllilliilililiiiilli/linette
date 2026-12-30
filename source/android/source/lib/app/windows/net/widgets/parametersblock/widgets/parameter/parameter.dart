@@ -24,6 +24,7 @@ class ParameterComponent extends StatelessWidget {
 
       Row (
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
+        spacing: 4,
         children: [
           Expanded (
             child: Text (

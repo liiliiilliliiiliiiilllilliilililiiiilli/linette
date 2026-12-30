@@ -28,13 +28,18 @@ class SwitchTitle extends HookWidget {
 
       Row (
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
+        spacing: 12,
         children: [
-          Text (
-            text,
-            style: TextStyle (
-              fontWeight: FontWeight.w600,
-              fontSize: 17,
-              color: context.colors.windowBodyTitle
+          Expanded (
+            child: Text (
+              text,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: TextStyle (
+                fontWeight: FontWeight.w600,
+                fontSize: 17,
+                color: context.colors.windowBodyTitle
+              )
             )
           ),
           SwitchComponent (

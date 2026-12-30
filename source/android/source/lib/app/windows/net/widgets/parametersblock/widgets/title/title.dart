@@ -22,6 +22,8 @@ class TitleComponent extends StatelessWidget {
 
       Text (
         text,
+        maxLines: 1,
+        overflow: TextOverflow.ellipsis,
         style: TextStyle (
           fontWeight: FontWeight.w500,
           fontSize: 15.5,

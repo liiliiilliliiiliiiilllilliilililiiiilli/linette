@@ -38,6 +38,8 @@ class TopComponent extends StatelessWidget {
         ),
         child: Text (
           title,
+          maxLines: 1,
+          overflow: TextOverflow.ellipsis,
           style: TextStyle (
             fontWeight: FontWeight.w600,
             fontSize: 15.5,

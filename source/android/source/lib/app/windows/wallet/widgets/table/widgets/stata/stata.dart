@@ -23,9 +23,13 @@ class TableStata extends StatelessWidget {
     return (
 
       Column (
+        mainAxisAlignment: MainAxisAlignment.center,
         children: [
           Text (
             amount,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+            textAlign: TextAlign.center,
             style: TextStyle (
               fontWeight: FontWeight.w600,
               fontSize: 19,
@@ -34,6 +38,9 @@ class TableStata extends StatelessWidget {
           ),
           Text (
             description,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+            textAlign: TextAlign.center,
             style: TextStyle (
               fontWeight: FontWeight.w500,
               fontSize: 12,

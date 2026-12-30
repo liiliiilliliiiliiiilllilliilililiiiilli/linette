@@ -26,12 +26,16 @@ class Data extends StatelessWidget {
           Row (
             spacing: 8,
             children: [
-              Text (
-                context.texts.windowAccountEnteredBodyUserName,
-                style: TextStyle (
-                  fontWeight: FontWeight.w500,
-                  fontSize: 15.5,
-                  color: context.colors.windowBodyUserNameText
+              Flexible (
+                child: Text (
+                  context.texts.windowAccountEnteredBodyUserName,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: TextStyle (
+                    fontWeight: FontWeight.w500,
+                    fontSize: 15.5,
+                    color: context.colors.windowBodyUserNameText
+                  )
                 )
               ),
               SvgPicture.asset (
@@ -47,6 +51,8 @@ class Data extends StatelessWidget {
           ),
           Text (
             context.texts.windowAccountEnteredBodyUserUsersNum (127),
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
             style: TextStyle (
               fontWeight: FontWeight.w500,
               fontSize: 15.5,

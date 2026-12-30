@@ -37,7 +37,9 @@ class User extends HookWidget {
             spacing: 8 * 1.5,
             children: [
               Ava (),
-              Data ()
+              Expanded (
+                child: Data ()
+              )
             ]
           )
         )

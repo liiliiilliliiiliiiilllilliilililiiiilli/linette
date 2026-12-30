@@ -51,6 +51,8 @@ class ActionComponent extends HookWidget {
               Expanded (
                 child: Text (
                   text,
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
                   style: TextStyle (
                     fontWeight: FontWeight.w500,
                     fontSize: 15.5,
