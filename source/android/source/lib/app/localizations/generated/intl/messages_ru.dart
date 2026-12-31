@@ -920,7 +920,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "windowNoConnectionBodyOnAutomaticConnection":
         MessageLookupByLibrary.simpleMessage(
-          "Автоматическое подключение не сработало. Подключитесь к интернету через мобильную сеть, Wi-Fi или Ethernet.",
+          "Автозапуск не сработал. Подключитесь к интернету через мобильную сеть, Wi-Fi или Ethernet.",
         ),
     "windowNoConnectionTitle": MessageLookupByLibrary.simpleMessage(
       "Подключение отсутствует",

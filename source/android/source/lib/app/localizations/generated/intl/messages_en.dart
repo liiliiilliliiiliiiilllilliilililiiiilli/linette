@@ -905,7 +905,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "windowNoConnectionBodyOnAutomaticConnection":
         MessageLookupByLibrary.simpleMessage(
-          "Automatic connection failed. Connect to the internet via mobile data, Wi-Fi, or Ethernet.",
+          "Autostart failed. Connect to the internet via mobile data, Wi-Fi, or Ethernet.",
         ),
     "windowNoConnectionTitle": MessageLookupByLibrary.simpleMessage(
       "No connection",

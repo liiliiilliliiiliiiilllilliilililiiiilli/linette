@@ -570,7 +570,7 @@
 
 	"windowNoConnectionTitle": "未连接",
 	"windowNoConnectionBody": "请通过移动网络、Wi-Fi 或以太网接入互联网。",
-	"windowNoConnectionBodyOnAutomaticConnection": "自动连接失败。请通过移动网络、Wi-Fi 或以太网接入互联网。",
+	"windowNoConnectionBodyOnAutomaticConnection": "自动启动失败。请通过移动网络、Wi-Fi 或以太网接入互联网。",
 	"windowNoConnectionAction": "确定",
 
 	"menuControllerController_1": "绕过",

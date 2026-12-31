@@ -4167,10 +4167,10 @@ class Texts {
     );
   }
 
-  /// `Automatic connection failed. Connect to the internet via mobile data, Wi-Fi, or Ethernet.`
+  /// `Autostart failed. Connect to the internet via mobile data, Wi-Fi, or Ethernet.`
   String get windowNoConnectionBodyOnAutomaticConnection {
     return Intl.message(
-      'Automatic connection failed. Connect to the internet via mobile data, Wi-Fi, or Ethernet.',
+      'Autostart failed. Connect to the internet via mobile data, Wi-Fi, or Ethernet.',
       name: 'windowNoConnectionBodyOnAutomaticConnection',
       desc: '',
       args: [],
