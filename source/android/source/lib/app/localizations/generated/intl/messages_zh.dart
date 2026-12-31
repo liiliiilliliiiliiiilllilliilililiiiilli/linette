@@ -821,6 +821,8 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNoConnectionBody": MessageLookupByLibrary.simpleMessage(
       "请通过移动网络、Wi-Fi 或以太网接入互联网。",
     ),
+    "windowNoConnectionBodyOnAutomaticConnection":
+        MessageLookupByLibrary.simpleMessage("自动连接失败。请通过移动网络、Wi-Fi 或以太网接入互联网。"),
     "windowNoConnectionTitle": MessageLookupByLibrary.simpleMessage("未连接"),
     "windowPublicationActionLeft": MessageLookupByLibrary.simpleMessage("取消"),
     "windowPublicationActionRight": MessageLookupByLibrary.simpleMessage("发布"),

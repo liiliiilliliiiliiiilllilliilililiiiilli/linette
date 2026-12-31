@@ -12,8 +12,12 @@ import 'package:linette/app/widgets/window/widgets/bottom/models/action/action.d
 
 class NoConnectionWindow extends ConsumerWidget {
 
+  final bool isConnectionAutomatic;
+
+
   const NoConnectionWindow ({
-    super.key
+    super.key,
+    this.isConnectionAutomatic = false
   });
 
 
@@ -28,6 +32,11 @@ class NoConnectionWindow extends ConsumerWidget {
     }
 
 
+    final String text = isConnectionAutomatic
+      ? context.texts.windowNoConnectionBodyOnAutomaticConnection
+      : context.texts.windowNoConnectionBody;
+
+
     return (
 
       Window (
@@ -39,7 +48,7 @@ class NoConnectionWindow extends ConsumerWidget {
             vertical: 14
           ),
           child: Text (
-            context.texts.windowNoConnectionBody,
+            text,
             style: TextStyle (
               fontWeight: FontWeight.w400,
               fontSize: 16,

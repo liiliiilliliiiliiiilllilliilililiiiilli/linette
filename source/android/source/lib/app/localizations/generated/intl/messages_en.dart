@@ -903,6 +903,10 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNoConnectionBody": MessageLookupByLibrary.simpleMessage(
       "Connect to the internet via mobile data, Wi-Fi, or Ethernet.",
     ),
+    "windowNoConnectionBodyOnAutomaticConnection":
+        MessageLookupByLibrary.simpleMessage(
+          "Automatic connection failed. Connect to the internet via mobile data, Wi-Fi, or Ethernet.",
+        ),
     "windowNoConnectionTitle": MessageLookupByLibrary.simpleMessage(
       "No connection",
     ),

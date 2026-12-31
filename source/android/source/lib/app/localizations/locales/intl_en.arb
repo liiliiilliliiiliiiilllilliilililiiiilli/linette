@@ -570,6 +570,7 @@
 
 	"windowNoConnectionTitle": "No connection",
 	"windowNoConnectionBody": "Connect to the internet via mobile data, Wi-Fi, or Ethernet.",
+	"windowNoConnectionBodyOnAutomaticConnection": "Automatic connection failed. Connect to the internet via mobile data, Wi-Fi, or Ethernet.",
 	"windowNoConnectionAction": "Ok",
 
 	"menuControllerController_1": "Bypass",

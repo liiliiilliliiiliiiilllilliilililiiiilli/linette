@@ -3,6 +3,7 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:linette/app/providers/network/network.dart';
 
 
 
@@ -114,7 +115,7 @@ class ConnectionNotifier extends Notifier <ConnectionStatus> {
   }
 
 
-  void tryAutoStart ({required bool enabled}) {
+  void tryAutoStart ({required bool enabled, void Function ()? onNoInternet}) {
 
     if (_hasAutoStarted) {
 
@@ -129,6 +130,19 @@ class ConnectionNotifier extends Notifier <ConnectionStatus> {
     if (enabled) {
 
       _timer = Timer (_autoStartDelay, () {
+
+        final bool hasInternet = ref.read(networkProvider).valueOrNull ?? true;
+
+
+        if (!hasInternet) {
+
+          onNoInternet?.call ();
+
+
+          return;
+
+        }
+
 
         connect (autoStart: true);
 

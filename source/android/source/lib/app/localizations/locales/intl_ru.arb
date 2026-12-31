@@ -570,6 +570,7 @@
 
 	"windowNoConnectionTitle": "Подключение отсутствует",
 	"windowNoConnectionBody": "Подключитесь к интернету через мобильную сеть, Wi-Fi или Ethernet.",
+	"windowNoConnectionBodyOnAutomaticConnection": "Автоматическое подключение не сработало. Подключитесь к интернету через мобильную сеть, Wi-Fi или Ethernet.",
 	"windowNoConnectionAction": "Ок",
 
 	"menuControllerController_1": "Обход",

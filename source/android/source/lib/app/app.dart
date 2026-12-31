@@ -24,6 +24,7 @@ import 'package:linette/app/pages/results/results.dart';
 import 'package:linette/app/pages/saved/saved.dart';
 import 'package:linette/app/pages/spam/spam.dart';
 import 'package:linette/app/pages/welcome/welcome.dart';
+import 'package:linette/app/windows/noconnection/noconnection.dart';
 import 'package:linette/app/widgets/multitouchblocker/multitouchblocker.dart';
 
 
@@ -41,6 +42,9 @@ class App extends HookConsumerWidget {
     final AppTheme? themeState = ref.watch(themeProvider).valueOrNull;
     final bool? welcomeState = ref.watch(welcomeProvider).valueOrNull;
     final bool isSettingsReady = ref.watch (settingsProvider.select ((s) => s.hasValue));
+
+
+    final GlobalKey <NavigatorState> navigatorKey = useMemoized (() => GlobalKey <NavigatorState> ());
 
 
     // Автозапуск подключения при холодном старте (после экрана приветствия):
@@ -72,9 +76,31 @@ class App extends HookConsumerWidget {
 
 
           connectionNotifier.tryAutoStart (
+            enabled: settings.doAutoStartOnLaunch,
+            onNoInternet: () {
 
-            enabled: settings.doAutoStartOnLaunch
+              final BuildContext? navContext = navigatorKey.currentContext;
 
+
+              if ((navContext == null) || !navContext.mounted) {
+
+                return;
+
+              }
+
+
+              final ProviderContainer container = ProviderScope.containerOf (navContext);
+
+
+              navContext.methods.openWindow (
+                navContext,
+                container,
+                window: const NoConnectionWindow (
+                  isConnectionAutomatic: true
+                )
+              );
+
+            }
           );
 
         });
@@ -298,6 +324,7 @@ class App extends HookConsumerWidget {
     return (
 
       MaterialApp (
+        navigatorKey: navigatorKey,
         debugShowCheckedModeBanner: false,
         onGenerateTitle: (context) => context.texts.appTitle,
         theme: ThemeData (

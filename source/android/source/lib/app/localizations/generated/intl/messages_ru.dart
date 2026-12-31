@@ -918,6 +918,10 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNoConnectionBody": MessageLookupByLibrary.simpleMessage(
       "Подключитесь к интернету через мобильную сеть, Wi-Fi или Ethernet.",
     ),
+    "windowNoConnectionBodyOnAutomaticConnection":
+        MessageLookupByLibrary.simpleMessage(
+          "Автоматическое подключение не сработало. Подключитесь к интернету через мобильную сеть, Wi-Fi или Ethernet.",
+        ),
     "windowNoConnectionTitle": MessageLookupByLibrary.simpleMessage(
       "Подключение отсутствует",
     ),
