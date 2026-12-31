@@ -17,6 +17,7 @@
 	"pageHomeBodyTopConnectionConnecting": "Подключение",
 	"pageHomeBodyTopConnectionAutoConnecting": "Автоподключение",
 	"pageHomeBodyTopConnectionConnected": "Подключение активно",
+	"pageHomeBodyTopParametersNoConnection": "Подключение отсутствует",
 	"pageHomeBodyTopParametersTimerSeconds": "Время работы: {seconds} сек",
 	"@pageHomeBodyTopParametersTimerSeconds": {
 		"placeholders": {
@@ -566,6 +567,10 @@
 	"windowWalletIncomeTableTopRightDescription": "В день",
 	"windowWalletIncomeActionWithdraw": "Вывести средства",
 	"windowWalletAction": "Готово",
+
+	"windowNoConnectionTitle": "Подключение отсутствует",
+	"windowNoConnectionBody": "Подключитесь к интернету через мобильную сеть, Wi-Fi или Ethernet.",
+	"windowNoConnectionAction": "Ок",
 
 	"menuControllerController_1": "Обход",
 	"menuControllerController_2": "Платформа",

@@ -228,6 +228,8 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageHomeBodyTopParametersIpAddress": MessageLookupByLibrary.simpleMessage(
       "IP：88.37.127.17",
     ),
+    "pageHomeBodyTopParametersNoConnection":
+        MessageLookupByLibrary.simpleMessage("未连接"),
     "pageHomeBodyTopParametersTimerDays": m2,
     "pageHomeBodyTopParametersTimerHours": m3,
     "pageHomeBodyTopParametersTimerMinutes": m4,
@@ -815,6 +817,11 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNetBodyParametersBlock_6_Title":
         MessageLookupByLibrary.simpleMessage("网络质量指标"),
     "windowNetTitle": MessageLookupByLibrary.simpleMessage("网络参数"),
+    "windowNoConnectionAction": MessageLookupByLibrary.simpleMessage("确定"),
+    "windowNoConnectionBody": MessageLookupByLibrary.simpleMessage(
+      "请通过移动网络、Wi-Fi 或以太网接入互联网。",
+    ),
+    "windowNoConnectionTitle": MessageLookupByLibrary.simpleMessage("未连接"),
     "windowPublicationActionLeft": MessageLookupByLibrary.simpleMessage("取消"),
     "windowPublicationActionRight": MessageLookupByLibrary.simpleMessage("发布"),
     "windowPublicationBodyAction_1_1": MessageLookupByLibrary.simpleMessage(

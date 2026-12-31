@@ -6,8 +6,11 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:linette/app/providers/connection/connection.dart';
+import 'package:linette/app/providers/network/network.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/icons/icons.dart';
+import 'package:linette/app/modules/methods/methods.dart';
+import 'package:linette/app/windows/noconnection/noconnection.dart';
 import 'package:linette/app/widgets/presser/presser.dart';
 import 'package:linette/app/widgets/presseranimator/presseranimator.dart';
 
@@ -102,7 +105,31 @@ class ConnectionButton extends HookConsumerWidget {
     }, [isConnecting, blinkController]);
 
 
-    void onPress () {
+    Future <void> onPress () async {
+
+      if (status == ConnectionStatus.disconnected) {
+
+        final bool hasInternet = ref.read(networkProvider).valueOrNull ?? true;
+
+
+        if (!hasInternet) {
+
+          final ProviderContainer container = ProviderScope.containerOf (context);
+
+
+          context.methods.openWindow (
+            context,
+            container,
+            window: const NoConnectionWindow ()
+          );
+
+
+          return;
+
+        }
+
+      }
+
 
       connectionNotifier.toggle ();
 

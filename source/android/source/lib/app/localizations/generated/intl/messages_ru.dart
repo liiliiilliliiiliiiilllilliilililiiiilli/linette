@@ -251,6 +251,8 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageHomeBodyTopParametersIpAddress": MessageLookupByLibrary.simpleMessage(
       "IP: 88.37.127.17",
     ),
+    "pageHomeBodyTopParametersNoConnection":
+        MessageLookupByLibrary.simpleMessage("Подключение отсутствует"),
     "pageHomeBodyTopParametersTimerDays": m2,
     "pageHomeBodyTopParametersTimerHours": m3,
     "pageHomeBodyTopParametersTimerMinutes": m4,
@@ -912,6 +914,13 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNetBodyParametersBlock_6_Title":
         MessageLookupByLibrary.simpleMessage("Метрики качества сети"),
     "windowNetTitle": MessageLookupByLibrary.simpleMessage("Параметры сети"),
+    "windowNoConnectionAction": MessageLookupByLibrary.simpleMessage("Ок"),
+    "windowNoConnectionBody": MessageLookupByLibrary.simpleMessage(
+      "Подключитесь к интернету через мобильную сеть, Wi-Fi или Ethernet.",
+    ),
+    "windowNoConnectionTitle": MessageLookupByLibrary.simpleMessage(
+      "Подключение отсутствует",
+    ),
     "windowPublicationActionLeft": MessageLookupByLibrary.simpleMessage(
       "Отмена",
     ),

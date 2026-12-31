@@ -248,6 +248,8 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageHomeBodyTopParametersIpAddress": MessageLookupByLibrary.simpleMessage(
       "IP: 88.37.127.17",
     ),
+    "pageHomeBodyTopParametersNoConnection":
+        MessageLookupByLibrary.simpleMessage("No connection"),
     "pageHomeBodyTopParametersTimerDays": m2,
     "pageHomeBodyTopParametersTimerHours": m3,
     "pageHomeBodyTopParametersTimerMinutes": m4,
@@ -896,6 +898,13 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("Network quality metrics"),
     "windowNetTitle": MessageLookupByLibrary.simpleMessage(
       "Network parameters",
+    ),
+    "windowNoConnectionAction": MessageLookupByLibrary.simpleMessage("Ok"),
+    "windowNoConnectionBody": MessageLookupByLibrary.simpleMessage(
+      "Connect to the internet via mobile data, Wi-Fi, or Ethernet.",
+    ),
+    "windowNoConnectionTitle": MessageLookupByLibrary.simpleMessage(
+      "No connection",
     ),
     "windowPublicationActionLeft": MessageLookupByLibrary.simpleMessage(
       "Cancel",

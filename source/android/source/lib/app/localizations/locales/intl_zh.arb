@@ -17,6 +17,7 @@
 	"pageHomeBodyTopConnectionConnecting": "正在连接",
 	"pageHomeBodyTopConnectionAutoConnecting": "自动连接",
 	"pageHomeBodyTopConnectionConnected": "连接已激活",
+	"pageHomeBodyTopParametersNoConnection": "未连接",
 	"pageHomeBodyTopParametersTimerSeconds": "运行时间：{seconds}秒",
 	"@pageHomeBodyTopParametersTimerSeconds": {
 		"placeholders": {
@@ -566,6 +567,10 @@
 	"windowWalletIncomeTableTopRightDescription": "每日",
 	"windowWalletIncomeActionWithdraw": "提现",
 	"windowWalletAction": "完成",
+
+	"windowNoConnectionTitle": "未连接",
+	"windowNoConnectionBody": "请通过移动网络、Wi-Fi 或以太网接入互联网。",
+	"windowNoConnectionAction": "确定",
 
 	"menuControllerController_1": "绕过",
 	"menuControllerController_2": "平台",

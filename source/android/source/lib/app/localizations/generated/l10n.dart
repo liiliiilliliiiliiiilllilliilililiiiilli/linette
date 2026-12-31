@@ -185,6 +185,16 @@ class Texts {
     );
   }
 
+  /// `No connection`
+  String get pageHomeBodyTopParametersNoConnection {
+    return Intl.message(
+      'No connection',
+      name: 'pageHomeBodyTopParametersNoConnection',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Uptime: {seconds} sec`
   String pageHomeBodyTopParametersTimerSeconds(int seconds) {
     return Intl.message(
@@ -4135,6 +4145,36 @@ class Texts {
   /// `Done`
   String get windowWalletAction {
     return Intl.message('Done', name: 'windowWalletAction', desc: '', args: []);
+  }
+
+  /// `No connection`
+  String get windowNoConnectionTitle {
+    return Intl.message(
+      'No connection',
+      name: 'windowNoConnectionTitle',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Connect to the internet via mobile data, Wi-Fi, or Ethernet.`
+  String get windowNoConnectionBody {
+    return Intl.message(
+      'Connect to the internet via mobile data, Wi-Fi, or Ethernet.',
+      name: 'windowNoConnectionBody',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Ok`
+  String get windowNoConnectionAction {
+    return Intl.message(
+      'Ok',
+      name: 'windowNoConnectionAction',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Bypass`

@@ -17,6 +17,7 @@
 	"pageHomeBodyTopConnectionConnecting": "Connecting",
 	"pageHomeBodyTopConnectionAutoConnecting": "Autoconnecting",
 	"pageHomeBodyTopConnectionConnected": "Connection is active",
+	"pageHomeBodyTopParametersNoConnection": "No connection",
 	"pageHomeBodyTopParametersTimerSeconds": "Uptime: {seconds} sec",
 	"@pageHomeBodyTopParametersTimerSeconds": {
 		"placeholders": {
@@ -566,6 +567,10 @@
 	"windowWalletIncomeTableTopRightDescription": "Per day",
 	"windowWalletIncomeActionWithdraw": "Withdraw",
 	"windowWalletAction": "Done",
+
+	"windowNoConnectionTitle": "No connection",
+	"windowNoConnectionBody": "Connect to the internet via mobile data, Wi-Fi, or Ethernet.",
+	"windowNoConnectionAction": "Ok",
 
 	"menuControllerController_1": "Bypass",
 	"menuControllerController_2": "Platform",

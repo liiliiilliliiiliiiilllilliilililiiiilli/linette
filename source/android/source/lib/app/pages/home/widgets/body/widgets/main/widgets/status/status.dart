@@ -4,6 +4,7 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:linette/app/providers/connection/connection.dart';
+import 'package:linette/app/providers/network/network.dart';
 import 'package:linette/app/modules/fonts/fonts.dart';
 import 'package:linette/app/modules/texts/texts.dart';
 import 'widgets/connection/connection.dart';
@@ -20,7 +21,14 @@ class Status extends ConsumerWidget {
 
   @override Widget build (BuildContext context, WidgetRef ref) {
 
-    final bool isConnected = ref.watch (connectionProvider.select ((s) => (s == ConnectionStatus.connected)));
+    final ConnectionStatus status = ref.watch (connectionProvider);
+
+    final bool hasInternet = ref.watch(networkProvider).valueOrNull ?? true;
+
+
+    final bool isConnected = (status == ConnectionStatus.connected);
+
+    final bool showNoConnection = ((status == ConnectionStatus.disconnected) && !hasInternet);
 
 
     double measure (BuildContext context, String value, double fontSize) {
@@ -66,12 +74,15 @@ class Status extends ConsumerWidget {
     );
 
     final double parametersNatural = math.max (
-      measure (context, context.texts.pageHomeBodyTopParametersIpAddress, 18),
-      measure (context, context.texts.pageHomeBodyTopParametersTimerDays (99, 23, 59, 59), 18)
+      math.max (
+        measure (context, context.texts.pageHomeBodyTopParametersIpAddress, 18),
+        measure (context, context.texts.pageHomeBodyTopParametersTimerDays (99, 23, 59, 59), 18)
+      ),
+      measure (context, context.texts.pageHomeBodyTopParametersNoConnection, 18)
     );
 
 
-    final double opacity = isConnected
+    final double opacity = (isConnected || showNoConnection)
       ? 1
       : 0;
 
