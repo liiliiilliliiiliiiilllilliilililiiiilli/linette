@@ -6,10 +6,8 @@ import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:linette/app/providers/connection/connection.dart';
 import 'package:linette/app/providers/network/network.dart';
-import 'package:linette/app/modules/colors/colors.dart';
-import 'package:linette/app/modules/fonts/fonts.dart';
-import 'package:linette/app/modules/texts/texts.dart';
 import 'widgets/ipaddress/ipaddress.dart';
+import 'widgets/noconnection/noconnection.dart';
 import 'widgets/timer/timer.dart';
 
 
@@ -254,23 +252,16 @@ class Parameters extends HookConsumerWidget {
     }, []);
 
 
+    final Widget ipAddressChild = IpAddress (
+      scale: scale
+    );
+
+    final Widget noConnectionChild = NoConnection (
+      scale: scale
+    );
+
     final Widget timerChild = TimerComponent (
       scale: scale
-    );
-
-    final Widget addressChild = IpAddress (
-      scale: scale
-    );
-
-    final Widget noConnectionChild = Text (
-      context.texts.pageHomeBodyTopParametersNoConnection,
-      style: TextStyle (
-        fontFamily: context.fonts.archivo,
-        fontWeight: FontWeight.w600,
-        fontSize: 18.5 * scale,
-        height: 1,
-        color: context.colors.statusParameters
-      )
     );
 
 
@@ -292,13 +283,13 @@ class Parameters extends HookConsumerWidget {
         builder: (BuildContext context, Widget? child) {
           final bool isNoConnection = noConnectionShown.value;
           final double value = fade.value;
-          final double timerOpacity = (!isNoConnection && (index.value == 0))
-            ? value
-            : 0;
-          final double addressOpacity = (!isNoConnection && (index.value == 1))
+          final double ipAddressOpacity = (!isNoConnection && (index.value == 1))
             ? value
             : 0;
           final double noConnectionOpacity = isNoConnection
+            ? value
+            : 0;
+          final double timerOpacity = (!isNoConnection && (index.value == 0))
             ? value
             : 0;
           return (
@@ -306,16 +297,16 @@ class Parameters extends HookConsumerWidget {
               alignment: Alignment.center,
               children: [
                 Opacity (
-                  opacity: timerOpacity,
-                  child: timerChild
-                ),
-                Opacity (
-                  opacity: addressOpacity,
-                  child: addressChild
+                  opacity: ipAddressOpacity,
+                  child: ipAddressChild
                 ),
                 Opacity (
                   opacity: noConnectionOpacity,
                   child: noConnectionChild
+                ),
+                Opacity (
+                  opacity: timerOpacity,
+                  child: timerChild
                 )
               ]
             )

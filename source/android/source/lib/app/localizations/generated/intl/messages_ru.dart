@@ -24,41 +24,43 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m1(num) => "${num}";
 
-  static String m2(days, hours, minutes, seconds) =>
+  static String m2(address) => "IP: ${address}";
+
+  static String m3(days, hours, minutes, seconds) =>
       "Время работы: ${days} дн ${hours} ч ${minutes} мин ${seconds} сек";
 
-  static String m3(hours, minutes, seconds) =>
+  static String m4(hours, minutes, seconds) =>
       "Время работы: ${hours} ч ${minutes} мин ${seconds} сек";
 
-  static String m4(minutes, seconds) =>
+  static String m5(minutes, seconds) =>
       "Время работы: ${minutes} мин ${seconds} сек";
 
-  static String m5(seconds) => "Время работы: ${seconds} сек";
+  static String m6(seconds) => "Время работы: ${seconds} сек";
 
-  static String m6(num) => "Больше (${num})";
+  static String m7(num) => "Больше (${num})";
 
-  static String m7(num) =>
+  static String m8(num) =>
       "${Intl.plural(num, one: '${num} сервер', few: '${num} сервера', many: '${num} серверов', other: '${num} серверов')}";
 
-  static String m8(num) => "Удалить (${num})";
+  static String m9(num) => "Удалить (${num})";
 
-  static String m9(num) => "Больше (${num})";
-
-  static String m10(num) =>
-      "${Intl.plural(num, one: '${num} сервер онлайн', few: '${num} сервера онлайн', many: '${num} серверов онлайн', other: '${num} серверов онлайн')}";
+  static String m10(num) => "Больше (${num})";
 
   static String m11(num) =>
+      "${Intl.plural(num, one: '${num} сервер онлайн', few: '${num} сервера онлайн', many: '${num} серверов онлайн', other: '${num} серверов онлайн')}";
+
+  static String m12(num) =>
       "${Intl.plural(num, one: '${num} сервер', few: '${num} сервера', many: '${num} серверов', other: '${num} серверов')}";
 
-  static String m12(num) => "Удалить (${num})";
-
-  static String m13(num) =>
-      "${Intl.plural(num, one: '${num} абонент', few: '${num} абонента', many: '${num} абонентов', other: '${num} абонентов')}";
+  static String m13(num) => "Удалить (${num})";
 
   static String m14(num) =>
-      "Из публичного доступа будет удалено множество подключений (${num}).";
+      "${Intl.plural(num, one: '${num} абонент', few: '${num} абонента', many: '${num} абонентов', other: '${num} абонентов')}";
 
   static String m15(num) =>
+      "Из публичного доступа будет удалено множество подключений (${num}).";
+
+  static String m16(num) =>
       "Из хранилища будет удалено множество подключений (${num}).";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
@@ -248,15 +250,15 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pageHomeBodyTopConnectionNotConnected":
         MessageLookupByLibrary.simpleMessage("Соединение не защищено"),
-    "pageHomeBodyTopParametersIpAddress": MessageLookupByLibrary.simpleMessage(
-      "IP: 88.37.127.17",
-    ),
+    "pageHomeBodyTopParametersIpAddress": m2,
+    "pageHomeBodyTopParametersIpAddressNotDetermined":
+        MessageLookupByLibrary.simpleMessage("Не определен"),
     "pageHomeBodyTopParametersNoConnection":
         MessageLookupByLibrary.simpleMessage("Подключение отсутствует"),
-    "pageHomeBodyTopParametersTimerDays": m2,
-    "pageHomeBodyTopParametersTimerHours": m3,
-    "pageHomeBodyTopParametersTimerMinutes": m4,
-    "pageHomeBodyTopParametersTimerSeconds": m5,
+    "pageHomeBodyTopParametersTimerDays": m3,
+    "pageHomeBodyTopParametersTimerHours": m4,
+    "pageHomeBodyTopParametersTimerMinutes": m5,
+    "pageHomeBodyTopParametersTimerSeconds": m6,
     "pageHomeDrawerBottom": MessageLookupByLibrary.simpleMessage(
       "Включение системы при запуске приложения",
     ),
@@ -287,7 +289,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pagePublishedBodyConnectionsGraphBlockTitle":
         MessageLookupByLibrary.simpleMessage("Активность использования"),
-    "pagePublishedBodyConnectionsGroupOwnAction": m6,
+    "pagePublishedBodyConnectionsGroupOwnAction": m7,
     "pagePublishedBodyConnectionsGroupOwnConnection_1_Country":
         MessageLookupByLibrary.simpleMessage("Нидерланды"),
     "pagePublishedBodyConnectionsGroupOwnConnection_1_Parameters":
@@ -309,7 +311,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyHint": MessageLookupByLibrary.simpleMessage(
       "Опубликованные подключения становятся доступны всем пользователям платформы. На активность их использования влияет работоспособность в регионах, цена и стабильность подключения.",
     ),
-    "pagePublishedBodyLiner": m7,
+    "pagePublishedBodyLiner": m8,
     "pagePublishedBodyListActionLeft": MessageLookupByLibrary.simpleMessage(
       "Выбрать",
     ),
@@ -318,7 +320,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
       "Удалить все",
     ),
-    "pagePublishedBodyListActionRightActive": m8,
+    "pagePublishedBodyListActionRightActive": m9,
     "pagePublishedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
       "Рабочие:",
     ),
@@ -356,7 +358,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Вернуться",
     ),
     "pageResultsAppBar": MessageLookupByLibrary.simpleMessage("Результаты"),
-    "pageResultsBodyConnectionGroupsAction": m9,
+    "pageResultsBodyConnectionGroupsAction": m10,
     "pageResultsBodyConnectionGroups_1_Connection_1_Country":
         MessageLookupByLibrary.simpleMessage("Нидерланды"),
     "pageResultsBodyConnectionGroups_1_Connection_1_Parameters":
@@ -395,7 +397,7 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("@nyan_cat"),
     "pageResultsBodyConnectionGroups_2_UserSubscribers":
         MessageLookupByLibrary.simpleMessage("127 абонентов"),
-    "pageResultsBodyLiner": m10,
+    "pageResultsBodyLiner": m11,
     "pageResultsBodySearchFilterOptionsVariantDefault":
         MessageLookupByLibrary.simpleMessage("Нет"),
     "pageResultsBodySearchFilterOptions_1":
@@ -482,7 +484,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyHint": MessageLookupByLibrary.simpleMessage(
       "При использовании платформы подключения к серверам сохраняются на устройстве в локальном хранилище. Хранилище можно экспортировать и импортировать единым файлом. Также конфигурации можно устанавливать вручную путем ввода данных целевых серверов.",
     ),
-    "pageSavedBodyLiner": m11,
+    "pageSavedBodyLiner": m12,
     "pageSavedBodyListActionLeft": MessageLookupByLibrary.simpleMessage(
       "Выбрать",
     ),
@@ -492,7 +494,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
       "Удалить все",
     ),
-    "pageSavedBodyListActionRightActive": m12,
+    "pageSavedBodyListActionRightActive": m13,
     "pageSavedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
       "Рабочие:",
     ),
@@ -592,7 +594,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowAccountEnteredBodyUserName": MessageLookupByLibrary.simpleMessage(
       "@nyan_cat",
     ),
-    "windowAccountEnteredBodyUserUsersNum": m13,
+    "windowAccountEnteredBodyUserUsersNum": m14,
     "windowAccountEnteredTitle": MessageLookupByLibrary.simpleMessage(
       "Аккаунт",
     ),
@@ -728,14 +730,14 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("Отмена"),
     "windowConfirmPublishedConnectionsDeleteActionRight":
         MessageLookupByLibrary.simpleMessage("Удалить"),
-    "windowConfirmPublishedConnectionsDeleteBody": m14,
+    "windowConfirmPublishedConnectionsDeleteBody": m15,
     "windowConfirmPublishedConnectionsDeleteTitle":
         MessageLookupByLibrary.simpleMessage("Подтвердите"),
     "windowConfirmSavedConnectionsDeleteActionLeft":
         MessageLookupByLibrary.simpleMessage("Отмена"),
     "windowConfirmSavedConnectionsDeleteActionRight":
         MessageLookupByLibrary.simpleMessage("Удалить"),
-    "windowConfirmSavedConnectionsDeleteBody": m15,
+    "windowConfirmSavedConnectionsDeleteBody": m16,
     "windowConfirmSavedConnectionsDeleteTitle":
         MessageLookupByLibrary.simpleMessage("Подтвердите"),
     "windowEnsureAccountDeleteActionLeft": MessageLookupByLibrary.simpleMessage(

@@ -110,6 +110,13 @@ class TimerComponent extends HookConsumerWidget {
 
       Text (
         text,
+        strutStyle: StrutStyle (
+          fontFamily: context.fonts.archivo,
+          fontWeight: FontWeight.w600,
+          fontSize: 18.5 * scale,
+          height: 1,
+          forceStrutHeight: true
+        ),
         style: TextStyle (
           fontFamily: context.fonts.archivo,
           fontWeight: FontWeight.w600,

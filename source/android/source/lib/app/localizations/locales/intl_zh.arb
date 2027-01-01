@@ -68,7 +68,15 @@
 			}
 		}
 	},
-	"pageHomeBodyTopParametersIpAddress": "IP：88.37.127.17",
+	"pageHomeBodyTopParametersIpAddress": "IP：{address}",
+	"@pageHomeBodyTopParametersIpAddress": {
+		"placeholders": {
+			"address": {
+				"type": "String"
+			}
+		}
+	},
+	"pageHomeBodyTopParametersIpAddressNotDetermined": "未确定",
 	"pageHomeBodyCenterTapToConnect": "点击启动系统",
 	"pageHomeBodyCenterTapToDisconnect": "点击关闭系统",
 	"pageHomeBodyCenterGoNetherlands": "荷兰  |  tropic_rain",

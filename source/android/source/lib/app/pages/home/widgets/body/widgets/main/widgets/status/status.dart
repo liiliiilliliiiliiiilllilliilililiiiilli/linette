@@ -75,7 +75,7 @@ class Status extends ConsumerWidget {
 
     final double parametersNatural = math.max (
       math.max (
-        measure (context, context.texts.pageHomeBodyTopParametersIpAddress, 18),
+        measure (context, context.texts.pageHomeBodyTopParametersIpAddress ('255.255.255.255'), 18),
         measure (context, context.texts.pageHomeBodyTopParametersTimerDays (99, 23, 59, 59), 18)
       ),
       measure (context, context.texts.pageHomeBodyTopParametersNoConnection, 18)

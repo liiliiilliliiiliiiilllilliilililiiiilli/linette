@@ -24,40 +24,42 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m1(num) => "${num}";
 
-  static String m2(days, hours, minutes, seconds) =>
+  static String m2(address) => "IP: ${address}";
+
+  static String m3(days, hours, minutes, seconds) =>
       "Uptime: ${days} d ${hours} h ${minutes} min ${seconds} sec";
 
-  static String m3(hours, minutes, seconds) =>
+  static String m4(hours, minutes, seconds) =>
       "Uptime: ${hours} h ${minutes} min ${seconds} sec";
 
-  static String m4(minutes, seconds) => "Uptime: ${minutes} min ${seconds} sec";
+  static String m5(minutes, seconds) => "Uptime: ${minutes} min ${seconds} sec";
 
-  static String m5(seconds) => "Uptime: ${seconds} sec";
+  static String m6(seconds) => "Uptime: ${seconds} sec";
 
-  static String m6(num) => "More (${num})";
+  static String m7(num) => "More (${num})";
 
-  static String m7(num) =>
+  static String m8(num) =>
       "${Intl.plural(num, one: '${num} server', other: '${num} servers')}";
 
-  static String m8(num) => "Delete (${num})";
+  static String m9(num) => "Delete (${num})";
 
-  static String m9(num) => "More (${num})";
-
-  static String m10(num) =>
-      "${Intl.plural(num, one: '${num} server online', other: '${num} servers online')}";
+  static String m10(num) => "More (${num})";
 
   static String m11(num) =>
+      "${Intl.plural(num, one: '${num} server online', other: '${num} servers online')}";
+
+  static String m12(num) =>
       "${Intl.plural(num, one: '${num} server', other: '${num} servers')}";
 
-  static String m12(num) => "Delete (${num})";
-
-  static String m13(num) =>
-      "${Intl.plural(num, one: '${num} subscriber', other: '${num} subscribers')}";
+  static String m13(num) => "Delete (${num})";
 
   static String m14(num) =>
-      "Multiple connections (${num}) will be deleted from public access.";
+      "${Intl.plural(num, one: '${num} subscriber', other: '${num} subscribers')}";
 
   static String m15(num) =>
+      "Multiple connections (${num}) will be deleted from public access.";
+
+  static String m16(num) =>
       "Multiple connections (${num}) will be deleted from storage.";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
@@ -245,15 +247,15 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pageHomeBodyTopConnectionNotConnected":
         MessageLookupByLibrary.simpleMessage("Connection is not secure"),
-    "pageHomeBodyTopParametersIpAddress": MessageLookupByLibrary.simpleMessage(
-      "IP: 88.37.127.17",
-    ),
+    "pageHomeBodyTopParametersIpAddress": m2,
+    "pageHomeBodyTopParametersIpAddressNotDetermined":
+        MessageLookupByLibrary.simpleMessage("Not determined"),
     "pageHomeBodyTopParametersNoConnection":
         MessageLookupByLibrary.simpleMessage("No connection"),
-    "pageHomeBodyTopParametersTimerDays": m2,
-    "pageHomeBodyTopParametersTimerHours": m3,
-    "pageHomeBodyTopParametersTimerMinutes": m4,
-    "pageHomeBodyTopParametersTimerSeconds": m5,
+    "pageHomeBodyTopParametersTimerDays": m3,
+    "pageHomeBodyTopParametersTimerHours": m4,
+    "pageHomeBodyTopParametersTimerMinutes": m5,
+    "pageHomeBodyTopParametersTimerSeconds": m6,
     "pageHomeDrawerBottom": MessageLookupByLibrary.simpleMessage(
       "Start the system on app launch",
     ),
@@ -282,7 +284,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "pagePublishedBodyConnectionsGraphBlockTitle":
         MessageLookupByLibrary.simpleMessage("Usage activity"),
-    "pagePublishedBodyConnectionsGroupOwnAction": m6,
+    "pagePublishedBodyConnectionsGroupOwnAction": m7,
     "pagePublishedBodyConnectionsGroupOwnConnection_1_Country":
         MessageLookupByLibrary.simpleMessage("Netherlands"),
     "pagePublishedBodyConnectionsGroupOwnConnection_1_Parameters":
@@ -304,7 +306,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyHint": MessageLookupByLibrary.simpleMessage(
       "Published connections become available to all platform users. Their usage is affected by regional availability, price, and connection stability.",
     ),
-    "pagePublishedBodyLiner": m7,
+    "pagePublishedBodyLiner": m8,
     "pagePublishedBodyListActionLeft": MessageLookupByLibrary.simpleMessage(
       "Select",
     ),
@@ -313,7 +315,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pagePublishedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
       "Delete all",
     ),
-    "pagePublishedBodyListActionRightActive": m8,
+    "pagePublishedBodyListActionRightActive": m9,
     "pagePublishedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
       "Working:",
     ),
@@ -351,7 +353,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Return",
     ),
     "pageResultsAppBar": MessageLookupByLibrary.simpleMessage("Results"),
-    "pageResultsBodyConnectionGroupsAction": m9,
+    "pageResultsBodyConnectionGroupsAction": m10,
     "pageResultsBodyConnectionGroups_1_Connection_1_Country":
         MessageLookupByLibrary.simpleMessage("Netherlands"),
     "pageResultsBodyConnectionGroups_1_Connection_1_Parameters":
@@ -390,7 +392,7 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("@nyan_cat"),
     "pageResultsBodyConnectionGroups_2_UserSubscribers":
         MessageLookupByLibrary.simpleMessage("127 subscribers"),
-    "pageResultsBodyLiner": m10,
+    "pageResultsBodyLiner": m11,
     "pageResultsBodySearchFilterOptionsVariantDefault":
         MessageLookupByLibrary.simpleMessage("None"),
     "pageResultsBodySearchFilterOptions_1":
@@ -477,7 +479,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyHint": MessageLookupByLibrary.simpleMessage(
       "When using the platform, server connections are saved on the device in local storage. Storage can be exported and imported as a single file. Configurations can also be set up manually by entering target server details.",
     ),
-    "pageSavedBodyLiner": m11,
+    "pageSavedBodyLiner": m12,
     "pageSavedBodyListActionLeft": MessageLookupByLibrary.simpleMessage(
       "Select",
     ),
@@ -487,7 +489,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageSavedBodyListActionRight": MessageLookupByLibrary.simpleMessage(
       "Delete all",
     ),
-    "pageSavedBodyListActionRightActive": m12,
+    "pageSavedBodyListActionRightActive": m13,
     "pageSavedBodyStats_1_Name": MessageLookupByLibrary.simpleMessage(
       "Working:",
     ),
@@ -587,7 +589,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowAccountEnteredBodyUserName": MessageLookupByLibrary.simpleMessage(
       "@nyan_cat",
     ),
-    "windowAccountEnteredBodyUserUsersNum": m13,
+    "windowAccountEnteredBodyUserUsersNum": m14,
     "windowAccountEnteredTitle": MessageLookupByLibrary.simpleMessage(
       "Account",
     ),
@@ -715,14 +717,14 @@ class MessageLookup extends MessageLookupByLibrary {
         MessageLookupByLibrary.simpleMessage("Cancel"),
     "windowConfirmPublishedConnectionsDeleteActionRight":
         MessageLookupByLibrary.simpleMessage("Delete"),
-    "windowConfirmPublishedConnectionsDeleteBody": m14,
+    "windowConfirmPublishedConnectionsDeleteBody": m15,
     "windowConfirmPublishedConnectionsDeleteTitle":
         MessageLookupByLibrary.simpleMessage("Confirm"),
     "windowConfirmSavedConnectionsDeleteActionLeft":
         MessageLookupByLibrary.simpleMessage("Cancel"),
     "windowConfirmSavedConnectionsDeleteActionRight":
         MessageLookupByLibrary.simpleMessage("Delete"),
-    "windowConfirmSavedConnectionsDeleteBody": m15,
+    "windowConfirmSavedConnectionsDeleteBody": m16,
     "windowConfirmSavedConnectionsDeleteTitle":
         MessageLookupByLibrary.simpleMessage("Confirm"),
     "windowEnsureAccountDeleteActionLeft": MessageLookupByLibrary.simpleMessage(

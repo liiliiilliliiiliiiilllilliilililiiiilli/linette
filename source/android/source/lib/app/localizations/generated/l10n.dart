@@ -244,11 +244,21 @@ class Texts {
     );
   }
 
-  /// `IP: 88.37.127.17`
-  String get pageHomeBodyTopParametersIpAddress {
+  /// `IP: {address}`
+  String pageHomeBodyTopParametersIpAddress(String address) {
     return Intl.message(
-      'IP: 88.37.127.17',
+      'IP: $address',
       name: 'pageHomeBodyTopParametersIpAddress',
+      desc: '',
+      args: [address],
+    );
+  }
+
+  /// `Not determined`
+  String get pageHomeBodyTopParametersIpAddressNotDetermined {
+    return Intl.message(
+      'Not determined',
+      name: 'pageHomeBodyTopParametersIpAddressNotDetermined',
       desc: '',
       args: [],
     );

@@ -68,7 +68,15 @@
 			}
 		}
 	},
-	"pageHomeBodyTopParametersIpAddress": "IP: 88.37.127.17",
+	"pageHomeBodyTopParametersIpAddress": "IP: {address}",
+	"@pageHomeBodyTopParametersIpAddress": {
+		"placeholders": {
+			"address": {
+				"type": "String"
+			}
+		}
+	},
+	"pageHomeBodyTopParametersIpAddressNotDetermined": "Не определен",
 	"pageHomeBodyCenterTapToConnect": "Нажмите для запуска системы",
 	"pageHomeBodyCenterTapToDisconnect": "Нажмите для отключения системы",
 	"pageHomeBodyCenterGoNetherlands": "Нидерланды  |  tropic_rain",
