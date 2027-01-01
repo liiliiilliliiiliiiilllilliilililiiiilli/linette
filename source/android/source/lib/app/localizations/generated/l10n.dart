@@ -3175,6 +3175,11 @@ class Texts {
     );
   }
 
+  /// `—`
+  String get windowNetValueUnknown {
+    return Intl.message('—', name: 'windowNetValueUnknown', desc: '', args: []);
+  }
+
   /// `Connection status`
   String get windowNetBodyParametersBlock_1_Title {
     return Intl.message(
@@ -3196,10 +3201,60 @@ class Texts {
   }
 
   /// `Wi-Fi`
-  String get windowNetBodyParametersBlock_1_Parameter_1_Value {
+  String get windowNetConnectionTypeWifi {
     return Intl.message(
       'Wi-Fi',
-      name: 'windowNetBodyParametersBlock_1_Parameter_1_Value',
+      name: 'windowNetConnectionTypeWifi',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Mobile network`
+  String get windowNetConnectionTypeMobile {
+    return Intl.message(
+      'Mobile network',
+      name: 'windowNetConnectionTypeMobile',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Ethernet`
+  String get windowNetConnectionTypeEthernet {
+    return Intl.message(
+      'Ethernet',
+      name: 'windowNetConnectionTypeEthernet',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `VPN`
+  String get windowNetConnectionTypeVpn {
+    return Intl.message(
+      'VPN',
+      name: 'windowNetConnectionTypeVpn',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `None`
+  String get windowNetConnectionTypeNone {
+    return Intl.message(
+      'None',
+      name: 'windowNetConnectionTypeNone',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Other`
+  String get windowNetConnectionTypeOther {
+    return Intl.message(
+      'Other',
+      name: 'windowNetConnectionTypeOther',
       desc: '',
       args: [],
     );
@@ -3215,31 +3270,11 @@ class Texts {
     );
   }
 
-  /// `4G`
-  String get windowNetBodyParametersBlock_1_Parameter_2_Value {
-    return Intl.message(
-      '4G',
-      name: 'windowNetBodyParametersBlock_1_Parameter_2_Value',
-      desc: '',
-      args: [],
-    );
-  }
-
   /// `Telecom operator:`
   String get windowNetBodyParametersBlock_1_Parameter_3_Stata {
     return Intl.message(
       'Telecom operator:',
       name: 'windowNetBodyParametersBlock_1_Parameter_3_Stata',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `MegaFon`
-  String get windowNetBodyParametersBlock_1_Parameter_3_Value {
-    return Intl.message(
-      'MegaFon',
-      name: 'windowNetBodyParametersBlock_1_Parameter_3_Value',
       desc: '',
       args: [],
     );
@@ -3256,10 +3291,30 @@ class Texts {
   }
 
   /// `Available`
-  String get windowNetBodyParametersBlock_1_Parameter_4_Value {
+  String get windowNetInternetAvailable {
     return Intl.message(
       'Available',
-      name: 'windowNetBodyParametersBlock_1_Parameter_4_Value',
+      name: 'windowNetInternetAvailable',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Unavailable`
+  String get windowNetInternetUnavailable {
+    return Intl.message(
+      'Unavailable',
+      name: 'windowNetInternetUnavailable',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Allow mobile network data access`
+  String get windowNetTelephonyPermissionAction {
+    return Intl.message(
+      'Allow mobile network data access',
+      name: 'windowNetTelephonyPermissionAction',
       desc: '',
       args: [],
     );
@@ -3285,31 +3340,11 @@ class Texts {
     );
   }
 
-  /// `TP-Link_S25`
-  String get windowNetBodyParametersBlock_2_Parameter_1_Value {
-    return Intl.message(
-      'TP-Link_S25',
-      name: 'windowNetBodyParametersBlock_2_Parameter_1_Value',
-      desc: '',
-      args: [],
-    );
-  }
-
   /// `BSSID:`
   String get windowNetBodyParametersBlock_2_Parameter_2_Stata {
     return Intl.message(
       'BSSID:',
       name: 'windowNetBodyParametersBlock_2_Parameter_2_Stata',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `98:BD:80:84:D5:D2`
-  String get windowNetBodyParametersBlock_2_Parameter_2_Value {
-    return Intl.message(
-      '98:BD:80:84:D5:D2',
-      name: 'windowNetBodyParametersBlock_2_Parameter_2_Value',
       desc: '',
       args: [],
     );
@@ -3325,13 +3360,13 @@ class Texts {
     );
   }
 
-  /// `2.4 GHz`
-  String get windowNetBodyParametersBlock_2_Parameter_3_Value {
+  /// `{gigahertz} GHz`
+  String windowNetWifiBand(String gigahertz) {
     return Intl.message(
-      '2.4 GHz',
-      name: 'windowNetBodyParametersBlock_2_Parameter_3_Value',
+      '$gigahertz GHz',
+      name: 'windowNetWifiBand',
       desc: '',
-      args: [],
+      args: [gigahertz],
     );
   }
 
@@ -3340,16 +3375,6 @@ class Texts {
     return Intl.message(
       'Network channel number:',
       name: 'windowNetBodyParametersBlock_2_Parameter_4_Stata',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `11`
-  String get windowNetBodyParametersBlock_2_Parameter_4_Value {
-    return Intl.message(
-      '11',
-      name: 'windowNetBodyParametersBlock_2_Parameter_4_Value',
       desc: '',
       args: [],
     );
@@ -3365,13 +3390,13 @@ class Texts {
     );
   }
 
-  /// `-45 dBm`
-  String get windowNetBodyParametersBlock_2_Parameter_5_Value {
+  /// `{value} dBm`
+  String windowNetWifiRssi(int value) {
     return Intl.message(
-      '-45 dBm',
-      name: 'windowNetBodyParametersBlock_2_Parameter_5_Value',
+      '$value dBm',
+      name: 'windowNetWifiRssi',
       desc: '',
-      args: [],
+      args: [value],
     );
   }
 
@@ -3385,11 +3410,31 @@ class Texts {
     );
   }
 
-  /// `150 Mbps`
-  String get windowNetBodyParametersBlock_2_Parameter_6_Value {
+  /// `{value} Mbps`
+  String windowNetWifiLinkSpeed(int value) {
     return Intl.message(
-      '150 Mbps',
-      name: 'windowNetBodyParametersBlock_2_Parameter_6_Value',
+      '$value Mbps',
+      name: 'windowNetWifiLinkSpeed',
+      desc: '',
+      args: [value],
+    );
+  }
+
+  /// `Allow Wi-Fi data access`
+  String get windowNetWifiPermissionAction {
+    return Intl.message(
+      'Allow Wi-Fi data access',
+      name: 'windowNetWifiPermissionAction',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Turn on location`
+  String get windowNetWifiLocationAction {
+    return Intl.message(
+      'Turn on location',
+      name: 'windowNetWifiLocationAction',
       desc: '',
       args: [],
     );
@@ -3415,31 +3460,11 @@ class Texts {
     );
   }
 
-  /// `192.168.1.45`
-  String get windowNetBodyParametersBlock_3_Parameter_1_Value {
-    return Intl.message(
-      '192.168.1.45',
-      name: 'windowNetBodyParametersBlock_3_Parameter_1_Value',
-      desc: '',
-      args: [],
-    );
-  }
-
   /// `Local IPv6 address:`
   String get windowNetBodyParametersBlock_3_Parameter_2_Stata {
     return Intl.message(
       'Local IPv6 address:',
       name: 'windowNetBodyParametersBlock_3_Parameter_2_Stata',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `-`
-  String get windowNetBodyParametersBlock_3_Parameter_2_Value {
-    return Intl.message(
-      '-',
-      name: 'windowNetBodyParametersBlock_3_Parameter_2_Value',
       desc: '',
       args: [],
     );
@@ -3455,31 +3480,11 @@ class Texts {
     );
   }
 
-  /// `43.38.6.38`
-  String get windowNetBodyParametersBlock_3_Parameter_3_Value {
-    return Intl.message(
-      '43.38.6.38',
-      name: 'windowNetBodyParametersBlock_3_Parameter_3_Value',
-      desc: '',
-      args: [],
-    );
-  }
-
   /// `Subnet mask:`
   String get windowNetBodyParametersBlock_3_Parameter_4_Stata {
     return Intl.message(
       'Subnet mask:',
       name: 'windowNetBodyParametersBlock_3_Parameter_4_Stata',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `255.255.255.0`
-  String get windowNetBodyParametersBlock_3_Parameter_4_Value {
-    return Intl.message(
-      '255.255.255.0',
-      name: 'windowNetBodyParametersBlock_3_Parameter_4_Value',
       desc: '',
       args: [],
     );
@@ -3495,31 +3500,11 @@ class Texts {
     );
   }
 
-  /// `192.168.1.1`
-  String get windowNetBodyParametersBlock_3_Parameter_5_Value {
-    return Intl.message(
-      '192.168.1.1',
-      name: 'windowNetBodyParametersBlock_3_Parameter_5_Value',
-      desc: '',
-      args: [],
-    );
-  }
-
   /// `Communication interface:`
   String get windowNetBodyParametersBlock_3_Parameter_6_Stata {
     return Intl.message(
       'Communication interface:',
       name: 'windowNetBodyParametersBlock_3_Parameter_6_Stata',
-      desc: '',
-      args: [],
-    );
-  }
-
-  /// `wlan0`
-  String get windowNetBodyParametersBlock_3_Parameter_6_Value {
-    return Intl.message(
-      'wlan0',
-      name: 'windowNetBodyParametersBlock_3_Parameter_6_Value',
       desc: '',
       args: [],
     );
@@ -3545,16 +3530,6 @@ class Texts {
     );
   }
 
-  /// `8.8.8.8, 1.1.1.1`
-  String get windowNetBodyParametersBlock_4_Parameter_1_Value {
-    return Intl.message(
-      '8.8.8.8, 1.1.1.1',
-      name: 'windowNetBodyParametersBlock_4_Parameter_1_Value',
-      desc: '',
-      args: [],
-    );
-  }
-
   /// `Private DNS Status:`
   String get windowNetBodyParametersBlock_4_Parameter_2_Stata {
     return Intl.message(
@@ -3565,11 +3540,31 @@ class Texts {
     );
   }
 
-  /// `DoT is enabled`
-  String get windowNetBodyParametersBlock_4_Parameter_2_Value {
+  /// `Off`
+  String get windowNetPrivateDnsOff {
     return Intl.message(
-      'DoT is enabled',
-      name: 'windowNetBodyParametersBlock_4_Parameter_2_Value',
+      'Off',
+      name: 'windowNetPrivateDnsOff',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `DoT enabled (auto)`
+  String get windowNetPrivateDnsAuto {
+    return Intl.message(
+      'DoT enabled (auto)',
+      name: 'windowNetPrivateDnsAuto',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `DoT enabled (strict)`
+  String get windowNetPrivateDnsStrict {
+    return Intl.message(
+      'DoT enabled (strict)',
+      name: 'windowNetPrivateDnsStrict',
       desc: '',
       args: [],
     );
@@ -3585,11 +3580,11 @@ class Texts {
     );
   }
 
-  /// `Google DNS`
-  String get windowNetBodyParametersBlock_4_Parameter_3_Value {
+  /// `Automatic`
+  String get windowNetDnsProviderAuto {
     return Intl.message(
-      'Google DNS',
-      name: 'windowNetBodyParametersBlock_4_Parameter_3_Value',
+      'Automatic',
+      name: 'windowNetDnsProviderAuto',
       desc: '',
       args: [],
     );
@@ -3616,10 +3611,20 @@ class Texts {
   }
 
   /// `Active`
-  String get windowNetBodyParametersBlock_5_Parameter_1_Value {
+  String get windowNetVpnActive {
     return Intl.message(
       'Active',
-      name: 'windowNetBodyParametersBlock_5_Parameter_1_Value',
+      name: 'windowNetVpnActive',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Inactive`
+  String get windowNetVpnInactive {
+    return Intl.message(
+      'Inactive',
+      name: 'windowNetVpnInactive',
       desc: '',
       args: [],
     );
@@ -3635,16 +3640,6 @@ class Texts {
     );
   }
 
-  /// `tun0`
-  String get windowNetBodyParametersBlock_5_Parameter_2_Value {
-    return Intl.message(
-      'tun0',
-      name: 'windowNetBodyParametersBlock_5_Parameter_2_Value',
-      desc: '',
-      args: [],
-    );
-  }
-
   /// `System proxy:`
   String get windowNetBodyParametersBlock_5_Parameter_3_Stata {
     return Intl.message(
@@ -3655,11 +3650,11 @@ class Texts {
     );
   }
 
-  /// `-`
-  String get windowNetBodyParametersBlock_5_Parameter_3_Value {
+  /// `Not used`
+  String get windowNetProxyNone {
     return Intl.message(
-      '-',
-      name: 'windowNetBodyParametersBlock_5_Parameter_3_Value',
+      'Not used',
+      name: 'windowNetProxyNone',
       desc: '',
       args: [],
     );
@@ -3675,13 +3670,13 @@ class Texts {
     );
   }
 
-  /// `Russia, Moscow`
-  String get windowNetBodyParametersBlock_5_Parameter_4_Value {
+  /// `{city}, {country}`
+  String windowNetLocation(String city, String country) {
     return Intl.message(
-      'Russia, Moscow',
-      name: 'windowNetBodyParametersBlock_5_Parameter_4_Value',
+      '$city, $country',
+      name: 'windowNetLocation',
       desc: '',
-      args: [],
+      args: [city, country],
     );
   }
 
@@ -3696,10 +3691,50 @@ class Texts {
   }
 
   /// `VPN`
-  String get windowNetBodyParametersBlock_5_Parameter_5_Value {
+  String get windowNetIpTypeVpn {
+    return Intl.message('VPN', name: 'windowNetIpTypeVpn', desc: '', args: []);
+  }
+
+  /// `Proxy`
+  String get windowNetIpTypeProxy {
     return Intl.message(
-      'VPN',
-      name: 'windowNetBodyParametersBlock_5_Parameter_5_Value',
+      'Proxy',
+      name: 'windowNetIpTypeProxy',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Tor`
+  String get windowNetIpTypeTor {
+    return Intl.message('Tor', name: 'windowNetIpTypeTor', desc: '', args: []);
+  }
+
+  /// `Data center`
+  String get windowNetIpTypeDatacenter {
+    return Intl.message(
+      'Data center',
+      name: 'windowNetIpTypeDatacenter',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Mobile network`
+  String get windowNetIpTypeMobile {
+    return Intl.message(
+      'Mobile network',
+      name: 'windowNetIpTypeMobile',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Regular`
+  String get windowNetIpTypeRegular {
+    return Intl.message(
+      'Regular',
+      name: 'windowNetIpTypeRegular',
       desc: '',
       args: [],
     );
@@ -3725,13 +3760,13 @@ class Texts {
     );
   }
 
-  /// `10 ms`
-  String get windowNetBodyParametersBlock_6_Parameter_1_Value {
+  /// `{value} ms`
+  String windowNetPing(String value) {
     return Intl.message(
-      '10 ms',
-      name: 'windowNetBodyParametersBlock_6_Parameter_1_Value',
+      '$value ms',
+      name: 'windowNetPing',
       desc: '',
-      args: [],
+      args: [value],
     );
   }
 
@@ -3745,13 +3780,13 @@ class Texts {
     );
   }
 
-  /// `5%`
-  String get windowNetBodyParametersBlock_6_Parameter_2_Value {
+  /// `{value}%`
+  String windowNetPacketLoss(String value) {
     return Intl.message(
-      '5%',
-      name: 'windowNetBodyParametersBlock_6_Parameter_2_Value',
+      '$value%',
+      name: 'windowNetPacketLoss',
       desc: '',
-      args: [],
+      args: [value],
     );
   }
 
@@ -3765,11 +3800,21 @@ class Texts {
     );
   }
 
-  /// `1500`
-  String get windowNetBodyParametersBlock_6_Parameter_3_Value {
+  /// `Measuring...`
+  String get windowNetQualityMeasuring {
     return Intl.message(
-      '1500',
-      name: 'windowNetBodyParametersBlock_6_Parameter_3_Value',
+      'Measuring...',
+      name: 'windowNetQualityMeasuring',
+      desc: '',
+      args: [],
+    );
+  }
+
+  /// `Refresh metrics`
+  String get windowNetQualityRefreshAction {
+    return Intl.message(
+      'Refresh metrics',
+      name: 'windowNetQualityRefreshAction',
       desc: '',
       args: [],
     );

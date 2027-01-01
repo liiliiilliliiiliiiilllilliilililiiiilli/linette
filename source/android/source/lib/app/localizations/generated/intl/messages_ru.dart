@@ -63,6 +63,18 @@ class MessageLookup extends MessageLookupByLibrary {
   static String m16(num) =>
       "Из хранилища будет удалено множество подключений (${num}).";
 
+  static String m17(city, country) => "${country}, ${city}";
+
+  static String m18(value) => "${value}%";
+
+  static String m19(value) => "${value} мс";
+
+  static String m20(gigahertz) => "${gigahertz} ГГц";
+
+  static String m21(value) => "${value} Мбит/с";
+
+  static String m22(value) => "${value} dBm";
+
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
     "appTitle": MessageLookupByLibrary.simpleMessage("Linette"),
@@ -797,125 +809,138 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNetAction": MessageLookupByLibrary.simpleMessage("Ок"),
     "windowNetBodyParametersBlock_1_Parameter_1_Stata":
         MessageLookupByLibrary.simpleMessage("Активное соединение:"),
-    "windowNetBodyParametersBlock_1_Parameter_1_Value":
-        MessageLookupByLibrary.simpleMessage("Wi-Fi"),
     "windowNetBodyParametersBlock_1_Parameter_2_Stata":
         MessageLookupByLibrary.simpleMessage("Мобильная сеть:"),
-    "windowNetBodyParametersBlock_1_Parameter_2_Value":
-        MessageLookupByLibrary.simpleMessage("4G"),
     "windowNetBodyParametersBlock_1_Parameter_3_Stata":
         MessageLookupByLibrary.simpleMessage("Оператор связи:"),
-    "windowNetBodyParametersBlock_1_Parameter_3_Value":
-        MessageLookupByLibrary.simpleMessage("MegaFon"),
     "windowNetBodyParametersBlock_1_Parameter_4_Stata":
         MessageLookupByLibrary.simpleMessage("Выход в интернет:"),
-    "windowNetBodyParametersBlock_1_Parameter_4_Value":
-        MessageLookupByLibrary.simpleMessage("Есть доступ"),
     "windowNetBodyParametersBlock_1_Title":
         MessageLookupByLibrary.simpleMessage("Статус подключения"),
     "windowNetBodyParametersBlock_2_Parameter_1_Stata":
         MessageLookupByLibrary.simpleMessage("SSID:"),
-    "windowNetBodyParametersBlock_2_Parameter_1_Value":
-        MessageLookupByLibrary.simpleMessage("TP-Link_S25"),
     "windowNetBodyParametersBlock_2_Parameter_2_Stata":
         MessageLookupByLibrary.simpleMessage("BSSID:"),
-    "windowNetBodyParametersBlock_2_Parameter_2_Value":
-        MessageLookupByLibrary.simpleMessage("98:BD:80:84:D5:D2"),
     "windowNetBodyParametersBlock_2_Parameter_3_Stata":
         MessageLookupByLibrary.simpleMessage("Диапазон частот:"),
-    "windowNetBodyParametersBlock_2_Parameter_3_Value":
-        MessageLookupByLibrary.simpleMessage("2.4 ГГц"),
     "windowNetBodyParametersBlock_2_Parameter_4_Stata":
         MessageLookupByLibrary.simpleMessage("Номер сетевого канала:"),
-    "windowNetBodyParametersBlock_2_Parameter_4_Value":
-        MessageLookupByLibrary.simpleMessage("11"),
     "windowNetBodyParametersBlock_2_Parameter_5_Stata":
         MessageLookupByLibrary.simpleMessage("RSSI:"),
-    "windowNetBodyParametersBlock_2_Parameter_5_Value":
-        MessageLookupByLibrary.simpleMessage("-45 dBm"),
     "windowNetBodyParametersBlock_2_Parameter_6_Stata":
         MessageLookupByLibrary.simpleMessage("Скорость соединения:"),
-    "windowNetBodyParametersBlock_2_Parameter_6_Value":
-        MessageLookupByLibrary.simpleMessage("150 Мбит/с"),
     "windowNetBodyParametersBlock_2_Title":
         MessageLookupByLibrary.simpleMessage("Параметры Wi-Fi сети"),
     "windowNetBodyParametersBlock_3_Parameter_1_Stata":
         MessageLookupByLibrary.simpleMessage("Локальный IPv4-адрес:"),
-    "windowNetBodyParametersBlock_3_Parameter_1_Value":
-        MessageLookupByLibrary.simpleMessage("192.168.1.45"),
     "windowNetBodyParametersBlock_3_Parameter_2_Stata":
         MessageLookupByLibrary.simpleMessage("Локальный IPv6-адрес:"),
-    "windowNetBodyParametersBlock_3_Parameter_2_Value":
-        MessageLookupByLibrary.simpleMessage("-"),
     "windowNetBodyParametersBlock_3_Parameter_3_Stata":
         MessageLookupByLibrary.simpleMessage("Внешний IP-адрес:"),
-    "windowNetBodyParametersBlock_3_Parameter_3_Value":
-        MessageLookupByLibrary.simpleMessage("43.38.6.38"),
     "windowNetBodyParametersBlock_3_Parameter_4_Stata":
         MessageLookupByLibrary.simpleMessage("Маска подсети:"),
-    "windowNetBodyParametersBlock_3_Parameter_4_Value":
-        MessageLookupByLibrary.simpleMessage("255.255.255.0"),
     "windowNetBodyParametersBlock_3_Parameter_5_Stata":
         MessageLookupByLibrary.simpleMessage("Основной шлюз:"),
-    "windowNetBodyParametersBlock_3_Parameter_5_Value":
-        MessageLookupByLibrary.simpleMessage("192.168.1.1"),
     "windowNetBodyParametersBlock_3_Parameter_6_Stata":
         MessageLookupByLibrary.simpleMessage("Интерфейс связи:"),
-    "windowNetBodyParametersBlock_3_Parameter_6_Value":
-        MessageLookupByLibrary.simpleMessage("wlan0"),
     "windowNetBodyParametersBlock_3_Title":
         MessageLookupByLibrary.simpleMessage("IP-адресация и маршрутизация"),
     "windowNetBodyParametersBlock_4_Parameter_1_Stata":
         MessageLookupByLibrary.simpleMessage("DNS-серверы:"),
-    "windowNetBodyParametersBlock_4_Parameter_1_Value":
-        MessageLookupByLibrary.simpleMessage("8.8.8.8, 1.1.1.1"),
     "windowNetBodyParametersBlock_4_Parameter_2_Stata":
         MessageLookupByLibrary.simpleMessage("Статус Private DNS:"),
-    "windowNetBodyParametersBlock_4_Parameter_2_Value":
-        MessageLookupByLibrary.simpleMessage("Включен DoT"),
     "windowNetBodyParametersBlock_4_Parameter_3_Stata":
         MessageLookupByLibrary.simpleMessage("Поставщик DNS:"),
-    "windowNetBodyParametersBlock_4_Parameter_3_Value":
-        MessageLookupByLibrary.simpleMessage("Google DNS"),
     "windowNetBodyParametersBlock_4_Title":
         MessageLookupByLibrary.simpleMessage("Система доменных имен"),
     "windowNetBodyParametersBlock_5_Parameter_1_Stata":
         MessageLookupByLibrary.simpleMessage("Статус VPN-соединения:"),
-    "windowNetBodyParametersBlock_5_Parameter_1_Value":
-        MessageLookupByLibrary.simpleMessage("Активно"),
     "windowNetBodyParametersBlock_5_Parameter_2_Stata":
         MessageLookupByLibrary.simpleMessage("Имя VPN-интерфейса:"),
-    "windowNetBodyParametersBlock_5_Parameter_2_Value":
-        MessageLookupByLibrary.simpleMessage("tun0"),
     "windowNetBodyParametersBlock_5_Parameter_3_Stata":
         MessageLookupByLibrary.simpleMessage("Системный прокси:"),
-    "windowNetBodyParametersBlock_5_Parameter_3_Value":
-        MessageLookupByLibrary.simpleMessage("-"),
     "windowNetBodyParametersBlock_5_Parameter_4_Stata":
         MessageLookupByLibrary.simpleMessage("Локация:"),
-    "windowNetBodyParametersBlock_5_Parameter_4_Value":
-        MessageLookupByLibrary.simpleMessage("Россия, Москва"),
     "windowNetBodyParametersBlock_5_Parameter_5_Stata":
         MessageLookupByLibrary.simpleMessage("Тип IP-адреса:"),
-    "windowNetBodyParametersBlock_5_Parameter_5_Value":
-        MessageLookupByLibrary.simpleMessage("VPN"),
     "windowNetBodyParametersBlock_5_Title":
         MessageLookupByLibrary.simpleMessage("Контроль обхода и ограничений"),
     "windowNetBodyParametersBlock_6_Parameter_1_Stata":
         MessageLookupByLibrary.simpleMessage("Пинг:"),
-    "windowNetBodyParametersBlock_6_Parameter_1_Value":
-        MessageLookupByLibrary.simpleMessage("10 мс"),
     "windowNetBodyParametersBlock_6_Parameter_2_Stata":
         MessageLookupByLibrary.simpleMessage("Потеря пакетов:"),
-    "windowNetBodyParametersBlock_6_Parameter_2_Value":
-        MessageLookupByLibrary.simpleMessage("5%"),
     "windowNetBodyParametersBlock_6_Parameter_3_Stata":
         MessageLookupByLibrary.simpleMessage("MTU:"),
-    "windowNetBodyParametersBlock_6_Parameter_3_Value":
-        MessageLookupByLibrary.simpleMessage("1500"),
     "windowNetBodyParametersBlock_6_Title":
         MessageLookupByLibrary.simpleMessage("Метрики качества сети"),
+    "windowNetConnectionTypeEthernet": MessageLookupByLibrary.simpleMessage(
+      "Ethernet",
+    ),
+    "windowNetConnectionTypeMobile": MessageLookupByLibrary.simpleMessage(
+      "Мобильная сеть",
+    ),
+    "windowNetConnectionTypeNone": MessageLookupByLibrary.simpleMessage("Нет"),
+    "windowNetConnectionTypeOther": MessageLookupByLibrary.simpleMessage(
+      "Другое",
+    ),
+    "windowNetConnectionTypeVpn": MessageLookupByLibrary.simpleMessage("VPN"),
+    "windowNetConnectionTypeWifi": MessageLookupByLibrary.simpleMessage(
+      "Wi-Fi",
+    ),
+    "windowNetDnsProviderAuto": MessageLookupByLibrary.simpleMessage(
+      "Автоматически",
+    ),
+    "windowNetInternetAvailable": MessageLookupByLibrary.simpleMessage(
+      "Есть доступ",
+    ),
+    "windowNetInternetUnavailable": MessageLookupByLibrary.simpleMessage(
+      "Нет доступа",
+    ),
+    "windowNetIpTypeDatacenter": MessageLookupByLibrary.simpleMessage(
+      "Дата-центр",
+    ),
+    "windowNetIpTypeMobile": MessageLookupByLibrary.simpleMessage(
+      "Мобильная сеть",
+    ),
+    "windowNetIpTypeProxy": MessageLookupByLibrary.simpleMessage("Прокси"),
+    "windowNetIpTypeRegular": MessageLookupByLibrary.simpleMessage("Обычный"),
+    "windowNetIpTypeTor": MessageLookupByLibrary.simpleMessage("Tor"),
+    "windowNetIpTypeVpn": MessageLookupByLibrary.simpleMessage("VPN"),
+    "windowNetLocation": m17,
+    "windowNetPacketLoss": m18,
+    "windowNetPing": m19,
+    "windowNetPrivateDnsAuto": MessageLookupByLibrary.simpleMessage(
+      "Включен DoT (авто)",
+    ),
+    "windowNetPrivateDnsOff": MessageLookupByLibrary.simpleMessage("Отключен"),
+    "windowNetPrivateDnsStrict": MessageLookupByLibrary.simpleMessage(
+      "Включен DoT (строгий)",
+    ),
+    "windowNetProxyNone": MessageLookupByLibrary.simpleMessage(
+      "Не используется",
+    ),
+    "windowNetQualityMeasuring": MessageLookupByLibrary.simpleMessage(
+      "Измерение...",
+    ),
+    "windowNetQualityRefreshAction": MessageLookupByLibrary.simpleMessage(
+      "Обновить метрики",
+    ),
+    "windowNetTelephonyPermissionAction": MessageLookupByLibrary.simpleMessage(
+      "Разрешить доступ к данным мобильной сети",
+    ),
     "windowNetTitle": MessageLookupByLibrary.simpleMessage("Параметры сети"),
+    "windowNetValueUnknown": MessageLookupByLibrary.simpleMessage("—"),
+    "windowNetVpnActive": MessageLookupByLibrary.simpleMessage("Активно"),
+    "windowNetVpnInactive": MessageLookupByLibrary.simpleMessage("Неактивно"),
+    "windowNetWifiBand": m20,
+    "windowNetWifiLinkSpeed": m21,
+    "windowNetWifiLocationAction": MessageLookupByLibrary.simpleMessage(
+      "Включить геолокацию",
+    ),
+    "windowNetWifiPermissionAction": MessageLookupByLibrary.simpleMessage(
+      "Разрешить доступ к данным Wi-Fi",
+    ),
+    "windowNetWifiRssi": m22,
     "windowNoConnectionAction": MessageLookupByLibrary.simpleMessage("Ок"),
     "windowNoConnectionBody": MessageLookupByLibrary.simpleMessage(
       "Подключитесь к интернету через мобильную сеть, Wi-Fi или Ethernet.",

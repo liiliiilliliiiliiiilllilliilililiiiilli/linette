@@ -465,66 +465,117 @@
 	"windowArsenalAction": "完成",
 
 	"windowNetTitle": "网络参数",
+	"windowNetValueUnknown": "—",
 	"windowNetBodyParametersBlock_1_Title": "连接状态",
 	"windowNetBodyParametersBlock_1_Parameter_1_Stata": "活动连接：",
-	"windowNetBodyParametersBlock_1_Parameter_1_Value": "Wi-Fi",
+	"windowNetConnectionTypeWifi": "Wi-Fi",
+	"windowNetConnectionTypeMobile": "移动网络",
+	"windowNetConnectionTypeEthernet": "以太网",
+	"windowNetConnectionTypeVpn": "VPN",
+	"windowNetConnectionTypeNone": "无",
+	"windowNetConnectionTypeOther": "其他",
 	"windowNetBodyParametersBlock_1_Parameter_2_Stata": "移动网络：",
-	"windowNetBodyParametersBlock_1_Parameter_2_Value": "4G",
 	"windowNetBodyParametersBlock_1_Parameter_3_Stata": "电信运营商：",
-	"windowNetBodyParametersBlock_1_Parameter_3_Value": "MegaFon",
 	"windowNetBodyParametersBlock_1_Parameter_4_Stata": "互联网接入：",
-	"windowNetBodyParametersBlock_1_Parameter_4_Value": "可访问",
+	"windowNetInternetAvailable": "可访问",
+	"windowNetInternetUnavailable": "不可访问",
+	"windowNetTelephonyPermissionAction": "允许访问移动网络数据",
 	"windowNetBodyParametersBlock_2_Title": "Wi-Fi 网络设置",
 	"windowNetBodyParametersBlock_2_Parameter_1_Stata": "SSID：",
-	"windowNetBodyParametersBlock_2_Parameter_1_Value": "TP-Link_S25",
 	"windowNetBodyParametersBlock_2_Parameter_2_Stata": "BSSID：",
-	"windowNetBodyParametersBlock_2_Parameter_2_Value": "98:BD:80:84:D5:D2",
 	"windowNetBodyParametersBlock_2_Parameter_3_Stata": "频率范围：",
-	"windowNetBodyParametersBlock_2_Parameter_3_Value": "2.4 GHz",
+	"windowNetWifiBand": "{gigahertz} GHz",
+	"@windowNetWifiBand": {
+		"placeholders": {
+			"gigahertz": {
+				"type": "String"
+			}
+		}
+	},
 	"windowNetBodyParametersBlock_2_Parameter_4_Stata": "信道编号：",
-	"windowNetBodyParametersBlock_2_Parameter_4_Value": "11",
 	"windowNetBodyParametersBlock_2_Parameter_5_Stata": "RSSI：",
-	"windowNetBodyParametersBlock_2_Parameter_5_Value": "-45 dBm",
+	"windowNetWifiRssi": "{value} dBm",
+	"@windowNetWifiRssi": {
+		"placeholders": {
+			"value": {
+				"type": "int"
+			}
+		}
+	},
 	"windowNetBodyParametersBlock_2_Parameter_6_Stata": "连接速度：",
-	"windowNetBodyParametersBlock_2_Parameter_6_Value": "150 Mbps",
+	"windowNetWifiLinkSpeed": "{value} Mbps",
+	"@windowNetWifiLinkSpeed": {
+		"placeholders": {
+			"value": {
+				"type": "int"
+			}
+		}
+	},
+	"windowNetWifiPermissionAction": "允许访问 Wi-Fi 数据",
+	"windowNetWifiLocationAction": "开启定位服务",
 	"windowNetBodyParametersBlock_3_Title": "IP地址和路由",
 	"windowNetBodyParametersBlock_3_Parameter_1_Stata": "本地 IPv4 地址：",
-	"windowNetBodyParametersBlock_3_Parameter_1_Value": "192.168.1.45",
 	"windowNetBodyParametersBlock_3_Parameter_2_Stata": "本地 IPv6 地址：",
-	"windowNetBodyParametersBlock_3_Parameter_2_Value": "-",
 	"windowNetBodyParametersBlock_3_Parameter_3_Stata": "外部IP地址：",
-	"windowNetBodyParametersBlock_3_Parameter_3_Value": "43.38.6.38",
 	"windowNetBodyParametersBlock_3_Parameter_4_Stata": "子网掩码：",
-	"windowNetBodyParametersBlock_3_Parameter_4_Value": "255.255.255.0",
 	"windowNetBodyParametersBlock_3_Parameter_5_Stata": "默认网关：",
-	"windowNetBodyParametersBlock_3_Parameter_5_Value": "192.168.1.1",
 	"windowNetBodyParametersBlock_3_Parameter_6_Stata": "通信接口：",
-	"windowNetBodyParametersBlock_3_Parameter_6_Value": "wlan0",
 	"windowNetBodyParametersBlock_4_Title": "域名系统",
 	"windowNetBodyParametersBlock_4_Parameter_1_Stata": "DNS服务器：",
-	"windowNetBodyParametersBlock_4_Parameter_1_Value": "8.8.8.8, 1.1.1.1",
 	"windowNetBodyParametersBlock_4_Parameter_2_Stata": "私有DNS状态：",
-	"windowNetBodyParametersBlock_4_Parameter_2_Value": "DoT 已启用",
+	"windowNetPrivateDnsOff": "已关闭",
+	"windowNetPrivateDnsAuto": "已启用 DoT（自动）",
+	"windowNetPrivateDnsStrict": "已启用 DoT（严格）",
 	"windowNetBodyParametersBlock_4_Parameter_3_Stata": "DNS提供商：",
-	"windowNetBodyParametersBlock_4_Parameter_3_Value": "Google DNS",
+	"windowNetDnsProviderAuto": "自动",
 	"windowNetBodyParametersBlock_5_Title": "绕过与限制控制",
 	"windowNetBodyParametersBlock_5_Parameter_1_Stata": "VPN连接状态：",
-	"windowNetBodyParametersBlock_5_Parameter_1_Value": "已启用",
+	"windowNetVpnActive": "已启用",
+	"windowNetVpnInactive": "未启用",
 	"windowNetBodyParametersBlock_5_Parameter_2_Stata": "VPN接口名称：",
-	"windowNetBodyParametersBlock_5_Parameter_2_Value": "tun0",
 	"windowNetBodyParametersBlock_5_Parameter_3_Stata": "系统代理：",
-	"windowNetBodyParametersBlock_5_Parameter_3_Value": "-",
+	"windowNetProxyNone": "未使用",
 	"windowNetBodyParametersBlock_5_Parameter_4_Stata": "地点：",
-	"windowNetBodyParametersBlock_5_Parameter_4_Value": "俄罗斯，莫斯科",
+	"windowNetLocation": "{country}，{city}",
+	"@windowNetLocation": {
+		"placeholders": {
+			"city": {
+				"type": "String"
+			},
+			"country": {
+				"type": "String"
+			}
+		}
+	},
 	"windowNetBodyParametersBlock_5_Parameter_5_Stata": "IP地址类型：",
-	"windowNetBodyParametersBlock_5_Parameter_5_Value": "VPN",
+	"windowNetIpTypeVpn": "VPN",
+	"windowNetIpTypeProxy": "代理",
+	"windowNetIpTypeTor": "Tor",
+	"windowNetIpTypeDatacenter": "数据中心",
+	"windowNetIpTypeMobile": "移动网络",
+	"windowNetIpTypeRegular": "普通",
 	"windowNetBodyParametersBlock_6_Title": "网络质量指标",
 	"windowNetBodyParametersBlock_6_Parameter_1_Stata": "Ping：",
-	"windowNetBodyParametersBlock_6_Parameter_1_Value": "10毫秒",
+	"windowNetPing": "{value}毫秒",
+	"@windowNetPing": {
+		"placeholders": {
+			"value": {
+				"type": "String"
+			}
+		}
+	},
 	"windowNetBodyParametersBlock_6_Parameter_2_Stata": "丢包：",
-	"windowNetBodyParametersBlock_6_Parameter_2_Value": "5%",
+	"windowNetPacketLoss": "{value}%",
+	"@windowNetPacketLoss": {
+		"placeholders": {
+			"value": {
+				"type": "String"
+			}
+		}
+	},
 	"windowNetBodyParametersBlock_6_Parameter_3_Stata": "MTU：",
-	"windowNetBodyParametersBlock_6_Parameter_3_Value": "1500",
+	"windowNetQualityMeasuring": "测量中...",
+	"windowNetQualityRefreshAction": "刷新指标",
 	"windowNetAction": "确定",
 
 	"windowAccountNotEnteredTitle": "账户",

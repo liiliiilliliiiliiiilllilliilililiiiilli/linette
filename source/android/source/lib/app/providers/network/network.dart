@@ -27,3 +27,21 @@ final StreamProvider <bool> networkProvider = StreamProvider ((ref) async* {
   }
 
 });
+
+
+
+final StreamProvider <List <ConnectivityResult>> connectivityProvider = StreamProvider ((ref) async* {
+
+  final Connectivity connectivity = Connectivity ();
+
+
+  yield await connectivity.checkConnectivity ();
+
+
+  await for (final List <ConnectivityResult> results in connectivity.onConnectivityChanged) {
+
+    yield results;
+
+  }
+
+});

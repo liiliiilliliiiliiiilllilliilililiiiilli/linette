@@ -62,6 +62,18 @@ class MessageLookup extends MessageLookupByLibrary {
   static String m16(num) =>
       "Multiple connections (${num}) will be deleted from storage.";
 
+  static String m17(city, country) => "${city}, ${country}";
+
+  static String m18(value) => "${value}%";
+
+  static String m19(value) => "${value} ms";
+
+  static String m20(gigahertz) => "${gigahertz} GHz";
+
+  static String m21(value) => "${value} Mbps";
+
+  static String m22(value) => "${value} dBm";
+
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
     "appTitle": MessageLookupByLibrary.simpleMessage("Linette"),
@@ -780,127 +792,138 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNetAction": MessageLookupByLibrary.simpleMessage("Ok"),
     "windowNetBodyParametersBlock_1_Parameter_1_Stata":
         MessageLookupByLibrary.simpleMessage("Active connection:"),
-    "windowNetBodyParametersBlock_1_Parameter_1_Value":
-        MessageLookupByLibrary.simpleMessage("Wi-Fi"),
     "windowNetBodyParametersBlock_1_Parameter_2_Stata":
         MessageLookupByLibrary.simpleMessage("Mobile network:"),
-    "windowNetBodyParametersBlock_1_Parameter_2_Value":
-        MessageLookupByLibrary.simpleMessage("4G"),
     "windowNetBodyParametersBlock_1_Parameter_3_Stata":
         MessageLookupByLibrary.simpleMessage("Telecom operator:"),
-    "windowNetBodyParametersBlock_1_Parameter_3_Value":
-        MessageLookupByLibrary.simpleMessage("MegaFon"),
     "windowNetBodyParametersBlock_1_Parameter_4_Stata":
         MessageLookupByLibrary.simpleMessage("Internet access:"),
-    "windowNetBodyParametersBlock_1_Parameter_4_Value":
-        MessageLookupByLibrary.simpleMessage("Available"),
     "windowNetBodyParametersBlock_1_Title":
         MessageLookupByLibrary.simpleMessage("Connection status"),
     "windowNetBodyParametersBlock_2_Parameter_1_Stata":
         MessageLookupByLibrary.simpleMessage("SSID:"),
-    "windowNetBodyParametersBlock_2_Parameter_1_Value":
-        MessageLookupByLibrary.simpleMessage("TP-Link_S25"),
     "windowNetBodyParametersBlock_2_Parameter_2_Stata":
         MessageLookupByLibrary.simpleMessage("BSSID:"),
-    "windowNetBodyParametersBlock_2_Parameter_2_Value":
-        MessageLookupByLibrary.simpleMessage("98:BD:80:84:D5:D2"),
     "windowNetBodyParametersBlock_2_Parameter_3_Stata":
         MessageLookupByLibrary.simpleMessage("Frequency range:"),
-    "windowNetBodyParametersBlock_2_Parameter_3_Value":
-        MessageLookupByLibrary.simpleMessage("2.4 GHz"),
     "windowNetBodyParametersBlock_2_Parameter_4_Stata":
         MessageLookupByLibrary.simpleMessage("Network channel number:"),
-    "windowNetBodyParametersBlock_2_Parameter_4_Value":
-        MessageLookupByLibrary.simpleMessage("11"),
     "windowNetBodyParametersBlock_2_Parameter_5_Stata":
         MessageLookupByLibrary.simpleMessage("RSSI:"),
-    "windowNetBodyParametersBlock_2_Parameter_5_Value":
-        MessageLookupByLibrary.simpleMessage("-45 dBm"),
     "windowNetBodyParametersBlock_2_Parameter_6_Stata":
         MessageLookupByLibrary.simpleMessage("Connection speed:"),
-    "windowNetBodyParametersBlock_2_Parameter_6_Value":
-        MessageLookupByLibrary.simpleMessage("150 Mbps"),
     "windowNetBodyParametersBlock_2_Title":
         MessageLookupByLibrary.simpleMessage("Wi-Fi network settings"),
     "windowNetBodyParametersBlock_3_Parameter_1_Stata":
         MessageLookupByLibrary.simpleMessage("Local IPv4 address:"),
-    "windowNetBodyParametersBlock_3_Parameter_1_Value":
-        MessageLookupByLibrary.simpleMessage("192.168.1.45"),
     "windowNetBodyParametersBlock_3_Parameter_2_Stata":
         MessageLookupByLibrary.simpleMessage("Local IPv6 address:"),
-    "windowNetBodyParametersBlock_3_Parameter_2_Value":
-        MessageLookupByLibrary.simpleMessage("-"),
     "windowNetBodyParametersBlock_3_Parameter_3_Stata":
         MessageLookupByLibrary.simpleMessage("External IP address:"),
-    "windowNetBodyParametersBlock_3_Parameter_3_Value":
-        MessageLookupByLibrary.simpleMessage("43.38.6.38"),
     "windowNetBodyParametersBlock_3_Parameter_4_Stata":
         MessageLookupByLibrary.simpleMessage("Subnet mask:"),
-    "windowNetBodyParametersBlock_3_Parameter_4_Value":
-        MessageLookupByLibrary.simpleMessage("255.255.255.0"),
     "windowNetBodyParametersBlock_3_Parameter_5_Stata":
         MessageLookupByLibrary.simpleMessage("Default gateway:"),
-    "windowNetBodyParametersBlock_3_Parameter_5_Value":
-        MessageLookupByLibrary.simpleMessage("192.168.1.1"),
     "windowNetBodyParametersBlock_3_Parameter_6_Stata":
         MessageLookupByLibrary.simpleMessage("Communication interface:"),
-    "windowNetBodyParametersBlock_3_Parameter_6_Value":
-        MessageLookupByLibrary.simpleMessage("wlan0"),
     "windowNetBodyParametersBlock_3_Title":
         MessageLookupByLibrary.simpleMessage("IP addressing and routing"),
     "windowNetBodyParametersBlock_4_Parameter_1_Stata":
         MessageLookupByLibrary.simpleMessage("DNS servers:"),
-    "windowNetBodyParametersBlock_4_Parameter_1_Value":
-        MessageLookupByLibrary.simpleMessage("8.8.8.8, 1.1.1.1"),
     "windowNetBodyParametersBlock_4_Parameter_2_Stata":
         MessageLookupByLibrary.simpleMessage("Private DNS Status:"),
-    "windowNetBodyParametersBlock_4_Parameter_2_Value":
-        MessageLookupByLibrary.simpleMessage("DoT is enabled"),
     "windowNetBodyParametersBlock_4_Parameter_3_Stata":
         MessageLookupByLibrary.simpleMessage("DNS Provider:"),
-    "windowNetBodyParametersBlock_4_Parameter_3_Value":
-        MessageLookupByLibrary.simpleMessage("Google DNS"),
     "windowNetBodyParametersBlock_4_Title":
         MessageLookupByLibrary.simpleMessage("Domain Name System"),
     "windowNetBodyParametersBlock_5_Parameter_1_Stata":
         MessageLookupByLibrary.simpleMessage("VPN connection status:"),
-    "windowNetBodyParametersBlock_5_Parameter_1_Value":
-        MessageLookupByLibrary.simpleMessage("Active"),
     "windowNetBodyParametersBlock_5_Parameter_2_Stata":
         MessageLookupByLibrary.simpleMessage("VPN interface name:"),
-    "windowNetBodyParametersBlock_5_Parameter_2_Value":
-        MessageLookupByLibrary.simpleMessage("tun0"),
     "windowNetBodyParametersBlock_5_Parameter_3_Stata":
         MessageLookupByLibrary.simpleMessage("System proxy:"),
-    "windowNetBodyParametersBlock_5_Parameter_3_Value":
-        MessageLookupByLibrary.simpleMessage("-"),
     "windowNetBodyParametersBlock_5_Parameter_4_Stata":
         MessageLookupByLibrary.simpleMessage("Location:"),
-    "windowNetBodyParametersBlock_5_Parameter_4_Value":
-        MessageLookupByLibrary.simpleMessage("Russia, Moscow"),
     "windowNetBodyParametersBlock_5_Parameter_5_Stata":
         MessageLookupByLibrary.simpleMessage("IP address type:"),
-    "windowNetBodyParametersBlock_5_Parameter_5_Value":
-        MessageLookupByLibrary.simpleMessage("VPN"),
     "windowNetBodyParametersBlock_5_Title":
         MessageLookupByLibrary.simpleMessage("Bypass and Restriction Control"),
     "windowNetBodyParametersBlock_6_Parameter_1_Stata":
         MessageLookupByLibrary.simpleMessage("Ping:"),
-    "windowNetBodyParametersBlock_6_Parameter_1_Value":
-        MessageLookupByLibrary.simpleMessage("10 ms"),
     "windowNetBodyParametersBlock_6_Parameter_2_Stata":
         MessageLookupByLibrary.simpleMessage("Packet loss:"),
-    "windowNetBodyParametersBlock_6_Parameter_2_Value":
-        MessageLookupByLibrary.simpleMessage("5%"),
     "windowNetBodyParametersBlock_6_Parameter_3_Stata":
         MessageLookupByLibrary.simpleMessage("MTU:"),
-    "windowNetBodyParametersBlock_6_Parameter_3_Value":
-        MessageLookupByLibrary.simpleMessage("1500"),
     "windowNetBodyParametersBlock_6_Title":
         MessageLookupByLibrary.simpleMessage("Network quality metrics"),
+    "windowNetConnectionTypeEthernet": MessageLookupByLibrary.simpleMessage(
+      "Ethernet",
+    ),
+    "windowNetConnectionTypeMobile": MessageLookupByLibrary.simpleMessage(
+      "Mobile network",
+    ),
+    "windowNetConnectionTypeNone": MessageLookupByLibrary.simpleMessage("None"),
+    "windowNetConnectionTypeOther": MessageLookupByLibrary.simpleMessage(
+      "Other",
+    ),
+    "windowNetConnectionTypeVpn": MessageLookupByLibrary.simpleMessage("VPN"),
+    "windowNetConnectionTypeWifi": MessageLookupByLibrary.simpleMessage(
+      "Wi-Fi",
+    ),
+    "windowNetDnsProviderAuto": MessageLookupByLibrary.simpleMessage(
+      "Automatic",
+    ),
+    "windowNetInternetAvailable": MessageLookupByLibrary.simpleMessage(
+      "Available",
+    ),
+    "windowNetInternetUnavailable": MessageLookupByLibrary.simpleMessage(
+      "Unavailable",
+    ),
+    "windowNetIpTypeDatacenter": MessageLookupByLibrary.simpleMessage(
+      "Data center",
+    ),
+    "windowNetIpTypeMobile": MessageLookupByLibrary.simpleMessage(
+      "Mobile network",
+    ),
+    "windowNetIpTypeProxy": MessageLookupByLibrary.simpleMessage("Proxy"),
+    "windowNetIpTypeRegular": MessageLookupByLibrary.simpleMessage("Regular"),
+    "windowNetIpTypeTor": MessageLookupByLibrary.simpleMessage("Tor"),
+    "windowNetIpTypeVpn": MessageLookupByLibrary.simpleMessage("VPN"),
+    "windowNetLocation": m17,
+    "windowNetPacketLoss": m18,
+    "windowNetPing": m19,
+    "windowNetPrivateDnsAuto": MessageLookupByLibrary.simpleMessage(
+      "DoT enabled (auto)",
+    ),
+    "windowNetPrivateDnsOff": MessageLookupByLibrary.simpleMessage("Off"),
+    "windowNetPrivateDnsStrict": MessageLookupByLibrary.simpleMessage(
+      "DoT enabled (strict)",
+    ),
+    "windowNetProxyNone": MessageLookupByLibrary.simpleMessage("Not used"),
+    "windowNetQualityMeasuring": MessageLookupByLibrary.simpleMessage(
+      "Measuring...",
+    ),
+    "windowNetQualityRefreshAction": MessageLookupByLibrary.simpleMessage(
+      "Refresh metrics",
+    ),
+    "windowNetTelephonyPermissionAction": MessageLookupByLibrary.simpleMessage(
+      "Allow mobile network data access",
+    ),
     "windowNetTitle": MessageLookupByLibrary.simpleMessage(
       "Network parameters",
     ),
+    "windowNetValueUnknown": MessageLookupByLibrary.simpleMessage("—"),
+    "windowNetVpnActive": MessageLookupByLibrary.simpleMessage("Active"),
+    "windowNetVpnInactive": MessageLookupByLibrary.simpleMessage("Inactive"),
+    "windowNetWifiBand": m20,
+    "windowNetWifiLinkSpeed": m21,
+    "windowNetWifiLocationAction": MessageLookupByLibrary.simpleMessage(
+      "Turn on location",
+    ),
+    "windowNetWifiPermissionAction": MessageLookupByLibrary.simpleMessage(
+      "Allow Wi-Fi data access",
+    ),
+    "windowNetWifiRssi": m22,
     "windowNoConnectionAction": MessageLookupByLibrary.simpleMessage("Ok"),
     "windowNoConnectionBody": MessageLookupByLibrary.simpleMessage(
       "Connect to the internet via mobile data, Wi-Fi, or Ethernet.",

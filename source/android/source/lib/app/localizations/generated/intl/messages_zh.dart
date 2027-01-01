@@ -56,6 +56,18 @@ class MessageLookup extends MessageLookupByLibrary {
 
   static String m16(num) => "将从存储中删除多个连接（${num}）。";
 
+  static String m17(city, country) => "${country}，${city}";
+
+  static String m18(value) => "${value}%";
+
+  static String m19(value) => "${value}毫秒";
+
+  static String m20(gigahertz) => "${gigahertz} GHz";
+
+  static String m21(value) => "${value} Mbps";
+
+  static String m22(value) => "${value} dBm";
+
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
     "appTitle": MessageLookupByLibrary.simpleMessage("Linette"),
@@ -700,125 +712,124 @@ class MessageLookup extends MessageLookupByLibrary {
     "windowNetAction": MessageLookupByLibrary.simpleMessage("确定"),
     "windowNetBodyParametersBlock_1_Parameter_1_Stata":
         MessageLookupByLibrary.simpleMessage("活动连接："),
-    "windowNetBodyParametersBlock_1_Parameter_1_Value":
-        MessageLookupByLibrary.simpleMessage("Wi-Fi"),
     "windowNetBodyParametersBlock_1_Parameter_2_Stata":
         MessageLookupByLibrary.simpleMessage("移动网络："),
-    "windowNetBodyParametersBlock_1_Parameter_2_Value":
-        MessageLookupByLibrary.simpleMessage("4G"),
     "windowNetBodyParametersBlock_1_Parameter_3_Stata":
         MessageLookupByLibrary.simpleMessage("电信运营商："),
-    "windowNetBodyParametersBlock_1_Parameter_3_Value":
-        MessageLookupByLibrary.simpleMessage("MegaFon"),
     "windowNetBodyParametersBlock_1_Parameter_4_Stata":
         MessageLookupByLibrary.simpleMessage("互联网接入："),
-    "windowNetBodyParametersBlock_1_Parameter_4_Value":
-        MessageLookupByLibrary.simpleMessage("可访问"),
     "windowNetBodyParametersBlock_1_Title":
         MessageLookupByLibrary.simpleMessage("连接状态"),
     "windowNetBodyParametersBlock_2_Parameter_1_Stata":
         MessageLookupByLibrary.simpleMessage("SSID："),
-    "windowNetBodyParametersBlock_2_Parameter_1_Value":
-        MessageLookupByLibrary.simpleMessage("TP-Link_S25"),
     "windowNetBodyParametersBlock_2_Parameter_2_Stata":
         MessageLookupByLibrary.simpleMessage("BSSID："),
-    "windowNetBodyParametersBlock_2_Parameter_2_Value":
-        MessageLookupByLibrary.simpleMessage("98:BD:80:84:D5:D2"),
     "windowNetBodyParametersBlock_2_Parameter_3_Stata":
         MessageLookupByLibrary.simpleMessage("频率范围："),
-    "windowNetBodyParametersBlock_2_Parameter_3_Value":
-        MessageLookupByLibrary.simpleMessage("2.4 GHz"),
     "windowNetBodyParametersBlock_2_Parameter_4_Stata":
         MessageLookupByLibrary.simpleMessage("信道编号："),
-    "windowNetBodyParametersBlock_2_Parameter_4_Value":
-        MessageLookupByLibrary.simpleMessage("11"),
     "windowNetBodyParametersBlock_2_Parameter_5_Stata":
         MessageLookupByLibrary.simpleMessage("RSSI："),
-    "windowNetBodyParametersBlock_2_Parameter_5_Value":
-        MessageLookupByLibrary.simpleMessage("-45 dBm"),
     "windowNetBodyParametersBlock_2_Parameter_6_Stata":
         MessageLookupByLibrary.simpleMessage("连接速度："),
-    "windowNetBodyParametersBlock_2_Parameter_6_Value":
-        MessageLookupByLibrary.simpleMessage("150 Mbps"),
     "windowNetBodyParametersBlock_2_Title":
         MessageLookupByLibrary.simpleMessage("Wi-Fi 网络设置"),
     "windowNetBodyParametersBlock_3_Parameter_1_Stata":
         MessageLookupByLibrary.simpleMessage("本地 IPv4 地址："),
-    "windowNetBodyParametersBlock_3_Parameter_1_Value":
-        MessageLookupByLibrary.simpleMessage("192.168.1.45"),
     "windowNetBodyParametersBlock_3_Parameter_2_Stata":
         MessageLookupByLibrary.simpleMessage("本地 IPv6 地址："),
-    "windowNetBodyParametersBlock_3_Parameter_2_Value":
-        MessageLookupByLibrary.simpleMessage("-"),
     "windowNetBodyParametersBlock_3_Parameter_3_Stata":
         MessageLookupByLibrary.simpleMessage("外部IP地址："),
-    "windowNetBodyParametersBlock_3_Parameter_3_Value":
-        MessageLookupByLibrary.simpleMessage("43.38.6.38"),
     "windowNetBodyParametersBlock_3_Parameter_4_Stata":
         MessageLookupByLibrary.simpleMessage("子网掩码："),
-    "windowNetBodyParametersBlock_3_Parameter_4_Value":
-        MessageLookupByLibrary.simpleMessage("255.255.255.0"),
     "windowNetBodyParametersBlock_3_Parameter_5_Stata":
         MessageLookupByLibrary.simpleMessage("默认网关："),
-    "windowNetBodyParametersBlock_3_Parameter_5_Value":
-        MessageLookupByLibrary.simpleMessage("192.168.1.1"),
     "windowNetBodyParametersBlock_3_Parameter_6_Stata":
         MessageLookupByLibrary.simpleMessage("通信接口："),
-    "windowNetBodyParametersBlock_3_Parameter_6_Value":
-        MessageLookupByLibrary.simpleMessage("wlan0"),
     "windowNetBodyParametersBlock_3_Title":
         MessageLookupByLibrary.simpleMessage("IP地址和路由"),
     "windowNetBodyParametersBlock_4_Parameter_1_Stata":
         MessageLookupByLibrary.simpleMessage("DNS服务器："),
-    "windowNetBodyParametersBlock_4_Parameter_1_Value":
-        MessageLookupByLibrary.simpleMessage("8.8.8.8, 1.1.1.1"),
     "windowNetBodyParametersBlock_4_Parameter_2_Stata":
         MessageLookupByLibrary.simpleMessage("私有DNS状态："),
-    "windowNetBodyParametersBlock_4_Parameter_2_Value":
-        MessageLookupByLibrary.simpleMessage("DoT 已启用"),
     "windowNetBodyParametersBlock_4_Parameter_3_Stata":
         MessageLookupByLibrary.simpleMessage("DNS提供商："),
-    "windowNetBodyParametersBlock_4_Parameter_3_Value":
-        MessageLookupByLibrary.simpleMessage("Google DNS"),
     "windowNetBodyParametersBlock_4_Title":
         MessageLookupByLibrary.simpleMessage("域名系统"),
     "windowNetBodyParametersBlock_5_Parameter_1_Stata":
         MessageLookupByLibrary.simpleMessage("VPN连接状态："),
-    "windowNetBodyParametersBlock_5_Parameter_1_Value":
-        MessageLookupByLibrary.simpleMessage("已启用"),
     "windowNetBodyParametersBlock_5_Parameter_2_Stata":
         MessageLookupByLibrary.simpleMessage("VPN接口名称："),
-    "windowNetBodyParametersBlock_5_Parameter_2_Value":
-        MessageLookupByLibrary.simpleMessage("tun0"),
     "windowNetBodyParametersBlock_5_Parameter_3_Stata":
         MessageLookupByLibrary.simpleMessage("系统代理："),
-    "windowNetBodyParametersBlock_5_Parameter_3_Value":
-        MessageLookupByLibrary.simpleMessage("-"),
     "windowNetBodyParametersBlock_5_Parameter_4_Stata":
         MessageLookupByLibrary.simpleMessage("地点："),
-    "windowNetBodyParametersBlock_5_Parameter_4_Value":
-        MessageLookupByLibrary.simpleMessage("俄罗斯，莫斯科"),
     "windowNetBodyParametersBlock_5_Parameter_5_Stata":
         MessageLookupByLibrary.simpleMessage("IP地址类型："),
-    "windowNetBodyParametersBlock_5_Parameter_5_Value":
-        MessageLookupByLibrary.simpleMessage("VPN"),
     "windowNetBodyParametersBlock_5_Title":
         MessageLookupByLibrary.simpleMessage("绕过与限制控制"),
     "windowNetBodyParametersBlock_6_Parameter_1_Stata":
         MessageLookupByLibrary.simpleMessage("Ping："),
-    "windowNetBodyParametersBlock_6_Parameter_1_Value":
-        MessageLookupByLibrary.simpleMessage("10毫秒"),
     "windowNetBodyParametersBlock_6_Parameter_2_Stata":
         MessageLookupByLibrary.simpleMessage("丢包："),
-    "windowNetBodyParametersBlock_6_Parameter_2_Value":
-        MessageLookupByLibrary.simpleMessage("5%"),
     "windowNetBodyParametersBlock_6_Parameter_3_Stata":
         MessageLookupByLibrary.simpleMessage("MTU："),
-    "windowNetBodyParametersBlock_6_Parameter_3_Value":
-        MessageLookupByLibrary.simpleMessage("1500"),
     "windowNetBodyParametersBlock_6_Title":
         MessageLookupByLibrary.simpleMessage("网络质量指标"),
+    "windowNetConnectionTypeEthernet": MessageLookupByLibrary.simpleMessage(
+      "以太网",
+    ),
+    "windowNetConnectionTypeMobile": MessageLookupByLibrary.simpleMessage(
+      "移动网络",
+    ),
+    "windowNetConnectionTypeNone": MessageLookupByLibrary.simpleMessage("无"),
+    "windowNetConnectionTypeOther": MessageLookupByLibrary.simpleMessage("其他"),
+    "windowNetConnectionTypeVpn": MessageLookupByLibrary.simpleMessage("VPN"),
+    "windowNetConnectionTypeWifi": MessageLookupByLibrary.simpleMessage(
+      "Wi-Fi",
+    ),
+    "windowNetDnsProviderAuto": MessageLookupByLibrary.simpleMessage("自动"),
+    "windowNetInternetAvailable": MessageLookupByLibrary.simpleMessage("可访问"),
+    "windowNetInternetUnavailable": MessageLookupByLibrary.simpleMessage(
+      "不可访问",
+    ),
+    "windowNetIpTypeDatacenter": MessageLookupByLibrary.simpleMessage("数据中心"),
+    "windowNetIpTypeMobile": MessageLookupByLibrary.simpleMessage("移动网络"),
+    "windowNetIpTypeProxy": MessageLookupByLibrary.simpleMessage("代理"),
+    "windowNetIpTypeRegular": MessageLookupByLibrary.simpleMessage("普通"),
+    "windowNetIpTypeTor": MessageLookupByLibrary.simpleMessage("Tor"),
+    "windowNetIpTypeVpn": MessageLookupByLibrary.simpleMessage("VPN"),
+    "windowNetLocation": m17,
+    "windowNetPacketLoss": m18,
+    "windowNetPing": m19,
+    "windowNetPrivateDnsAuto": MessageLookupByLibrary.simpleMessage(
+      "已启用 DoT（自动）",
+    ),
+    "windowNetPrivateDnsOff": MessageLookupByLibrary.simpleMessage("已关闭"),
+    "windowNetPrivateDnsStrict": MessageLookupByLibrary.simpleMessage(
+      "已启用 DoT（严格）",
+    ),
+    "windowNetProxyNone": MessageLookupByLibrary.simpleMessage("未使用"),
+    "windowNetQualityMeasuring": MessageLookupByLibrary.simpleMessage("测量中..."),
+    "windowNetQualityRefreshAction": MessageLookupByLibrary.simpleMessage(
+      "刷新指标",
+    ),
+    "windowNetTelephonyPermissionAction": MessageLookupByLibrary.simpleMessage(
+      "允许访问移动网络数据",
+    ),
     "windowNetTitle": MessageLookupByLibrary.simpleMessage("网络参数"),
+    "windowNetValueUnknown": MessageLookupByLibrary.simpleMessage("—"),
+    "windowNetVpnActive": MessageLookupByLibrary.simpleMessage("已启用"),
+    "windowNetVpnInactive": MessageLookupByLibrary.simpleMessage("未启用"),
+    "windowNetWifiBand": m20,
+    "windowNetWifiLinkSpeed": m21,
+    "windowNetWifiLocationAction": MessageLookupByLibrary.simpleMessage(
+      "开启定位服务",
+    ),
+    "windowNetWifiPermissionAction": MessageLookupByLibrary.simpleMessage(
+      "允许访问 Wi-Fi 数据",
+    ),
+    "windowNetWifiRssi": m22,
     "windowNoConnectionAction": MessageLookupByLibrary.simpleMessage("确定"),
     "windowNoConnectionBody": MessageLookupByLibrary.simpleMessage(
       "请通过移动网络、Wi-Fi 或以太网接入互联网。",
