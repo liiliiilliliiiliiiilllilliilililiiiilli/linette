@@ -293,6 +293,9 @@ class MessageLookup extends MessageLookupByLibrary {
       "Кошелек",
     ),
     "pageHomeDrawerTop": MessageLookupByLibrary.simpleMessage("Опции"),
+    "pageHomeEasterEgg": MessageLookupByLibrary.simpleMessage(
+      "Ура, вы нашли пасхалку! В следующем обновлении будет новая! ✨",
+    ),
     "pagePublishedAppBar": MessageLookupByLibrary.simpleMessage(
       "Опубликованное",
     ),

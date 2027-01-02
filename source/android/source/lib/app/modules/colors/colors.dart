@@ -230,6 +230,10 @@ class AppColors extends ThemeExtension <AppColors> {
   final Color drawerTopBarBack;
   final Color drawerTopBarBorder;
   final Color drawerTopBarText;
+  final Color easterEggBack;
+  final Color easterEggBorder;
+  final Color easterEggShadow;
+  final Color easterEggText;
   final Color filterOptionBackChosen;
   final Color filterOptionBackNotChosen;
   final Color filterOptionBorderChosen;
@@ -478,6 +482,10 @@ class AppColors extends ThemeExtension <AppColors> {
     required this.drawerTopBarBack,
     required this.drawerTopBarBorder,
     required this.drawerTopBarText,
+    required this.easterEggBack,
+    required this.easterEggBorder,
+    required this.easterEggShadow,
+    required this.easterEggText,
     required this.filterOptionBackChosen,
     required this.filterOptionBackNotChosen,
     required this.filterOptionBorderChosen,
@@ -727,6 +735,10 @@ class AppColors extends ThemeExtension <AppColors> {
     drawerTopBarBack: AppColorsPalette.grey_2,
     drawerTopBarBorder: AppColorsPalette.grey_7,
     drawerTopBarText: AppColorsPalette.cream,
+    easterEggBack: AppColorsPalette.grey_2,
+    easterEggBorder: AppColorsPalette.grey_7,
+    easterEggShadow: AppColorsPalette.transparent_1_grey_1,
+    easterEggText: AppColorsPalette.cream,
     filterOptionBackChosen: AppColorsPalette.grey_8,
     filterOptionBackNotChosen: AppColorsPalette.grey_8,
     filterOptionBorderChosen: AppColorsPalette.transparent,
@@ -975,6 +987,10 @@ class AppColors extends ThemeExtension <AppColors> {
     drawerTopBarBack: AppColorsPalette.grey_18,
     drawerTopBarBorder: AppColorsPalette.grey_17,
     drawerTopBarText: AppColorsPalette.black,
+    easterEggBack: AppColorsPalette.grey_18,
+    easterEggBorder: AppColorsPalette.grey_17,
+    easterEggShadow: AppColorsPalette.transparent_1_grey_1,
+    easterEggText: AppColorsPalette.black,
     filterOptionBackChosen: AppColorsPalette.white,
     filterOptionBackNotChosen: AppColorsPalette.white,
     filterOptionBorderChosen: AppColorsPalette.black,
@@ -1224,6 +1240,10 @@ class AppColors extends ThemeExtension <AppColors> {
     Color? drawerTopBarBack,
     Color? drawerTopBarBorder,
     Color? drawerTopBarText,
+    Color? easterEggBack,
+    Color? easterEggBorder,
+    Color? easterEggShadow,
+    Color? easterEggText,
     Color? filterOptionBackChosen,
     Color? filterOptionBackNotChosen,
     Color? filterOptionBorderChosen,
@@ -1474,6 +1494,10 @@ class AppColors extends ThemeExtension <AppColors> {
         drawerTopBarBack: drawerTopBarBack ?? this.drawerTopBarBack,
         drawerTopBarBorder: drawerTopBarBorder ?? this.drawerTopBarBorder,
         drawerTopBarText: drawerTopBarText ?? this.drawerTopBarText,
+        easterEggBack: easterEggBack ?? this.easterEggBack,
+        easterEggBorder: easterEggBorder ?? this.easterEggBorder,
+        easterEggShadow: easterEggShadow ?? this.easterEggShadow,
+        easterEggText: easterEggText ?? this.easterEggText,
         filterOptionBackChosen: filterOptionBackChosen ?? this.filterOptionBackChosen,
         filterOptionBackNotChosen: filterOptionBackNotChosen ?? this.filterOptionBackNotChosen,
         filterOptionBorderChosen: filterOptionBorderChosen ?? this.filterOptionBorderChosen,
@@ -1737,6 +1761,10 @@ class AppColors extends ThemeExtension <AppColors> {
         drawerTopBarBack: Color.lerp (drawerTopBarBack, other.drawerTopBarBack, t) ?? drawerTopBarBack,
         drawerTopBarBorder: Color.lerp (drawerTopBarBorder, other.drawerTopBarBorder, t) ?? drawerTopBarBorder,
         drawerTopBarText: Color.lerp (drawerTopBarText, other.drawerTopBarText, t) ?? drawerTopBarText,
+        easterEggBack: Color.lerp (easterEggBack, other.easterEggBack, t) ?? easterEggBack,
+        easterEggBorder: Color.lerp (easterEggBorder, other.easterEggBorder, t) ?? easterEggBorder,
+        easterEggShadow: Color.lerp (easterEggShadow, other.easterEggShadow, t) ?? easterEggShadow,
+        easterEggText: Color.lerp (easterEggText, other.easterEggText, t) ?? easterEggText,
         filterOptionBackChosen: Color.lerp (filterOptionBackChosen, other.filterOptionBackChosen, t) ?? filterOptionBackChosen,
         filterOptionBackNotChosen: Color.lerp (filterOptionBackNotChosen, other.filterOptionBackNotChosen, t) ?? filterOptionBackNotChosen,
         filterOptionBorderChosen: Color.lerp (filterOptionBorderChosen, other.filterOptionBorderChosen, t) ?? filterOptionBorderChosen,

@@ -13,6 +13,7 @@
 	"pageWelcomeBodyBottomChangeLanguage": "Change language",
 
 	"pageHomeAppBar": "Linette",
+	"pageHomeEasterEgg": "Hooray, you found the easter egg! A new one will be in the next update! ✨",
 	"pageHomeBodyTopConnectionNotConnected": "Connection is not secure",
 	"pageHomeBodyTopConnectionConnecting": "Connecting",
 	"pageHomeBodyTopConnectionAutoConnecting": "Autoconnecting",

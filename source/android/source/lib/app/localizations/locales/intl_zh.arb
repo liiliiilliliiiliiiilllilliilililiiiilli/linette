@@ -13,6 +13,7 @@
 	"pageWelcomeBodyBottomChangeLanguage": "更改语言",
 
 	"pageHomeAppBar": "Linette",
+	"pageHomeEasterEgg": "太棒了，你找到了彩蛋！下次更新会有新的！✨",
 	"pageHomeBodyTopConnectionNotConnected": "连接不安全",
 	"pageHomeBodyTopConnectionConnecting": "正在连接",
 	"pageHomeBodyTopConnectionAutoConnecting": "自动连接",

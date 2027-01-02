@@ -1,6 +1,9 @@
 // Home page - App bar
 
 import 'package:flutter/material.dart';
+import 'package:flutter_hooks/flutter_hooks.dart';
+import 'package:hooks_riverpod/hooks_riverpod.dart';
+import 'package:linette/app/providers/easteregg/easteregg.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/pages/control/control.dart';
@@ -11,7 +14,7 @@ import 'widgets/title/title.dart';
 
 
 
-class AppBarComponent extends StatelessWidget implements PreferredSizeWidget {
+class AppBarComponent extends HookConsumerWidget implements PreferredSizeWidget {
 
   const AppBarComponent ({
     super.key
@@ -29,7 +32,41 @@ class AppBarComponent extends StatelessWidget implements PreferredSizeWidget {
   }
 
 
-  @override Widget build (BuildContext context) {
+  @override Widget build (BuildContext context, WidgetRef ref) {
+
+    final ObjectRef <int> tapCount = useRef (0);
+
+    final ObjectRef <int> lastTapMs = useRef (0);
+
+
+    void onTitleTap () {
+
+      final int now = DateTime.now().millisecondsSinceEpoch;
+
+
+      if ((now - lastTapMs.value) > 2000) {
+
+        tapCount.value = 0;
+
+      }
+
+
+      lastTapMs.value = now;
+
+      tapCount.value++;
+
+
+      if (tapCount.value >= 5) {
+
+        tapCount.value = 0;
+
+
+        ref.read(easterEggProvider.notifier).state = true;
+
+      }
+
+    }
+
 
     void onSwipeLeft () {
 
@@ -71,7 +108,10 @@ class AppBarComponent extends StatelessWidget implements PreferredSizeWidget {
                 ),
                 automaticallyImplyLeading: false,
                 leadingWidth: 56 + 16,
-                title: const TitleComponent (),
+                title: GestureDetector (
+                  onTap: onTitleTap,
+                  child: const TitleComponent ()
+                ),
                 centerTitle: true,
                 actions: const [
                   RightButton ()

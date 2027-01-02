@@ -6,6 +6,7 @@ import 'package:linette/app/pages/control/control.dart';
 import 'package:linette/app/widgets/swiper/swiper.dart';
 import 'widgets/background/background.dart';
 import 'widgets/bottom/bottom.dart';
+import 'widgets/easteregg/easteregg.dart';
 import 'widgets/main/main.dart';
 
 
@@ -43,6 +44,7 @@ class BodyComponent extends StatelessWidget {
         onSwipeLeft: onSwipeLeft,
         onSwipeRight: onSwipeRight,
         child: const Stack (
+          clipBehavior: Clip.none,
           children: [
             Background (),
             Column (
@@ -50,6 +52,12 @@ class BodyComponent extends StatelessWidget {
                 Main (),
                 Bottom ()
               ]
+            ),
+            Positioned (
+              top: 0,
+              left: 0,
+              right: 0,
+              child: EasterEgg ()
             )
           ]
         )

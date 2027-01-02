@@ -290,6 +290,9 @@ class MessageLookup extends MessageLookupByLibrary {
       "Wallet",
     ),
     "pageHomeDrawerTop": MessageLookupByLibrary.simpleMessage("Options"),
+    "pageHomeEasterEgg": MessageLookupByLibrary.simpleMessage(
+      "Hooray, you found the easter egg! A new one will be in the next update! ✨",
+    ),
     "pagePublishedAppBar": MessageLookupByLibrary.simpleMessage("Published"),
     "pagePublishedBodyAction": MessageLookupByLibrary.simpleMessage(
       "Publication revenue",

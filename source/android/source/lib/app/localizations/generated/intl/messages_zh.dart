@@ -256,6 +256,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "pageHomeDrawerCenterNet": MessageLookupByLibrary.simpleMessage("网络参数"),
     "pageHomeDrawerCenterWallet": MessageLookupByLibrary.simpleMessage("钱包"),
     "pageHomeDrawerTop": MessageLookupByLibrary.simpleMessage("选项"),
+    "pageHomeEasterEgg": MessageLookupByLibrary.simpleMessage(
+      "太棒了，你找到了彩蛋！下次更新会有新的！✨",
+    ),
     "pagePublishedAppBar": MessageLookupByLibrary.simpleMessage("已发布"),
     "pagePublishedBodyAction": MessageLookupByLibrary.simpleMessage("发布收益"),
     "pagePublishedBodyConnectionsGraphBlockTitle":

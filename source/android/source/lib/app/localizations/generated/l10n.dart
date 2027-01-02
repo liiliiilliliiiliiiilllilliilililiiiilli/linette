@@ -145,6 +145,16 @@ class Texts {
     return Intl.message('Linette', name: 'pageHomeAppBar', desc: '', args: []);
   }
 
+  /// `Hooray, you found the easter egg! A new one will be in the next update! ✨`
+  String get pageHomeEasterEgg {
+    return Intl.message(
+      'Hooray, you found the easter egg! A new one will be in the next update! ✨',
+      name: 'pageHomeEasterEgg',
+      desc: '',
+      args: [],
+    );
+  }
+
   /// `Connection is not secure`
   String get pageHomeBodyTopConnectionNotConnected {
     return Intl.message(
