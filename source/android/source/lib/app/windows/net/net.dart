@@ -153,17 +153,28 @@ class NetWindow extends HookConsumerWidget {
     final String measuring = context.texts.windowNetQualityMeasuring;
 
 
-    final String pingValue = (quality.pingValue != null)
-      ? context.texts.windowNetPing (quality.pingValue!)
-      : (isQualityMeasuring ? measuring : unknown);
+    final String pingValue = isQualityMeasuring
+      ? measuring
+      : (quality.pingValue != null)
+        ? context.texts.windowNetPing (quality.pingValue!)
+        : unknown;
 
 
-    final String packetLossValue = (quality.packetLossValue != null)
-      ? context.texts.windowNetPacketLoss (quality.packetLossValue!)
-      : (isQualityMeasuring ? measuring : unknown);
+    final String packetLossValue = isQualityMeasuring
+      ? measuring
+      : (quality.packetLossValue != null)
+        ? context.texts.windowNetPacketLoss (quality.packetLossValue!)
+        : unknown;
 
 
     void onPressQualityRefresh () {
+
+      if (isQualityMeasuring) {
+
+        return;
+
+      }
+
 
       ref.invalidate (networkQualityProvider);
 
