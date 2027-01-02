@@ -5,6 +5,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:linette/app/providers/connection/connection.dart';
+import 'package:linette/app/providers/telephonyinfo/telephonyinfo.dart';
+import 'package:linette/app/providers/wifiinfo/wifiinfo.dart';
 import 'package:linette/app/modules/colors/colors.dart';
 import 'package:linette/app/modules/methods/methods.dart';
 import 'package:linette/app/widgets/pagewrapper/pagewrapper.dart';
@@ -103,6 +105,18 @@ class HomePage extends HookConsumerWidget {
       lastExitBackMs.value = now;
 
     }
+
+
+    useEffect (() {  // Прогревание некоторых состояний
+
+      ref.read (telephonyInfoProvider.future);
+
+      ref.read (wifiInfoProvider.future);
+
+
+      return null;
+
+    }, const []);
 
 
     return (

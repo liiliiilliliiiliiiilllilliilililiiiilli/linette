@@ -29,21 +29,45 @@ class ParameterComponent extends StatelessWidget {
           Expanded (
             child: Text (
               stata,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
               style: TextStyle (
                 fontWeight: FontWeight.w400,
                 fontSize: 15.5,
-                color: context.colors.windowBodyStataName,
-                overflow: TextOverflow.ellipsis
+                color: context.colors.windowBodyStataName
               )
             )
           ),
-          Text (
-            value,
-            style: TextStyle (
-              fontWeight: FontWeight.w500,
-              fontSize: 15.5,
-              color: context.colors.windowBodyStataValue,
-              overflow: TextOverflow.ellipsis
+          AnimatedSwitcher (
+            duration: const Duration (
+              milliseconds: 300
+            ),
+            switchInCurve: Curves.easeOut,
+            switchOutCurve: Curves.easeIn,
+            layoutBuilder: (Widget? currentChild, List <Widget> previousChildren) {
+              return (
+                Stack (
+                  alignment: Alignment.centerRight,
+                  children: [
+                    ...previousChildren,
+                    if (currentChild != null) (
+                      currentChild
+                    )
+                  ]
+                )
+              );
+            },
+            child: Text (
+              value,
+              key: ValueKey (value),
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              textAlign: TextAlign.right,
+              style: TextStyle (
+                fontWeight: FontWeight.w500,
+                fontSize: 15.5,
+                color: context.colors.windowBodyStataValue
+              )
             )
           )
         ]

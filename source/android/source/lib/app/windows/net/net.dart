@@ -20,6 +20,7 @@ import 'package:linette/app/widgets/window/widgets/body/widgets/action/action.da
 import 'package:linette/app/widgets/window/widgets/body/widgets/action/models/type/type.dart';
 import 'package:linette/app/widgets/window/widgets/body/widgets/action/widgets/transitionactivity/transitionactivity.dart';
 import 'package:linette/app/widgets/window/widgets/bottom/models/action/action.dart';
+import 'widgets/actionslot/actionslot.dart';
 import 'widgets/parametersblock/parametersblock.dart';
 import 'widgets/parametersblock/widgets/parameter/parameter.dart';
 import 'widgets/parametersblock/widgets/title/title.dart';
@@ -41,24 +42,35 @@ class NetWindow extends HookConsumerWidget {
 
     final String? publicAddress = ref.watch(ipAddressProvider (IpAddressScope.public)).valueOrNull;
 
-    final List <ConnectivityResult> connectivity = ref.watch(connectivityProvider).valueOrNull ?? const [];
+    final AsyncValue <List <ConnectivityResult>> connectivityState = ref.watch (connectivityProvider);
 
-    final bool hasInternet = ref.watch(networkProvider).valueOrNull ?? true;
+    final AsyncValue <bool> networkState = ref.watch (networkProvider);
+
+    final AsyncValue <WifiInfo> wifiState = ref.watch (wifiInfoProvider);
+
+    final AsyncValue <TelephonyInfo> telephonyState = ref.watch (telephonyInfoProvider);
 
     final bool isVpnActive = ref.watch (connectionProvider.select ((s) => (s == ConnectionStatus.connected)));
-
-    final WifiInfo wifi = ref.watch(wifiInfoProvider).valueOrNull ?? const WifiInfo ();
-
-    final TelephonyInfo telephony = ref.watch(telephonyInfoProvider).valueOrNull ?? const TelephonyInfo ();
 
     final AsyncValue <NetworkQuality> qualityState = ref.watch (networkQualityProvider);
 
     final IpGeoposition geoposition = ref.watch(ipGeopositionProvider).valueOrNull ?? const IpGeoposition ();
 
 
+    final bool hasInternet = networkState.valueOrNull ?? true;
+
+    final WifiInfo wifi = wifiState.valueOrNull ?? const WifiInfo ();
+
+    final List <ConnectivityResult> connectivity = connectivityState.valueOrNull ?? const [];
+
+    final TelephonyInfo telephony = telephonyState.valueOrNull ?? const TelephonyInfo ();
+
     final NetworkQuality quality = qualityState.valueOrNull ?? const NetworkQuality ();
 
     final bool isQualityMeasuring = qualityState.isLoading;
+
+
+    final bool isReady = (connectivityState.hasValue && networkState.hasValue && wifiState.hasValue && telephonyState.hasValue);
 
 
     useOnAppLifecycleStateChange ((AppLifecycleState? previous, AppLifecycleState current) {
@@ -351,203 +363,217 @@ class NetWindow extends HookConsumerWidget {
         width: 340,
         isExpanded: true,
         title: context.texts.windowNetTitle,
-        body: SingleChildScrollView (
-          padding: const EdgeInsets.symmetric (
-            horizontal: 20,
-            vertical: 14
+        body: AnimatedSwitcher (
+          duration: const Duration (
+            milliseconds: 250
           ),
-          child: Column (
-            crossAxisAlignment: CrossAxisAlignment.start,
-            spacing: 8 * 3,
-            children: [
-              Column (
+          switchInCurve: Curves.easeOut,
+          switchOutCurve: Curves.easeIn,
+          child: (isReady) ? (
+            SingleChildScrollView (
+              key: const ValueKey (true),
+              padding: const EdgeInsets.symmetric (
+                horizontal: 20,
+                vertical: 14
+              ),
+              child: Column (
                 crossAxisAlignment: CrossAxisAlignment.start,
-                spacing: 8,
+                spacing: 8 * 3,
                 children: [
-                  ParametersBlock (
-                    title: TitleComponent (context.texts.windowNetBodyParametersBlock_1_Title),
-                    parameters: [
-                      ParameterComponent (
-                        stata: context.texts.windowNetBodyParametersBlock_1_Parameter_1_Stata,
-                        value: connectionType
+                  Column (
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      ParametersBlock (
+                        title: TitleComponent (context.texts.windowNetBodyParametersBlock_1_Title),
+                        parameters: [
+                          ParameterComponent (
+                            stata: context.texts.windowNetBodyParametersBlock_1_Parameter_1_Stata,
+                            value: connectionType
+                          ),
+                          ParameterComponent (
+                            stata: context.texts.windowNetBodyParametersBlock_1_Parameter_2_Stata,
+                            value: mobileGeneration
+                          ),
+                          ParameterComponent (
+                            stata: context.texts.windowNetBodyParametersBlock_1_Parameter_3_Stata,
+                            value: carrierName
+                          ),
+                          ParameterComponent (
+                            stata: context.texts.windowNetBodyParametersBlock_1_Parameter_4_Stata,
+                            value: hasInternet
+                              ? context.texts.windowNetInternetAvailable
+                              : context.texts.windowNetInternetUnavailable
+                          )
+                        ]
                       ),
-                      ParameterComponent (
-                        stata: context.texts.windowNetBodyParametersBlock_1_Parameter_2_Stata,
-                        value: mobileGeneration
-                      ),
-                      ParameterComponent (
-                        stata: context.texts.windowNetBodyParametersBlock_1_Parameter_3_Stata,
-                        value: carrierName
-                      ),
-                      ParameterComponent (
-                        stata: context.texts.windowNetBodyParametersBlock_1_Parameter_4_Stata,
-                        value: hasInternet
-                          ? context.texts.windowNetInternetAvailable
-                          : context.texts.windowNetInternetUnavailable
+                      ActionSlot (
+                        isVisible: telephonyNeedsPermission,
+                        child: ActionComponent (
+                          context.texts.windowNetTelephonyPermissionAction,
+                          type: ActionType.regular,
+                          onPress: onPressTelephonyAccess,
+                          activity: const TransitionActivity ()
+                        )
                       )
                     ]
                   ),
-                  if (telephonyNeedsPermission) (
-                    ActionComponent (
-                      context.texts.windowNetTelephonyPermissionAction,
-                      type: ActionType.regular,
-                      onPress: onPressTelephonyAccess,
-                      activity: const TransitionActivity ()
-                    )
-                  )
-                ]
-              ),
-              Column (
-                crossAxisAlignment: CrossAxisAlignment.start,
-                spacing: 8,
-                children: [
-                  ParametersBlock (
-                    darkened: !isWifi,
-                    title: TitleComponent (context.texts.windowNetBodyParametersBlock_2_Title),
-                    parameters: [
-                      ParameterComponent (
-                        stata: context.texts.windowNetBodyParametersBlock_2_Parameter_1_Stata,
-                        value: orUnknown (wifi.ssid)
+                  Column (
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      ParametersBlock (
+                        darkened: !isWifi,
+                        title: TitleComponent (context.texts.windowNetBodyParametersBlock_2_Title),
+                        parameters: [
+                          ParameterComponent (
+                            stata: context.texts.windowNetBodyParametersBlock_2_Parameter_1_Stata,
+                            value: orUnknown (wifi.ssid)
+                          ),
+                          ParameterComponent (
+                            stata: context.texts.windowNetBodyParametersBlock_2_Parameter_2_Stata,
+                            value: orUnknown (wifi.bssid)
+                          ),
+                          ParameterComponent (
+                            stata: context.texts.windowNetBodyParametersBlock_2_Parameter_3_Stata,
+                            value: wifiBand
+                          ),
+                          ParameterComponent (
+                            stata: context.texts.windowNetBodyParametersBlock_2_Parameter_4_Stata,
+                            value: wifiChannel
+                          ),
+                          ParameterComponent (
+                            stata: context.texts.windowNetBodyParametersBlock_2_Parameter_5_Stata,
+                            value: wifiRssi
+                          ),
+                          ParameterComponent (
+                            stata: context.texts.windowNetBodyParametersBlock_2_Parameter_6_Stata,
+                            value: wifiLinkSpeed
+                          )
+                        ]
                       ),
-                      ParameterComponent (
-                        stata: context.texts.windowNetBodyParametersBlock_2_Parameter_2_Stata,
-                        value: orUnknown (wifi.bssid)
-                      ),
-                      ParameterComponent (
-                        stata: context.texts.windowNetBodyParametersBlock_2_Parameter_3_Stata,
-                        value: wifiBand
-                      ),
-                      ParameterComponent (
-                        stata: context.texts.windowNetBodyParametersBlock_2_Parameter_4_Stata,
-                        value: wifiChannel
-                      ),
-                      ParameterComponent (
-                        stata: context.texts.windowNetBodyParametersBlock_2_Parameter_5_Stata,
-                        value: wifiRssi
-                      ),
-                      ParameterComponent (
-                        stata: context.texts.windowNetBodyParametersBlock_2_Parameter_6_Stata,
-                        value: wifiLinkSpeed
+                      ActionSlot (
+                        isVisible: (wifiNeedsPermission || wifiNeedsLocation),
+                        child: ActionComponent (
+                          wifiNeedsPermission
+                            ? context.texts.windowNetWifiPermissionAction
+                            : context.texts.windowNetWifiLocationAction,
+                          type: ActionType.regular,
+                          onPress: onPressWifiAccess,
+                          activity: const TransitionActivity ()
+                        )
                       )
                     ]
                   ),
-                  if (wifiNeedsPermission || wifiNeedsLocation) (
-                    ActionComponent (
-                      wifiNeedsPermission
-                        ? context.texts.windowNetWifiPermissionAction
-                        : context.texts.windowNetWifiLocationAction,
-                      type: ActionType.regular,
-                      onPress: onPressWifiAccess,
-                      activity: const TransitionActivity ()
-                    )
-                  )
-                ]
-              ),
-              ParametersBlock (
-                title: TitleComponent (context.texts.windowNetBodyParametersBlock_3_Title),
-                parameters: [
-                  ParameterComponent (
-                    stata: context.texts.windowNetBodyParametersBlock_3_Parameter_1_Stata,
-                    value: orUnknown (details.localIPv4)
-                  ),
-                  ParameterComponent (
-                    stata: context.texts.windowNetBodyParametersBlock_3_Parameter_2_Stata,
-                    value: orUnknown (details.localIPv6)
-                  ),
-                  ParameterComponent (
-                    stata: context.texts.windowNetBodyParametersBlock_3_Parameter_3_Stata,
-                    value: orUnknown (publicAddress)
-                  ),
-                  ParameterComponent (
-                    stata: context.texts.windowNetBodyParametersBlock_3_Parameter_4_Stata,
-                    value: orUnknown (link.subnetMask)
-                  ),
-                  ParameterComponent (
-                    stata: context.texts.windowNetBodyParametersBlock_3_Parameter_5_Stata,
-                    value: orUnknown (link.gatewayIPv4)
-                  ),
-                  ParameterComponent (
-                    stata: context.texts.windowNetBodyParametersBlock_3_Parameter_6_Stata,
-                    value: orUnknown (details.localInterfaceName)
-                  )
-                ]
-              ),
-              ParametersBlock (
-                title: TitleComponent (context.texts.windowNetBodyParametersBlock_4_Title),
-                parameters: [
-                  ParameterComponent (
-                    stata: context.texts.windowNetBodyParametersBlock_4_Parameter_1_Stata,
-                    value: dnsServers
-                  ),
-                  ParameterComponent (
-                    stata: context.texts.windowNetBodyParametersBlock_4_Parameter_2_Stata,
-                    value: privateDnsStatus
-                  ),
-                  ParameterComponent (
-                    stata: context.texts.windowNetBodyParametersBlock_4_Parameter_3_Stata,
-                    value: dnsProvider
-                  )
-                ]
-              ),
-              ParametersBlock (
-                title: TitleComponent (context.texts.windowNetBodyParametersBlock_5_Title),
-                parameters: [
-                  ParameterComponent (
-                    stata: context.texts.windowNetBodyParametersBlock_5_Parameter_1_Stata,
-                    value: isVpnActive
-                      ? context.texts.windowNetVpnActive
-                      : context.texts.windowNetVpnInactive
-                  ),
-                  ParameterComponent (
-                    stata: context.texts.windowNetBodyParametersBlock_5_Parameter_2_Stata,
-                    value: orUnknown (details.vpnInterfaceName)
-                  ),
-                  ParameterComponent (
-                    stata: context.texts.windowNetBodyParametersBlock_5_Parameter_3_Stata,
-                    value: systemProxy
-                  ),
-                  ParameterComponent (
-                    stata: context.texts.windowNetBodyParametersBlock_5_Parameter_4_Stata,
-                    value: location
-                  ),
-                  ParameterComponent (
-                    stata: context.texts.windowNetBodyParametersBlock_5_Parameter_5_Stata,
-                    value: ipType
-                  )
-                ]
-              ),
-              Column (
-                crossAxisAlignment: CrossAxisAlignment.start,
-                spacing: 8,
-                children: [
                   ParametersBlock (
-                    title: TitleComponent (context.texts.windowNetBodyParametersBlock_6_Title),
+                    title: TitleComponent (context.texts.windowNetBodyParametersBlock_3_Title),
                     parameters: [
                       ParameterComponent (
-                        stata: context.texts.windowNetBodyParametersBlock_6_Parameter_1_Stata,
-                        value: pingValue
+                        stata: context.texts.windowNetBodyParametersBlock_3_Parameter_1_Stata,
+                        value: orUnknown (details.localIPv4)
                       ),
                       ParameterComponent (
-                        stata: context.texts.windowNetBodyParametersBlock_6_Parameter_2_Stata,
-                        value: packetLossValue
+                        stata: context.texts.windowNetBodyParametersBlock_3_Parameter_2_Stata,
+                        value: orUnknown (details.localIPv6)
                       ),
                       ParameterComponent (
-                        stata: context.texts.windowNetBodyParametersBlock_6_Parameter_3_Stata,
-                        value: orUnknown (link.mtu?.toString ())
+                        stata: context.texts.windowNetBodyParametersBlock_3_Parameter_3_Stata,
+                        value: orUnknown (publicAddress)
+                      ),
+                      ParameterComponent (
+                        stata: context.texts.windowNetBodyParametersBlock_3_Parameter_4_Stata,
+                        value: orUnknown (link.subnetMask)
+                      ),
+                      ParameterComponent (
+                        stata: context.texts.windowNetBodyParametersBlock_3_Parameter_5_Stata,
+                        value: orUnknown (link.gatewayIPv4)
+                      ),
+                      ParameterComponent (
+                        stata: context.texts.windowNetBodyParametersBlock_3_Parameter_6_Stata,
+                        value: orUnknown (details.localInterfaceName)
                       )
                     ]
                   ),
-                  if (hasInternet) (
-                    ActionComponent (
-                      context.texts.windowNetQualityRefreshAction,
-                      type: ActionType.regular,
-                      onPress: onPressQualityRefresh,
-                      activity: const TransitionActivity ()
-                    )
+                  ParametersBlock (
+                    title: TitleComponent (context.texts.windowNetBodyParametersBlock_4_Title),
+                    parameters: [
+                      ParameterComponent (
+                        stata: context.texts.windowNetBodyParametersBlock_4_Parameter_1_Stata,
+                        value: dnsServers
+                      ),
+                      ParameterComponent (
+                        stata: context.texts.windowNetBodyParametersBlock_4_Parameter_2_Stata,
+                        value: privateDnsStatus
+                      ),
+                      ParameterComponent (
+                        stata: context.texts.windowNetBodyParametersBlock_4_Parameter_3_Stata,
+                        value: dnsProvider
+                      )
+                    ]
+                  ),
+                  ParametersBlock (
+                    title: TitleComponent (context.texts.windowNetBodyParametersBlock_5_Title),
+                    parameters: [
+                      ParameterComponent (
+                        stata: context.texts.windowNetBodyParametersBlock_5_Parameter_1_Stata,
+                        value: isVpnActive
+                          ? context.texts.windowNetVpnActive
+                          : context.texts.windowNetVpnInactive
+                      ),
+                      ParameterComponent (
+                        stata: context.texts.windowNetBodyParametersBlock_5_Parameter_2_Stata,
+                        value: orUnknown (details.vpnInterfaceName)
+                      ),
+                      ParameterComponent (
+                        stata: context.texts.windowNetBodyParametersBlock_5_Parameter_3_Stata,
+                        value: systemProxy
+                      ),
+                      ParameterComponent (
+                        stata: context.texts.windowNetBodyParametersBlock_5_Parameter_4_Stata,
+                        value: location
+                      ),
+                      ParameterComponent (
+                        stata: context.texts.windowNetBodyParametersBlock_5_Parameter_5_Stata,
+                        value: ipType
+                      )
+                    ]
+                  ),
+                  Column (
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      ParametersBlock (
+                        title: TitleComponent (context.texts.windowNetBodyParametersBlock_6_Title),
+                        parameters: [
+                          ParameterComponent (
+                            stata: context.texts.windowNetBodyParametersBlock_6_Parameter_1_Stata,
+                            value: pingValue
+                          ),
+                          ParameterComponent (
+                            stata: context.texts.windowNetBodyParametersBlock_6_Parameter_2_Stata,
+                            value: packetLossValue
+                          ),
+                          ParameterComponent (
+                            stata: context.texts.windowNetBodyParametersBlock_6_Parameter_3_Stata,
+                            value: orUnknown (link.mtu?.toString ())
+                          )
+                        ]
+                      ),
+                      ActionSlot (
+                        isVisible: hasInternet,
+                        child: ActionComponent (
+                          context.texts.windowNetQualityRefreshAction,
+                          type: ActionType.regular,
+                          onPress: onPressQualityRefresh,
+                          activity: const TransitionActivity ()
+                        )
+                      )
+                    ]
                   )
                 ]
               )
-            ]
+            )
+          ) : (
+            const SizedBox.shrink (
+              key: ValueKey (false)
+            )
           )
         ),
         actionRight: ActionModel (

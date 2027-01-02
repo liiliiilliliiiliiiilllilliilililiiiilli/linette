@@ -23,11 +23,20 @@ class ParametersBlock extends StatelessWidget {
 
   @override Widget build (BuildContext context) {
 
-    Widget main () {
+    final double opacity = darkened
+      ? 0.25
+      : 1;
 
-      return (
 
-        Column (
+    return (
+
+      AnimatedOpacity (
+        duration: const Duration (
+          milliseconds: 300
+        ),
+        curve: Curves.easeInOut,
+        opacity: opacity,
+        child: Column (
           crossAxisAlignment: CrossAxisAlignment.start,
           spacing: 8 * 2,
           children: [
@@ -39,21 +48,6 @@ class ParametersBlock extends StatelessWidget {
             )
           ]
         )
-
-      );
-
-    }
-
-
-    return (
-
-      (darkened) ? (
-        Opacity (
-          opacity: 0.25,
-          child: main ()
-        )
-      ) : (
-        main ()
       )
 
     );
